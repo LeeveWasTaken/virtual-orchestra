@@ -19,10 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-This licence covers the code, the documentation and the pieces composed in this repository. It does not cover
-the sample libraries the engine downloads (each keeps its own licence: CREDITS.md, music/libraries.json), and
-Beethoven's Symphony No. 5 and the engravings it is played from are in the public domain
-(music/pieces/beethoven-5/source/SOURCE.md).
