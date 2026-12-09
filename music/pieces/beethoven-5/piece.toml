@@ -1,0 +1,65 @@
+# Beethoven, Symphony No. 5 in C minor, Op. 67. Movements I and II are built through to the app; III and IV are one
+# unit with a score and events, and wait for four instruments (piccolo, contrabassoon, alto and bass trombone).
+id = "beethoven-5"
+title = "Symphony No. 5 in C minor"
+subtitle = "Op. 67"
+composer = "Ludwig van Beethoven"
+kind = "classic"             # a public-domain work, played from a public-domain edition
+loop = false
+key = "C minor"
+mixer = "stream"             # the streaming mixer (music/mix/stream_mix.py), classical profile: one gain for the work
+scene = "hall"
+version = "v1"
+source = "Mutopia Project 941 and 1437 (Breitkopf & Härtel 1862-1865), read by music/perform"
+
+[[units]]                    # one unit per movement; III and IV are ONE unit (attacca)
+id = "mvt1"
+title = "I. Allegro con brio"
+key = "C minor"
+tracks = "mvt1/tracks"                 # its dry renders, under music/out/beethoven-5/
+events = "units/mvt1/events.json"
+
+[[units]]
+id = "mvt2"
+title = "II. Andante con moto"
+key = "A-flat major"
+tracks = "mvt2/tracks"
+events = "units/mvt2/events.json"
+
+[[units]]                    # III and IV are played attacca: one unit, so tails and the hall cross the join
+id = "mvt3-4"
+title = "III. Scherzo: Allegro – IV. Allegro"
+key = "C minor"
+tracks = "mvt3-4/tracks"
+events = "units/mvt3-4/events.json"
+source = "Brandon Amaro's CC0 MuseScore edition (musescore.com, score 7878515), read by music/perform"   # this unit's own
+
+[[credits]]
+what = "Score of movement I (Allegro con brio)"
+source = "Mutopia Project, piece 941: typeset by Stelios Samelis, adapted to LilyPond 2.16.2 by Johannes Heinecke, from the Breitkopf & Härtel complete edition (1862-1865). https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=941"
+licence = "Public Domain"
+
+[[credits]]
+what = "Score of movement II (Andante con moto)"
+source = "Mutopia Project, piece 1437: typeset by Stelios Samelis, adapted to LilyPond 2.16.2 by Johannes Heinecke, from the Breitkopf & Härtel complete edition (1862-1865). https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1437"
+licence = "Public Domain"
+
+[[credits]]
+what = "Score of movements III (Scherzo: Allegro) and IV (Allegro)"
+source = "Brandon Amaro's typeset edition, MuseScore score 7878515 (also IMSLP #1043778): https://musescore.com/user/41033328/scores/7878515"
+licence = "CC0 1.0 (public domain dedication)"
+
+[[credits]]
+what = "Metronome marks (I: half note = 108; II: eighth note = 92, Più moto eighth note = 116; III: dotted half note = 96; IV: half note = 84, Presto whole note = 112)"
+source = "Ludwig van Beethoven, published 1817"
+licence = "Public Domain"
+
+[steps]
+score = ["score.py"]         # units/<unit>/score.json + interpretation.json -> units/<unit>/events.json
+check = "check.py"           # the score reports' verdicts, then loudness against the marked dynamics (renders)
+mix_config = "mix_config.json"   # merged over music/mix/stream_config.json: the stems of a classical orchestra
+
+[[steps.render]]             # one dry WAV per track and unit in music/out/beethoven-5/<unit>/tracks
+events = "units/{name}/events.json"
+out = "{name}/tracks"
+tail = 8.0

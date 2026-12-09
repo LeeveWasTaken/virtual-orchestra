@@ -1,0 +1,59 @@
+{
+ "instrument": "strumstick",
+ "tag": "v1",
+ "seconds": 44.17002083333333,
+ "dry": {
+  "lufs_integrated": -20.974409975808026,
+  "lufs_momentary_max": -15.542681943944668,
+  "peak_dbfs": -2.150568723678589,
+  "true_peak_dbtp": -2.0203919415496765,
+  "dc": [
+   3.1337994778777467e-07,
+   5.026244456282125e-07
+  ],
+  "bands_db": {
+   "sub": -73.7678455674737,
+   "low": -31.3801416488445,
+   "low_mid": -1.70605967195943,
+   "mid": -5.05656001044416,
+   "high": -19.217153300981256
+  },
+  "centroid_hz": 837.3107199846023,
+  "clicks": []
+ },
+ "wet_trim_db": 0.0,
+ "marks": [
+  [
+   0.3,
+   "scale"
+  ],
+  [
+   8.13,
+   "leitmotif"
+  ],
+  [
+   17.130000000000003,
+   "strummed chords (three strings)"
+  ],
+  [
+   23.430000000000014,
+   "arpeggios, chord"
+  ],
+  [
+   30.280000000000015,
+   "three dynamics pp"
+  ],
+  [
+   32.38000000000002,
+   "three dynamics mf"
+  ],
+  [
+   34.48000000000002,
+   "three dynamics ff"
+  ],
+  [
+   37.18000000000002,
+   "stopped (staccato)"
+  ]
+ ]
+}

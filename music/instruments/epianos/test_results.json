@@ -1,0 +1,3247 @@
+{
+ "name": "epianos",
+ "failures": 0,
+ "rows": [
+  {
+   "check": "rhodes: pitch sustain E1",
+   "value": -0.19,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "rhodes: pitch sustain A1",
+   "value": -0.06,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "rhodes: pitch sustain D2",
+   "value": -0.21,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "rhodes: pitch sustain G2",
+   "value": -0.2,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "rhodes: pitch sustain C3",
+   "value": -0.27,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "rhodes: pitch sustain F3",
+   "value": 0.09,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "rhodes: pitch sustain A#3",
+   "value": 0.01,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "rhodes: pitch sustain D#4",
+   "value": -0.01,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "rhodes: pitch sustain G#4",
+   "value": -0.02,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "rhodes: pitch sustain C#5",
+   "value": 0.02,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "rhodes: pitch sustain F#5",
+   "value": 0.02,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "rhodes: pitch sustain B5",
+   "value": 0.02,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "rhodes: pitch sustain E6",
+   "value": 0.02,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "rhodes: pitch sustain A6",
+   "value": 0.03,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "rhodes: pitch sustain D7",
+   "value": 0.09,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "rhodes: pitch sustain E7",
+   "value": 0.11,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "rhodes: pitch staccato E1",
+   "value": -1.31,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "rhodes: pitch staccato A1",
+   "value": -1.75,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "rhodes: pitch staccato D2",
+   "value": -4.95,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "rhodes: pitch staccato G2",
+   "value": -2.59,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "rhodes: pitch staccato C3",
+   "value": -1.47,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "rhodes: pitch staccato F3",
+   "value": 0.85,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "rhodes: pitch staccato A#3",
+   "value": 0.15,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "rhodes: pitch staccato D#4",
+   "value": -0.05,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "rhodes: pitch staccato G#4",
+   "value": 0.18,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "rhodes: pitch staccato C#5",
+   "value": -0.21,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "rhodes: pitch staccato F#5",
+   "value": -0.18,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "rhodes: pitch staccato B5",
+   "value": -0.23,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "rhodes: pitch staccato E6",
+   "value": -0.22,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "rhodes: pitch staccato A6",
+   "value": -0.43,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "rhodes: pitch staccato D7",
+   "value": -0.79,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "rhodes: pitch staccato E7",
+   "value": -0.74,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "rhodes: pitch worst |cents|",
+   "value": 4.95,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "rhodes: loudness spread sustain",
+   "value": 1.34,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min E4 -21.0 / max E6 -19.6"
+  },
+  {
+   "check": "rhodes: reference level sustain vel96",
+   "value": -20.51,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": ""
+  },
+  {
+   "check": "rhodes: dynamic range vel30->vel120",
+   "value": 17.51,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": ""
+  },
+  {
+   "check": "rhodes: peak ff (max polyphony)",
+   "value": -1.4,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "rhodes: true peak ff",
+   "value": -1.39,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "rhodes: peak ff single note",
+   "value": -10.07,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "rhodes: DC offset",
+   "value": 4.24490518732733e-06,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": ""
+  },
+  {
+   "check": "rhodes: click at note-off sustain",
+   "value": -1.44,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "rhodes: onset HF score sustain",
+   "value": 13.85,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "rhodes: click at note-off staccato",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "rhodes: release sustain: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "rhodes: release sustain: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "rhodes: release sustain: t60 (s)",
+   "value": 0.38,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "rhodes: deterministic (same seed, same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "rhodes: out-of-range note rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "rhodes: staccato = the sustain note until the key comes up (same samples to -120 dBFS, every 6th key)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "rhodes: staccato is short (0.9 s in: 30 dB under the held note; keys with a damper)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "rhodes: staccato pitch as the battery would read it (0.03..0.6 s), worst / readings over 5 cents",
+   "value": "-4.95 / 0",
+   "ok": null,
+   "limit": "",
+   "info": "at D2; the same notes held: see 'pitch every key'"
+  },
+  {
+   "check": "rhodes: pitch every key (73), worst",
+   "value": 0.53,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "at G#1 (velocity 96)"
+  },
+  {
+   "check": "rhodes: pitch at velocities 20/45/70/110/127, every 3rd key, worst",
+   "value": 0.67,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "E1 velocity 45"
+  },
+  {
+   "check": "rhodes: pitch drift 3..5 s against 0.12..2 s",
+   "value": -7.53,
+   "ok": null,
+   "limit": "",
+   "info": "B1"
+  },
+  {
+   "check": "rhodes: level of every key at velocity 96, spread",
+   "value": 1.35,
+   "ok": true,
+   "limit": "<= 3 dB (contract: 6)",
+   "info": "median -20.51 LUFS"
+  },
+  {
+   "check": "rhodes: single note velocity 127, every 4th key, highest peak",
+   "value": -4.44,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "rhodes: colour, steepest rise between velocities 2 apart at B1 (dB)",
+   "value": 3.01,
+   "ok": null,
+   "limit": "",
+   "info": "velocity 103->105"
+  },
+  {
+   "check": "rhodes: velocity table B1 LUFS at 1/16/32/48/64/80/96/112/127",
+   "value": "-79.5 -43.3 -34.3 -29.0 -25.2 -22.4 -20.0 -18.4 -17.1",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "rhodes: colour table B1 dB at 1/16/32/48/64/80/96/112/127",
+   "value": "-43.4 -44.2 -45.2 -46.4 -43.7 -29.0 -16.6 -7.5 -6.2",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "rhodes: colour velocity 25 -> 121 at B1",
+   "value": 38.87,
+   "ok": true,
+   "limit": ">= 3 dB brighter",
+   "info": ""
+  },
+  {
+   "check": "rhodes: loudness velocity 15 -> 127 at B1",
+   "value": 27.1,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "rhodes: colour, steepest rise between velocities 2 apart at E4 (dB)",
+   "value": 1.19,
+   "ok": null,
+   "limit": "",
+   "info": "velocity 59->61"
+  },
+  {
+   "check": "rhodes: velocity table E4 LUFS at 1/16/32/48/64/80/96/112/127",
+   "value": "-79.5 -43.3 -34.3 -29.0 -25.3 -22.4 -20.0 -18.4 -17.1",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "rhodes: colour table E4 dB at 1/16/32/48/64/80/96/112/127",
+   "value": "-38.2 -40.1 -40.6 -35.7 -27.2 -20.8 -14.7 -9.8 -6.5",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "rhodes: colour velocity 25 -> 121 at E4",
+   "value": 33.11,
+   "ok": true,
+   "limit": ">= 3 dB brighter",
+   "info": ""
+  },
+  {
+   "check": "rhodes: loudness velocity 15 -> 127 at E4",
+   "value": 27.1,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "rhodes: velocity table G6 LUFS at 1/16/32/48/64/80/96/112/127",
+   "value": "-79.5 -43.3 -34.3 -29.0 -25.3 -22.4 -20.0 -18.4 -17.1",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "rhodes: colour table G6 dB at 1/16/32/48/64/80/96/112/127",
+   "value": "-63.9 -63.9 -63.9 -61.0 -57.9 -57.6 -57.4 -57.0 -56.7",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "rhodes: colour velocity 25 -> 121 at G6",
+   "value": 7.06,
+   "ok": true,
+   "limit": ">= 3 dB brighter",
+   "info": ""
+  },
+  {
+   "check": "rhodes: loudness velocity 15 -> 127 at G6",
+   "value": 27.1,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "rhodes: loudness never steps down with velocity (mean voice, every 2nd velocity, 3 keys), smallest step",
+   "value": 0.157,
+   "ok": true,
+   "limit": ">= 0 dB",
+   "info": "E4 velocity 125->127"
+  },
+  {
+   "check": "rhodes: single strikes against the mean voice (36 strikes), largest loudness deviation",
+   "value": 1.05,
+   "ok": true,
+   "limit": "<= 1.5 dB",
+   "info": "mean -0.02, sd 0.42"
+  },
+  {
+   "check": "rhodes: colour continuous across the layers, largest step off the trend around it (velocities 2 apart)",
+   "value": 2.05,
+   "ok": true,
+   "limit": "<= 2.5 dB",
+   "info": "B1 velocity 103->105"
+  },
+  {
+   "check": "rhodes: colour E1..B1 (dB, median of 8 keys) at velocity 32/40/48/56/64/72/80/96",
+   "value": "-58.1 -54.2 -49.2 -44.1 -41.0 -34.4 -29.0 -16.8",
+   "ok": null,
+   "limit": "",
+   "info": "darkest key: -59 -55 -50 -46 -45 -38 -31 -19"
+  },
+  {
+   "check": "rhodes: colour of the first 40 ms E1..B1 (dB, median of 8 keys) at velocity 32/40/48/56/64/72/80/96",
+   "value": "-56.5 -49.3 -45.2 -40.7 -27.9 -22.6 -18.8 -15.4",
+   "ok": null,
+   "limit": "",
+   "info": "brightest key: -42 -42 -42 -40 -26 -20 -15 -13"
+  },
+  {
+   "check": "rhodes: first velocity from which the colour stays above -30 dB, E1..B1: lowest / median / highest key",
+   "value": "74 / 80 / 84",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "rhodes: first velocity from which the colour stays above -20 dB, E1..B1: lowest / median / highest key",
+   "value": "88 / 92 / 96",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "rhodes: colour C2..B2 (dB, median of 12 keys) at velocity 32/40/48/56/64/72/80/96",
+   "value": "-60.6 -53.7 -50.8 -46.8 -42.7 -36.5 -29.4 -17.8",
+   "ok": null,
+   "limit": "",
+   "info": "darkest key: -69 -59 -58 -57 -51 -45 -37 -23"
+  },
+  {
+   "check": "rhodes: colour of the first 40 ms C2..B2 (dB, median of 12 keys) at velocity 32/40/48/56/64/72/80/96",
+   "value": "-50.8 -43.0 -42.1 -41.4 -38.5 -32.3 -26.3 -17.1",
+   "ok": null,
+   "limit": "",
+   "info": "brightest key: -42 -42 -41 -36 -34 -30 -24 -14"
+  },
+  {
+   "check": "rhodes: first velocity from which the colour stays above -30 dB, C2..B2: lowest / median / highest key",
+   "value": "74 / 80 / 90",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "rhodes: first velocity from which the colour stays above -20 dB, C2..B2: lowest / median / highest key",
+   "value": "90 / 94 / 102",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "rhodes: colour C3..B3 (dB, median of 12 keys) at velocity 32/40/48/56/64/72/80/96",
+   "value": "-46.6 -45.2 -42.4 -38.9 -35.0 -29.0 -25.2 -17.1",
+   "ok": null,
+   "limit": "",
+   "info": "darkest key: -52 -48 -46 -44 -42 -37 -29 -22"
+  },
+  {
+   "check": "rhodes: colour of the first 40 ms C3..B3 (dB, median of 12 keys) at velocity 32/40/48/56/64/72/80/96",
+   "value": "-41.7 -36.2 -34.1 -32.9 -30.1 -25.4 -21.9 -15.0",
+   "ok": null,
+   "limit": "",
+   "info": "brightest key: -35 -32 -27 -22 -18 -16 -14 -10"
+  },
+  {
+   "check": "rhodes: first velocity from which the colour stays above -30 dB, C3..B3: lowest / median / highest key",
+   "value": "48 / 72 / 80",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "rhodes: first velocity from which the colour stays above -20 dB, C3..B3: lowest / median / highest key",
+   "value": "64 / 92 / 102",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "rhodes: colour C4..B4 (dB, median of 12 keys) at velocity 32/40/48/56/64/72/80/96",
+   "value": "-39.2 -37.0 -34.7 -31.4 -27.5 -24.3 -21.1 -15.1",
+   "ok": null,
+   "limit": "",
+   "info": "darkest key: -47 -46 -43 -39 -35 -31 -27 -20"
+  },
+  {
+   "check": "rhodes: colour of the first 40 ms C4..B4 (dB, median of 12 keys) at velocity 32/40/48/56/64/72/80/96",
+   "value": "-34.0 -33.2 -30.2 -26.5 -24.2 -21.6 -18.4 -12.9",
+   "ok": null,
+   "limit": "",
+   "info": "brightest key: -20 -21 -21 -21 -20 -17 -14 -9"
+  },
+  {
+   "check": "rhodes: first velocity from which the colour stays above -30 dB, C4..B4: lowest / median / highest key",
+   "value": "48 / 60 / 76",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "rhodes: first velocity from which the colour stays above -20 dB, C4..B4: lowest / median / highest key",
+   "value": "70 / 84 / 98",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "rhodes: colour C5..B5 (dB, median of 12 keys) at velocity 32/40/48/56/64/72/80/96",
+   "value": "-60.7 -59.5 -55.7 -51.1 -45.2 -38.2 -31.1 -26.0",
+   "ok": null,
+   "limit": "",
+   "info": "darkest key: -64 -61 -59 -56 -52 -50 -48 -43"
+  },
+  {
+   "check": "rhodes: colour of the first 40 ms C5..B5 (dB, median of 12 keys) at velocity 32/40/48/56/64/72/80/96",
+   "value": "-42.7 -38.7 -39.0 -39.0 -38.0 -32.9 -26.6 -22.0",
+   "ok": null,
+   "limit": "",
+   "info": "brightest key: -20 -21 -22 -22 -24 -22 -18 -13"
+  },
+  {
+   "check": "rhodes: first velocity from which the colour stays above -30 dB, C5..B5: lowest / median / highest key",
+   "value": "64 / 96 / 114",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "rhodes: first velocity from which the colour stays above -20 dB, C5..B5: lowest / median / highest key",
+   "value": "84 / 124 / 126",
+   "ok": null,
+   "limit": "",
+   "info": "3 of 12 keys never"
+  },
+  {
+   "check": "rhodes: colour C6..B6 (dB, median of 12 keys) at velocity 32/40/48/56/64/72/80/96",
+   "value": "-62.9 -59.9 -59.3 -58.5 -55.7 -54.9 -53.9 -52.4",
+   "ok": null,
+   "limit": "",
+   "info": "darkest key: -64 -61 -61 -61 -58 -58 -58 -57"
+  },
+  {
+   "check": "rhodes: colour of the first 40 ms C6..B6 (dB, median of 12 keys) at velocity 32/40/48/56/64/72/80/96",
+   "value": "-48.1 -46.4 -46.4 -46.4 -43.1 -43.1 -42.9 -41.7",
+   "ok": null,
+   "limit": "",
+   "info": "brightest key: -38 -29 -28 -27 -27 -27 -27 -26"
+  },
+  {
+   "check": "rhodes: first velocity from which the colour stays above -30 dB, C6..B6: lowest / median / highest key",
+   "value": "never (to velocity 126)",
+   "ok": null,
+   "limit": "",
+   "info": "12 of 12 keys never"
+  },
+  {
+   "check": "rhodes: first velocity from which the colour stays above -20 dB, C6..B6: lowest / median / highest key",
+   "value": "never (to velocity 126)",
+   "ok": null,
+   "limit": "",
+   "info": "12 of 12 keys never"
+  },
+  {
+   "check": "rhodes: held note decays, largest rise of the level",
+   "value": 0.53,
+   "ok": true,
+   "limit": "<= 1.5 dB",
+   "info": "B1"
+  },
+  {
+   "check": "rhodes: time to fall 20 dB (bass / middle / treble key)",
+   "value": "{'B1': None, 'E4': 5.2, 'G6': 1.6}",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "rhodes: damper T60 (s, from the fall of 40 dB) bass / middle / treble / top key",
+   "value": "0.52 / 0.31 / 0.26 / 0.05",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "rhodes: the bass damps more slowly than the middle",
+   "value": 0.21,
+   "ok": true,
+   "limit": "> 0 s",
+   "info": ""
+  },
+  {
+   "check": "rhodes: buffer ends in silence after B1",
+   "value": -300.0,
+   "ok": true,
+   "limit": "< -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "rhodes: buffer ends in silence after E7",
+   "value": -300.0,
+   "ok": true,
+   "limit": "< -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "rhodes: pedal held to 2 s = key held to 2 s (same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "rhodes: pedalled short note still sounds at 1.5 s",
+   "value": -6.2,
+   "ok": true,
+   "limit": "> -30 dB, without pedal < -60 dB",
+   "info": "without pedal -277.5 dB"
+  },
+  {
+   "check": "rhodes: 14 short notes under one pedal are playable",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "rhodes: level of those 14 notes at 2.0 s (dBFS)",
+   "value": -17.9,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "rhodes: pedal 5 s on a 1 s note: the render lasts to the pedal's end plus the tail (s off, 4 keys)",
+   "value": 0.0,
+   "ok": true,
+   "limit": "0 (6.5 s)",
+   "info": ""
+  },
+  {
+   "check": "rhodes: pedal 5 s on a 1 s note = the key held for 5 s (same samples, the whole render, 4 keys)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "rhodes: pedal 5 s on a 1 s note: level of the render's last millisecond, worst key",
+   "value": -300.0,
+   "ok": true,
+   "limit": "< -70 dBFS",
+   "info": "B1"
+  },
+  {
+   "check": "rhodes: pedal 5 s on a 1 s note: level of the render's last 50 ms, worst key",
+   "value": -300.0,
+   "ok": true,
+   "limit": "< -70 dBFS (contract: release)",
+   "info": ""
+  },
+  {
+   "check": "rhodes: pedal 5 s on a 1 s note: click score where the render ends, worst key",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "rhodes: a chord of 4 quarter notes with tremolo, pedal 7 s: rings to the pedal's end, then ends in silence",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "length 11.66 s (pedal's end 10.16 s + tail 1.5), level before the pedal's end -41.1 dBFS, last 50 ms -300.0 dBFS, click at the end 0.0 dB"
+  },
+  {
+   "check": "rhodes: a staccato chord with tremolo, pedal 7 s: rings to the pedal's end, then ends in silence",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "length 11.66 s (pedal's end 10.16 s + tail 1.5), level before the pedal's end -41.1 dBFS, last 50 ms -300.0 dBFS, click at the end 0.0 dB"
+  },
+  {
+   "check": "rhodes: pedals that end before the last written end: the same samples as core's render",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "4.300 s"
+  },
+  {
+   "check": "rhodes: 8 repeated notes, waveform correlation between strikes, highest / mean",
+   "value": "1.00 / -0.01",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "rhodes: 8 repeated notes, level spread",
+   "value": 0.99,
+   "ok": true,
+   "limit": "0.15 .. 2 dB (differ, the key keeps its voice)",
+   "info": ""
+  },
+  {
+   "check": "rhodes: 8 repeated notes, each strike against the next: smallest difference (level and balance, dB)",
+   "value": 0.499,
+   "ok": true,
+   "limit": ">= 0.1 dB (not one sample fired twice)",
+   "info": "median 0.75"
+  },
+  {
+   "check": "rhodes: 8 repeated notes, band balance: the two least alike strikes differ by (rms dB)",
+   "value": 1.2,
+   "ok": true,
+   "limit": "<= 3 dB (one key, one voice)",
+   "info": "median of all pairs 0.55"
+  },
+  {
+   "check": "rhodes: 8 repeated notes, pitch spread",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 2 cents",
+   "info": ""
+  },
+  {
+   "check": "rhodes: another seed gives other strikes",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "rhodes: click score at note-offs in a fast run, 3 registers",
+   "value": 0.29,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "rhodes: re-strike of a sounding key, level against a fresh strike (dB)",
+   "value": 0.8,
+   "ok": null,
+   "limit": "",
+   "info": "one tine, one sound: the old voice is faded out"
+  },
+  {
+   "check": "rhodes: tremolo off by default (both channels identical)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "rhodes: pan tremolo, measured rate at 5.0 Hz",
+   "value": 5.0,
+   "ok": true,
+   "limit": "+-0.15 Hz",
+   "info": ""
+  },
+  {
+   "check": "rhodes: pan tremolo depth 0.6: swing between the channels",
+   "value": 19.4,
+   "ok": true,
+   "limit": "19.5 dB +-20 %",
+   "info": ""
+  },
+  {
+   "check": "rhodes: tremolo depth 0.6 leaves the loudness alone (integrated, 3 s)",
+   "value": -0.0,
+   "ok": true,
+   "limit": "+-0.6 LU",
+   "info": "momentary max -0.00"
+  },
+  {
+   "check": "rhodes: pan tremolo, measured rate at 3.0 Hz",
+   "value": 3.0,
+   "ok": true,
+   "limit": "+-0.15 Hz",
+   "info": ""
+  },
+  {
+   "check": "rhodes: pan tremolo depth 0.9: swing between the channels",
+   "value": 43.6,
+   "ok": true,
+   "limit": "44.2 dB +-20 %",
+   "info": ""
+  },
+  {
+   "check": "rhodes: tremolo depth 0.9 leaves the loudness alone (integrated, 3 s)",
+   "value": -0.0,
+   "ok": true,
+   "limit": "+-0.6 LU",
+   "info": "momentary max -0.00"
+  },
+  {
+   "check": "rhodes: tremolo_mode 'amp' selectable",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "rhodes: tremolo rate 30 Hz refused",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "rhodes: 10-note chord velocity 127: peak",
+   "value": -1.4,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": "limiter 7.3 dB"
+  },
+  {
+   "check": "rhodes: 10-note chord velocity 127: true peak",
+   "value": -1.39,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "rhodes: limiter idle on a 4-note chord at velocity 100",
+   "value": 0.0,
+   "ok": true,
+   "limit": "0 dB",
+   "info": ""
+  },
+  {
+   "check": "rhodes: limiter idle on a single bass note at velocity 127",
+   "value": 0.0,
+   "ok": true,
+   "limit": "0 dB",
+   "info": ""
+  },
+  {
+   "check": "rhodes: note below the range refused",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "rhodes: render 60 s, 480 notes (s)",
+   "value": 3.2,
+   "ok": null,
+   "limit": "",
+   "info": "machine shared with other sessions"
+  },
+  {
+   "check": "rhodes: test time (s)",
+   "value": 66.9,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: pitch sustain A1",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "wurlitzer: pitch sustain D2",
+   "value": -0.09,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "wurlitzer: pitch sustain G2",
+   "value": -0.03,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "wurlitzer: pitch sustain C3",
+   "value": 0.04,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "wurlitzer: pitch sustain F3",
+   "value": 0.04,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "wurlitzer: pitch sustain A#3",
+   "value": 0.08,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "wurlitzer: pitch sustain D#4",
+   "value": -0.04,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "wurlitzer: pitch sustain G#4",
+   "value": 0.09,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "wurlitzer: pitch sustain C#5",
+   "value": 0.37,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "wurlitzer: pitch sustain F#5",
+   "value": -0.01,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "wurlitzer: pitch sustain B5",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "wurlitzer: pitch sustain E6",
+   "value": 0.36,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "wurlitzer: pitch sustain A6",
+   "value": 0.07,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "wurlitzer: pitch sustain C7",
+   "value": 0.07,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "wurlitzer: pitch worst |cents|",
+   "value": 0.37,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: loudness spread sustain",
+   "value": 1.04,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min F#4 -20.7 / max F#6 -19.6"
+  },
+  {
+   "check": "wurlitzer: reference level sustain vel96",
+   "value": -20.46,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: dynamic range vel30->vel120",
+   "value": 18.59,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: peak ff (max polyphony)",
+   "value": -1.4,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: true peak ff",
+   "value": -1.38,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: peak ff single note",
+   "value": -11.69,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: DC offset",
+   "value": 8.173641870565397e-07,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: click at note-off sustain",
+   "value": 0.38,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: onset HF score sustain",
+   "value": -43.11,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "wurlitzer: click at note-off staccato",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: release sustain: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: release sustain: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: release sustain: t60 (s)",
+   "value": 0.24,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: deterministic (same seed, same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: out-of-range note rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: staccato = the sustain note until the key comes up (same samples to -120 dBFS, every 6th key)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: staccato is short (0.9 s in: 30 dB under the held note; keys with a damper)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: staccato pitch as the battery would read it (0.03..0.6 s), worst / readings over 5 cents",
+   "value": "+10.75 / 1",
+   "ok": null,
+   "limit": "",
+   "info": "at D2; the same notes held: see 'pitch every key'"
+  },
+  {
+   "check": "wurlitzer: pitch every key (64), worst",
+   "value": 0.58,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "at E5 (velocity 96)"
+  },
+  {
+   "check": "wurlitzer: pitch at velocities 20/45/70/110/127, every 3rd key, worst",
+   "value": 0.52,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "D#5 velocity 110"
+  },
+  {
+   "check": "wurlitzer: pitch drift 3..5 s against 0.12..2 s",
+   "value": 0.68,
+   "ok": null,
+   "limit": "",
+   "info": "E4"
+  },
+  {
+   "check": "wurlitzer: level of every key at velocity 96, spread",
+   "value": 1.07,
+   "ok": true,
+   "limit": "<= 3 dB (contract: 6)",
+   "info": "median -20.43 LUFS"
+  },
+  {
+   "check": "wurlitzer: single note velocity 127, every 4th key, highest peak",
+   "value": -5.31,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: colour, steepest rise between velocities 2 apart at E2 (dB)",
+   "value": 1.25,
+   "ok": null,
+   "limit": "",
+   "info": "velocity 75->77"
+  },
+  {
+   "check": "wurlitzer: velocity table E2 LUFS at 1/16/32/48/64/80/96/112/127",
+   "value": "-83.4 -44.9 -35.3 -29.6 -25.6 -22.5 -20.0 -18.4 -17.1",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: colour table E2 dB at 1/16/32/48/64/80/96/112/127",
+   "value": "-51.3 -43.8 -36.3 -29.2 -21.1 -12.1 -11.2 -9.3 -7.3",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: colour velocity 25 -> 121 at E2",
+   "value": 31.21,
+   "ok": true,
+   "limit": ">= 3 dB brighter",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: loudness velocity 15 -> 127 at E2",
+   "value": 28.71,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: colour, steepest rise between velocities 2 apart at E4 (dB)",
+   "value": 1.36,
+   "ok": null,
+   "limit": "",
+   "info": "velocity 27->29"
+  },
+  {
+   "check": "wurlitzer: velocity table E4 LUFS at 1/16/32/48/64/80/96/112/127",
+   "value": "-83.4 -44.9 -35.3 -29.6 -25.6 -22.5 -20.0 -18.4 -17.1",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: colour table E4 dB at 1/16/32/48/64/80/96/112/127",
+   "value": "-28.2 -23.6 -18.9 -15.5 -10.9 -5.0 -4.0 -3.4 -3.3",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: colour velocity 25 -> 121 at E4",
+   "value": 18.1,
+   "ok": true,
+   "limit": ">= 3 dB brighter",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: loudness velocity 15 -> 127 at E4",
+   "value": 28.71,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: colour, steepest rise between velocities 2 apart at D#6 (dB)",
+   "value": 1.08,
+   "ok": null,
+   "limit": "",
+   "info": "velocity 93->95"
+  },
+  {
+   "check": "wurlitzer: velocity table D#6 LUFS at 1/16/32/48/64/80/96/112/127",
+   "value": "-83.4 -44.9 -35.3 -29.6 -25.6 -22.5 -20.0 -18.4 -17.1",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: colour table D#6 dB at 1/16/32/48/64/80/96/112/127",
+   "value": "-75.6 -74.9 -69.6 -61.0 -51.9 -42.7 -34.1 -29.9 -30.6",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: colour velocity 25 -> 121 at D#6",
+   "value": 42.76,
+   "ok": true,
+   "limit": ">= 3 dB brighter",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: loudness velocity 15 -> 127 at D#6",
+   "value": 28.71,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: loudness never steps down with velocity (mean voice, every 2nd velocity, 3 keys), smallest step",
+   "value": 0.158,
+   "ok": true,
+   "limit": ">= 0 dB",
+   "info": "E2 velocity 125->127"
+  },
+  {
+   "check": "wurlitzer: single strikes against the mean voice (36 strikes), largest loudness deviation",
+   "value": 1.0,
+   "ok": true,
+   "limit": "<= 1.5 dB",
+   "info": "mean +0.00, sd 0.41"
+  },
+  {
+   "check": "wurlitzer: colour continuous across the layers, largest step off the trend around it (velocities 2 apart)",
+   "value": 0.9,
+   "ok": true,
+   "limit": "<= 2.5 dB",
+   "info": "E4 velocity 27->29"
+  },
+  {
+   "check": "wurlitzer: held note decays, largest rise of the level",
+   "value": 0.0,
+   "ok": true,
+   "limit": "<= 1.5 dB",
+   "info": "D#6"
+  },
+  {
+   "check": "wurlitzer: time to fall 20 dB (bass / middle / treble key)",
+   "value": "{'E2': None, 'E4': 3.0, 'D#6': 1.2}",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: level across the join of recording and continued tail, worst step",
+   "value": -1.13,
+   "ok": true,
+   "limit": "<= 2.0 dB",
+   "info": "wurlitzer/85/mp"
+  },
+  {
+   "check": "wurlitzer: click score at the join, worst",
+   "value": 2.44,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "wurlitzer/36/f"
+  },
+  {
+   "check": "wurlitzer: 42 continued tails, join residual median / worst (dB)",
+   "value": "-25.1 / -16.7",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: hold-out cut_at_55 %: level at the end off by median / p90 / max (dB), 40 files, 1.06 s ahead",
+   "value": "0.55 / 2.94 / 4.96",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: hold-out cut_at_75 %: level at the end off by median / p90 / max (dB), 30 files, 0.65 s ahead",
+   "value": "0.58 / 1.77 / 3.13",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: damper T60 (s, from the fall of 40 dB) bass / middle / treble / top key",
+   "value": "0.24 / 0.17 / 0.69 / 0.71",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: the bass damps more slowly than the middle",
+   "value": 0.075,
+   "ok": true,
+   "limit": "> 0 s",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: undamped top key rings on after note-off (level 0.25 s later)",
+   "value": -21.08,
+   "ok": true,
+   "limit": "> damped key + 15 dB",
+   "info": "damped key G#5: -112.7 dB"
+  },
+  {
+   "check": "wurlitzer: buffer ends in silence after E2",
+   "value": -300.0,
+   "ok": true,
+   "limit": "< -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: buffer ends in silence after C7",
+   "value": -300.0,
+   "ok": true,
+   "limit": "< -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: pedal held to 2 s = key held to 2 s (same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: pedalled short note still sounds at 1.5 s",
+   "value": -5.7,
+   "ok": true,
+   "limit": "> -30 dB, without pedal < -60 dB",
+   "info": "without pedal -276.8 dB"
+  },
+  {
+   "check": "wurlitzer: 14 short notes under one pedal are playable",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: level of those 14 notes at 2.0 s (dBFS)",
+   "value": -18.0,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: pedal 5 s on a 1 s note: the render lasts to the pedal's end plus the tail (s off, 4 keys)",
+   "value": 0.0,
+   "ok": true,
+   "limit": "0 (7.0 s)",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: pedal 5 s on a 1 s note = the key held for 5 s (same samples, the whole render, 4 keys)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: pedal 5 s on a 1 s note: level of the render's last millisecond, worst key",
+   "value": -300.0,
+   "ok": true,
+   "limit": "< -70 dBFS",
+   "info": "E2"
+  },
+  {
+   "check": "wurlitzer: pedal 5 s on a 1 s note: level of the render's last 50 ms, worst key",
+   "value": -300.0,
+   "ok": true,
+   "limit": "< -70 dBFS (contract: release)",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: pedal 5 s on a 1 s note: click score where the render ends, worst key",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: a chord of 4 quarter notes with tremolo, pedal 7 s: rings to the pedal's end, then ends in silence",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "length 12.16 s (pedal's end 10.16 s + tail 2.0), level before the pedal's end -52.7 dBFS, last 50 ms -300.0 dBFS, click at the end 0.0 dB"
+  },
+  {
+   "check": "wurlitzer: a staccato chord with tremolo, pedal 7 s: rings to the pedal's end, then ends in silence",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "length 12.16 s (pedal's end 10.16 s + tail 2.0), level before the pedal's end -52.7 dBFS, last 50 ms -300.0 dBFS, click at the end 0.0 dB"
+  },
+  {
+   "check": "wurlitzer: pedals that end before the last written end: the same samples as core's render",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "4.800 s"
+  },
+  {
+   "check": "wurlitzer: 8 repeated notes, waveform correlation between strikes, highest / mean",
+   "value": "0.98 / -0.03",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: 8 repeated notes, level spread",
+   "value": 0.71,
+   "ok": true,
+   "limit": "0.15 .. 2 dB (differ, the key keeps its voice)",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: 8 repeated notes, each strike against the next: smallest difference (level and balance, dB)",
+   "value": 0.318,
+   "ok": true,
+   "limit": ">= 0.1 dB (not one sample fired twice)",
+   "info": "median 0.46"
+  },
+  {
+   "check": "wurlitzer: 8 repeated notes, band balance: the two least alike strikes differ by (rms dB)",
+   "value": 0.93,
+   "ok": true,
+   "limit": "<= 3 dB (one key, one voice)",
+   "info": "median of all pairs 0.38"
+  },
+  {
+   "check": "wurlitzer: 8 repeated notes, pitch spread",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 2 cents",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: another seed gives other strikes",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: click score at note-offs in a fast run, 3 registers",
+   "value": -0.35,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: re-strike of a sounding key, level against a fresh strike (dB)",
+   "value": 0.81,
+   "ok": null,
+   "limit": "",
+   "info": "one tine, one sound: the old voice is faded out"
+  },
+  {
+   "check": "wurlitzer: tremolo off by default (both channels identical)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: amp tremolo, measured rate at 5.6 Hz",
+   "value": 5.6,
+   "ok": true,
+   "limit": "+-0.15 Hz",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: amplitude tremolo depth 0.5: swing of the level",
+   "value": 5.9,
+   "ok": true,
+   "limit": "6.0 dB +-20 %",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: amplitude tremolo keeps both channels identical (depth 0.5)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: tremolo depth 0.5 leaves the loudness alone (integrated, 3 s)",
+   "value": -0.14,
+   "ok": true,
+   "limit": "+-0.6 LU",
+   "info": "momentary max +0.20"
+  },
+  {
+   "check": "wurlitzer: amp tremolo, measured rate at 3.0 Hz",
+   "value": 3.0,
+   "ok": true,
+   "limit": "+-0.15 Hz",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: amplitude tremolo depth 0.9: swing of the level",
+   "value": 19.5,
+   "ok": true,
+   "limit": "20.0 dB +-20 %",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: amplitude tremolo keeps both channels identical (depth 0.9)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: tremolo depth 0.9 leaves the loudness alone (integrated, 3 s)",
+   "value": 0.08,
+   "ok": true,
+   "limit": "+-0.6 LU",
+   "info": "momentary max +0.94"
+  },
+  {
+   "check": "wurlitzer: tremolo_mode 'pan' selectable",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: tremolo rate 30 Hz refused",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: 10-note chord velocity 127: peak",
+   "value": -1.4,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": "limiter 4.1 dB"
+  },
+  {
+   "check": "wurlitzer: 10-note chord velocity 127: true peak",
+   "value": -1.38,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: limiter idle on a 4-note chord at velocity 100",
+   "value": 0.0,
+   "ok": true,
+   "limit": "0 dB",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: limiter idle on a single bass note at velocity 127",
+   "value": 0.0,
+   "ok": true,
+   "limit": "0 dB",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: note below the range refused",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "wurlitzer: render 60 s, 480 notes (s)",
+   "value": 2.7,
+   "ok": null,
+   "limit": "",
+   "info": "machine shared with other sessions"
+  },
+  {
+   "check": "wurlitzer: test time (s)",
+   "value": 24.6,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: pitch sustain A0",
+   "value": -0.16,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "electric_grand: pitch sustain D1",
+   "value": 0.08,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "electric_grand: pitch sustain G1",
+   "value": -0.58,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "electric_grand: pitch sustain C2",
+   "value": -0.11,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "electric_grand: pitch sustain F2",
+   "value": 0.09,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "electric_grand: pitch sustain A#2",
+   "value": -0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "electric_grand: pitch sustain D#3",
+   "value": -0.05,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "electric_grand: pitch sustain G#3",
+   "value": 0.03,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "electric_grand: pitch sustain C#4",
+   "value": 0.37,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "electric_grand: pitch sustain F#4",
+   "value": -0.04,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "electric_grand: pitch sustain B4",
+   "value": 0.06,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "electric_grand: pitch sustain E5",
+   "value": -0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "electric_grand: pitch sustain A5",
+   "value": -0.02,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "electric_grand: pitch sustain D6",
+   "value": 0.03,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "electric_grand: pitch sustain G6",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "electric_grand: pitch sustain C7",
+   "value": 0.01,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "electric_grand: pitch sustain F7",
+   "value": -0.01,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "electric_grand: pitch sustain A#7",
+   "value": -0.01,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "electric_grand: pitch sustain C8",
+   "value": 0.01,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "electric_grand: pitch worst |cents|",
+   "value": 0.58,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: loudness spread sustain",
+   "value": 1.27,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min D#4 -20.9 / max F#6 -19.6"
+  },
+  {
+   "check": "electric_grand: reference level sustain vel96",
+   "value": -20.32,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: dynamic range vel30->vel120",
+   "value": 19.64,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: peak ff (max polyphony)",
+   "value": -1.4,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: true peak ff",
+   "value": -1.38,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: peak ff single note",
+   "value": -11.86,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: DC offset",
+   "value": 6.396769320182154e-06,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: click at note-off sustain",
+   "value": -0.09,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: onset HF score sustain",
+   "value": -2.71,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "electric_grand: click at note-off staccato",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: release sustain: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: release sustain: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: release sustain: t60 (s)",
+   "value": 0.34,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: deterministic (same seed, same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: out-of-range note rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: staccato = the sustain note until the key comes up (same samples to -120 dBFS, every 6th key)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: staccato is short (0.9 s in: 30 dB under the held note; keys with a damper)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: staccato pitch as the battery would read it (0.03..0.6 s), worst / readings over 5 cents",
+   "value": "-9.26 / 3",
+   "ok": null,
+   "limit": "",
+   "info": "at D1; the same notes held: see 'pitch every key'"
+  },
+  {
+   "check": "electric_grand: pitch every key (88), worst",
+   "value": -0.58,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "at G1 (velocity 96)"
+  },
+  {
+   "check": "electric_grand: pitch at velocities 20/45/70/110/127, every 3rd key, worst",
+   "value": 0.48,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "A0 velocity 70"
+  },
+  {
+   "check": "electric_grand: pitch drift 3..5 s against 0.12..2 s",
+   "value": 5.11,
+   "ok": null,
+   "limit": "",
+   "info": "E1"
+  },
+  {
+   "check": "electric_grand: level of every key at velocity 96, spread",
+   "value": 1.27,
+   "ok": true,
+   "limit": "<= 3 dB (contract: 6)",
+   "info": "median -20.33 LUFS"
+  },
+  {
+   "check": "electric_grand: single note velocity 127, every 4th key, highest peak",
+   "value": -8.44,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: colour, steepest rise between velocities 2 apart at E1 (dB)",
+   "value": 1.05,
+   "ok": null,
+   "limit": "",
+   "info": "velocity 61->63"
+  },
+  {
+   "check": "electric_grand: velocity table E1 LUFS at 1/16/32/48/64/80/96/112/127",
+   "value": "-87.4 -46.5 -36.2 -30.2 -26.0 -22.7 -20.0 -18.3 -17.0",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: colour table E1 dB at 1/16/32/48/64/80/96/112/127",
+   "value": "-56.6 -49.7 -42.4 -34.4 -26.4 -24.8 -23.5 -23.5 -23.5",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: colour velocity 25 -> 121 at E1",
+   "value": 21.99,
+   "ok": true,
+   "limit": ">= 3 dB brighter",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: loudness velocity 15 -> 127 at E1",
+   "value": 30.45,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: colour, steepest rise between velocities 2 apart at E4 (dB)",
+   "value": 1.14,
+   "ok": null,
+   "limit": "",
+   "info": "velocity 61->63"
+  },
+  {
+   "check": "electric_grand: velocity table E4 LUFS at 1/16/32/48/64/80/96/112/127",
+   "value": "-87.4 -46.5 -36.2 -30.2 -26.0 -22.7 -20.0 -18.3 -17.0",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: colour table E4 dB at 1/16/32/48/64/80/96/112/127",
+   "value": "-52.8 -45.5 -37.1 -28.4 -19.6 -17.0 -14.4 -12.6 -10.6",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: colour velocity 25 -> 121 at E4",
+   "value": 29.38,
+   "ok": true,
+   "limit": ">= 3 dB brighter",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: loudness velocity 15 -> 127 at E4",
+   "value": 30.44,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: colour, steepest rise between velocities 2 apart at D#7 (dB)",
+   "value": 2.02,
+   "ok": null,
+   "limit": "",
+   "info": "velocity 63->65"
+  },
+  {
+   "check": "electric_grand: velocity table D#7 LUFS at 1/16/32/48/64/80/96/112/127",
+   "value": "-87.4 -46.5 -36.2 -30.2 -26.0 -22.7 -20.0 -18.3 -17.0",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: colour table D#7 dB at 1/16/32/48/64/80/96/112/127",
+   "value": "-73.2 -73.0 -60.8 -48.6 -34.4 -30.6 -28.0 -25.6 -23.3",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: colour velocity 25 -> 121 at D#7",
+   "value": 48.11,
+   "ok": true,
+   "limit": ">= 3 dB brighter",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: loudness velocity 15 -> 127 at D#7",
+   "value": 30.45,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: loudness never steps down with velocity (mean voice, every 2nd velocity, 3 keys), smallest step",
+   "value": 0.166,
+   "ok": true,
+   "limit": ">= 0 dB",
+   "info": "E4 velocity 125->127"
+  },
+  {
+   "check": "electric_grand: single strikes against the mean voice (36 strikes), largest loudness deviation",
+   "value": 1.04,
+   "ok": true,
+   "limit": "<= 1.5 dB",
+   "info": "mean -0.02, sd 0.40"
+  },
+  {
+   "check": "electric_grand: colour continuous across the layers, largest step off the trend around it (velocities 2 apart)",
+   "value": -0.81,
+   "ok": true,
+   "limit": "<= 2.5 dB",
+   "info": "D#7 velocity 91->93"
+  },
+  {
+   "check": "electric_grand: held note, largest rise of the level (string pairs beat)",
+   "value": 2.46,
+   "ok": null,
+   "limit": "",
+   "info": "D#7"
+  },
+  {
+   "check": "electric_grand: time to fall 20 dB (bass / middle / treble key)",
+   "value": "{'E1': None, 'E4': None, 'D#7': 1.1}",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: level across the join, all 55 files: median / over 4 dB / over 6 dB / worst",
+   "value": "1.3 dB / 12 / 8 / -20.3 dB",
+   "ok": null,
+   "limit": "",
+   "info": "the 17 files cut 30..45 dB down: worst -20.3 dB"
+  },
+  {
+   "check": "electric_grand: level across the join of recording and continued tail, worst step (38 files cut less than 30 dB under their attack)",
+   "value": -6.19,
+   "ok": true,
+   "limit": "<= 7.0 dB",
+   "info": "electric_grand/80/FF"
+  },
+  {
+   "check": "electric_grand: click score at the join, worst",
+   "value": 1.29,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "electric_grand/50/MP"
+  },
+  {
+   "check": "electric_grand: 57 continued tails, join residual median / worst (dB)",
+   "value": "-11.0 / 3.8",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: hold-out cut_at_55 %: level at the end off by median / p90 / max (dB), 57 files, 3.25 s ahead",
+   "value": "3.99 / 14.06 / 25.63",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: hold-out cut_at_75 %: level at the end off by median / p90 / max (dB), 57 files, 1.81 s ahead",
+   "value": "2.98 / 8.79 / 15.82",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: damper T60 (s, from the fall of 40 dB) bass / middle / treble / top key",
+   "value": "0.85 / 0.26 / 0.96 / 0.84",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: the bass damps more slowly than the middle",
+   "value": 0.585,
+   "ok": true,
+   "limit": "> 0 s",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: undamped top key rings on after note-off (level 0.25 s later)",
+   "value": -22.38,
+   "ok": true,
+   "limit": "> damped key + 15 dB",
+   "info": "damped key D#6: -74.8 dB"
+  },
+  {
+   "check": "electric_grand: buffer ends in silence after E1",
+   "value": -300.0,
+   "ok": true,
+   "limit": "< -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: buffer ends in silence after C8",
+   "value": -300.0,
+   "ok": true,
+   "limit": "< -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: pedal held to 2 s = key held to 2 s (same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: pedalled short note still sounds at 1.5 s",
+   "value": -4.7,
+   "ok": true,
+   "limit": "> -30 dB, without pedal < -60 dB",
+   "info": "without pedal -277.3 dB"
+  },
+  {
+   "check": "electric_grand: 14 short notes under one pedal are playable",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: level of those 14 notes at 2.0 s (dBFS)",
+   "value": -18.7,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: pedal 5 s on a 1 s note: the render lasts to the pedal's end plus the tail (s off, 4 keys)",
+   "value": 0.0,
+   "ok": true,
+   "limit": "0 (7.5 s)",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: pedal 5 s on a 1 s note = the key held for 5 s (same samples, the whole render, 4 keys)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: pedal 5 s on a 1 s note: level of the render's last millisecond, worst key",
+   "value": -300.0,
+   "ok": true,
+   "limit": "< -70 dBFS",
+   "info": "E1"
+  },
+  {
+   "check": "electric_grand: pedal 5 s on a 1 s note: level of the render's last 50 ms, worst key",
+   "value": -300.0,
+   "ok": true,
+   "limit": "< -70 dBFS (contract: release)",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: pedal 5 s on a 1 s note: click score where the render ends, worst key",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: a chord of 4 quarter notes with tremolo, pedal 7 s: rings to the pedal's end, then ends in silence",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "length 12.66 s (pedal's end 10.16 s + tail 2.5), level before the pedal's end -39.1 dBFS, last 50 ms -300.0 dBFS, click at the end 0.0 dB"
+  },
+  {
+   "check": "electric_grand: a staccato chord with tremolo, pedal 7 s: rings to the pedal's end, then ends in silence",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "length 12.66 s (pedal's end 10.16 s + tail 2.5), level before the pedal's end -39.1 dBFS, last 50 ms -300.0 dBFS, click at the end 0.0 dB"
+  },
+  {
+   "check": "electric_grand: pedals that end before the last written end: the same samples as core's render",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "5.300 s"
+  },
+  {
+   "check": "electric_grand: 8 repeated notes, waveform correlation between strikes, highest / mean",
+   "value": "0.99 / -0.00",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: 8 repeated notes, level spread",
+   "value": 0.89,
+   "ok": true,
+   "limit": "0.15 .. 2 dB (differ, the key keeps its voice)",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: 8 repeated notes, each strike against the next: smallest difference (level and balance, dB)",
+   "value": 0.401,
+   "ok": true,
+   "limit": ">= 0.1 dB (not one sample fired twice)",
+   "info": "median 0.56"
+  },
+  {
+   "check": "electric_grand: 8 repeated notes, band balance: the two least alike strikes differ by (rms dB)",
+   "value": 1.11,
+   "ok": true,
+   "limit": "<= 3 dB (one key, one voice)",
+   "info": "median of all pairs 0.37"
+  },
+  {
+   "check": "electric_grand: 8 repeated notes, pitch spread",
+   "value": 0.67,
+   "ok": true,
+   "limit": "< 2 cents",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: another seed gives other strikes",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: click score at note-offs in a fast run, 3 registers",
+   "value": 0.67,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: re-strike of a sounding key, level against a fresh strike (dB)",
+   "value": 0.6,
+   "ok": null,
+   "limit": "",
+   "info": "one tine, one sound: the old voice is faded out"
+  },
+  {
+   "check": "electric_grand: tremolo off by default (both channels identical)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: pan tremolo, measured rate at 4.5 Hz",
+   "value": 4.5,
+   "ok": true,
+   "limit": "+-0.15 Hz",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: pan tremolo depth 0.45: swing between the channels",
+   "value": 13.4,
+   "ok": true,
+   "limit": "13.5 dB +-20 %",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: tremolo depth 0.45 leaves the loudness alone (integrated, 3 s)",
+   "value": -0.0,
+   "ok": true,
+   "limit": "+-0.6 LU",
+   "info": "momentary max -0.00"
+  },
+  {
+   "check": "electric_grand: pan tremolo, measured rate at 3.0 Hz",
+   "value": 3.0,
+   "ok": true,
+   "limit": "+-0.15 Hz",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: pan tremolo depth 0.9: swing between the channels",
+   "value": 43.6,
+   "ok": true,
+   "limit": "44.2 dB +-20 %",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: tremolo depth 0.9 leaves the loudness alone (integrated, 3 s)",
+   "value": -0.0,
+   "ok": true,
+   "limit": "+-0.6 LU",
+   "info": "momentary max -0.00"
+  },
+  {
+   "check": "electric_grand: tremolo_mode 'amp' selectable",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: tremolo rate 30 Hz refused",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: 10-note chord velocity 127: peak",
+   "value": -1.4,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": "limiter 3.3 dB"
+  },
+  {
+   "check": "electric_grand: 10-note chord velocity 127: true peak",
+   "value": -1.37,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: limiter idle on a 4-note chord at velocity 100",
+   "value": 0.0,
+   "ok": true,
+   "limit": "0 dB",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: limiter idle on a single bass note at velocity 127",
+   "value": 0.0,
+   "ok": true,
+   "limit": "0 dB",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: note below the range refused",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "electric_grand: render 60 s, 480 notes (s)",
+   "value": 3.9,
+   "ok": null,
+   "limit": "",
+   "info": "machine shared with other sessions"
+  },
+  {
+   "check": "electric_grand: test time (s)",
+   "value": 33.7,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "pianet: pitch sustain F1",
+   "value": -0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pianet: pitch sustain A#1",
+   "value": 0.02,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pianet: pitch sustain D#2",
+   "value": 0.3,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pianet: pitch sustain G#2",
+   "value": -0.07,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pianet: pitch sustain C#3",
+   "value": -0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pianet: pitch sustain F#3",
+   "value": 0.09,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pianet: pitch sustain B3",
+   "value": 0.09,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pianet: pitch sustain E4",
+   "value": -0.02,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pianet: pitch sustain A4",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pianet: pitch sustain D5",
+   "value": 0.02,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pianet: pitch sustain G5",
+   "value": 0.05,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pianet: pitch sustain C6",
+   "value": -0.03,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pianet: pitch sustain E6",
+   "value": -0.01,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pianet: pitch staccato F1",
+   "value": -1.01,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pianet: pitch staccato A#1",
+   "value": -0.7,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pianet: pitch staccato D#2",
+   "value": -2.38,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pianet: pitch staccato G#2",
+   "value": -0.37,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pianet: pitch staccato C#3",
+   "value": -0.61,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pianet: pitch staccato F#3",
+   "value": -1.41,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pianet: pitch staccato B3",
+   "value": -0.73,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pianet: pitch staccato E4",
+   "value": -0.61,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pianet: pitch staccato A4",
+   "value": -1.66,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pianet: pitch staccato D5",
+   "value": -0.41,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pianet: pitch staccato G5",
+   "value": -0.51,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pianet: pitch staccato C6",
+   "value": -0.61,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pianet: pitch staccato E6",
+   "value": -0.67,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pianet: pitch worst |cents|",
+   "value": 2.38,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "pianet: loudness spread sustain",
+   "value": 1.32,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min F4 -21.0 / max E6 -19.6"
+  },
+  {
+   "check": "pianet: reference level sustain vel96",
+   "value": -20.4,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": ""
+  },
+  {
+   "check": "pianet: dynamic range vel30->vel120",
+   "value": 17.51,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": ""
+  },
+  {
+   "check": "pianet: peak ff (max polyphony)",
+   "value": -1.4,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "pianet: true peak ff",
+   "value": -1.39,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "pianet: peak ff single note",
+   "value": -11.0,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "pianet: DC offset",
+   "value": 2.858534381839759e-05,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": ""
+  },
+  {
+   "check": "pianet: click at note-off sustain",
+   "value": -2.4,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "pianet: onset HF score sustain",
+   "value": -26.04,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "pianet: click at note-off staccato",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "pianet: release sustain: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "pianet: release sustain: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "pianet: release sustain: t60 (s)",
+   "value": 0.24,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "pianet: deterministic (same seed, same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "pianet: out-of-range note rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "pianet: staccato = the sustain note until the key comes up (same samples to -120 dBFS, every 6th key)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "pianet: staccato is short (0.9 s in: 30 dB under the held note; keys with a damper)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "pianet: staccato pitch as the battery would read it (0.03..0.6 s), worst / readings over 5 cents",
+   "value": "-2.38 / 0",
+   "ok": null,
+   "limit": "",
+   "info": "at D#2; the same notes held: see 'pitch every key'"
+  },
+  {
+   "check": "pianet: pitch every key (60), worst",
+   "value": 0.3,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "at D#2 (velocity 96)"
+  },
+  {
+   "check": "pianet: pitch at velocities 20/45/70/110/127, every 3rd key, worst",
+   "value": 0.16,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "B2 velocity 45"
+  },
+  {
+   "check": "pianet: pitch drift 3..5 s against 0.12..2 s",
+   "value": 7.54,
+   "ok": null,
+   "limit": "",
+   "info": "C2"
+  },
+  {
+   "check": "pianet: level of every key at velocity 96, spread",
+   "value": 1.34,
+   "ok": true,
+   "limit": "<= 3 dB (contract: 6)",
+   "info": "median -20.44 LUFS"
+  },
+  {
+   "check": "pianet: single note velocity 127, every 4th key, highest peak",
+   "value": -8.39,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "pianet: colour, steepest rise between velocities 2 apart at C2 (dB)",
+   "value": 0.85,
+   "ok": null,
+   "limit": "",
+   "info": "velocity 87->89"
+  },
+  {
+   "check": "pianet: velocity table C2 LUFS at 1/16/32/48/64/80/96/112/127",
+   "value": "-79.5 -43.3 -34.3 -29.0 -25.3 -22.4 -20.0 -18.4 -17.1",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "pianet: colour table C2 dB at 1/16/32/48/64/80/96/112/127",
+   "value": "-70.4 -67.4 -62.6 -57.1 -50.4 -43.7 -37.0 -30.3 -24.4",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "pianet: colour velocity 25 -> 121 at C2",
+   "value": 38.17,
+   "ok": true,
+   "limit": ">= 3 dB brighter",
+   "info": ""
+  },
+  {
+   "check": "pianet: loudness velocity 15 -> 127 at C2",
+   "value": 27.1,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "pianet: colour, steepest rise between velocities 2 apart at A#3 (dB)",
+   "value": 0.31,
+   "ok": null,
+   "limit": "",
+   "info": "velocity 55->57"
+  },
+  {
+   "check": "pianet: velocity table A#3 LUFS at 1/16/32/48/64/80/96/112/127",
+   "value": "-79.5 -43.3 -34.3 -29.0 -25.3 -22.4 -20.0 -18.4 -17.1",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "pianet: colour table A#3 dB at 1/16/32/48/64/80/96/112/127",
+   "value": "-39.0 -36.8 -34.4 -31.9 -29.5 -27.0 -24.5 -22.1 -19.8",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "pianet: colour velocity 25 -> 121 at A#3",
+   "value": 14.75,
+   "ok": true,
+   "limit": ">= 3 dB brighter",
+   "info": ""
+  },
+  {
+   "check": "pianet: loudness velocity 15 -> 127 at A#3",
+   "value": 27.1,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "pianet: colour, steepest rise between velocities 2 apart at G5 (dB)",
+   "value": 0.7,
+   "ok": null,
+   "limit": "",
+   "info": "velocity 123->125"
+  },
+  {
+   "check": "pianet: velocity table G5 LUFS at 1/16/32/48/64/80/96/112/127",
+   "value": "-79.5 -43.3 -34.3 -29.0 -25.3 -22.4 -20.0 -18.4 -17.1",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "pianet: colour table G5 dB at 1/16/32/48/64/80/96/112/127",
+   "value": "-79.1 -77.5 -74.0 -69.2 -59.3 -54.5 -49.2 -43.7 -38.4",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "pianet: colour velocity 25 -> 121 at G5",
+   "value": 35.2,
+   "ok": true,
+   "limit": ">= 3 dB brighter",
+   "info": ""
+  },
+  {
+   "check": "pianet: loudness velocity 15 -> 127 at G5",
+   "value": 27.1,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "pianet: loudness never steps down with velocity (mean voice, every 2nd velocity, 3 keys), smallest step",
+   "value": 0.161,
+   "ok": true,
+   "limit": ">= 0 dB",
+   "info": "G5 velocity 123->125"
+  },
+  {
+   "check": "pianet: single strikes against the mean voice (36 strikes), largest loudness deviation",
+   "value": 0.72,
+   "ok": true,
+   "limit": "<= 1.5 dB",
+   "info": "mean +0.02, sd 0.37"
+  },
+  {
+   "check": "pianet: colour continuous across the layers, largest step off the trend around it (velocities 2 apart)",
+   "value": -0.12,
+   "ok": true,
+   "limit": "<= 2.5 dB",
+   "info": "A#3 velocity 49->51"
+  },
+  {
+   "check": "pianet: held note decays, largest rise of the level",
+   "value": 0.0,
+   "ok": true,
+   "limit": "<= 1.5 dB",
+   "info": "G5"
+  },
+  {
+   "check": "pianet: time to fall 20 dB (bass / middle / treble key)",
+   "value": "{'C2': None, 'A#3': 3.5, 'G5': 1.4}",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "pianet: damper T60 (s, from the fall of 40 dB) bass / middle / treble / top key",
+   "value": "0.21 / 0.17 / 0.17 / 0.27",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "pianet: the bass damps more slowly than the middle",
+   "value": 0.045,
+   "ok": true,
+   "limit": "> 0 s",
+   "info": ""
+  },
+  {
+   "check": "pianet: buffer ends in silence after C2",
+   "value": -300.0,
+   "ok": true,
+   "limit": "< -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "pianet: buffer ends in silence after E6",
+   "value": -300.0,
+   "ok": true,
+   "limit": "< -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "pianet: a pedal is refused (the instrument has none)",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "pianet: release sound present: its level against the note at note-off (0.5 s held)",
+   "value": -21.2,
+   "ok": true,
+   "limit": "-40 .. 0 dB",
+   "info": ""
+  },
+  {
+   "check": "pianet: nothing but the release differs when it is switched off",
+   "value": -300.0,
+   "ok": true,
+   "limit": "silence before note-off",
+   "info": ""
+  },
+  {
+   "check": "pianet: release sound is quieter after a long note (3 s against 0.5 s held)",
+   "value": -15.0,
+   "ok": true,
+   "limit": "< -6 dB",
+   "info": ""
+  },
+  {
+   "check": "pianet: release sound, share of its energy above 1.5 kHz (dB)",
+   "value": -38.2,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "pianet: click score at note-off with the release sound, A1",
+   "value": -6.08,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "pianet: click score at note-off with the release sound, C#4",
+   "value": -0.64,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "pianet: click score at note-off with the release sound, C#6",
+   "value": -0.77,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "pianet: 8 repeated notes, waveform correlation between strikes, highest / mean",
+   "value": "1.00 / 0.03",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "pianet: 8 repeated notes, level spread",
+   "value": 1.04,
+   "ok": true,
+   "limit": "0.15 .. 2 dB (differ, the key keeps its voice)",
+   "info": ""
+  },
+  {
+   "check": "pianet: 8 repeated notes, each strike against the next: smallest difference (level and balance, dB)",
+   "value": 0.262,
+   "ok": true,
+   "limit": ">= 0.1 dB (not one sample fired twice)",
+   "info": "median 0.56"
+  },
+  {
+   "check": "pianet: 8 repeated notes, band balance: the two least alike strikes differ by (rms dB)",
+   "value": 0.73,
+   "ok": true,
+   "limit": "<= 3 dB (one key, one voice)",
+   "info": "median of all pairs 0.31"
+  },
+  {
+   "check": "pianet: 8 repeated notes, pitch spread",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 2 cents",
+   "info": ""
+  },
+  {
+   "check": "pianet: another seed gives other strikes",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "pianet: click score at note-offs in a fast run (the pad landing is a recorded sound)",
+   "value": 3.61,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "pianet: re-strike of a sounding key, level against a fresh strike (dB)",
+   "value": 0.4,
+   "ok": null,
+   "limit": "",
+   "info": "one tine, one sound: the old voice is faded out"
+  },
+  {
+   "check": "pianet: tremolo off by default (both channels identical)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "pianet: amp tremolo, measured rate at 5.0 Hz",
+   "value": 5.0,
+   "ok": true,
+   "limit": "+-0.15 Hz",
+   "info": ""
+  },
+  {
+   "check": "pianet: amplitude tremolo depth 0.4: swing of the level",
+   "value": 4.3,
+   "ok": true,
+   "limit": "4.4 dB +-20 %",
+   "info": ""
+  },
+  {
+   "check": "pianet: amplitude tremolo keeps both channels identical (depth 0.4)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "pianet: tremolo depth 0.4 leaves the loudness alone (integrated, 3 s)",
+   "value": 0.01,
+   "ok": true,
+   "limit": "+-0.6 LU",
+   "info": "momentary max +0.11"
+  },
+  {
+   "check": "pianet: amp tremolo, measured rate at 3.0 Hz",
+   "value": 3.0,
+   "ok": true,
+   "limit": "+-0.15 Hz",
+   "info": ""
+  },
+  {
+   "check": "pianet: amplitude tremolo depth 0.9: swing of the level",
+   "value": 19.6,
+   "ok": true,
+   "limit": "20.0 dB +-20 %",
+   "info": ""
+  },
+  {
+   "check": "pianet: amplitude tremolo keeps both channels identical (depth 0.9)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "pianet: tremolo depth 0.9 leaves the loudness alone (integrated, 3 s)",
+   "value": 0.26,
+   "ok": true,
+   "limit": "+-0.6 LU",
+   "info": "momentary max +0.70"
+  },
+  {
+   "check": "pianet: tremolo_mode 'pan' selectable",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "pianet: tremolo rate 30 Hz refused",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "pianet: 10-note chord velocity 127: peak",
+   "value": -1.4,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": "limiter 2.5 dB"
+  },
+  {
+   "check": "pianet: 10-note chord velocity 127: true peak",
+   "value": -1.39,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "pianet: limiter idle on a 4-note chord at velocity 100",
+   "value": 0.0,
+   "ok": true,
+   "limit": "0 dB",
+   "info": ""
+  },
+  {
+   "check": "pianet: limiter idle on a single bass note at velocity 127",
+   "value": 0.0,
+   "ok": true,
+   "limit": "0 dB",
+   "info": ""
+  },
+  {
+   "check": "pianet: note below the range refused",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "pianet: render 60 s, 480 notes (s)",
+   "value": 2.2,
+   "ok": null,
+   "limit": "",
+   "info": "machine shared with other sessions"
+  },
+  {
+   "check": "pianet: test time (s)",
+   "value": 18.6,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  }
+ ]
+}

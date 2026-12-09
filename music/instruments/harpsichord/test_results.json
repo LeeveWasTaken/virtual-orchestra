@@ -1,0 +1,981 @@
+{
+ "name": "harpsichord",
+ "failures": 0,
+ "rows": [
+  {
+   "check": "pitch sustain F1",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch sustain A#1",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch sustain D#2",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch sustain G#2",
+   "value": -0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch sustain C#3",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch sustain F#3",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch sustain B3",
+   "value": 0.24,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch sustain E4",
+   "value": -0.23,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch sustain A4",
+   "value": -0.29,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch sustain D5",
+   "value": -0.04,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch sustain G5",
+   "value": 0.15,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch sustain C6",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch sustain F6",
+   "value": -0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch worst |cents|",
+   "value": 0.29,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "loudness spread sustain",
+   "value": 0.92,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min F2 -20.6 / max B5 -19.7"
+  },
+  {
+   "check": "reference level sustain vel96",
+   "value": -20.15,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": ""
+  },
+  {
+   "check": "dynamic range vel30->vel120",
+   "value": 12.04,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": ""
+  },
+  {
+   "check": "peak ff (max polyphony)",
+   "value": -1.5,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "true peak ff",
+   "value": -1.38,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "peak ff single note",
+   "value": -9.01,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "DC offset",
+   "value": 1.797982111762678e-05,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": ""
+  },
+  {
+   "check": "click at note-off sustain",
+   "value": 0.19,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "onset HF score sustain",
+   "value": -9.96,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "release sustain: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "release sustain: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "release sustain: t60 (s)",
+   "value": 0.53,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "deterministic (same seed, same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "out-of-range note rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "main 8': pitch at all 61 keys, worst",
+   "value": -0.29,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "at A4; sounds the key (measure_f0, 0.12..2 s, vel 96)"
+  },
+  {
+   "check": "main 8': short notes (0.25 s), partial-series pitch, worst",
+   "value": 4.68,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "at A2; median +1.04"
+  },
+  {
+   "check": "flemish 8': pitch at all 55 keys, worst",
+   "value": -0.22,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "at A1; sounds the key (measure_f0, 0.12..2 s, vel 96)"
+  },
+  {
+   "check": "flemish 8': short notes (0.25 s), partial-series pitch, worst",
+   "value": 4.67,
+   "ok": true,
+   "limit": "|c|<=6",
+   "info": "at G2; median +0.56"
+  },
+  {
+   "check": "flemish 4': pitch at all 55 keys, worst",
+   "value": 0.2,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "at G3; sounds +12 (measure_f0, 0.12..2 s, vel 96)"
+  },
+  {
+   "check": "flemish 4': short notes (0.25 s), partial-series pitch, worst",
+   "value": 5.28,
+   "ok": true,
+   "limit": "|c|<=6",
+   "info": "at A#2; median +0.41"
+  },
+  {
+   "check": "flemish 8+4': pitch every 3rd key, worst",
+   "value": 0.25,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": ""
+  },
+  {
+   "check": "fractional pitch 62.25 reads +25 cents",
+   "value": 24.91,
+   "ok": true,
+   "limit": "25 +-1",
+   "info": ""
+  },
+  {
+   "check": "params.detune -15 reads -15 cents",
+   "value": -14.9,
+   "ok": true,
+   "limit": "-15 +-1",
+   "info": ""
+  },
+  {
+   "check": "main 8': tuning as recorded (cents from ET at 440)",
+   "value": -2.5,
+   "ok": null,
+   "limit": "",
+   "info": "min -15.89 max -1.17, 8 of 61 strings outside +-5"
+  },
+  {
+   "check": "main 8': velocity 96 at every key, median LUFS",
+   "value": -20.05,
+   "ok": true,
+   "limit": "-20 +-1",
+   "info": "min E2 -20.66 / max E6 -19.34"
+  },
+  {
+   "check": "main 8': spread over all 61 keys",
+   "value": 1.32,
+   "ok": true,
+   "limit": "<= 2 dB",
+   "info": "per-pluck variation +-0.3 dB and two +-1 dB filters included"
+  },
+  {
+   "check": "flemish 8': velocity 96 at every key, median LUFS",
+   "value": -20.0,
+   "ok": true,
+   "limit": "-20 +-1",
+   "info": "min G#5 -20.66 / max C2 -19.16"
+  },
+  {
+   "check": "flemish 8': spread over all 55 keys",
+   "value": 1.5,
+   "ok": true,
+   "limit": "<= 2 dB",
+   "info": "per-pluck variation +-0.3 dB and two +-1 dB filters included"
+  },
+  {
+   "check": "flemish 4': velocity 96 at every key, median LUFS",
+   "value": -21.79,
+   "ok": null,
+   "limit": "",
+   "info": "min C6 -30.98 / max C4 -21.19"
+  },
+  {
+   "check": "flemish 8+4': velocity 96 at every key, median LUFS",
+   "value": -17.79,
+   "ok": null,
+   "limit": "",
+   "info": "min C6 -19.80 / max A4 -16.76"
+  },
+  {
+   "check": "flemish: 4' softer than 8' as recorded",
+   "value": -1.79,
+   "ok": true,
+   "limit": "-4 .. -0.5 dB",
+   "info": "recorded medians differ by -1.73 dB"
+  },
+  {
+   "check": "flemish: 8+4' louder than 8' (a stop added)",
+   "value": 2.21,
+   "ok": true,
+   "limit": "+1 .. +3.5 dB",
+   "info": ""
+  },
+  {
+   "check": "velocity law C2: LUFS - 20 log10(v/96), worst",
+   "value": 0.0,
+   "ok": true,
+   "limit": "<= 0.1 dB",
+   "info": "1:-59.7 16:-35.6 32:-29.6 48:-26.0 64:-23.5 80:-21.6 96:-20.0 112:-18.7 127:-17.6"
+  },
+  {
+   "check": "velocity table C2 (LUFS M-max at [1, 16, 32, 48, 64, 80, 96, 112, 127])",
+   "value": [
+    -59.65,
+    -35.57,
+    -29.55,
+    -26.03,
+    -23.53,
+    -21.59,
+    -20.01,
+    -18.67,
+    -17.58
+   ],
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "colour does not follow velocity C2 (third-octave bands, vel 20 vs 127)",
+   "value": 0.0,
+   "ok": true,
+   "limit": "<= 0.05 dB",
+   "info": "level difference 16.06 dB in every band"
+  },
+  {
+   "check": "velocity law C4: LUFS - 20 log10(v/96), worst",
+   "value": 0.0,
+   "ok": true,
+   "limit": "<= 0.1 dB",
+   "info": "1:-59.3 16:-35.2 32:-29.2 48:-25.7 64:-23.2 80:-21.2 96:-19.6 112:-18.3 127:-17.2"
+  },
+  {
+   "check": "velocity table C4 (LUFS M-max at [1, 16, 32, 48, 64, 80, 96, 112, 127])",
+   "value": [
+    -59.3,
+    -35.21,
+    -29.19,
+    -25.67,
+    -23.17,
+    -21.23,
+    -19.65,
+    -18.31,
+    -17.22
+   ],
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "colour does not follow velocity C4 (third-octave bands, vel 20 vs 127)",
+   "value": 0.0,
+   "ok": true,
+   "limit": "<= 0.05 dB",
+   "info": "level difference 16.06 dB in every band"
+  },
+  {
+   "check": "velocity law C6: LUFS - 20 log10(v/96), worst",
+   "value": 0.0,
+   "ok": true,
+   "limit": "<= 0.1 dB",
+   "info": "1:-59.5 16:-35.4 32:-29.4 48:-25.9 64:-23.4 80:-21.4 96:-19.8 112:-18.5 127:-17.4"
+  },
+  {
+   "check": "velocity table C6 (LUFS M-max at [1, 16, 32, 48, 64, 80, 96, 112, 127])",
+   "value": [
+    -59.49,
+    -35.41,
+    -29.39,
+    -25.86,
+    -23.36,
+    -21.43,
+    -19.84,
+    -18.5,
+    -17.41
+   ],
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "colour does not follow velocity C6 (third-octave bands, vel 20 vs 127)",
+   "value": 0.0,
+   "ok": true,
+   "limit": "<= 0.05 dB",
+   "info": "level difference 16.06 dB in every band"
+  },
+  {
+   "check": "every velocity 1..127 is louder than the one below (C4)",
+   "value": 0.0687,
+   "ok": true,
+   "limit": "> 0 dB",
+   "info": "smallest step 0.069 dB (126->127), largest 6.02 dB (1->2); 1..127 spans 42.1 dB"
+  },
+  {
+   "check": "flemish 8': dynamic range vel 30 -> 120",
+   "value": 12.04,
+   "ok": true,
+   "limit": "12.04 +-0.1 dB",
+   "info": ""
+  },
+  {
+   "check": "flemish 4': dynamic range vel 30 -> 120",
+   "value": 12.04,
+   "ok": true,
+   "limit": "12.04 +-0.1 dB",
+   "info": ""
+  },
+  {
+   "check": "flemish 8+4': dynamic range vel 30 -> 120",
+   "value": 12.04,
+   "ok": true,
+   "limit": "12.04 +-0.1 dB",
+   "info": ""
+  },
+  {
+   "check": "expr is a volume curve (0.5 = -6.02 dB)",
+   "value": -6.02,
+   "ok": true,
+   "limit": "-6.02 +-0.05",
+   "info": ""
+  },
+  {
+   "check": "damper T60 F1 (s)",
+   "value": 0.52,
+   "ok": true,
+   "limit": "0.55 x0.7..1.5",
+   "info": "time to -30 dB x 2, release recording off"
+  },
+  {
+   "check": "damper T60 C3 (s)",
+   "value": 0.52,
+   "ok": true,
+   "limit": "0.54 x0.7..1.5",
+   "info": "time to -30 dB x 2, release recording off"
+  },
+  {
+   "check": "damper T60 F4 (s)",
+   "value": 0.48,
+   "ok": true,
+   "limit": "0.50 x0.7..1.5",
+   "info": "time to -30 dB x 2, release recording off"
+  },
+  {
+   "check": "damper T60 F6 (s)",
+   "value": 0.38,
+   "ok": true,
+   "limit": "0.34 x0.7..1.5",
+   "info": "time to -30 dB x 2, release recording off"
+  },
+  {
+   "check": "a released key is damped (C4, 0.5 s after the release)",
+   "value": 61.7,
+   "ok": true,
+   "limit": ">= 40 dB under the held note",
+   "info": ""
+  },
+  {
+   "check": "main 8': release recording sounds, far under the note (50 ms RMS, dBFS)",
+   "value": -53.3,
+   "ok": true,
+   "limit": "median -62..-40, max <= -36",
+   "info": "min -64.0 max -46.5; the note is -20 LUFS"
+  },
+  {
+   "check": "main 8': no re-swell after the note-off, notes of 0.12..1 s, every 4th key",
+   "value": 1.28,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": "worst at A5, 1.0 s"
+  },
+  {
+   "check": "main 8': tail reaches silence (end of buffer, dBFS)",
+   "value": -200.0,
+   "ok": true,
+   "limit": "< -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "main 8': click score at the note-off, worst",
+   "value": 0.79,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "at C#3, 1.0 s"
+  },
+  {
+   "check": "flemish 8': release recording sounds, far under the note (50 ms RMS, dBFS)",
+   "value": -55.7,
+   "ok": true,
+   "limit": "median -62..-40, max <= -36",
+   "info": "min -58.3 max -46.7; the note is -20 LUFS"
+  },
+  {
+   "check": "flemish 8': no re-swell after the note-off, notes of 0.12..1 s, every 4th key",
+   "value": 0.4,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": "worst at F#1, 0.25 s"
+  },
+  {
+   "check": "flemish 8': tail reaches silence (end of buffer, dBFS)",
+   "value": -200.0,
+   "ok": true,
+   "limit": "< -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "flemish 8': click score at the note-off, worst",
+   "value": 0.58,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "at A#1, 0.5 s"
+  },
+  {
+   "check": "flemish 4': release recording sounds, far under the note (50 ms RMS, dBFS)",
+   "value": -57.0,
+   "ok": true,
+   "limit": "median -62..-40, max <= -36",
+   "info": "min -61.4 max -52.7; the note is -20 LUFS"
+  },
+  {
+   "check": "flemish 4': no re-swell after the note-off, notes of 0.12..1 s, every 4th key",
+   "value": 0.97,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": "worst at F#5, 1.0 s"
+  },
+  {
+   "check": "flemish 4': tail reaches silence (end of buffer, dBFS)",
+   "value": -200.0,
+   "ok": true,
+   "limit": "< -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "flemish 4': click score at the note-off, worst",
+   "value": 1.27,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "at D2, 0.25 s"
+  },
+  {
+   "check": "flemish 8+4': release recording sounds, far under the note (50 ms RMS, dBFS)",
+   "value": -55.7,
+   "ok": true,
+   "limit": "median -62..-40, max <= -36",
+   "info": "min -58.3 max -46.7; the note is -20 LUFS"
+  },
+  {
+   "check": "flemish 8+4': no re-swell after the note-off, notes of 0.12..1 s, every 4th key",
+   "value": 0.15,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": "worst at A#5, 1.0 s"
+  },
+  {
+   "check": "flemish 8+4': tail reaches silence (end of buffer, dBFS)",
+   "value": -200.0,
+   "ok": true,
+   "limit": "< -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "flemish 8+4': click score at the note-off, worst",
+   "value": 1.29,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "at F#2, 0.5 s"
+  },
+  {
+   "check": "params.release = 2.0 doubles the release sound",
+   "value": 6.02,
+   "ok": true,
+   "limit": "+6.02 dB",
+   "info": ""
+  },
+  {
+   "check": "D5 held 3 s: rise at the release (the string is 40 dB down; README 'Release')",
+   "value": 6.6,
+   "ok": null,
+   "limit": "",
+   "info": "outside the contract's 1 s case; params.release False leaves the sound out"
+  },
+  {
+   "check": "F1 held 16 s: every second quieter than the one before (largest change, dB)",
+   "value": -1.65,
+   "ok": true,
+   "limit": "< 0 dB",
+   "info": "second by second; inside a second the bass string beats by up to 6 dB, as recorded"
+  },
+  {
+   "check": "F1 held 16 s: the recording ends (14 s) far below hearing, no stop to hear (dBFS)",
+   "value": -111.0,
+   "ok": true,
+   "limit": "< -85 dBFS",
+   "info": "level at 2 s -32, at 10 s -52 dBFS; click score at the end -0.0 dB"
+  },
+  {
+   "check": "click score at the note-offs of detached runs (6 notes/s, 0.1 s each), worst",
+   "value": 0.89,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "flemish 4' D2"
+  },
+  {
+   "check": "repeated D4 every 0.15 s does not build up",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< +2 dB vs the 1st pluck",
+   "info": ""
+  },
+  {
+   "check": "repeated D4: no click where the old string is stopped (4 ms before each pluck)",
+   "value": -5.04,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "repeated F2 every 0.12 s does not build up",
+   "value": 0.15,
+   "ok": true,
+   "limit": "< +2 dB vs the 1st pluck",
+   "info": ""
+  },
+  {
+   "check": "repeated F2: no click where the old string is stopped (4 ms before each pluck)",
+   "value": -2.81,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "repeated C6 every 0.1 s does not build up",
+   "value": -0.1,
+   "ok": true,
+   "limit": "< +2 dB vs the 1st pluck",
+   "info": ""
+  },
+  {
+   "check": "repeated C6: no click where the old string is stopped (4 ms before each pluck)",
+   "value": -7.08,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "an overlapping pluck of the same key takes the string over (old note gone after 8 ms)",
+   "value": -300.0,
+   "ok": true,
+   "limit": "< -80 dB",
+   "info": ""
+  },
+  {
+   "check": "repeated plucks differ (waveform correlation of successive plucks, median)",
+   "value": 0.432,
+   "ok": true,
+   "limit": "< 0.8",
+   "info": "every pluck draws its own filters; a sample fired twice would read 1.000"
+  },
+  {
+   "check": "no two successive plucks alike (waveform correlation, max of 25 pairs)",
+   "value": 0.822,
+   "ok": true,
+   "limit": "< 0.99",
+   "info": ""
+  },
+  {
+   "check": "repeated plucks keep the string's voice (partial balance rms difference, mean)",
+   "value": 0.32,
+   "ok": true,
+   "limit": "0.1..2 dB",
+   "info": "max 0.60"
+  },
+  {
+   "check": "repeated plucks: level range of 6 plucks, worst key",
+   "value": 1.41,
+   "ok": true,
+   "limit": "<= 2.5 dB",
+   "info": ""
+  },
+  {
+   "check": "another seed, another pluck",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "main 8': every key centred (L-R, first second, dB)",
+   "value": 1.06,
+   "ok": true,
+   "limit": "<= 2.5 dB",
+   "info": "mean +0.13; plain energy (the calibration centres the K-weighted energy)"
+  },
+  {
+   "check": "main 8': mono fold-down keeps the keys even (mono - stereo, spread)",
+   "value": 1.43,
+   "ok": true,
+   "limit": "<= 2.5 dB",
+   "info": "-2.06 .. -0.62 LU; the main instrument as recorded: -7.3 .. -0.6 (README 'Stereo')"
+  },
+  {
+   "check": "main 8': a seat at pan -0.3, width 0.6 keeps the keys even (spread)",
+   "value": 1.0,
+   "ok": true,
+   "limit": "<= 1.5 dB",
+   "info": "-1.47 .. -0.46 LU"
+  },
+  {
+   "check": "flemish 8': every key centred (L-R, first second, dB)",
+   "value": 1.19,
+   "ok": true,
+   "limit": "<= 2.5 dB",
+   "info": "mean -0.06; plain energy (the calibration centres the K-weighted energy)"
+  },
+  {
+   "check": "flemish 8': mono fold-down keeps the keys even (mono - stereo, spread)",
+   "value": 1.92,
+   "ok": true,
+   "limit": "<= 2.5 dB",
+   "info": "-2.44 .. -0.51 LU; the main instrument as recorded: -7.3 .. -0.6 (README 'Stereo')"
+  },
+  {
+   "check": "flemish 8': a seat at pan -0.3, width 0.6 keeps the keys even (spread)",
+   "value": 1.27,
+   "ok": true,
+   "limit": "<= 1.5 dB",
+   "info": "-1.66 .. -0.39 LU"
+  },
+  {
+   "check": "flemish 4': every key centred (L-R, first second, dB)",
+   "value": 1.82,
+   "ok": true,
+   "limit": "<= 2.5 dB",
+   "info": "mean -0.02; plain energy (the calibration centres the K-weighted energy)"
+  },
+  {
+   "check": "flemish 4': mono fold-down keeps the keys even (mono - stereo, spread)",
+   "value": 1.29,
+   "ok": true,
+   "limit": "<= 2.5 dB",
+   "info": "-2.10 .. -0.81 LU; the main instrument as recorded: -7.3 .. -0.6 (README 'Stereo')"
+  },
+  {
+   "check": "flemish 4': a seat at pan -0.3, width 0.6 keeps the keys even (spread)",
+   "value": 0.85,
+   "ok": true,
+   "limit": "<= 1.5 dB",
+   "info": "-1.43 .. -0.58 LU"
+  },
+  {
+   "check": "main 8': stereo as recorded",
+   "value": 0.19,
+   "ok": null,
+   "limit": "",
+   "info": "correlation min -0.668 max 0.724, 20 strings negative; L-R -4.16..5.61 dB, trend 0.02 dB/octave"
+  },
+  {
+   "check": "10-note chord accepted",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "11-note chord rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "rejected: E1 (28), below the keyboard",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "rejected: F#6 (90), above the keyboard",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "rejected: flemish F1 (29): its keyboard starts at F#1",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "rejected: flemish C#6 (85): its keyboard ends at C6",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "rejected: main has no 4'",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "rejected: unknown model",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "rejected: unknown register",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "rejected: release = 'loud'",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "rejected: articulation staccato (write a short duration)",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "the first and last key of every register play",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "model and register as factory options = the same as params",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "describe(): family keys, polyphony 10, range 29..89",
+   "value": "keys 10 [29, 89]",
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "main 8': 9-note chord at velocity 127, peak",
+   "value": -1.5,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": "limiter 3.7 dB"
+  },
+  {
+   "check": "main 8': 9-note chord at velocity 127, true peak",
+   "value": -1.33,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "flemish 8+4': 10-note chord at velocity 127, peak",
+   "value": -1.5,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": "limiter 6.1 dB"
+  },
+  {
+   "check": "flemish 8+4': 10-note chord at velocity 127, true peak",
+   "value": -1.1,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "limiter idle: 4-note chord at velocity 100",
+   "value": 0.0,
+   "ok": true,
+   "limit": "0 dB",
+   "info": "peak -4.3 dBFS"
+  },
+  {
+   "check": "limiter idle: an arpeggio of 24 held-over notes at velocity 96",
+   "value": 0.0,
+   "ok": true,
+   "limit": "0 dB",
+   "info": ""
+  },
+  {
+   "check": "single note at velocity 127, every 3rd key of every register, peak",
+   "value": -3.26,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "limiter idle on single notes",
+   "value": 0.0,
+   "ok": true,
+   "limit": "0 dB",
+   "info": ""
+  },
+  {
+   "check": "same notes and seed, two instances: identical samples",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "a note keeps its pluck when another note is removed (per-note random streams)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "cache key changes with tuning, stereo gains and the cache module's code",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "main_8_sus_60_a157d5b45e006636.npy"
+  },
+  {
+   "check": "render 2 min of dense writing (1407 notes)",
+   "value": 3.1,
+   "ok": true,
+   "limit": "< 30 s",
+   "info": "peak -2.5 dBFS, limiter 0.0 dB"
+  },
+  {
+   "check": "total test time (s)",
+   "value": 61.5,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  }
+ ]
+}

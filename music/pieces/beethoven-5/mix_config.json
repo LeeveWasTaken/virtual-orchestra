@@ -1,0 +1,24 @@
+{
+ "_doc": "Beethoven 5: what differs from the streaming mixer's defaults (music/mix/stream_config.json, merged key by key). Classical profile: no compressor, no limiter, one gain for the whole work (the true peak of the loudest movement at -1 dBTP), so the movements keep their relative loudness. Seating, hall and sends are the defaults (CONTRACT section 6). Stems are the orchestra's families, as the events name them.",
+ "_balance": "The performance engine gives every part the same loudness for the same marked dynamic. With every gain at 0 dB each pair of woodwinds then measured 3 to 5 dB above each string section over movement I (bassoons -22.7, clarinets -23.1 LUFS; violins I -28.2, violins II -27.3), and the woodwinds stem 2.3 dB above the strings stem: two players louder than fourteen. The woodwind pairs are lowered 5 dB, which puts the strings stem about 3 dB above the woodwinds stem. Only relative gains matter here (the profile's one gain follows). This is a reasoned starting balance, not one judged by ear.",
+ "_seats": "The five instruments of the finale are not in the mixer's defaults: the piccolo sits beside the flutes, the contrabassoon beside the bassoons, the three trombones where the default seats the trombone section (alto inside, bass outside), each as one player (narrow width). High-pass filters sit under each instrument's lowest note. The piccolo and contrabassoon take the woodwinds' 5 dB (see _balance); the trombones stay at 0 dB like the horns and trumpets.",
+ "profile": "classical",
+ "stems": ["woodwinds", "brass", "percussion", "strings"],
+ "stem_bus": {
+  "woodwinds": {"gain": 0.0, "eq": []},
+  "brass": {"gain": 0.0, "eq": []},
+  "percussion": {"gain": 0.0, "eq": []},
+  "strings": {"gain": 0.0, "eq": []}
+ },
+ "instruments": {
+  "flute": {"gain": -5.0},
+  "oboe": {"gain": -5.0},
+  "clarinet": {"gain": -5.0},
+  "bassoon": {"gain": -5.0},
+  "piccolo": {"gain": -5.0, "pan": -0.22, "width": 0.2, "send": -11, "stage": -18, "hpf": [400, 2]},
+  "contrabassoon": {"gain": -5.0, "pan": 0.22, "width": 0.2, "send": -11, "stage": -18, "hpf": [25, 2]},
+  "trombone_alto": {"pan": 0.38, "width": 0.25, "send": -10, "stage": -16, "hpf": [90, 2]},
+  "trombone_tenor": {"pan": 0.45, "width": 0.25, "send": -10, "stage": -16, "hpf": [70, 2]},
+  "trombone_bass": {"pan": 0.52, "width": 0.25, "send": -10, "stage": -16, "hpf": [45, 2]}
+ }
+}

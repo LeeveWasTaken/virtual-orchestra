@@ -1,0 +1,461 @@
+{
+ "name": "timpani",
+ "failures": 0,
+ "rows": [
+  {
+   "check": "pitch hit D2",
+   "value": 0.24,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch hit G2",
+   "value": 0.04,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch hit C3",
+   "value": 0.05,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch hit F3",
+   "value": -0.03,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch hit A3",
+   "value": -0.02,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch worst |cents|",
+   "value": 0.24,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "loudness spread hit",
+   "value": 1.61,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min A3 -21.8 / max G#3 -20.2"
+  },
+  {
+   "check": "reference level hit vel96",
+   "value": -20.93,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": ""
+  },
+  {
+   "check": "loudness spread roll",
+   "value": 1.05,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min F2 -20.6 / max G#2 -19.6"
+  },
+  {
+   "check": "dynamic range vel30->vel120",
+   "value": 16.05,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": ""
+  },
+  {
+   "check": "peak ff (max polyphony)",
+   "value": -3.58,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "true peak ff",
+   "value": -3.57,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "peak ff single note",
+   "value": -7.02,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "DC offset",
+   "value": 1.5070013196622243e-05,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": ""
+  },
+  {
+   "check": "click at note-off roll",
+   "value": -2.02,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "onset HF score roll",
+   "value": -18.59,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "click at note-off swell",
+   "value": -1.94,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "click at note-off choke",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "release hit: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "release hit: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "release hit: t60 (s)",
+   "value": 0.38,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "release roll: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "release roll: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "release roll: t60 (s)",
+   "value": 0.61,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "deterministic (same seed, same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "out-of-range note rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "pitch hit every semitone x 3 layers: worst |cents|",
+   "value": 0.17,
+   "ok": true,
+   "limit": "<= 5",
+   "info": ""
+  },
+  {
+   "check": "pitch roll ring-out, median of 5 (every 2nd semitone): worst |cents|",
+   "value": 2.18,
+   "ok": true,
+   "limit": "<= 5",
+   "info": ""
+  },
+  {
+   "check": "pitch roll ring-out, worst single render |cents|",
+   "value": 18.48,
+   "ok": null,
+   "limit": "",
+   "info": "scatter of one ring-out"
+  },
+  {
+   "check": "roll in-roll FFT peak (comb tooth, not a pitch): worst |cents|",
+   "value": 32.0,
+   "ok": null,
+   "limit": "",
+   "info": "for information: strokes every ~60 ms comb the (1,1) line"
+  },
+  {
+   "check": "pitch choke D3 (0.03-0.3 s)",
+   "value": 2.04,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "hit loudness spread, all 20 pitches vel 96",
+   "value": 1.65,
+   "ok": true,
+   "limit": "<= 3 dB (contract 6)",
+   "info": "-21.6..-19.9 LUFS"
+  },
+  {
+   "check": "roll loudness spread (4 s, every 2nd semitone)",
+   "value": 2.03,
+   "ok": true,
+   "limit": "<= 4 dB (contract 6)",
+   "info": "-21.1..-19.1 LUFS, median -20.3"
+  },
+  {
+   "check": "timbre brightens with velocity, smoothly (centroid, vel 20..127 step 6)",
+   "value": 1.208,
+   "ok": true,
+   "limit": "steps x0.9..x1.3, total >= x1.25",
+   "info": "D2: 108->477 Hz (max step x1.15, min x1.00); A2: 126->419 Hz (max step x1.21, min x0.97); D3: 162->439 Hz (max step x1.15, min x1.00); A3: 266->394 Hz (max step x1.06, min x0.95)"
+  },
+  {
+   "check": "dynamic range vel 20 -> 127 (A2)",
+   "value": 25.5,
+   "ok": null,
+   "limit": "",
+   "info": "dB"
+  },
+  {
+   "check": "round robin D2 8 eighths: repeats/distinct/max corr",
+   "value": "0/5/0.545",
+   "ok": true,
+   "limit": "0 / >=2 / <0.98",
+   "info": ""
+  },
+  {
+   "check": "round robin A2 8 eighths: repeats/distinct/max corr",
+   "value": "0/5/0.955",
+   "ok": true,
+   "limit": "0 / >=2 / <0.98",
+   "info": ""
+  },
+  {
+   "check": "round robin D3 8 eighths: repeats/distinct/max corr",
+   "value": "0/5/0.491",
+   "ok": true,
+   "limit": "0 / >=2 / <0.98",
+   "info": ""
+  },
+  {
+   "check": "roll texture onsets_per_s: ours (real 17.29..20.57)",
+   "value": 20.56,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "roll texture hf_env_std_db: ours (real 2.66..3.67)",
+   "value": 2.62,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "roll texture lf_env_std_db: ours (real 3.69..4.55)",
+   "value": 4.46,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "roll texture iv_cv: ours (real 0.30..0.36)",
+   "value": 0.32,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "roll texture slow_std_db: ours (real 0.62..1.92)",
+   "value": 0.69,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "roll texture mod_peak_db: ours (real 7.61..14.32)",
+   "value": 8.15,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "roll grain (HF envelope std) within real rolls +-1 dB",
+   "value": 2.62,
+   "ok": true,
+   "limit": "1.7..4.7 dB",
+   "info": ""
+  },
+  {
+   "check": "roll stroke rate within real rolls +-3/s",
+   "value": 20.6,
+   "ok": true,
+   "limit": "14..24 /s",
+   "info": ""
+  },
+  {
+   "check": "20 s roll: no level drift/pulse (1 s loudness std)",
+   "value": 0.69,
+   "ok": true,
+   "limit": "<= 1 dB",
+   "info": ""
+  },
+  {
+   "check": "20 s roll: no periodic pulsing (0.2-6 Hz modulation peak)",
+   "value": 8.1,
+   "ok": true,
+   "limit": "<= 22 dB over median",
+   "info": "real rolls 7.6..14.3"
+  },
+  {
+   "check": "crescendo roll: rise / max drop / corr(t)",
+   "value": "24.7/1.9/0.976",
+   "ok": true,
+   "limit": ">=15 dB / <=3 dB / >=0.95",
+   "info": ""
+  },
+  {
+   "check": "roll into hit: hit peak above roll end",
+   "value": 4.11,
+   "ok": true,
+   "limit": ">= 1.5 dB",
+   "info": ""
+  },
+  {
+   "check": "roll into hit: no gap before the hit (last 0.4 s loudness)",
+   "value": -17.4,
+   "ok": true,
+   "limit": "within 4 dB of the roll's top",
+   "info": ""
+  },
+  {
+   "check": "crescendo roll brightens (centroid start -> top)",
+   "value": "107->220",
+   "ok": true,
+   "limit": "x1.3",
+   "info": ""
+  },
+  {
+   "check": "swell: end louder than start",
+   "value": 22.2,
+   "ok": true,
+   "limit": ">= 12 dB",
+   "info": ""
+  },
+  {
+   "check": "fff roll peak / true peak",
+   "value": "-3.30/-3.28",
+   "ok": true,
+   "limit": "< -1 dBFS / < -0.5 dBTP",
+   "info": "M-max -13.9 LUFS"
+  },
+  {
+   "check": "hit duration 0.5 s: damped 0.32 s after note-off",
+   "value": -206.1,
+   "ok": true,
+   "limit": "< -60 dB re peak",
+   "info": ""
+  },
+  {
+   "check": "hit damp=2.0 still rings 0.5 s after note-off",
+   "value": -35.0,
+   "ok": true,
+   "limit": "> -40 dB re peak (default damp: silent)",
+   "info": ""
+  },
+  {
+   "check": "long damp fits the tail (buffer end)",
+   "value": -240.0,
+   "ok": true,
+   "limit": "< -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "choke: silent 0.4 s after the stroke",
+   "value": -233.1,
+   "ok": true,
+   "limit": "< -60 dB re peak",
+   "info": ""
+  },
+  {
+   "check": "choke: click at damping (t=0.3 s)",
+   "value": -2.6,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "hit during a roll rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "roll ending into a two-drum hit accepted",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "D2 ff hit: low (60-250 Hz) above low-mid (250-800 Hz)",
+   "value": 2.8,
+   "ok": true,
+   "limit": "> 2 dB",
+   "info": "sub -42.2 low -2.4 lowmid -5.2 mid -9.3"
+  },
+  {
+   "check": "body vs box: E(50-120 Hz) - E(200-500 Hz), ff hits D2..C3 (mean)",
+   "value": -0.6,
+   "ok": true,
+   "limit": ">= -2 dB",
+   "info": "+3.5 -1.0 -1.8 +6.9 +2.1 -13.5"
+  },
+  {
+   "check": "ff hit ring after the glide (0.6-1.6 s), D2..D3: worst |cents|",
+   "value": 3.5,
+   "ok": true,
+   "limit": "<= 12",
+   "info": "D2 -2.4 E2 -1.5 F#2 -1.1 G#2 +0.9 A#2 -0.6 C3 -3.5 D3 -0.2"
+  },
+  {
+   "check": "render 120 s dense part (fresh instance)",
+   "value": 5.5,
+   "ok": true,
+   "limit": "< 40 s",
+   "info": "212 events, 122 s"
+  }
+ ]
+}

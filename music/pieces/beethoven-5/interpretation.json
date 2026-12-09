@@ -1,0 +1,136 @@
+{
+ "about": "How Beethoven's Symphony No. 5 (movements I and II) is played: the choices the score leaves open. Read by music/perform (defaults and the meaning of every setting: music/perform/settings.py and README.md). Bars are the printed score's bar numbers. Nobody has heard any of this: every value is a reasoned starting point for the owner's ear.",
+ "seed": 67,
+ "lead_in_s": 0.5,
+
+ "parts": {
+  "flutes":    {"instrument": "flute",    "track": "flutes"},
+  "oboes":     {"instrument": "oboe",     "track": "oboes"},
+  "clarinets": {"instrument": "clarinet", "track": "clarinets"},
+  "bassoons":  {"instrument": "bassoon",  "track": "bassoons"},
+  "horns":     {"instrument": "horns",    "track": "horns"},
+  "trumpets":  {"instrument": "trumpets", "track": "trumpets"},
+  "timpani":   {"instrument": "timpani",  "track": "timpani"},
+  "violins1":  {"instrument": "violins",  "track": "violins1", "above_range": "octave_down",
+                "above_range_why": "the engine's violins end at G6 (91). IV bar 313 goes to A6 (four notes): they are played an octave lower and listed in the score report. Movements I and II stay inside the range."},
+  "violins2":  {"instrument": "violins",  "track": "violins2"},
+  "violas":    {"instrument": "violas",   "track": "violas"},
+  "cellos":    {"instrument": "cellos",   "track": "cellos"},
+  "piccolo":        {"instrument": "piccolo", "track": "piccolo",
+                     "why": "woodwinds v6: ten recordings of VSCO 2 CE, D5-C8, one player"},
+  "contrabassoon":  {"instrument": "contrabassoon", "track": "contrabassoon",
+                     "why": "woodwinds v6: derived from the bassoon at half speed (neither library has one), B flat 0 - B flat 3"},
+  "alto_trombone":  {"instrument": "trombone_alto", "track": "alto_trombone",
+                     "why": "one player, derived from the tenor recordings, A2 - F5 (music/instruments/trombones)"},
+  "tenor_trombone": {"instrument": "trombone_tenor", "track": "tenor_trombone",
+                     "why": "one player, E2 - D5. The older id `trombones` is a section of three and stays The Tithe's"},
+  "bass_trombone":  {"instrument": "trombone_bass", "track": "bass_trombone",
+                     "why": "one player, derived from the tenor recordings, B flat 1 - G4"},
+  "basses":    {"instrument": "basses",   "track": "basses", "below_range": "octave_up",
+                "below_range_why": "Beethoven writes the basses down to C (sounding C1); the engine's double basses, like a four-string bass, end at E1 (28). Such notes are played an octave higher, the usual practice without a low C; each one is listed in the score report."}
+ },
+
+ "units": {
+  "mvt1": {
+   "tempo": [
+    {"bar": 1, "bpm": 108, "unit": "half",
+     "why": "Beethoven's metronome mark (1817): half note = 108. The source's hidden \\tempo 2 = 96 is Mutopia's MIDI tempo, not his."},
+    {"bar": 268, "offset_qn": 2, "text": "Adagio", "bpm": 56, "unit": "quarter",
+     "why": "the oboe's cadenza. Beethoven gave no metronome mark for it; quarter = 56 is our choice."},
+    {"bar": 269, "bpm": 108, "unit": "half",
+     "why": "the Adagio is the oboe's one bar; the print resumes without writing 'Tempo I'."}
+   ],
+   "fermatas": [
+    {"bar": 2, "factor": 3.0, "pause_s": 0.35, "why": "the motto's first hold: a half note at half = 108 is 0.56 s, and twice that is too short a hold for the opening"},
+    {"bar": 5, "factor": 3.0, "pause_s": 0.35, "why": "the motto's second hold (Beethoven already makes it a bar longer with the tie)"},
+    {"bar": 249, "factor": 3.0, "pause_s": 0.35, "why": "the motto at the recapitulation"},
+    {"bar": 252, "factor": 3.0, "pause_s": 0.35, "why": "the motto at the recapitulation"},
+    {"bar": 479, "factor": 3.0, "pause_s": 0.35, "why": "the motto in the coda"},
+    {"bar": 482, "factor": 3.0, "pause_s": 0.35, "why": "the motto in the coda"}
+   ],
+   "errata": [
+    {"tie": ["bassoons:fagotti.ly:68:41", "bassoons:fagotti.ly:68:46"],
+     "why": "bar 306, bassoon 1: the source has g2\\~ (a Gregorian pes/flexa sign) where a tie ~ was meant; bassoon 2 has the tie. Without it bassoon 1 re-attacks the held G."},
+    {"tie": ["cellos:violoncello.ly:119:65", "cellos:violoncello.ly:133:1"],
+     "why": "bar 490: the tie ends a named Voice in the source and LilyPond cannot tie across voices, so engraving and MIDI re-attack the held C."},
+    {"tie": ["cellos:violoncello.ly:119:68", "cellos:violoncello.ly:133:4"],
+     "why": "bar 490: the same tie, the G of the held fifth."},
+    {"ignore_mark": {"part": "violins2", "bar": 254, "value": "pizz."},
+     "why": "bar 254: the source puts 'pizz.' on violin II's tied E flat (five quarter notes long) and never writes 'arco' again. A tied note cannot be plucked; violas, cellos and basses carry their own pizz. in this bar. Read as a misplaced sign."}
+   ]
+  },
+  "mvt2": {
+   "tempo": [
+    {"bar": 0, "bpm": 92, "unit": "eighth",
+     "why": "Beethoven's metronome mark (1817): eighth note = 92. The source's hidden \\tempo 8 = 62 is Mutopia's MIDI tempo."},
+    {"bar": 205, "text": "più moto", "bpm": 116, "unit": "eighth",
+     "why": "Beethoven's metronome mark for the Più moto: eighth note = 116. 'Tempo I.' at bar 218 returns to 92 by rule."}
+   ],
+   "errata": [
+    {"note": "timpani:timpani.ly:23:69", "pitch": "C3=48",
+     "why": "bar 215: the source writes c' (C4) for the timpani, an octave above the drum's C; every other C in the part is C3."}
+   ]
+  },
+  "mvt3-4": {
+   "sections_about": "The source has no rehearsal letters, so the form is named here (bars are the file's count per movement, which runs 3 ahead of the usual numbering after III's endings and 2 ahead after IV's). The bridge is where the timpani enter on their soft C (III bar 327). In IV the coda is put where the recapitulation has restated the exposition's 85 bars (bar 296, the usual 294).",
+   "sections": [
+    {"movement": "III", "bar": 1, "letter": "S", "title": "III. Scherzo"},
+    {"movement": "III", "bar": 142, "letter": "T", "title": "III. Trio"},
+    {"movement": "III", "bar": 239, "letter": "S", "title": "III. Scherzo, pizzicato"},
+    {"movement": "III", "bar": 327, "letter": "B", "title": "III. Bridge to the finale"},
+    {"movement": "IV", "bar": 1, "letter": "E", "title": "IV. Exposition"},
+    {"movement": "IV", "bar": 2, "pass": 2, "letter": "E", "title": "IV. Exposition (repeat)"},
+    {"movement": "IV", "bar": 87, "letter": "D", "title": "IV. Development"},
+    {"movement": "IV", "bar": 155, "letter": "S", "title": "IV. The scherzo returns"},
+    {"movement": "IV", "bar": 209, "letter": "R", "title": "IV. Recapitulation"},
+    {"movement": "IV", "bar": 296, "letter": "C", "title": "IV. Coda"},
+    {"movement": "IV", "bar": 364, "letter": "P", "title": "IV. Presto"}
+   ],
+   "keys_about": "The file writes C major for the trio and never restores three flats: without these the scherzo's return and the scherzo's ghost in the finale would be shown in C major.",
+   "keys": [
+    {"movement": "III", "bar": 239, "key": "C minor"},
+    {"movement": "IV", "bar": 1, "key": "C major"},
+    {"movement": "IV", "bar": 155, "key": "C minor"},
+    {"movement": "IV", "bar": 209, "key": "C major"}
+   ],
+   "about": "III and IV as one unit (attacca), from Brandon Amaro's CC0 MuseScore edition. The tempi are Beethoven's metronome marks as that file prints them. Both repeats are played (the trio's first part, III bars 142-162; the finale's exposition, IV bars 2-86).",
+   "choices_for_the_owner": [
+    "The file's '(optional) D.S. al Fine' at III bar 238 is NOT taken: the scherzo and trio are played once (ABA'), as the printed score and most performances have it. Taking it would repeat scherzo and trio (ABABA', Beethoven's earlier plan); the importer does not follow jumps.",
+    "The last chord of the symphony is held 5 x its written whole note (2.7 s): at whole note = 112 twice the note would be one second.",
+    "Two notes of the file are corrected by the errata below, on the evidence of the parts around them and with no second edition to confirm it (IV bar 43, flute 1; III bar 258, violin I). Delete an erratum to play that note as the file has it."
+   ],
+   "tempo": [
+    {"movement": "III", "bar": 1, "text": "Allegro", "bpm": 96, "unit": "dotted half",
+     "why": "Beethoven's metronome mark, as the file prints it: dotted half note = 96"},
+    {"movement": "IV", "bar": 1, "text": "Allegro", "bpm": 84, "unit": "half",
+     "why": "Beethoven's metronome mark: half note = 84"},
+    {"movement": "IV", "bar": 155, "text": "Tempo I", "bpm": 96, "unit": "dotted half",
+     "why": "the scherzo returns inside the finale (3/4): dotted half note = 96, as the file prints it"},
+    {"movement": "IV", "bar": 209, "text": "Allegro", "bpm": 84, "unit": "half",
+     "why": "the recapitulation: half note = 84"},
+    {"movement": "IV", "bar": 355, "text": "sempre più Allegro", "bpm": 84, "unit": "half", "ramp": true,
+     "why": "'sempre più Allegro': an accelerando over nine bars, straight into the Presto's tempo"},
+    {"movement": "IV", "bar": 364, "text": "Presto", "bpm": 112, "unit": "whole",
+     "why": "Beethoven's metronome mark: whole note = 112"}
+   ],
+   "fermatas": [
+    {"movement": "III", "bar": 9, "factor": 3.0, "pause_s": 0.3, "why": "at dotted half = 96 a half note lasts 0.42 s; twice that is too short a hold"},
+    {"movement": "III", "bar": 19, "factor": 3.0, "pause_s": 0.3, "why": "as bar 9"},
+    {"movement": "III", "bar": 53, "factor": 3.0, "pause_s": 0.3, "why": "as bar 9"},
+    {"movement": "III", "bar": 247, "factor": 3.0, "pause_s": 0.3, "why": "as bar 9 (the reprise)"},
+    {"movement": "III", "bar": 257, "factor": 3.0, "pause_s": 0.3, "why": "a hold over a rest"},
+    {"movement": "IV", "bar": 446, "factor": 5.0, "pause_s": 0.0, "why": "the last chord: 5 x the whole note = 2.7 s"}
+   ],
+   "errata": [
+    {"note": "flutes:P2:1169:3/p1", "pitch": "C#6=85",
+     "why": "IV bar 43, flute 1, second beat: the file has B sharp 5 (it sounds C natural). Oboe 1 and bassoon 1 play the same figure D - D - C sharp - G - F sharp in octaves with it, and the flute itself has C sharp 6 a bar earlier. Read as a slip for C sharp 6."},
+    {"note": "flutes:P2:1169:3/p2", "pitch": "C#6=85",
+     "why": "IV bar 43: the same note the second time through the exposition."},
+    {"note": "violins1:P19:1008:1", "pitch": "B3=59",
+     "why": "III bar 258, violin I, first grace note: the file has B sharp 3 and then C4, one pitch twice. In bars 259-261 the two grace notes are the note of violas and cellos and the note of violin II (C - E flat, D - F, E flat - G); here those are B3 and D4, the G major chord under the G4. Read as B3."},
+    {"note": "violins1:P19:1008:2", "pitch": "D4=62",
+     "why": "III bar 258, violin I, second grace note: C4 in the file; violin II's D4 by the pattern of bars 259-261 (see the first grace note)."}
+   ]
+  }
+ }
+}

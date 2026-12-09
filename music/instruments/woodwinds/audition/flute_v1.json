@@ -1,0 +1,93 @@
+{
+ "instrument": "flute",
+ "tag": "v1",
+ "seconds": 60.9875,
+ "dry": {
+  "lufs_integrated": -21.00496871859577,
+  "lufs_momentary_max": -16.434456381228852,
+  "peak_dbfs": -9.090913772583008,
+  "true_peak_dbtp": -9.083355299297573,
+  "dc": [
+   -1.22905723773219e-08,
+   -1.7168871768502465e-09
+  ],
+  "bands_db": {
+   "sub": -82.32811228743272,
+   "low": -65.01209093425214,
+   "low_mid": -2.2955873578555512,
+   "mid": -3.872866169031922,
+   "high": -32.06704601585673
+  },
+  "centroid_hz": 882.4986363030841,
+  "clicks": []
+ },
+ "wet_trim_db": 0.0,
+ "marks": [
+  [
+   0.3,
+   "scale"
+  ],
+  [
+   6.4875,
+   "staccato"
+  ],
+  [
+   12.9875,
+   "chord"
+  ],
+  [
+   17.9875,
+   "crescendo"
+  ],
+  [
+   25.4875,
+   "leitmotif"
+  ],
+  [
+   34.9875,
+   "breath pp"
+  ],
+  [
+   40.1125,
+   "vibrato"
+  ],
+  [
+   46.1125,
+   "a2 thirds"
+  ],
+  [
+   55.6125,
+   "flourish"
+  ]
+ ],
+ "woodwinds": {
+  "vibrato_f": {
+   "depth_cents": 10.45,
+   "rate_hz": 5.3,
+   "am_db": 2.17
+  },
+  "brightness_by_velocity": {
+   "30": {
+    "centroid_hz": 775,
+    "harmonic_brightness_db": -44.12
+   },
+   "64": {
+    "centroid_hz": 776,
+    "harmonic_brightness_db": -41.71
+   },
+   "96": {
+    "centroid_hz": 821,
+    "harmonic_brightness_db": -38.22
+   },
+   "120": {
+    "centroid_hz": 829,
+    "harmonic_brightness_db": -37.3
+   }
+  },
+  "leitmotif": {
+   "worst_pitch_cents": 2.24,
+   "max_junction_dip_db": 3.17,
+   "max_old_residue_db": -34.94
+  }
+ }
+}

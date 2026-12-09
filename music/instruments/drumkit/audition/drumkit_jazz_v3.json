@@ -1,0 +1,229 @@
+{
+ "instrument": "drumkit_jazz",
+ "tag": "v3",
+ "seconds": 202.53797916666667,
+ "dry": {
+  "lufs_integrated": -27.125425945733884,
+  "lufs_momentary_max": -16.441178890939266,
+  "peak_dbfs": -1.8000000715255737,
+  "true_peak_dbtp": -1.7739757094163089,
+  "dc": [
+   -1.6699820289426809e-06,
+   -1.5436420113852011e-06
+  ],
+  "bands_db": {
+   "sub": -27.615424341186944,
+   "low": -0.8413681650199357,
+   "low_mid": -10.112409576383584,
+   "mid": -12.950766203047204,
+   "high": -15.876480906544703
+  },
+  "centroid_hz": 461.9805444149659,
+  "clicks": [
+   [
+    25.2,
+    15.218674489368393
+   ]
+  ]
+ },
+ "wet_trim_db": 0.0,
+ "marks": [
+  [
+   0.3,
+   "35 kick with the snare'"
+  ],
+  [
+   3.3,
+   "36 kick, open (a jazz k"
+  ],
+  [
+   10.200000000000001,
+   "37 cross-stick (stick l"
+  ],
+  [
+   13.200000000000003,
+   "38 snare, centre"
+  ],
+  [
+   16.200000000000003,
+   "39 snare, off-centre (t"
+  ],
+  [
+   19.2,
+   "40 snare rimshot"
+  ],
+  [
+   22.199999999999996,
+   "41 floor tom"
+  ],
+  [
+   25.199999999999992,
+   "42 hi-hat closed"
+  ],
+  [
+   28.19999999999999,
+   "44 hi-hat pedal (chick)"
+  ],
+  [
+   31.199999999999985,
+   "46 hi-hat open"
+  ],
+  [
+   38.09999999999999,
+   "48 rack tom"
+  ],
+  [
+   41.09999999999998,
+   "49 crash"
+  ],
+  [
+   47.999999999999986,
+   "51 ride, bow"
+  ],
+  [
+   54.89999999999999,
+   "53 ride bell"
+  ],
+  [
+   61.8,
+   "55 splash (the crash tu"
+  ],
+  [
+   68.7,
+   "57 crash with a chain l"
+  ],
+  [
+   75.60000000000001,
+   "59 flat ride crashed on"
+  ],
+  [
+   82.50000000000001,
+   "62 hi-hat half open (it"
+  ],
+  [
+   89.40000000000002,
+   "63 hi-hat three-quarter"
+  ],
+  [
+   96.30000000000003,
+   "64 hi-hat foot splash ("
+  ],
+  [
+   103.20000000000003,
+   "65 flat ride (a second "
+  ],
+  [
+   110.10000000000004,
+   "67 snare flam (a record"
+  ],
+  [
+   113.10000000000005,
+   "68 snare buzz stroke (t"
+  ],
+  [
+   116.10000000000007,
+   "69 snare, hand-muted (t"
+  ],
+  [
+   119.10000000000008,
+   "70 snare, half-muted"
+  ],
+  [
+   122.1000000000001,
+   "71 stick shot (one stic"
+  ],
+  [
+   125.10000000000011,
+   "72 stick shot in the cr"
+  ],
+  [
+   128.10000000000014,
+   "73 snare with the wires"
+  ],
+  [
+   131.10000000000016,
+   "74 snare with the wires"
+  ],
+  [
+   134.1000000000002,
+   "75 rack tom, off-centre"
+  ],
+  [
+   137.10000000000022,
+   "76 floor tom, off-centr"
+  ],
+  [
+   140.10000000000025,
+   "77 floor tom rimshot"
+  ],
+  [
+   143.10000000000028,
+   "78 floor tom rim click "
+  ],
+  [
+   146.1000000000003,
+   "79 floor tom, hand-mute"
+  ],
+  [
+   149.10000000000034,
+   "80 floor tom, half-mute"
+  ],
+  [
+   152.60000000000036,
+   "swing 132 BPM: ride, hi-hat foot, comping snare"
+  ],
+  [
+   164.4697893557243,
+   "bossa 126 BPM with cross-stick"
+  ],
+  [
+   176.69238527991865,
+   "triplet fill round the toms"
+  ],
+  [
+   183.1106911272676,
+   "press rolls"
+  ],
+  [
+   188.4379638545403,
+   "crescendo roll pp to ff"
+  ]
+ ],
+ "events": 252,
+ "voices": 252,
+ "bus_limiter_gain_reduction_db": -0.75,
+ "bus_limiter_share_of_samples": 0.00184,
+ "clicks_outside_strokes": [],
+ "sections": {
+  "swing 132 BPM: ride, hi-hat foot, comping snare": {
+   "start_s": 152.6,
+   "lufs_momentary_max": -19.35,
+   "lufs_short_term_max": -26.87,
+   "peak_dbfs": -3.52
+  },
+  "bossa 126 BPM with cross-stick": {
+   "start_s": 164.47,
+   "lufs_momentary_max": -25.45,
+   "lufs_short_term_max": -28.92,
+   "peak_dbfs": -7.66
+  },
+  "triplet fill round the toms": {
+   "start_s": 176.69,
+   "lufs_momentary_max": -16.46,
+   "lufs_short_term_max": -19.74,
+   "peak_dbfs": -3.69
+  },
+  "press rolls": {
+   "start_s": 183.11,
+   "lufs_momentary_max": -18.65,
+   "lufs_short_term_max": -25.14,
+   "peak_dbfs": -2.0
+  },
+  "crescendo roll pp to ff": {
+   "start_s": 188.44,
+   "lufs_momentary_max": -16.83,
+   "lufs_short_term_max": -23.44,
+   "peak_dbfs": -1.8
+  }
+ }
+}

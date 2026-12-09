@@ -1,0 +1,1416 @@
+{
+ "unit": "mvt2",
+ "score_notes": 7026,
+ "events": 7709,
+ "length_qn": "741/2",
+ "length_seconds": 479.918,
+ "lead_in_s": 0.5,
+ "errata": [
+  {
+   "note": "timpani:timpani.ly:23:69",
+   "pitch": "C3=48",
+   "why": "bar 215: the source writes c' (C4) for the timpani, an octave above the drum's C; every other C in the part is C3.",
+   "was": "C4=60",
+   "at": "bar 215"
+  }
+ ],
+ "time": {
+  "tempo": [
+   {
+    "at": "bar 0",
+    "qn": 0.0,
+    "qpm": 46.0,
+    "ramp": false,
+    "why": "Beethoven's metronome mark (1817): eighth note = 92. The source's hidden \\tempo 8 = 62 is Mutopia's MIDI tempo."
+   },
+   {
+    "at": "bar 205",
+    "qn": 306.5,
+    "qpm": 58.0,
+    "ramp": false,
+    "why": "Beethoven's metronome mark for the Più moto: eighth note = 116. 'Tempo I.' at bar 218 returns to 92 by rule."
+   },
+   {
+    "at": "bar 218 +1/2",
+    "qn": 326.5,
+    "qpm": 46.0,
+    "ramp": false,
+    "why": "Tempo I."
+   }
+  ],
+  "tempo_texts": [
+   {
+    "text": "Andante con moto",
+    "at": "bar 0",
+    "scope": "global",
+    "handled_by": "the opening tempo"
+   },
+   {
+    "text": "più moto",
+    "at": "bar 205",
+    "scope": "global",
+    "handled_by": "interpretation entry"
+   },
+   {
+    "text": "Tempo I.",
+    "at": "bar 218 +1/2",
+    "scope": "global",
+    "handled_by": "rule: back to the opening tempo"
+   }
+  ],
+  "unhandled_tempo_texts": [],
+  "ritardandi": [],
+  "fermatas": [
+   {
+    "at": "bar 123",
+    "bar": 123,
+    "source_bar": 123,
+    "pass": null,
+    "parts": 12,
+    "held_from_qn": 183.5,
+    "end_qn": 184.5,
+    "written_qn": 1.0,
+    "factor": 2.0,
+    "pause_s": 0.25,
+    "stretched_from_qn": 183.5,
+    "stretch": 2.0,
+    "override": null
+   }
+  ],
+  "skipped": []
+ },
+ "parts": {
+  "flutes": {
+   "instrument": "flute",
+   "track": "flutes",
+   "available": true,
+   "family": "woodwinds",
+   "score_notes": 467,
+   "substitutions": {},
+   "listed": {
+    "level_from_the_ensemble": [
+     "bar 59 +1/4: no dynamic at this entry after 41.75 qn of rest; its last mark gives +3.0 dB, 8 other parts play -11.0 dB",
+     "bar 131 +1: no dynamic at this entry after 12 qn of rest; its last mark gives -1.0 dB, 7 other parts play -14.5 dB"
+    ]
+   },
+   "errors": [],
+   "texts_not_interpreted": {
+    "dolce": 1
+   },
+   "counts": {
+    "a2_notes": 21,
+    "accents": 3,
+    "events": 528,
+    "expression_curves": 11,
+    "grace_notes": 1,
+    "legato": 157,
+    "level_from_the_ensemble": 2,
+    "pizzicato": 0,
+    "shortened_for_an_early_note": 1,
+    "staccato": 46,
+    "strokes_written_out": 76
+   },
+   "dynamic_marks": 37,
+   "ramps": 7,
+   "ramp_targets": [
+    "dim (hairpin) bar 11 -> bar 12: -1.0 -> -11.0 dB, to the next mark",
+    "cresc (text) bar 59 +1/4 -> bar 60: -11.0 -> -1.0 dB, to the next mark",
+    "dim (hairpin) bar 98 -> bar 99: -1.0 -> -11.0 dB, to the next mark",
+    "cresc (text) bar 145 -> bar 147 +1: -14.5 -> +3.0 dB, to the next mark",
+    "dim (hairpin) bar 156 -> bar 158: +3.0 -> -11.0 dB, to the next mark",
+    "cresc (text) bar 174 -> bar 176: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) bar 184 +1/2 -> bar 185: -11.0 -> +3.0 dB, to the next mark"
+   ],
+   "sounding_notes": 447,
+   "short_sustained_notes_raised": {
+    "events": 278,
+    "mean_db": 1.17,
+    "max_db": 2.27
+   },
+   "loud_short_strokes_played_marcato": {
+    "events": 0,
+    "of_short_strokes": 46
+   },
+   "dynamics_clamped": {
+    "events": 13,
+    "of": 528,
+    "louder_than_the_instrument": {
+     "events": 12,
+     "worst_db": 5.0
+    },
+    "softer_than_the_instrument": {
+     "events": 1,
+     "worst_db": -1.1
+    },
+    "by_accent": {
+     "none": 11,
+     "sf": 2
+    },
+    "first": [
+     "flutes:flauti.ly:43:1 bar 143 +1 level -15.3 dB, short by -1.1 dB",
+     "flutes:flauti.ly:46:18 bar 147 +11/8 level +6.1 dB, short by +2.0 dB",
+     "flutes:flauti.ly:46:41 bar 147 +11/8 level +6.1 dB, short by +2.0 dB",
+     "flutes:flauti.ly:48:90 bar 154 +11/8 level +5.1 dB, short by +1.2 dB",
+     "flutes:flauti.ly:48:95 bar 154 +11/8 level +5.1 dB, short by +1.2 dB",
+     "flutes:flauti.ly:68:36 bar 193 +3/4 level +5.2 dB, short by +1.7 dB",
+     "flutes:flauti.ly:68:44 bar 193 +7/8 level +6.0 dB, short by +2.3 dB",
+     "flutes:flauti.ly:68:49 bar 193 +1 level +5.7 dB, short by +2.0 dB"
+    ]
+   },
+   "max_simultaneous": 2,
+   "polyphony": 2,
+   "pitch_range": {
+    "score": [
+     63,
+     92
+    ],
+    "events": [
+     63,
+     92
+    ],
+    "instrument": [
+     60,
+     96
+    ],
+    "instrument_is_provisional": false
+   },
+   "velocity": {
+    "min": 20.0,
+    "max": 127.0
+   },
+   "omitted": []
+  },
+  "oboes": {
+   "instrument": "oboe",
+   "track": "oboes",
+   "available": true,
+   "family": "woodwinds",
+   "score_notes": 473,
+   "substitutions": {},
+   "listed": {},
+   "errors": [],
+   "texts_not_interpreted": {
+    "dolce": 1
+   },
+   "counts": {
+    "a2_notes": 0,
+    "accents": 14,
+    "events": 505,
+    "expression_curves": 21,
+    "grace_notes": 6,
+    "legato": 70,
+    "pizzicato": 0,
+    "staccato": 25,
+    "strokes_written_out": 70
+   },
+   "dynamic_marks": 40,
+   "ramps": 8,
+   "ramp_targets": [
+    "dim (hairpin) bar 11 +1 -> bar 12: -1.0 -> -11.0 dB, to the next mark",
+    "dim (hairpin) bar 37 -> bar 38: +3.0 -> -11.0 dB, to the next mark",
+    "cresc (text) bar 59 +3/4 -> bar 60: -11.0 -> -1.0 dB, to the next mark",
+    "dim (text) bar 86 -> bar 87: -1.0 -> -11.0 dB, to the next mark",
+    "dim (hairpin) bar 98 -> bar 99: -1.0 -> -11.0 dB, to the next mark",
+    "cresc (text) bar 145 -> bar 147 +1: -1.0 -> +3.0 dB, to the next mark",
+    "dim (hairpin) bar 156 -> bar 158: +3.0 -> -11.0 dB, to the next mark",
+    "cresc (text) bar 184 +3/4 -> bar 185: -1.0 -> +3.0 dB, to the next mark"
+   ],
+   "sounding_notes": 450,
+   "short_sustained_notes_raised": {
+    "events": 292,
+    "mean_db": 1.32,
+    "max_db": 2.35
+   },
+   "loud_short_strokes_played_marcato": {
+    "events": 0,
+    "of_short_strokes": 25
+   },
+   "dynamics_clamped": {
+    "events": 39,
+    "of": 505,
+    "louder_than_the_instrument": {
+     "events": 39,
+     "worst_db": 4.7
+    },
+    "softer_than_the_instrument": {
+     "events": 0,
+     "worst_db": 0.0
+    },
+    "by_accent": {
+     "none": 27,
+     "sf": 12
+    },
+    "first": [
+     "oboes:oboi.ly:15:34 bar 30 +3/8 level +5.6 dB, short by +1.5 dB",
+     "oboes:oboi.ly:15:38 bar 30 +3/8 level +5.6 dB, short by +1.7 dB",
+     "oboes:oboi.ly:16:25 bar 31 +11/8 level +6.0 dB, short by +2.0 dB",
+     "oboes:oboi.ly:16:43 bar 31 +11/8 level +6.0 dB, short by +2.0 dB",
+     "oboes:oboi.ly:18:26 bar 33 +11/8 level +5.8 dB, short by +1.8 dB",
+     "oboes:oboi.ly:18:29 bar 33 +11/8 level +5.8 dB, short by +1.7 dB",
+     "oboes:oboi.ly:18:72 bar 35 level +7.8 dB, short by +3.9 dB",
+     "oboes:oboi.ly:18:76 bar 35 level +7.8 dB, short by +4.1 dB"
+    ]
+   },
+   "max_simultaneous": 2,
+   "polyphony": 2,
+   "pitch_range": {
+    "score": [
+     63,
+     85
+    ],
+    "events": [
+     63,
+     85
+    ],
+    "instrument": [
+     58,
+     89
+    ],
+    "instrument_is_provisional": false
+   },
+   "velocity": {
+    "min": 25.7,
+    "max": 127.0
+   },
+   "omitted": []
+  },
+  "clarinets": {
+   "instrument": "clarinet",
+   "track": "clarinets",
+   "available": true,
+   "family": "woodwinds",
+   "score_notes": 756,
+   "substitutions": {
+    "sustain -> staccato (sounds for less than 0.25 s: the sustain samples do not speak in time)": 103
+   },
+   "listed": {},
+   "errors": [],
+   "texts_not_interpreted": {
+    "dolce": 5
+   },
+   "counts": {
+    "a2_notes": 50,
+    "accents": 3,
+    "events": 842,
+    "expression_curves": 15,
+    "legato": 236,
+    "pizzicato": 0,
+    "staccato": 174,
+    "strokes_written_out": 84
+   },
+   "dynamic_marks": 39,
+   "ramps": 9,
+   "ramp_targets": [
+    "dim (hairpin) bar 11 -> bar 12: -1.0 -> -11.0 dB, to the next mark",
+    "cresc (text) bar 17 +1 -> bar 18: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (hairpin) bar 49 -> bar 50: -1.0 -> +2.0 dB, one step (3 dB): no mark in that direction follows",
+    "cresc (text) bar 59 +3/4 -> bar 60: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) bar 66 +1 -> bar 67: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) bar 145 -> bar 148: -11.0 -> +3.0 dB, to the next mark",
+    "cresc (text) bar 174 -> bar 176: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) bar 184 +1/2 -> bar 185: -11.0 -> +3.0 dB, to the next mark",
+    "cresc (text) bar 235 -> bar 239: -1.0 -> +3.0 dB, one step (4 dB): no mark in that direction follows"
+   ],
+   "sounding_notes": 726,
+   "short_sustained_notes_raised": {
+    "events": 294,
+    "mean_db": 1.26,
+    "max_db": 5.37
+   },
+   "loud_short_strokes_played_marcato": {
+    "events": 0,
+    "of_short_strokes": 174
+   },
+   "dynamics_clamped": {
+    "events": 0,
+    "of": 842,
+    "louder_than_the_instrument": {
+     "events": 0,
+     "worst_db": 0.0
+    },
+    "softer_than_the_instrument": {
+     "events": 0,
+     "worst_db": 0.0
+    },
+    "by_accent": {},
+    "first": []
+   },
+   "max_simultaneous": 2,
+   "polyphony": 2,
+   "pitch_range": {
+    "score": [
+     55,
+     80
+    ],
+    "events": [
+     55,
+     80
+    ],
+    "instrument": [
+     50,
+     91
+    ],
+    "instrument_is_provisional": false
+   },
+   "velocity": {
+    "min": 24.1,
+    "max": 127.0
+   },
+   "omitted": []
+  },
+  "bassoons": {
+   "instrument": "bassoon",
+   "track": "bassoons",
+   "available": true,
+   "family": "woodwinds",
+   "score_notes": 708,
+   "substitutions": {
+    "sustain -> staccato (sounds for less than 0.25 s: the sustain samples do not speak in time)": 118
+   },
+   "listed": {
+    "level_from_the_ensemble": [
+     "bar 129 +1: no dynamic at this entry after 9 qn of rest; its last mark gives -1.0 dB, 6 other parts play -14.5 dB"
+    ]
+   },
+   "errors": [],
+   "texts_not_interpreted": {
+    "dolce": 5
+   },
+   "counts": {
+    "a2_notes": 29,
+    "accents": 5,
+    "events": 754,
+    "expression_curves": 28,
+    "grace_notes": 1,
+    "legato": 155,
+    "level_from_the_ensemble": 1,
+    "pizzicato": 0,
+    "shortened_for_an_early_note": 1,
+    "staccato": 161,
+    "strokes_written_out": 76
+   },
+   "dynamic_marks": 55,
+   "ramps": 14,
+   "ramp_targets": [
+    "dim (hairpin) bar 11 -> bar 12: -1.0 -> -11.0 dB, to the next mark",
+    "cresc (text) bar 17 -> bar 18: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) bar 47 -> bar 48: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) bar 57 +1/4 -> bar 58: -1.0 -> +3.0 dB, one step (4 dB): no mark in that direction follows",
+    "cresc (text) bar 59 +3/4 -> bar 60: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) bar 66 -> bar 67: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) bar 96 -> bar 97: -14.5 -> -1.0 dB, to the next mark",
+    "dim (hairpin) bar 98 -> bar 99: -1.0 -> -11.0 dB, to the next mark",
+    "dim (hairpin) bar 156 -> bar 158: +3.0 -> -11.0 dB, to the next mark",
+    "cresc (text) bar 174 -> bar 176: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) bar 184 +1/2 -> bar 185: -1.0 -> +3.0 dB, to the next mark",
+    "cresc (text) bar 217 +2/3 -> bar 218: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) bar 224 +1 -> bar 225 +5/4: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) bar 235 -> bar 239: -1.0 -> +3.0 dB, one step (4 dB): no mark in that direction follows"
+   ],
+   "sounding_notes": 665,
+   "short_sustained_notes_raised": {
+    "events": 263,
+    "mean_db": 0.84,
+    "max_db": 4.91
+   },
+   "loud_short_strokes_played_marcato": {
+    "events": 0,
+    "of_short_strokes": 161
+   },
+   "dynamics_clamped": {
+    "events": 1,
+    "of": 754,
+    "louder_than_the_instrument": {
+     "events": 1,
+     "worst_db": 2.5
+    },
+    "softer_than_the_instrument": {
+     "events": 0,
+     "worst_db": 0.0
+    },
+    "by_accent": {
+     "sf": 1
+    },
+    "first": [
+     "bassoons:fagotti.ly:70:17 bar 195 level +8.7 dB, short by +2.5 dB"
+    ]
+   },
+   "max_simultaneous": 2,
+   "polyphony": 2,
+   "pitch_range": {
+    "score": [
+     44,
+     68
+    ],
+    "events": [
+     44,
+     68
+    ],
+    "instrument": [
+     34,
+     76
+    ],
+    "instrument_is_provisional": false
+   },
+   "velocity": {
+    "min": 21.5,
+    "max": 127.0
+   },
+   "omitted": []
+  },
+  "horns": {
+   "instrument": "horns",
+   "track": "horns",
+   "available": true,
+   "family": "brass",
+   "score_notes": 240,
+   "substitutions": {},
+   "listed": {},
+   "errors": [],
+   "texts_not_interpreted": {},
+   "counts": {
+    "a2_notes": 0,
+    "accents": 10,
+    "events": 230,
+    "expression_curves": 14,
+    "legato": 1,
+    "pizzicato": 0,
+    "staccato": 12,
+    "strokes_written_out": 54,
+    "unison_merged": 37
+   },
+   "dynamic_marks": 13,
+   "ramps": 3,
+   "ramp_targets": [
+    "dim (hairpin) bar 37 -> bar 39: +3.0 -> -14.5 dB, to the next mark",
+    "dim (text) bar 86 -> bar 88: -1.0 -> -11.0 dB, to the next mark",
+    "dim (hairpin) bar 156 -> bar 158: +3.0 -> -11.0 dB, to the next mark"
+   ],
+   "sounding_notes": 224,
+   "short_sustained_notes_raised": {
+    "events": 126,
+    "mean_db": 0.65,
+    "max_db": 1.18
+   },
+   "loud_short_strokes_played_marcato": {
+    "events": 0,
+    "of_short_strokes": 12
+   },
+   "dynamics_clamped": {
+    "events": 10,
+    "of": 230,
+    "louder_than_the_instrument": {
+     "events": 10,
+     "worst_db": 2.3
+    },
+    "softer_than_the_instrument": {
+     "events": 0,
+     "worst_db": 0.0
+    },
+    "by_accent": {
+     "sf": 10
+    },
+    "first": [
+     "horns:cornic.ly:12:72 bar 35 level +7.6 dB, short by +1.3 dB",
+     "horns:cornic.ly:12:76 bar 35 level +7.6 dB, short by +1.5 dB",
+     "horns:cornic.ly:13:2 bar 36 level +7.7 dB, short by +1.4 dB",
+     "horns:cornic.ly:13:6 bar 36 level +7.7 dB, short by +1.6 dB",
+     "horns:cornic.ly:13:43 bar 37 level +8.3 dB, short by +2.1 dB",
+     "horns:cornic.ly:13:47 bar 37 level +8.3 dB, short by +2.3 dB",
+     "horns:cornic.ly:19:2 bar 84 level +8.4 dB, short by +2.2 dB",
+     "horns:cornic.ly:19:6 bar 84 level +8.4 dB, short by +2.3 dB"
+    ]
+   },
+   "max_simultaneous": 2,
+   "polyphony": 4,
+   "pitch_range": {
+    "score": [
+     48,
+     72
+    ],
+    "events": [
+     48,
+     72
+    ],
+    "instrument": [
+     41,
+     77
+    ],
+    "instrument_is_provisional": false
+   },
+   "velocity": {
+    "min": 84.1,
+    "max": 127.0
+   },
+   "omitted": []
+  },
+  "trumpets": {
+   "instrument": "trumpets",
+   "track": "trumpets",
+   "available": true,
+   "family": "brass",
+   "score_notes": 214,
+   "substitutions": {},
+   "listed": {},
+   "errors": [],
+   "texts_not_interpreted": {},
+   "counts": {
+    "a2_notes": 0,
+    "accents": 10,
+    "events": 226,
+    "expression_curves": 14,
+    "legato": 0,
+    "pizzicato": 0,
+    "staccato": 9,
+    "strokes_written_out": 40,
+    "unison_merged": 8
+   },
+   "dynamic_marks": 12,
+   "ramps": 3,
+   "ramp_targets": [
+    "dim (hairpin) bar 37 -> bar 38: +3.0 -> -11.0 dB, to the next mark",
+    "dim (text) bar 86 -> bar 87: -1.0 -> -11.0 dB, to the next mark",
+    "dim (hairpin) bar 156 -> bar 158: +3.0 -> -11.0 dB, to the next mark"
+   ],
+   "sounding_notes": 202,
+   "short_sustained_notes_raised": {
+    "events": 102,
+    "mean_db": 0.48,
+    "max_db": 0.98
+   },
+   "loud_short_strokes_played_marcato": {
+    "events": 3,
+    "of_short_strokes": 12
+   },
+   "dynamics_clamped": {
+    "events": 10,
+    "of": 226,
+    "louder_than_the_instrument": {
+     "events": 10,
+     "worst_db": 4.8
+    },
+    "softer_than_the_instrument": {
+     "events": 0,
+     "worst_db": 0.0
+    },
+    "by_accent": {
+     "sf": 10
+    },
+    "first": [
+     "trumpets:trombec.ly:12:72 bar 35 level +7.6 dB, short by +3.3 dB",
+     "trumpets:trombec.ly:12:76 bar 35 level +7.6 dB, short by +3.5 dB",
+     "trumpets:trombec.ly:13:2 bar 36 level +9.0 dB, short by +4.7 dB",
+     "trumpets:trombec.ly:13:6 bar 36 level +9.0 dB, short by +4.8 dB",
+     "trumpets:trombec.ly:13:43 bar 37 level +7.6 dB, short by +3.3 dB",
+     "trumpets:trombec.ly:13:47 bar 37 level +7.6 dB, short by +3.5 dB",
+     "trumpets:trombec.ly:19:2 bar 84 level +7.8 dB, short by +3.5 dB",
+     "trumpets:trombec.ly:19:6 bar 84 level +7.8 dB, short by +3.6 dB"
+    ]
+   },
+   "max_simultaneous": 2,
+   "polyphony": 3,
+   "pitch_range": {
+    "score": [
+     55,
+     79
+    ],
+    "events": [
+     55,
+     79
+    ],
+    "instrument": [
+     54,
+     86
+    ],
+    "instrument_is_provisional": false
+   },
+   "velocity": {
+    "min": 90.5,
+    "max": 127.0
+   },
+   "omitted": []
+  },
+  "timpani": {
+   "instrument": "timpani",
+   "track": "timpani",
+   "available": true,
+   "family": "percussion",
+   "score_notes": 101,
+   "substitutions": {},
+   "listed": {},
+   "errors": [],
+   "texts_not_interpreted": {},
+   "counts": {
+    "accents": 4,
+    "events": 116,
+    "expression_curves": 1,
+    "legato": 0,
+    "pizzicato": 0,
+    "staccato": 0,
+    "strokes_written_out": 20
+   },
+   "dynamic_marks": 9,
+   "ramps": 1,
+   "ramp_targets": [
+    "dim (hairpin) bar 156 -> bar 158: +3.0 -> -11.0 dB, to the next mark"
+   ],
+   "sounding_notes": 100,
+   "short_sustained_notes_raised": {
+    "events": 0,
+    "mean_db": 0.0,
+    "max_db": 0.0
+   },
+   "loud_short_strokes_played_marcato": {
+    "events": 0,
+    "of_short_strokes": 0
+   },
+   "dynamics_clamped": {
+    "events": 77,
+    "of": 116,
+    "louder_than_the_instrument": {
+     "events": 77,
+     "worst_db": 7.3
+    },
+    "softer_than_the_instrument": {
+     "events": 0,
+     "worst_db": 0.0
+    },
+    "by_accent": {
+     "none": 73,
+     "sf": 4
+    },
+    "first": [
+     "timpani:timpani.ly:10:29 bar 29 level +2.5 dB, short by +1.4 dB",
+     "timpani:timpani.ly:10:43 bar 30 level +3.1 dB, short by +1.8 dB",
+     "timpani:timpani.ly:10:57 bar 30 +1/2 level +2.7 dB, short by +1.4 dB",
+     "timpani:timpani.ly:10:69 bar 30 +1 level +3.6 dB, short by +2.3 dB",
+     "timpani:timpani.ly:11:1 bar 31 level +2.9 dB, short by +1.7 dB",
+     "timpani:timpani.ly:11:8 bar 32 level +3.5 dB, short by +2.3 dB",
+     "timpani:timpani.ly:11:53 bar 32 +1/2 level +3.3 dB, short by +2.1 dB",
+     "timpani:timpani.ly:11:55 bar 32 +1 level +3.2 dB, short by +1.9 dB"
+    ]
+   },
+   "max_simultaneous": 1,
+   "polyphony": 2,
+   "pitch_range": {
+    "score": [
+     43,
+     48
+    ],
+    "events": [
+     43,
+     48
+    ],
+    "instrument": [
+     38,
+     57
+    ],
+    "instrument_is_provisional": false
+   },
+   "velocity": {
+    "min": 49.2,
+    "max": 127.0
+   },
+   "omitted": []
+  },
+  "violins1": {
+   "instrument": "violins",
+   "track": "violins1",
+   "available": true,
+   "family": "strings",
+   "score_notes": 913,
+   "substitutions": {
+    "sustain -> staccato (sounds for less than 0.25 s: the sustain samples do not speak in time)": 181
+   },
+   "listed": {
+    "chord_broken": [
+     "4 notes bar 247: [56, 63, 72, 80], the low 2 just before the beat"
+    ]
+   },
+   "errors": [],
+   "texts_not_interpreted": {
+    "dolce": 2
+   },
+   "counts": {
+    "accents": 7,
+    "chord_broken": 1,
+    "events": 938,
+    "expression_curves": 14,
+    "grace_notes": 2,
+    "legato": 362,
+    "pizzicato": 42,
+    "shortened_for_an_early_note": 2,
+    "staccato": 84,
+    "strokes_written_out": 42
+   },
+   "dynamic_marks": 60,
+   "ramps": 12,
+   "ramp_targets": [
+    "cresc (text) bar 17 -> bar 18: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) bar 47 -> bar 48: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) bar 57 +1/4 -> bar 58: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) bar 66 -> bar 67: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) bar 96 -> bar 97: -14.5 -> -1.0 dB, to the next mark",
+    "cresc (text) bar 174 -> bar 176: -14.5 -> -1.0 dB, to the next mark",
+    "cresc (text) bar 183 +9/8 -> bar 185: -11.0 -> +3.0 dB, to the next mark",
+    "cresc (text) bar 213 +7/8 -> bar 214 +1: -14.5 -> -1.0 dB, to the next mark",
+    "cresc (text) bar 215 +7/8 -> bar 216 +1: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) bar 217 +2/3 -> bar 218: -11.0 -> +3.0 dB, to the next mark",
+    "cresc (text) bar 224 -> bar 225: -11.0 -> -1.0 dB, to the next mark",
+    "dim (hairpin) bar 226 +1/2 -> bar 227: -1.0 -> -11.0 dB, to the next mark"
+   ],
+   "sounding_notes": 905,
+   "short_sustained_notes_raised": {
+    "events": 247,
+    "mean_db": 3.46,
+    "max_db": 6.0
+   },
+   "loud_short_strokes_played_marcato": {
+    "events": 152,
+    "of_short_strokes": 236
+   },
+   "dynamics_clamped": {
+    "events": 6,
+    "of": 938,
+    "louder_than_the_instrument": {
+     "events": 6,
+     "worst_db": 4.8
+    },
+    "softer_than_the_instrument": {
+     "events": 0,
+     "worst_db": 0.0
+    },
+    "by_accent": {
+     "sf": 5,
+     "none": 1
+    },
+    "first": [
+     "violins1:violinoone.ly:25:1 bar 35 level +8.6 dB, short by +4.8 dB",
+     "violins1:violinoone.ly:25:42 bar 36 level +7.5 dB, short by +4.0 dB",
+     "violins1:violinoone.ly:40:1 bar 84 level +7.0 dB, short by +3.3 dB",
+     "violins1:violinoone.ly:40:53 bar 85 level +7.6 dB, short by +3.9 dB",
+     "violins1:violinoone.ly:81:1 bar 191 level +7.5 dB, short by +2.6 dB",
+     "violins1:violinoone.ly:91:50 bar 218 level +7.8 dB, short by +2.6 dB"
+    ]
+   },
+   "max_simultaneous": 3,
+   "polyphony": 3,
+   "pitch_range": {
+    "score": [
+     55,
+     87
+    ],
+    "events": [
+     55,
+     87
+    ],
+    "instrument": [
+     55,
+     91
+    ],
+    "instrument_is_provisional": false
+   },
+   "velocity": {
+    "min": 35.5,
+    "max": 127.0
+   },
+   "omitted": []
+  },
+  "violins2": {
+   "instrument": "violins",
+   "track": "violins2",
+   "available": true,
+   "family": "strings",
+   "score_notes": 717,
+   "substitutions": {
+    "sustain -> staccato (sounds for less than 0.25 s: the sustain samples do not speak in time)": 374
+   },
+   "listed": {
+    "level_from_the_ensemble": [
+     "bar 224: no dynamic at this entry after 8 qn of rest; its last mark gives -1.0 dB, 8 other parts play -11.0 dB"
+    ],
+    "chord_broken": [
+     "4 notes bar 247: [56, 63, 72, 80], the low 2 just before the beat"
+    ]
+   },
+   "errors": [],
+   "texts_not_interpreted": {
+    "dolce": 1,
+    "sempre": 1
+   },
+   "counts": {
+    "accents": 7,
+    "chord_broken": 1,
+    "events": 833,
+    "expression_curves": 12,
+    "legato": 85,
+    "level_from_the_ensemble": 1,
+    "pizzicato": 69,
+    "staccato": 195,
+    "strokes_written_out": 164
+   },
+   "dynamic_marks": 58,
+   "ramps": 12,
+   "ramp_targets": [
+    "cresc (text) bar 17 -> bar 18: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) bar 47 -> bar 48: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) bar 57 +3/4 -> bar 58: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) bar 66 -> bar 67: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) bar 96 -> bar 97: -14.5 -> -1.0 dB, to the next mark",
+    "cresc (text) bar 174 +1/2 -> bar 176: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) bar 182 +9/8 -> bar 185: -11.0 -> +3.0 dB, to the next mark",
+    "cresc (text) bar 213 +1/2 -> bar 214 +1: -14.5 -> -1.0 dB, to the next mark",
+    "cresc (text) bar 215 +1/2 -> bar 216 +1: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) bar 217 +1/2 -> bar 218: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) bar 224 -> bar 225: -11.0 -> -1.0 dB, to the next mark",
+    "dim (hairpin) bar 226 +1/2 -> bar 227: -1.0 -> -11.0 dB, to the next mark"
+   ],
+   "sounding_notes": 693,
+   "short_sustained_notes_raised": {
+    "events": 222,
+    "mean_db": 2.99,
+    "max_db": 6.0
+   },
+   "loud_short_strokes_played_marcato": {
+    "events": 205,
+    "of_short_strokes": 400
+   },
+   "dynamics_clamped": {
+    "events": 7,
+    "of": 833,
+    "louder_than_the_instrument": {
+     "events": 7,
+     "worst_db": 4.2
+    },
+    "softer_than_the_instrument": {
+     "events": 0,
+     "worst_db": 0.0
+    },
+    "by_accent": {
+     "sf": 5,
+     "none": 2
+    },
+    "first": [
+     "violins2:violinotwo.ly:23:1 bar 35 level +7.0 dB, short by +3.2 dB",
+     "violins2:violinotwo.ly:23:42 bar 36 level +7.7 dB, short by +4.2 dB",
+     "violins2:violinotwo.ly:37:1 bar 84 level +7.6 dB, short by +3.8 dB",
+     "violins2:violinotwo.ly:37:53 bar 85 level +7.8 dB, short by +4.0 dB",
+     "violins2:violinotwo.ly:49:12 bar 147 +1 level +5.6 dB, short by +1.0 dB",
+     "violins2:violinotwo.ly:49:80 bar 150 +1 level +5.9 dB, short by +1.3 dB",
+     "violins2:violinotwo.ly:60:1 bar 191 level +7.5 dB, short by +2.2 dB"
+    ]
+   },
+   "max_simultaneous": 3,
+   "polyphony": 3,
+   "pitch_range": {
+    "score": [
+     55,
+     87
+    ],
+    "events": [
+     55,
+     87
+    ],
+    "instrument": [
+     55,
+     91
+    ],
+    "instrument_is_provisional": false
+   },
+   "velocity": {
+    "min": 37.5,
+    "max": 127.0
+   },
+   "omitted": []
+  },
+  "violas": {
+   "instrument": "violas",
+   "track": "violas",
+   "available": true,
+   "family": "strings",
+   "score_notes": 1101,
+   "substitutions": {
+    "sustain -> staccato (sounds for less than 0.25 s: the sustain samples do not speak in time)": 596
+   },
+   "listed": {
+    "omitted_octave_double": [
+     "violas:viola.ly:89:31 Eb3 bar 191: 4 notes at once, the section plays 3; its upper octave sounds"
+    ]
+   },
+   "errors": [],
+   "texts_not_interpreted": {
+    "dolce": 3
+   },
+   "counts": {
+    "accents": 8,
+    "events": 1334,
+    "expression_curves": 21,
+    "grace_notes": 1,
+    "legato": 244,
+    "omitted_octave_double": 1,
+    "pizzicato": 111,
+    "shortened_for_an_early_note": 1,
+    "staccato": 668,
+    "strokes_written_out": 292
+   },
+   "dynamic_marks": 60,
+   "ramps": 13,
+   "ramp_targets": [
+    "cresc (text) bar 17 -> bar 18: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) bar 47 -> bar 48: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) bar 57 +3/4 -> bar 58: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) bar 66 -> bar 67: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) bar 96 -> bar 97: -14.5 -> -1.0 dB, to the next mark",
+    "cresc (text) bar 174 +1/2 -> bar 176: -14.5 -> -1.0 dB, to the next mark",
+    "cresc (text) bar 181 +9/8 -> bar 185: -1.0 -> +3.0 dB, to the next mark",
+    "cresc (text) bar 213 +1/2 -> bar 214 +1: -14.5 -> -1.0 dB, to the next mark",
+    "cresc (text) bar 215 +1/2 -> bar 216 +1: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) bar 217 +1/2 -> bar 218: -11.0 -> +3.0 dB, to the next mark",
+    "cresc (text) bar 224 -> bar 225: -11.0 -> -1.0 dB, to the next mark",
+    "dim (hairpin) bar 226 +1/2 -> bar 227: -1.0 -> -11.0 dB, to the next mark",
+    "cresc (text) bar 235 +1 -> bar 239: -14.5 -> -1.0 dB, to the next mark"
+   ],
+   "sounding_notes": 1079,
+   "short_sustained_notes_raised": {
+    "events": 263,
+    "mean_db": 2.84,
+    "max_db": 6.0
+   },
+   "loud_short_strokes_played_marcato": {
+    "events": 0,
+    "of_short_strokes": 668
+   },
+   "dynamics_clamped": {
+    "events": 5,
+    "of": 1334,
+    "louder_than_the_instrument": {
+     "events": 5,
+     "worst_db": 2.4
+    },
+    "softer_than_the_instrument": {
+     "events": 0,
+     "worst_db": 0.0
+    },
+    "by_accent": {
+     "sf": 4,
+     "none": 1
+    },
+    "first": [
+     "violas:viola.ly:33:59 bar 35 level +8.0 dB, short by +1.6 dB",
+     "violas:viola.ly:33:91 bar 36 level +7.7 dB, short by +1.2 dB",
+     "violas:viola.ly:49:1 bar 84 level +8.1 dB, short by +1.6 dB",
+     "violas:viola.ly:49:41 bar 85 level +8.9 dB, short by +2.4 dB",
+     "violas:viola.ly:84:85 bar 184 +5/4 level +6.0 dB, short by +1.1 dB"
+    ]
+   },
+   "max_simultaneous": 3,
+   "polyphony": 3,
+   "pitch_range": {
+    "score": [
+     48,
+     75
+    ],
+    "events": [
+     48,
+     75
+    ],
+    "instrument": [
+     48,
+     88
+    ],
+    "instrument_is_provisional": false
+   },
+   "velocity": {
+    "min": 27.4,
+    "max": 127.0
+   },
+   "omitted": [
+    {
+     "note": "violas:viola.ly:89:31",
+     "why": "octave_double",
+     "at": "bar 191"
+    }
+   ]
+  },
+  "cellos": {
+   "instrument": "cellos",
+   "track": "cellos",
+   "available": true,
+   "family": "strings",
+   "score_notes": 790,
+   "substitutions": {
+    "sustain -> staccato (sounds for less than 0.25 s: the sustain samples do not speak in time)": 182
+   },
+   "listed": {
+    "level_from_the_ensemble": [
+     "bar 224: no dynamic at this entry after 8 qn of rest; its last mark gives +3.0 dB, 8 other parts play -11.0 dB"
+    ]
+   },
+   "errors": [],
+   "texts_not_interpreted": {
+    "dolce": 1
+   },
+   "counts": {
+    "accents": 7,
+    "events": 832,
+    "expression_curves": 27,
+    "grace_notes": 2,
+    "legato": 288,
+    "level_from_the_ensemble": 1,
+    "pizzicato": 99,
+    "shortened_for_an_early_note": 2,
+    "staccato": 224,
+    "strokes_written_out": 64
+   },
+   "dynamic_marks": 58,
+   "ramps": 14,
+   "ramp_targets": [
+    "cresc (text) bar 17 -> bar 18: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) bar 47 -> bar 48: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) bar 57 +3/4 -> bar 58: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) bar 66 -> bar 67: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) bar 96 +1/8 -> bar 97: -14.5 -> -1.0 dB, to the next mark",
+    "dim (hairpin) bar 156 -> bar 158: +3.0 -> -11.0 dB, to the next mark",
+    "cresc (text) bar 174 -> bar 176: -14.5 -> -1.0 dB, to the next mark",
+    "cresc (text) bar 181 -> bar 185: -14.5 -> +3.0 dB, to the next mark",
+    "cresc (text) bar 213 +7/8 -> bar 214 +1: -14.5 -> -1.0 dB, to the next mark",
+    "cresc (text) bar 215 +7/8 -> bar 216 +1: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) bar 217 +2/3 -> bar 218: -11.0 -> +3.0 dB, to the next mark",
+    "cresc (text) bar 224 -> bar 225: -11.0 -> -1.0 dB, to the next mark",
+    "dim (hairpin) bar 226 +1/2 -> bar 227: -1.0 -> -11.0 dB, to the next mark",
+    "cresc (text) bar 235 +1 -> bar 239: -14.5 -> -1.0 dB, to the next mark"
+   ],
+   "sounding_notes": 778,
+   "short_sustained_notes_raised": {
+    "events": 185,
+    "mean_db": 3.68,
+    "max_db": 6.0
+   },
+   "loud_short_strokes_played_marcato": {
+    "events": 0,
+    "of_short_strokes": 224
+   },
+   "dynamics_clamped": {
+    "events": 30,
+    "of": 832,
+    "louder_than_the_instrument": {
+     "events": 5,
+     "worst_db": 2.9
+    },
+    "softer_than_the_instrument": {
+     "events": 25,
+     "worst_db": -2.2
+    },
+    "by_accent": {
+     "sf": 5,
+     "none": 25
+    },
+    "first": [
+     "cellos:violoncello.ly:28:81 bar 35 level +8.1 dB, short by +2.9 dB",
+     "cellos:violoncello.ly:28:96 bar 36 level +7.5 dB, short by +2.4 dB",
+     "cellos:violoncello.ly:39:63 bar 84 level +7.7 dB, short by +2.6 dB",
+     "cellos:violoncello.ly:39:78 bar 85 level +7.7 dB, short by +2.6 dB",
+     "cellos:violoncello.ly:49:17 bar 107 +1/2 level -14.4 dB, short by -1.1 dB",
+     "cellos:violoncello.ly:49:26 bar 107 +1 level -15.5 dB, short by -2.2 dB",
+     "cellos:violoncello.ly:49:28 bar 107 +5/4 level -14.7 dB, short by -1.1 dB",
+     "cellos:violoncello.ly:50:9 bar 108 +1/2 level -14.4 dB, short by -1.0 dB"
+    ]
+   },
+   "max_simultaneous": 2,
+   "polyphony": 3,
+   "pitch_range": {
+    "score": [
+     36,
+     65
+    ],
+    "events": [
+     36,
+     65
+    ],
+    "instrument": [
+     36,
+     79
+    ],
+    "instrument_is_provisional": false
+   },
+   "velocity": {
+    "min": 20.0,
+    "max": 127.0
+   },
+   "omitted": []
+  },
+  "basses": {
+   "instrument": "basses",
+   "track": "basses",
+   "available": true,
+   "family": "strings",
+   "score_notes": 546,
+   "substitutions": {
+    "sustain -> staccato (sounds for less than 0.25 s: the sustain samples do not speak in time)": 171
+   },
+   "listed": {
+    "level_from_the_ensemble": [
+     "bar 224: no dynamic at this entry after 8 qn of rest; its last mark gives +3.0 dB, 8 other parts play -11.0 dB"
+    ],
+    "octave_moved": [
+     "basses:basso.ly:18:1 27 -> 39 bar 7",
+     "basses:basso.ly:18:42 27 -> 39 bar 9",
+     "basses:basso.ly:23:5 24 -> 36 bar 31 +1/2",
+     "basses:basso.ly:27:66 27 -> 39 bar 56",
+     "basses:basso.ly:27:75 27 -> 39 bar 56 +1/2",
+     "basses:basso.ly:27:80 27 -> 39 bar 56 +1",
+     "basses:basso.ly:28:57 27 -> 39 bar 58",
+     "basses:basso.ly:34:26 24 -> 36 bar 80 +1/2",
+     "basses:basso.ly:39:1 27 -> 39 bar 105",
+     "basses:basso.ly:39:11 27 -> 39 bar 105 +1/2",
+     "basses:basso.ly:39:16 27 -> 39 bar 105 +1",
+     "basses:basso.ly:40:29 27 -> 39 bar 113",
+     "basses:basso.ly:57:25 27 -> 39 bar 184",
+     "basses:basso.ly:60:1 27 -> 39 bar 191",
+     "basses:basso.ly:60:9 26 -> 38 bar 191 +1/8",
+     "basses:basso.ly:60:12 27 -> 39 bar 191 +1/4",
+     "basses:basso.ly:62:53 27 -> 39 bar 204 +1"
+    ]
+   },
+   "errors": [],
+   "texts_not_interpreted": {},
+   "counts": {
+    "accents": 7,
+    "events": 571,
+    "expression_curves": 19,
+    "grace_notes": 1,
+    "legato": 124,
+    "level_from_the_ensemble": 1,
+    "octave_moved": 17,
+    "pizzicato": 117,
+    "shortened_for_an_early_note": 1,
+    "staccato": 188,
+    "strokes_written_out": 36
+   },
+   "dynamic_marks": 52,
+   "ramps": 9,
+   "ramp_targets": [
+    "cresc (text) bar 17 -> bar 18: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) bar 57 +3/4 -> bar 58: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) bar 66 -> bar 67: -11.0 -> -1.0 dB, to the next mark",
+    "dim (hairpin) bar 156 -> bar 158: +3.0 -> -11.0 dB, to the next mark",
+    "cresc (text) bar 174 -> bar 176: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) bar 181 -> bar 185: -14.5 -> +3.0 dB, to the next mark",
+    "cresc (text) bar 224 -> bar 225: -11.0 -> -1.0 dB, to the next mark",
+    "dim (hairpin) bar 226 +1/2 -> bar 227: -1.0 -> -11.0 dB, to the next mark",
+    "cresc (text) bar 235 +1 -> bar 239: -14.5 -> -1.0 dB, to the next mark"
+   ],
+   "sounding_notes": 538,
+   "short_sustained_notes_raised": {
+    "events": 111,
+    "mean_db": 1.93,
+    "max_db": 4.78
+   },
+   "loud_short_strokes_played_marcato": {
+    "events": 0,
+    "of_short_strokes": 188
+   },
+   "dynamics_clamped": {
+    "events": 34,
+    "of": 571,
+    "louder_than_the_instrument": {
+     "events": 5,
+     "worst_db": 2.1
+    },
+    "softer_than_the_instrument": {
+     "events": 29,
+     "worst_db": -3.9
+    },
+    "by_accent": {
+     "sf": 4,
+     "none": 30
+    },
+    "first": [
+     "basses:basso.ly:23:80 bar 35 level +7.6 dB, short by +1.2 dB",
+     "basses:basso.ly:23:95 bar 36 level +8.0 dB, short by +1.6 dB",
+     "basses:basso.ly:34:63 bar 84 level +8.6 dB, short by +2.1 dB",
+     "basses:basso.ly:34:78 bar 85 level +7.9 dB, short by +1.5 dB",
+     "basses:basso.ly:39:1 bar 105 level -13.6 dB, short by -1.8 dB",
+     "basses:basso.ly:39:11 bar 105 +1/2 level -15.2 dB, short by -3.4 dB",
+     "basses:basso.ly:39:16 bar 105 +1 level -14.9 dB, short by -3.0 dB",
+     "basses:basso.ly:39:22 bar 106 level -13.8 dB, short by -2.8 dB"
+    ]
+   },
+   "max_simultaneous": 1,
+   "polyphony": 2,
+   "pitch_range": {
+    "score": [
+     24,
+     53
+    ],
+    "events": [
+     29,
+     53
+    ],
+    "instrument": [
+     28,
+     60
+    ],
+    "instrument_is_provisional": false
+   },
+   "velocity": {
+    "min": 20.0,
+    "max": 127.0
+   },
+   "omitted": []
+  }
+ },
+ "playability_errors": 0,
+ "checks": {
+  "events_vs_score": {
+   "sounding_notes": 6807,
+   "matched": 6806,
+   "of_which_merged_unisons": 45,
+   "omitted_on_purpose": 1,
+   "unaccounted": 0,
+   "ok": true,
+   "problems": [],
+   "parts": {
+    "flutes": {
+     "sounding_notes": 447,
+     "matched": 447
+    },
+    "oboes": {
+     "sounding_notes": 450,
+     "matched": 450
+    },
+    "clarinets": {
+     "sounding_notes": 726,
+     "matched": 726
+    },
+    "bassoons": {
+     "sounding_notes": 665,
+     "matched": 665
+    },
+    "horns": {
+     "sounding_notes": 224,
+     "matched": 224
+    },
+    "trumpets": {
+     "sounding_notes": 202,
+     "matched": 202
+    },
+    "timpani": {
+     "sounding_notes": 100,
+     "matched": 100
+    },
+    "violins1": {
+     "sounding_notes": 905,
+     "matched": 905
+    },
+    "violins2": {
+     "sounding_notes": 693,
+     "matched": 693
+    },
+    "violas": {
+     "sounding_notes": 1079,
+     "matched": 1078
+    },
+    "cellos": {
+     "sounding_notes": 778,
+     "matched": 778
+    },
+    "basses": {
+     "sounding_notes": 538,
+     "matched": 538
+    }
+   }
+  },
+  "tempo": {
+   "tolerance": 0.02,
+   "marks": [
+    {
+     "at": "bar 0",
+     "mark_qpm": 46.0,
+     "measured_qpm": 46.0,
+     "error": -0.0,
+     "measured_over_qn": 305.21,
+     "stretches": 2,
+     "worst_stretch": {
+      "from_qn": 0.0,
+      "span_qn": 183.375,
+      "qpm": 46.0,
+      "error": -0.0
+     },
+     "ok": true
+    },
+    {
+     "at": "bar 205",
+     "mark_qpm": 58.0,
+     "measured_qpm": 57.999,
+     "error": -2e-05,
+     "measured_over_qn": 19.88,
+     "stretches": 1,
+     "worst_stretch": {
+      "from_qn": 306.5,
+      "span_qn": 19.875,
+      "qpm": 57.999,
+      "error": -2e-05
+     },
+     "ok": true
+    },
+    {
+     "at": "bar 218 +1/2",
+     "mark_qpm": 46.0,
+     "measured_qpm": 46.0,
+     "error": 1e-05,
+     "measured_over_qn": 43.0,
+     "stretches": 1,
+     "worst_stretch": {
+      "from_qn": 326.5,
+      "span_qn": 43.0,
+      "qpm": 46.0,
+      "error": 1e-05
+     },
+     "ok": true
+    }
+   ],
+   "worst_error": 2e-05,
+   "ok": true
+  },
+  "fermatas": {
+   "fermatas": [
+    {
+     "at": "bar 123",
+     "written_qn": 1.0,
+     "factor": 2.0,
+     "expected_hold_s": 2.6087,
+     "expected_pause_s": 0.25,
+     "held_notes": 13,
+     "measured_hold_s": 2.6087,
+     "hold_error_s": 0.0,
+     "measured_gap_s": 0.2302,
+     "ok": true
+    }
+   ],
+   "count": 1,
+   "ok": true,
+   "worst_hold_error_s": 0.0
+  },
+  "score_vs_source_midi": {
+   "midi": "Symphony5_2.mid",
+   "score_notes": 6807,
+   "midi_notes": 6619,
+   "unison_collapsed": 188,
+   "midi_same_onset_duplicates": 0,
+   "matched": 6619,
+   "grace_retimed": 14,
+   "only_score": 0,
+   "only_midi": 0,
+   "durations": {
+    "equal": 6595,
+    "shortened_before_grace": 8,
+    "principal_after_grace_shortened": 2
+   },
+   "unexplained": 0,
+   "ok": true
+  }
+ },
+ "events_sha256": "e66c4ecd4b8cbd8b19cfd969175df14001561ee36dc91eb698d98e48dc076282",
+ "ok": true
+}

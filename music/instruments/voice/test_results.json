@@ -1,0 +1,4108 @@
+{
+ "name": "voice",
+ "failures": 0,
+ "rows": [
+  {
+   "check": "voice_soprano pitch sustain A#3",
+   "value": 0.34,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_soprano pitch sustain D#4",
+   "value": -0.21,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_soprano pitch sustain G#4",
+   "value": 0.63,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_soprano pitch sustain C#5",
+   "value": 1.47,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_soprano pitch sustain F#5",
+   "value": 1.23,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_soprano pitch sustain G#5",
+   "value": 1.58,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_soprano pitch legato A#3",
+   "value": 0.34,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_soprano pitch legato D#4",
+   "value": -0.21,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_soprano pitch legato G#4",
+   "value": 0.63,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_soprano pitch legato C#5",
+   "value": 1.47,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_soprano pitch legato F#5",
+   "value": 1.23,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_soprano pitch legato G#5",
+   "value": 1.58,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_soprano pitch staccato A#3",
+   "value": 0.26,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_soprano pitch staccato D#4",
+   "value": 0.39,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_soprano pitch staccato G#4",
+   "value": 0.23,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_soprano pitch staccato C#5",
+   "value": 0.17,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_soprano pitch staccato F#5",
+   "value": 0.31,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_soprano pitch staccato G#5",
+   "value": 0.31,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_soprano pitch worst |cents|",
+   "value": 1.58,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "voice_soprano loudness spread sustain",
+   "value": 1.48,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min A#4 -20.5 / max C#4 -19.0"
+  },
+  {
+   "check": "voice_soprano reference level sustain vel96",
+   "value": -20.02,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": ""
+  },
+  {
+   "check": "voice_soprano loudness spread legato",
+   "value": 1.48,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min A#4 -20.5 / max C#4 -19.0"
+  },
+  {
+   "check": "voice_soprano dynamic range vel30->vel120",
+   "value": 14.09,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_soprano peak ff (max polyphony)",
+   "value": -12.66,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "voice_soprano true peak ff",
+   "value": -12.65,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "voice_soprano peak ff single note",
+   "value": -12.89,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "voice_soprano DC offset",
+   "value": 7.759894467381961e-09,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": ""
+  },
+  {
+   "check": "voice_soprano click at note-off sustain",
+   "value": -1.11,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_soprano onset HF score sustain",
+   "value": -60.62,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "voice_soprano click at note-off legato",
+   "value": -1.11,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_soprano onset HF score legato",
+   "value": -60.62,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "voice_soprano click at note-off staccato",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_soprano click at legato junction t=1.0",
+   "value": -0.34,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_soprano click at legato junction t=1.8",
+   "value": 1.37,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_soprano release sustain: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "voice_soprano release sustain: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_soprano release sustain: t60 (s)",
+   "value": 0.21,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "voice_soprano release legato: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "voice_soprano release legato: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_soprano release legato: t60 (s)",
+   "value": 0.21,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "voice_soprano deterministic (same seed, same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "voice_soprano out-of-range note rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "voice_soprano velocity table (sustain, E4 A4 D5): smallest step",
+   "value": 0.92,
+   "ok": true,
+   "limit": ">= 0.5 dB",
+   "info": "from velocity 108 to 127; -38.0 -31.3 -27.6 -24.9 -22.6 -20.9 -19.9 -19.0 / -37.8 -31.2 -27.5 -24.7 -22.5 -20.8 -19.7 -18.8 / -37.8 -31.1 -27.4 -24.5 -22.4 -20.6 -19.4 -18.5"
+  },
+  {
+   "check": "voice_soprano velocity table: 92 -> 108 and 108 -> 127 (ff is louder than f, fff louder than ff)",
+   "value": "1.01 / 0.92",
+   "ok": true,
+   "limit": ">= 0.5 dB each",
+   "info": ""
+  },
+  {
+   "check": "voice_soprano velocity table: velocity 20 -> 127",
+   "value": 19.0,
+   "ok": true,
+   "limit": ">= 15 dB",
+   "info": "19.0 to 19.2 dB over the three registers"
+  },
+  {
+   "check": "voice_soprano pitch, vibrato, 2 s, every semitone and vowel: worst of 115",
+   "value": 0.36,
+   "ok": true,
+   "limit": "|x|<=5.0 cents",
+   "info": "E5 e (f3.46, arp, shift -1)"
+  },
+  {
+   "check": "voice_soprano vibrato: pitch sd within a note, median (cents)",
+   "value": 67.8,
+   "ok": null,
+   "limit": "",
+   "info": "the vibrato as recorded"
+  },
+  {
+   "check": "voice_soprano vibrato: notes on a take of the same pitch / 1 / 2 semitones away (%)",
+   "value": "39/45/16",
+   "ok": null,
+   "limit": "",
+   "info": "from long tones 36, arpeggio notes 63, scale notes 16; 102 of 115 use their loop within 2 s"
+  },
+  {
+   "check": "voice_soprano vibrato: no note farther than 2 semitones from a recording",
+   "value": 2.0,
+   "ok": true,
+   "limit": "<= 2 semitones",
+   "info": ""
+  },
+  {
+   "check": "voice_soprano pitch, straight, 2 s, every semitone and vowel: worst of 115",
+   "value": -0.11,
+   "ok": true,
+   "limit": "|x|<=5.0 cents",
+   "info": "B4 a (f3.143, arp, shift -1)"
+  },
+  {
+   "check": "voice_soprano straight: pitch sd within a note, median (cents)",
+   "value": 9.4,
+   "ok": null,
+   "limit": "",
+   "info": "what is left of it in the straight tone"
+  },
+  {
+   "check": "voice_soprano straight: notes on a take of the same pitch / 1 / 2 semitones away (%)",
+   "value": "35/44/21",
+   "ok": null,
+   "limit": "",
+   "info": "from long tones 47, arpeggio notes 41, scale notes 27; 70 of 115 use their loop within 2 s"
+  },
+  {
+   "check": "voice_soprano straight: no note farther than 2 semitones from a recording",
+   "value": 2.0,
+   "ok": true,
+   "limit": "<= 2 semitones",
+   "info": ""
+  },
+  {
+   "check": "voice_soprano vibrato: every semitone of the range has every vowel within 2 semitones",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "[]"
+  },
+  {
+   "check": "voice_soprano straight: every semitone of the range has every vowel within 2 semitones",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "[]"
+  },
+  {
+   "check": "voice_soprano pitch, notes of 0.15 s (three takes each): worst of 108",
+   "value": 0.51,
+   "ok": true,
+   "limit": "|x|<=6.0 cents",
+   "info": "D4 a note 1 (f3.537)"
+  },
+  {
+   "check": "voice_soprano pitch, notes of 0.3 s (three takes each): worst of 108",
+   "value": 0.14,
+   "ok": true,
+   "limit": "|x|<=5.0 cents",
+   "info": "C4 o note 3 (f3.163)"
+  },
+  {
+   "check": "voice_soprano pitch, notes of 0.6 s (three takes each): worst of 108",
+   "value": 1.33,
+   "ok": true,
+   "limit": "|x|<=5.0 cents",
+   "info": "G#5 a note 1 (f3.179)"
+  },
+  {
+   "check": "voice_soprano pitch, staccato: worst of 36",
+   "value": 0.18,
+   "ok": true,
+   "limit": "|x|<=6.0 cents",
+   "info": "C4 note 3"
+  },
+  {
+   "check": "voice_soprano D4: louder with every velocity step",
+   "value": 0.53,
+   "ok": true,
+   "limit": "> 0.2 dB",
+   "info": "-38.3 -31.7 -28.0 -24.9 -23.8 -23.4 -22.4 -20.6 -20.0 -19.1"
+  },
+  {
+   "check": "voice_soprano D4: step across the hand-over (velocity 70 -> 74)",
+   "value": 0.47,
+   "ok": true,
+   "limit": "-0.8 .. 2.5 dB",
+   "info": "layers p -> f: two recordings, each levelled to +-1 dB; the gain alone is 0.6 dB"
+  },
+  {
+   "check": "voice_soprano D4: louder over every 14 velocities or more",
+   "value": 0.53,
+   "ok": true,
+   "limit": "> 0.3 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_soprano D4: range velocity 20 -> 127",
+   "value": 19.2,
+   "ok": true,
+   "limit": ">= 15 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_soprano D4: brighter when loud (above 2 kHz, velocity 36 -> 108)",
+   "value": 2.99,
+   "ok": true,
+   "limit": ">= 1.5 dB",
+   "info": "layers p -> f; -21.5 -21.5 -21.2 -22.3 -22.0 -19.9 -19.6 -18.9 -18.5 -18.5"
+  },
+  {
+   "check": "voice_soprano D4: colour step across the hand-over (above 2 kHz, dB)",
+   "value": 2.1,
+   "ok": null,
+   "limit": "",
+   "info": "the tilt leads one layer's colour into the other's"
+  },
+  {
+   "check": "voice_soprano A4: louder with every velocity step",
+   "value": 0.55,
+   "ok": true,
+   "limit": "> 0.2 dB",
+   "info": "-38.0 -31.4 -27.7 -24.8 -23.8 -23.3 -22.5 -20.5 -20.0 -19.1"
+  },
+  {
+   "check": "voice_soprano A4: step across the hand-over (velocity 70 -> 74)",
+   "value": 0.45,
+   "ok": true,
+   "limit": "-0.8 .. 2.5 dB",
+   "info": "layers p -> f: two recordings, each levelled to +-1 dB; the gain alone is 0.6 dB"
+  },
+  {
+   "check": "voice_soprano A4: louder over every 14 velocities or more",
+   "value": 0.55,
+   "ok": true,
+   "limit": "> 0.3 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_soprano A4: range velocity 20 -> 127",
+   "value": 18.93,
+   "ok": true,
+   "limit": ">= 15 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_soprano A4: brighter when loud (above 2 kHz, velocity 36 -> 108)",
+   "value": 4.92,
+   "ok": true,
+   "limit": ">= 1.5 dB",
+   "info": "layers p -> f; -14.7 -14.7 -14.5 -13.9 -13.6 -11.1 -10.8 -10.2 -9.8 -9.8"
+  },
+  {
+   "check": "voice_soprano A4: colour step across the hand-over (above 2 kHz, dB)",
+   "value": 2.55,
+   "ok": null,
+   "limit": "",
+   "info": "the tilt leads one layer's colour into the other's"
+  },
+  {
+   "check": "voice_soprano E5: louder with every velocity step",
+   "value": 0.51,
+   "ok": true,
+   "limit": "> 0.2 dB",
+   "info": "-38.5 -31.9 -28.2 -25.4 -24.4 -23.6 -22.8 -20.7 -20.2 -19.2"
+  },
+  {
+   "check": "voice_soprano E5: step across the hand-over (velocity 70 -> 74)",
+   "value": 0.76,
+   "ok": true,
+   "limit": "-0.8 .. 2.5 dB",
+   "info": "layers p -> f: two recordings, each levelled to +-1 dB; the gain alone is 0.6 dB"
+  },
+  {
+   "check": "voice_soprano E5: louder over every 14 velocities or more",
+   "value": 0.51,
+   "ok": true,
+   "limit": "> 0.3 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_soprano E5: range velocity 20 -> 127",
+   "value": 19.26,
+   "ok": true,
+   "limit": ">= 15 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_soprano E5: brighter when loud (above 2 kHz, velocity 36 -> 108)",
+   "value": 5.39,
+   "ok": true,
+   "limit": ">= 1.5 dB",
+   "info": "layers p -> f; -22.5 -22.5 -22.3 -21.7 -21.5 -18.4 -18.1 -17.5 -17.1 -17.1"
+  },
+  {
+   "check": "voice_soprano E5: colour step across the hand-over (above 2 kHz, dB)",
+   "value": 3.15,
+   "ok": null,
+   "limit": "",
+   "info": "the tilt leads one layer's colour into the other's"
+  },
+  {
+   "check": "voice_soprano crescendo on one note: rise",
+   "value": 13.36,
+   "ok": true,
+   "limit": ">= 12 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_soprano crescendo on one note: largest fall on the way",
+   "value": 0.18,
+   "ok": true,
+   "limit": "< 1.5 dB per 100 ms",
+   "info": "the vibrato and the loop move the level a little"
+  },
+  {
+   "check": "voice_soprano crescendo on one note: clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": ""
+  },
+  {
+   "check": "voice_soprano 8 s notes: clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": ""
+  },
+  {
+   "check": "voice_soprano 8 s notes: pitch: worst of 14",
+   "value": 0.5,
+   "ok": true,
+   "limit": "|x|<=5.0 cents",
+   "info": "F5 vibrato"
+  },
+  {
+   "check": "voice_soprano 8 s notes: loudness of 400 ms windows, highest less lowest",
+   "value": 4.9,
+   "ok": true,
+   "limit": "< 6 dB",
+   "info": "F5 straight (f3.213); a long tone swells and fades by itself, a loop must not pump"
+  },
+  {
+   "check": "voice_soprano slurs: worst click score at 25 junctions",
+   "value": 3.35,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_soprano slurs: level under the quieter note at the junction, median / worst",
+   "value": "2.1 / 6.6",
+   "ok": true,
+   "limit": "median < 4, worst < 9 dB",
+   "info": "a vibrato's own swing is in this number"
+  },
+  {
+   "check": "voice_soprano slurs: pitch of the notes of the line (from 120 ms after each slur to the next): worst of 26",
+   "value": 2.52,
+   "ok": true,
+   "limit": "|x|<=8.0 cents",
+   "info": "D5 (note 23); 0.6 s notes; the first 80 ms of each are the glide"
+  },
+  {
+   "check": "voice_soprano slurs: the pitch is halfway (ms after the note's start, median) / 10-90 % takes (ms)",
+   "value": "40 / 225",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "voice_soprano slurs: a slurred note has no new onset (takes start in their core)",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": ""
+  },
+  {
+   "check": "voice_soprano F4: nearest two vowels (third-octave spectra, rms)",
+   "value": 4.76,
+   "ok": true,
+   "limit": "> 2.5 dB",
+   "info": "median of the ten pairs 9.2 dB"
+  },
+  {
+   "check": "voice_soprano C5: nearest two vowels (third-octave spectra, rms)",
+   "value": 2.51,
+   "ok": true,
+   "limit": "> 2.5 dB",
+   "info": "median of the ten pairs 7.1 dB"
+  },
+  {
+   "check": "voice_soprano straight tone: vibrato left in it, median / worst (cents)",
+   "value": "5.7 / 36.3",
+   "ok": true,
+   "limit": "median < 12 cents",
+   "info": ""
+  },
+  {
+   "check": "voice_soprano vibrato as recorded on held notes: width median (cents) / rate (Hz)",
+   "value": "90 / 4.9",
+   "ok": null,
+   "limit": "",
+   "info": "range 6 .. 138 cents"
+  },
+  {
+   "check": "voice_soprano the default tone has more vibrato than the straight one",
+   "value": 8.98,
+   "ok": true,
+   "limit": "pitch sd > 1.5 x",
+   "info": ""
+  },
+  {
+   "check": "voice_soprano a note repeated at once: the same recording again (of 8 notes)",
+   "value": 5,
+   "ok": null,
+   "limit": "",
+   "info": "where a pitch and vowel has one take of the fitting length"
+  },
+  {
+   "check": "voice_soprano rejected: {'vowel': 'x'} at A4",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "voice_soprano two instances, same seed: identical samples",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "voice_soprano both channels alike (mono recordings)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "voice_soprano a minute of singing (130 notes): clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": ""
+  },
+  {
+   "check": "voice_soprano a minute of singing: render time (s)",
+   "value": 0.8,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "voice_mezzo pitch sustain A#3",
+   "value": -0.58,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_mezzo pitch sustain D#4",
+   "value": 0.95,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_mezzo pitch sustain G#4",
+   "value": -0.76,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_mezzo pitch sustain C#5",
+   "value": 0.64,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_mezzo pitch sustain F#5",
+   "value": 1.37,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_mezzo pitch sustain A5",
+   "value": 0.03,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_mezzo pitch legato A#3",
+   "value": -0.58,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_mezzo pitch legato D#4",
+   "value": 0.95,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_mezzo pitch legato G#4",
+   "value": -0.76,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_mezzo pitch legato C#5",
+   "value": 0.64,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_mezzo pitch legato F#5",
+   "value": 1.37,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_mezzo pitch legato A5",
+   "value": 0.03,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_mezzo pitch staccato A#3",
+   "value": -0.24,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_mezzo pitch staccato D#4",
+   "value": 0.3,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_mezzo pitch staccato G#4",
+   "value": 0.36,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_mezzo pitch staccato C#5",
+   "value": 0.17,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_mezzo pitch staccato F#5",
+   "value": 0.36,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_mezzo pitch staccato A5",
+   "value": 0.16,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_mezzo pitch worst |cents|",
+   "value": 1.37,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "voice_mezzo loudness spread sustain",
+   "value": 1.02,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min A#3 -20.4 / max G4 -19.4"
+  },
+  {
+   "check": "voice_mezzo reference level sustain vel96",
+   "value": -20.02,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": ""
+  },
+  {
+   "check": "voice_mezzo loudness spread legato",
+   "value": 1.02,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min A#3 -20.4 / max G4 -19.4"
+  },
+  {
+   "check": "voice_mezzo dynamic range vel30->vel120",
+   "value": 13.79,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_mezzo peak ff (max polyphony)",
+   "value": -11.04,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "voice_mezzo true peak ff",
+   "value": -11.03,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "voice_mezzo peak ff single note",
+   "value": -14.77,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "voice_mezzo DC offset",
+   "value": 7.161113545447844e-06,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": ""
+  },
+  {
+   "check": "voice_mezzo click at note-off sustain",
+   "value": 0.03,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_mezzo onset HF score sustain",
+   "value": -67.68,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "voice_mezzo click at note-off legato",
+   "value": 0.03,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_mezzo onset HF score legato",
+   "value": -67.68,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "voice_mezzo click at note-off staccato",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_mezzo click at legato junction t=1.0",
+   "value": -0.82,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_mezzo click at legato junction t=1.8",
+   "value": -3.43,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_mezzo release sustain: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "voice_mezzo release sustain: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_mezzo release sustain: t60 (s)",
+   "value": 0.22,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "voice_mezzo release legato: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "voice_mezzo release legato: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_mezzo release legato: t60 (s)",
+   "value": 0.22,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "voice_mezzo deterministic (same seed, same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "voice_mezzo out-of-range note rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "voice_mezzo velocity table (sustain, E4 A#4 D#5): smallest step",
+   "value": 0.92,
+   "ok": true,
+   "limit": ">= 0.5 dB",
+   "info": "from velocity 108 to 127; -37.8 -31.2 -27.5 -24.8 -22.5 -20.8 -19.7 -18.8 / -37.3 -30.7 -26.9 -23.7 -22.3 -20.6 -19.6 -18.6 / -37.5 -30.8 -27.1 -24.4 -22.5 -20.8 -19.9 -18.9"
+  },
+  {
+   "check": "voice_mezzo velocity table: 92 -> 108 and 108 -> 127 (ff is louder than f, fff louder than ff)",
+   "value": "0.97 / 0.92",
+   "ok": true,
+   "limit": ">= 0.5 dB each",
+   "info": ""
+  },
+  {
+   "check": "voice_mezzo velocity table: velocity 20 -> 127",
+   "value": 18.5,
+   "ok": true,
+   "limit": ">= 15 dB",
+   "info": "18.5 to 19.1 dB over the three registers"
+  },
+  {
+   "check": "voice_mezzo pitch, vibrato, 2 s, every semitone and vowel: worst of 120",
+   "value": 1.26,
+   "ok": true,
+   "limit": "|x|<=5.0 cents",
+   "info": "F#5 a (f5.174, long, shift +1)"
+  },
+  {
+   "check": "voice_mezzo vibrato: pitch sd within a note, median (cents)",
+   "value": 69.6,
+   "ok": null,
+   "limit": "",
+   "info": "the vibrato as recorded"
+  },
+  {
+   "check": "voice_mezzo vibrato: notes on a take of the same pitch / 1 / 2 semitones away (%)",
+   "value": "38/47/16",
+   "ok": null,
+   "limit": "",
+   "info": "from long tones 44, arpeggio notes 50, scale notes 26; 80 of 120 use their loop within 2 s"
+  },
+  {
+   "check": "voice_mezzo vibrato: no note farther than 2 semitones from a recording",
+   "value": 2.0,
+   "ok": true,
+   "limit": "<= 2 semitones",
+   "info": ""
+  },
+  {
+   "check": "voice_mezzo pitch, straight, 2 s, every semitone and vowel: worst of 110",
+   "value": 0.17,
+   "ok": true,
+   "limit": "|x|<=5.0 cents",
+   "info": "D#5 a (f5.207, long, shift -2)"
+  },
+  {
+   "check": "voice_mezzo straight: pitch sd within a note, median (cents)",
+   "value": 9.3,
+   "ok": null,
+   "limit": "",
+   "info": "what is left of it in the straight tone"
+  },
+  {
+   "check": "voice_mezzo straight: notes on a take of the same pitch / 1 / 2 semitones away (%)",
+   "value": "30/45/25",
+   "ok": null,
+   "limit": "",
+   "info": "from long tones 70, arpeggio notes 32, scale notes 8; 49 of 110 use their loop within 2 s"
+  },
+  {
+   "check": "voice_mezzo straight: no note farther than 2 semitones from a recording",
+   "value": 2.0,
+   "ok": true,
+   "limit": "<= 2 semitones",
+   "info": ""
+  },
+  {
+   "check": "voice_mezzo vibrato: every semitone of the range has every vowel within 2 semitones",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "[]"
+  },
+  {
+   "check": "voice_mezzo straight: every semitone of the range has every vowel within 2 semitones",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "[]"
+  },
+  {
+   "check": "voice_mezzo pitch, notes of 0.15 s (three takes each): worst of 108",
+   "value": 0.44,
+   "ok": true,
+   "limit": "|x|<=6.0 cents",
+   "info": "E5 a note 2 (f5.297)"
+  },
+  {
+   "check": "voice_mezzo pitch, notes of 0.3 s (three takes each): worst of 108",
+   "value": -0.34,
+   "ok": true,
+   "limit": "|x|<=5.0 cents",
+   "info": "G#5 a note 1 (f5.299)"
+  },
+  {
+   "check": "voice_mezzo pitch, notes of 0.6 s (three takes each): worst of 108",
+   "value": -2.8,
+   "ok": true,
+   "limit": "|x|<=5.0 cents",
+   "info": "F#5 a note 3 (f5.174)"
+  },
+  {
+   "check": "voice_mezzo pitch, staccato: worst of 36",
+   "value": 0.39,
+   "ok": true,
+   "limit": "|x|<=6.0 cents",
+   "info": "E5 note 2"
+  },
+  {
+   "check": "voice_mezzo D#4: louder with every velocity step",
+   "value": 0.58,
+   "ok": true,
+   "limit": "> 0.2 dB",
+   "info": "-38.2 -31.5 -27.9 -25.2 -24.2 -23.2 -22.4 -20.5 -19.9 -19.0"
+  },
+  {
+   "check": "voice_mezzo D#4: step across the hand-over (velocity 70 -> 74)",
+   "value": 0.9,
+   "ok": true,
+   "limit": "-0.8 .. 2.5 dB",
+   "info": "layers p -> f: two recordings, each levelled to +-1 dB; the gain alone is 0.6 dB"
+  },
+  {
+   "check": "voice_mezzo D#4: louder over every 14 velocities or more",
+   "value": 0.58,
+   "ok": true,
+   "limit": "> 0.3 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_mezzo D#4: range velocity 20 -> 127",
+   "value": 19.21,
+   "ok": true,
+   "limit": ">= 15 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_mezzo D#4: brighter when loud (above 2 kHz, velocity 36 -> 108)",
+   "value": 8.24,
+   "ok": true,
+   "limit": ">= 1.5 dB",
+   "info": "layers p -> f; -22.3 -22.3 -21.9 -20.8 -20.3 -16.3 -15.9 -14.8 -14.1 -14.1"
+  },
+  {
+   "check": "voice_mezzo D#4: colour step across the hand-over (above 2 kHz, dB)",
+   "value": 4.07,
+   "ok": null,
+   "limit": "",
+   "info": "the tilt leads one layer's colour into the other's"
+  },
+  {
+   "check": "voice_mezzo A#4: louder with every velocity step",
+   "value": 0.56,
+   "ok": true,
+   "limit": "> 0.2 dB",
+   "info": "-37.7 -31.0 -27.2 -24.1 -22.9 -23.2 -22.4 -20.5 -19.9 -19.0"
+  },
+  {
+   "check": "voice_mezzo A#4: step across the hand-over (velocity 70 -> 74)",
+   "value": -0.37,
+   "ok": true,
+   "limit": "-0.8 .. 2.5 dB",
+   "info": "layers p -> f: two recordings, each levelled to +-1 dB; the gain alone is 0.6 dB"
+  },
+  {
+   "check": "voice_mezzo A#4: louder over every 14 velocities or more",
+   "value": 0.56,
+   "ok": true,
+   "limit": "> 0.3 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_mezzo A#4: range velocity 20 -> 127",
+   "value": 18.65,
+   "ok": true,
+   "limit": ">= 15 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_mezzo A#4: brighter when loud (above 2 kHz, velocity 36 -> 108)",
+   "value": 9.98,
+   "ok": true,
+   "limit": ">= 1.5 dB",
+   "info": "layers p -> f; -24.2 -24.2 -23.9 -23.3 -23.0 -16.2 -15.9 -14.8 -14.2 -14.2"
+  },
+  {
+   "check": "voice_mezzo A#4: colour step across the hand-over (above 2 kHz, dB)",
+   "value": 6.82,
+   "ok": null,
+   "limit": "",
+   "info": "the tilt leads one layer's colour into the other's"
+  },
+  {
+   "check": "voice_mezzo E5: louder with every velocity step",
+   "value": 0.53,
+   "ok": true,
+   "limit": "> 0.2 dB",
+   "info": "-37.8 -31.2 -27.5 -24.8 -23.8 -23.4 -22.6 -20.7 -20.1 -19.2"
+  },
+  {
+   "check": "voice_mezzo E5: step across the hand-over (velocity 70 -> 74)",
+   "value": 0.36,
+   "ok": true,
+   "limit": "-0.8 .. 2.5 dB",
+   "info": "layers p -> f: two recordings, each levelled to +-1 dB; the gain alone is 0.6 dB"
+  },
+  {
+   "check": "voice_mezzo E5: louder over every 14 velocities or more",
+   "value": 0.53,
+   "ok": true,
+   "limit": "> 0.3 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_mezzo E5: range velocity 20 -> 127",
+   "value": 18.61,
+   "ok": true,
+   "limit": ">= 15 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_mezzo E5: brighter when loud (above 2 kHz, velocity 36 -> 108)",
+   "value": 10.67,
+   "ok": true,
+   "limit": ">= 1.5 dB",
+   "info": "layers p -> f; -27.8 -27.8 -27.5 -26.6 -26.3 -18.9 -18.6 -17.7 -17.1 -17.1"
+  },
+  {
+   "check": "voice_mezzo E5: colour step across the hand-over (above 2 kHz, dB)",
+   "value": 7.39,
+   "ok": null,
+   "limit": "",
+   "info": "the tilt leads one layer's colour into the other's"
+  },
+  {
+   "check": "voice_mezzo crescendo on one note: rise",
+   "value": 13.84,
+   "ok": true,
+   "limit": ">= 12 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_mezzo crescendo on one note: largest fall on the way",
+   "value": 0.83,
+   "ok": true,
+   "limit": "< 1.5 dB per 100 ms",
+   "info": "the vibrato and the loop move the level a little"
+  },
+  {
+   "check": "voice_mezzo crescendo on one note: clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": ""
+  },
+  {
+   "check": "voice_mezzo 8 s notes: clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": ""
+  },
+  {
+   "check": "voice_mezzo 8 s notes: pitch: worst of 13",
+   "value": -1.13,
+   "ok": true,
+   "limit": "|x|<=5.0 cents",
+   "info": "A#4 vibrato"
+  },
+  {
+   "check": "voice_mezzo 8 s notes: loudness of 400 ms windows, highest less lowest",
+   "value": 1.92,
+   "ok": true,
+   "limit": "< 6 dB",
+   "info": "F#5 straight (f5.207); a long tone swells and fades by itself, a loop must not pump"
+  },
+  {
+   "check": "voice_mezzo slurs: worst click score at 25 junctions",
+   "value": 2.1,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_mezzo slurs: level under the quieter note at the junction, median / worst",
+   "value": "2.5 / 5.8",
+   "ok": true,
+   "limit": "median < 4, worst < 9 dB",
+   "info": "a vibrato's own swing is in this number"
+  },
+  {
+   "check": "voice_mezzo slurs: pitch of the notes of the line (from 120 ms after each slur to the next): worst of 26",
+   "value": -3.25,
+   "ok": true,
+   "limit": "|x|<=8.0 cents",
+   "info": "F4 (note 5); 0.6 s notes; the first 80 ms of each are the glide"
+  },
+  {
+   "check": "voice_mezzo slurs: the pitch is halfway (ms after the note's start, median) / 10-90 % takes (ms)",
+   "value": "39 / 175",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "voice_mezzo slurs: a slurred note has no new onset (takes start in their core)",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": ""
+  },
+  {
+   "check": "voice_mezzo F#4: nearest two vowels (third-octave spectra, rms)",
+   "value": 7.39,
+   "ok": true,
+   "limit": "> 2.5 dB",
+   "info": "median of the ten pairs 12.0 dB"
+  },
+  {
+   "check": "voice_mezzo C#5: nearest two vowels (third-octave spectra, rms)",
+   "value": 3.22,
+   "ok": true,
+   "limit": "> 2.5 dB",
+   "info": "median of the ten pairs 8.5 dB"
+  },
+  {
+   "check": "voice_mezzo straight tone: vibrato left in it, median / worst (cents)",
+   "value": "6.3 / 16.9",
+   "ok": true,
+   "limit": "median < 12 cents",
+   "info": ""
+  },
+  {
+   "check": "voice_mezzo vibrato as recorded on held notes: width median (cents) / rate (Hz)",
+   "value": "93 / 5.2",
+   "ok": null,
+   "limit": "",
+   "info": "range 3 .. 124 cents"
+  },
+  {
+   "check": "voice_mezzo the default tone has more vibrato than the straight one",
+   "value": 6.51,
+   "ok": true,
+   "limit": "pitch sd > 1.5 x",
+   "info": ""
+  },
+  {
+   "check": "voice_mezzo a note repeated at once: the same recording again (of 8 notes)",
+   "value": 5,
+   "ok": null,
+   "limit": "",
+   "info": "where a pitch and vowel has one take of the fitting length"
+  },
+  {
+   "check": "voice_mezzo rejected: {'vowel': 'x'} at A#4",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "voice_mezzo rejected: {'tone': 'straight'} at A5",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "voice_mezzo two instances, same seed: identical samples",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "voice_mezzo both channels alike (mono recordings)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "voice_mezzo a minute of singing (130 notes): clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": ""
+  },
+  {
+   "check": "voice_mezzo a minute of singing: render time (s)",
+   "value": 0.9,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "voice_tenor pitch sustain A2",
+   "value": 0.55,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_tenor pitch sustain D3",
+   "value": 0.5,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_tenor pitch sustain G3",
+   "value": 0.62,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_tenor pitch sustain C4",
+   "value": 0.22,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_tenor pitch sustain F4",
+   "value": 0.62,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_tenor pitch sustain G#4",
+   "value": -0.19,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_tenor pitch legato A2",
+   "value": 0.55,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_tenor pitch legato D3",
+   "value": 0.5,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_tenor pitch legato G3",
+   "value": 0.62,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_tenor pitch legato C4",
+   "value": 0.22,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_tenor pitch legato F4",
+   "value": 0.62,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_tenor pitch legato G#4",
+   "value": -0.19,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_tenor pitch staccato A2",
+   "value": 0.16,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_tenor pitch staccato D3",
+   "value": 0.23,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_tenor pitch staccato G3",
+   "value": 0.24,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_tenor pitch staccato C4",
+   "value": 0.24,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_tenor pitch staccato F4",
+   "value": 0.3,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_tenor pitch staccato G#4",
+   "value": 1.42,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_tenor pitch worst |cents|",
+   "value": 1.42,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "voice_tenor loudness spread sustain",
+   "value": 1.42,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min D#4 -20.4 / max G#4 -19.0"
+  },
+  {
+   "check": "voice_tenor reference level sustain vel96",
+   "value": -20.02,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": ""
+  },
+  {
+   "check": "voice_tenor loudness spread legato",
+   "value": 1.42,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min D#4 -20.4 / max G#4 -19.0"
+  },
+  {
+   "check": "voice_tenor dynamic range vel30->vel120",
+   "value": 14.71,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_tenor peak ff (max polyphony)",
+   "value": -13.17,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "voice_tenor true peak ff",
+   "value": -13.17,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "voice_tenor peak ff single note",
+   "value": -12.02,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "voice_tenor DC offset",
+   "value": 6.462458832904711e-09,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": ""
+  },
+  {
+   "check": "voice_tenor click at note-off sustain",
+   "value": 0.9,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_tenor onset HF score sustain",
+   "value": -65.8,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "voice_tenor click at note-off legato",
+   "value": 0.9,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_tenor onset HF score legato",
+   "value": -65.8,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "voice_tenor click at note-off staccato",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_tenor click at legato junction t=1.0",
+   "value": -1.56,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_tenor click at legato junction t=1.8",
+   "value": -4.0,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_tenor release sustain: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "voice_tenor release sustain: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_tenor release sustain: t60 (s)",
+   "value": 0.22,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "voice_tenor release legato: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "voice_tenor release legato: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_tenor release legato: t60 (s)",
+   "value": 0.22,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "voice_tenor deterministic (same seed, same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "voice_tenor out-of-range note rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "voice_tenor velocity table (sustain, D#3 G#3 D4): smallest step",
+   "value": 0.92,
+   "ok": true,
+   "limit": ">= 0.5 dB",
+   "info": "from velocity 108 to 127; -37.6 -31.0 -27.3 -24.5 -22.4 -20.6 -19.5 -18.6 / -37.4 -30.8 -26.9 -23.7 -21.9 -20.3 -19.3 -18.4 / -37.5 -30.9 -27.1 -24.4 -22.2 -20.2 -18.8 -17.9"
+  },
+  {
+   "check": "voice_tenor velocity table: 92 -> 108 and 108 -> 127 (ff is louder than f, fff louder than ff)",
+   "value": "0.97 / 0.92",
+   "ok": true,
+   "limit": ">= 0.5 dB each",
+   "info": ""
+  },
+  {
+   "check": "voice_tenor velocity table: velocity 20 -> 127",
+   "value": 19.0,
+   "ok": true,
+   "limit": ">= 15 dB",
+   "info": "19.0 to 19.6 dB over the three registers"
+  },
+  {
+   "check": "voice_tenor pitch, vibrato, 2 s, every semitone and vowel: worst of 120",
+   "value": 1.78,
+   "ok": true,
+   "limit": "|x|<=5.0 cents",
+   "info": "G#4 e (m3.406, scale, shift +2)"
+  },
+  {
+   "check": "voice_tenor vibrato: pitch sd within a note, median (cents)",
+   "value": 33.7,
+   "ok": null,
+   "limit": "",
+   "info": "the vibrato as recorded"
+  },
+  {
+   "check": "voice_tenor vibrato: notes on a take of the same pitch / 1 / 2 semitones away (%)",
+   "value": "46/45/9",
+   "ok": null,
+   "limit": "",
+   "info": "from long tones 13, arpeggio notes 28, scale notes 79; 120 of 120 use their loop within 2 s"
+  },
+  {
+   "check": "voice_tenor vibrato: no note farther than 2 semitones from a recording",
+   "value": 2.0,
+   "ok": true,
+   "limit": "<= 2 semitones",
+   "info": ""
+  },
+  {
+   "check": "voice_tenor pitch, straight, 2 s, every semitone and vowel: worst of 80",
+   "value": 0.12,
+   "ok": true,
+   "limit": "|x|<=5.0 cents",
+   "info": "G3 a (m3.548, scale, shift -1)"
+  },
+  {
+   "check": "voice_tenor straight: pitch sd within a note, median (cents)",
+   "value": 7.3,
+   "ok": null,
+   "limit": "",
+   "info": "what is left of it in the straight tone"
+  },
+  {
+   "check": "voice_tenor straight: notes on a take of the same pitch / 1 / 2 semitones away (%)",
+   "value": "51/42/6",
+   "ok": null,
+   "limit": "",
+   "info": "from long tones 7, arpeggio notes 1, scale notes 72; 75 of 80 use their loop within 2 s"
+  },
+  {
+   "check": "voice_tenor straight: no note farther than 2 semitones from a recording",
+   "value": 2.0,
+   "ok": true,
+   "limit": "<= 2 semitones",
+   "info": ""
+  },
+  {
+   "check": "voice_tenor vibrato: every semitone of the range has every vowel within 2 semitones",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "[]"
+  },
+  {
+   "check": "voice_tenor straight: every semitone of the range has every vowel within 2 semitones",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "[]"
+  },
+  {
+   "check": "voice_tenor pitch, notes of 0.15 s (three takes each): worst of 108",
+   "value": 0.65,
+   "ok": true,
+   "limit": "|x|<=6.0 cents",
+   "info": "G4 o note 2 (m3.515)"
+  },
+  {
+   "check": "voice_tenor pitch, notes of 0.3 s (three takes each): worst of 108",
+   "value": 0.4,
+   "ok": true,
+   "limit": "|x|<=5.0 cents",
+   "info": "G4 o note 3 (m3.350)"
+  },
+  {
+   "check": "voice_tenor pitch, notes of 0.6 s (three takes each): worst of 108",
+   "value": 1.62,
+   "ok": true,
+   "limit": "|x|<=5.0 cents",
+   "info": "C#3 i note 1 (m3.14)"
+  },
+  {
+   "check": "voice_tenor pitch, staccato: worst of 36",
+   "value": -0.17,
+   "ok": true,
+   "limit": "|x|<=6.0 cents",
+   "info": "C#3 note 2"
+  },
+  {
+   "check": "voice_tenor D3: louder with every velocity step",
+   "value": 0.5,
+   "ok": true,
+   "limit": "> 0.2 dB",
+   "info": "-37.1 -30.5 -26.7 -24.1 -23.1 -22.4 -21.7 -19.9 -19.4 -18.4"
+  },
+  {
+   "check": "voice_tenor D3: step across the hand-over (velocity 70 -> 74)",
+   "value": 0.7,
+   "ok": true,
+   "limit": "-0.8 .. 2.5 dB",
+   "info": "layers p -> f: two recordings, each levelled to +-1 dB; the gain alone is 0.6 dB"
+  },
+  {
+   "check": "voice_tenor D3: louder over every 14 velocities or more",
+   "value": 0.5,
+   "ok": true,
+   "limit": "> 0.3 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_tenor D3: range velocity 20 -> 127",
+   "value": 18.67,
+   "ok": true,
+   "limit": ">= 15 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_tenor D3: brighter when loud (above 2 kHz, velocity 36 -> 108)",
+   "value": 8.9,
+   "ok": true,
+   "limit": ">= 1.5 dB",
+   "info": "layers p -> f; -18.6 -18.6 -18.2 -17.0 -16.5 -11.5 -11.2 -10.3 -9.7 -9.7"
+  },
+  {
+   "check": "voice_tenor D3: colour step across the hand-over (above 2 kHz, dB)",
+   "value": 5.01,
+   "ok": null,
+   "limit": "",
+   "info": "the tilt leads one layer's colour into the other's"
+  },
+  {
+   "check": "voice_tenor G#3: louder with every velocity step",
+   "value": 0.61,
+   "ok": true,
+   "limit": "> 0.2 dB",
+   "info": "-37.8 -31.2 -27.5 -24.6 -23.5 -22.5 -21.6 -19.6 -19.0 -18.1"
+  },
+  {
+   "check": "voice_tenor G#3: step across the hand-over (velocity 70 -> 74)",
+   "value": 0.98,
+   "ok": true,
+   "limit": "-0.8 .. 2.5 dB",
+   "info": "layers p -> f: two recordings, each levelled to +-1 dB; the gain alone is 0.6 dB"
+  },
+  {
+   "check": "voice_tenor G#3: louder over every 14 velocities or more",
+   "value": 0.61,
+   "ok": true,
+   "limit": "> 0.3 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_tenor G#3: range velocity 20 -> 127",
+   "value": 19.7,
+   "ok": true,
+   "limit": ">= 15 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_tenor G#3: brighter when loud (above 2 kHz, velocity 36 -> 108)",
+   "value": 8.22,
+   "ok": true,
+   "limit": ">= 1.5 dB",
+   "info": "layers p -> f; -22.7 -22.7 -22.2 -21.1 -20.7 -16.8 -16.4 -15.2 -14.4 -14.4"
+  },
+  {
+   "check": "voice_tenor G#3: colour step across the hand-over (above 2 kHz, dB)",
+   "value": 3.9,
+   "ok": null,
+   "limit": "",
+   "info": "the tilt leads one layer's colour into the other's"
+  },
+  {
+   "check": "voice_tenor D#4: louder with every velocity step",
+   "value": 0.46,
+   "ok": true,
+   "limit": "> 0.2 dB",
+   "info": "-37.8 -31.2 -27.5 -24.7 -23.7 -23.2 -22.3 -20.5 -20.0 -19.1"
+  },
+  {
+   "check": "voice_tenor D#4: step across the hand-over (velocity 70 -> 74)",
+   "value": 0.43,
+   "ok": true,
+   "limit": "-0.8 .. 2.5 dB",
+   "info": "layers p -> f: two recordings, each levelled to +-1 dB; the gain alone is 0.6 dB"
+  },
+  {
+   "check": "voice_tenor D#4: louder over every 14 velocities or more",
+   "value": 0.46,
+   "ok": true,
+   "limit": "> 0.3 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_tenor D#4: range velocity 20 -> 127",
+   "value": 18.74,
+   "ok": true,
+   "limit": ">= 15 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_tenor D#4: brighter when loud (above 2 kHz, velocity 36 -> 108)",
+   "value": 5.22,
+   "ok": true,
+   "limit": ">= 1.5 dB",
+   "info": "layers p -> f; -21.5 -21.5 -21.1 -20.0 -19.5 -18.6 -18.2 -16.9 -16.3 -16.3"
+  },
+  {
+   "check": "voice_tenor D#4: colour step across the hand-over (above 2 kHz, dB)",
+   "value": 0.85,
+   "ok": null,
+   "limit": "",
+   "info": "the tilt leads one layer's colour into the other's"
+  },
+  {
+   "check": "voice_tenor crescendo on one note: rise",
+   "value": 13.57,
+   "ok": true,
+   "limit": ">= 12 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_tenor crescendo on one note: largest fall on the way",
+   "value": 0.36,
+   "ok": true,
+   "limit": "< 1.5 dB per 100 ms",
+   "info": "the vibrato and the loop move the level a little"
+  },
+  {
+   "check": "voice_tenor crescendo on one note: clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": ""
+  },
+  {
+   "check": "voice_tenor 8 s notes: clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": ""
+  },
+  {
+   "check": "voice_tenor 8 s notes: pitch: worst of 11",
+   "value": -0.39,
+   "ok": true,
+   "limit": "|x|<=5.0 cents",
+   "info": "F3 vibrato"
+  },
+  {
+   "check": "voice_tenor 8 s notes: loudness of 400 ms windows, highest less lowest",
+   "value": 2.63,
+   "ok": true,
+   "limit": "< 6 dB",
+   "info": "C4 straight (m3.213); a long tone swells and fades by itself, a loop must not pump"
+  },
+  {
+   "check": "voice_tenor slurs: worst click score at 25 junctions",
+   "value": 2.35,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_tenor slurs: level under the quieter note at the junction, median / worst",
+   "value": "1.1 / 4.3",
+   "ok": true,
+   "limit": "median < 4, worst < 9 dB",
+   "info": "a vibrato's own swing is in this number"
+  },
+  {
+   "check": "voice_tenor slurs: pitch of the notes of the line (from 120 ms after each slur to the next): worst of 26",
+   "value": -1.19,
+   "ok": true,
+   "limit": "|x|<=8.0 cents",
+   "info": "A#2 (note 26); 0.6 s notes; the first 80 ms of each are the glide"
+  },
+  {
+   "check": "voice_tenor slurs: the pitch is halfway (ms after the note's start, median) / 10-90 % takes (ms)",
+   "value": "44 / 210",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "voice_tenor slurs: a slurred note has no new onset (takes start in their core)",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": ""
+  },
+  {
+   "check": "voice_tenor E3: nearest two vowels (third-octave spectra, rms)",
+   "value": 6.05,
+   "ok": true,
+   "limit": "> 2.5 dB",
+   "info": "median of the ten pairs 9.9 dB"
+  },
+  {
+   "check": "voice_tenor B3: nearest two vowels (third-octave spectra, rms)",
+   "value": 7.34,
+   "ok": true,
+   "limit": "> 2.5 dB",
+   "info": "median of the ten pairs 12.1 dB"
+  },
+  {
+   "check": "voice_tenor straight tone: vibrato left in it, median / worst (cents)",
+   "value": "4.3 / 30.4",
+   "ok": true,
+   "limit": "median < 12 cents",
+   "info": ""
+  },
+  {
+   "check": "voice_tenor vibrato as recorded on held notes: width median (cents) / rate (Hz)",
+   "value": "42 / 5.8",
+   "ok": null,
+   "limit": "",
+   "info": "range 20 .. 78 cents"
+  },
+  {
+   "check": "voice_tenor the default tone has more vibrato than the straight one",
+   "value": 4.25,
+   "ok": true,
+   "limit": "pitch sd > 1.5 x",
+   "info": ""
+  },
+  {
+   "check": "voice_tenor a note repeated at once: the same recording again (of 8 notes)",
+   "value": 2,
+   "ok": null,
+   "limit": "",
+   "info": "where a pitch and vowel has one take of the fitting length"
+  },
+  {
+   "check": "voice_tenor rejected: {'vowel': 'x'} at G#3",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "voice_tenor rejected: {'tone': 'straight'} at G#4",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "voice_tenor two instances, same seed: identical samples",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "voice_tenor both channels alike (mono recordings)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "voice_tenor a minute of singing (130 notes): clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": ""
+  },
+  {
+   "check": "voice_tenor a minute of singing: render time (s)",
+   "value": 0.9,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "voice_bass pitch sustain E2",
+   "value": -0.15,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_bass pitch sustain A2",
+   "value": -0.09,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_bass pitch sustain D3",
+   "value": 0.53,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_bass pitch sustain G3",
+   "value": 0.15,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_bass pitch sustain C4",
+   "value": -0.29,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_bass pitch sustain F4",
+   "value": -0.09,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_bass pitch sustain G4",
+   "value": 0.13,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_bass pitch legato E2",
+   "value": -0.15,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_bass pitch legato A2",
+   "value": -0.09,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_bass pitch legato D3",
+   "value": 0.53,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_bass pitch legato G3",
+   "value": 0.15,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_bass pitch legato C4",
+   "value": -0.29,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_bass pitch legato F4",
+   "value": -0.09,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_bass pitch legato G4",
+   "value": 0.13,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_bass pitch staccato E2",
+   "value": 0.04,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_bass pitch staccato A2",
+   "value": 0.19,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_bass pitch staccato D3",
+   "value": 0.29,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_bass pitch staccato G3",
+   "value": 0.13,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_bass pitch staccato C4",
+   "value": 0.15,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_bass pitch staccato F4",
+   "value": 0.65,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_bass pitch staccato G4",
+   "value": 0.37,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_bass pitch worst |cents|",
+   "value": 0.65,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "voice_bass loudness spread sustain",
+   "value": 1.09,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min A#2 -20.5 / max G4 -19.4"
+  },
+  {
+   "check": "voice_bass reference level sustain vel96",
+   "value": -19.97,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": ""
+  },
+  {
+   "check": "voice_bass loudness spread legato",
+   "value": 1.09,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min A#2 -20.5 / max G4 -19.4"
+  },
+  {
+   "check": "voice_bass dynamic range vel30->vel120",
+   "value": 14.01,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_bass peak ff (max polyphony)",
+   "value": -9.82,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "voice_bass true peak ff",
+   "value": -9.78,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "voice_bass peak ff single note",
+   "value": -12.52,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "voice_bass DC offset",
+   "value": 6.492721915813791e-06,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": ""
+  },
+  {
+   "check": "voice_bass click at note-off sustain",
+   "value": 0.3,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_bass onset HF score sustain",
+   "value": -67.51,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "voice_bass click at note-off legato",
+   "value": 0.3,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_bass onset HF score legato",
+   "value": -67.51,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "voice_bass click at note-off staccato",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_bass click at legato junction t=1.0",
+   "value": -0.96,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_bass click at legato junction t=1.8",
+   "value": -0.02,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_bass release sustain: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "voice_bass release sustain: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_bass release sustain: t60 (s)",
+   "value": 0.22,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "voice_bass release legato: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "voice_bass release legato: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_bass release legato: t60 (s)",
+   "value": 0.22,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "voice_bass deterministic (same seed, same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "voice_bass out-of-range note rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "voice_bass velocity table (sustain, B2 F#3 C4): smallest step",
+   "value": 0.92,
+   "ok": true,
+   "limit": ">= 0.5 dB",
+   "info": "from velocity 108 to 127; -38.0 -31.3 -27.6 -24.7 -22.5 -20.5 -19.5 -18.6 / -37.7 -31.1 -27.4 -24.6 -22.3 -20.4 -19.4 -18.5 / -37.2 -30.5 -26.8 -24.0 -22.5 -20.5 -19.5 -18.6"
+  },
+  {
+   "check": "voice_bass velocity table: 92 -> 108 and 108 -> 127 (ff is louder than f, fff louder than ff)",
+   "value": "0.96 / 0.92",
+   "ok": true,
+   "limit": ">= 0.5 dB each",
+   "info": ""
+  },
+  {
+   "check": "voice_bass velocity table: velocity 20 -> 127",
+   "value": 18.6,
+   "ok": true,
+   "limit": ">= 15 dB",
+   "info": "18.6 to 19.4 dB over the three registers"
+  },
+  {
+   "check": "voice_bass pitch, vibrato, 2 s, every semitone and vowel: worst of 140",
+   "value": 0.54,
+   "ok": true,
+   "limit": "|x|<=5.0 cents",
+   "info": "C#3 a (m8.157, long, shift +1)"
+  },
+  {
+   "check": "voice_bass vibrato: pitch sd within a note, median (cents)",
+   "value": 28.9,
+   "ok": null,
+   "limit": "",
+   "info": "the vibrato as recorded"
+  },
+  {
+   "check": "voice_bass vibrato: notes on a take of the same pitch / 1 / 2 semitones away (%)",
+   "value": "33/46/21",
+   "ok": null,
+   "limit": "",
+   "info": "from long tones 54, arpeggio notes 66, scale notes 20; 100 of 140 use their loop within 2 s"
+  },
+  {
+   "check": "voice_bass vibrato: no note farther than 2 semitones from a recording",
+   "value": 2.0,
+   "ok": true,
+   "limit": "<= 2 semitones",
+   "info": ""
+  },
+  {
+   "check": "voice_bass pitch, straight, 2 s, every semitone and vowel: worst of 110",
+   "value": 0.12,
+   "ok": true,
+   "limit": "|x|<=5.0 cents",
+   "info": "G#3 o (m8.148, arp, shift +1)"
+  },
+  {
+   "check": "voice_bass straight: pitch sd within a note, median (cents)",
+   "value": 9.1,
+   "ok": null,
+   "limit": "",
+   "info": "what is left of it in the straight tone"
+  },
+  {
+   "check": "voice_bass straight: notes on a take of the same pitch / 1 / 2 semitones away (%)",
+   "value": "28/44/28",
+   "ok": null,
+   "limit": "",
+   "info": "from long tones 60, arpeggio notes 35, scale notes 15; 70 of 110 use their loop within 2 s"
+  },
+  {
+   "check": "voice_bass straight: no note farther than 2 semitones from a recording",
+   "value": 2.0,
+   "ok": true,
+   "limit": "<= 2 semitones",
+   "info": ""
+  },
+  {
+   "check": "voice_bass vibrato: every semitone of the range has every vowel within 2 semitones",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "[]"
+  },
+  {
+   "check": "voice_bass straight: every semitone of the range has every vowel within 2 semitones",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "[]"
+  },
+  {
+   "check": "voice_bass pitch, notes of 0.15 s (three takes each): worst of 126",
+   "value": 1.29,
+   "ok": true,
+   "limit": "|x|<=6.0 cents",
+   "info": "G#2 a note 1 (m8.271)"
+  },
+  {
+   "check": "voice_bass pitch, notes of 0.3 s (three takes each): worst of 126",
+   "value": 0.5,
+   "ok": true,
+   "limit": "|x|<=5.0 cents",
+   "info": "D4 o note 2 (m8.181)"
+  },
+  {
+   "check": "voice_bass pitch, notes of 0.6 s (three takes each): worst of 126",
+   "value": 1.17,
+   "ok": true,
+   "limit": "|x|<=5.0 cents",
+   "info": "C3 a note 1 (m8.157)"
+  },
+  {
+   "check": "voice_bass pitch, staccato: worst of 42",
+   "value": 0.6,
+   "ok": true,
+   "limit": "|x|<=6.0 cents",
+   "info": "G#2 note 1"
+  },
+  {
+   "check": "voice_bass A2: louder with every velocity step",
+   "value": 0.64,
+   "ok": true,
+   "limit": "> 0.2 dB",
+   "info": "-38.2 -31.6 -27.9 -25.1 -24.2 -23.2 -22.3 -20.2 -19.5 -18.6"
+  },
+  {
+   "check": "voice_bass A2: step across the hand-over (velocity 70 -> 74)",
+   "value": 1.02,
+   "ok": true,
+   "limit": "-0.8 .. 2.5 dB",
+   "info": "layers p -> f: two recordings, each levelled to +-1 dB; the gain alone is 0.6 dB"
+  },
+  {
+   "check": "voice_bass A2: louder over every 14 velocities or more",
+   "value": 0.64,
+   "ok": true,
+   "limit": "> 0.3 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_bass A2: range velocity 20 -> 127",
+   "value": 19.62,
+   "ok": true,
+   "limit": ">= 15 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_bass A2: brighter when loud (above 2 kHz, velocity 36 -> 108)",
+   "value": 4.43,
+   "ok": true,
+   "limit": ">= 1.5 dB",
+   "info": "layers p -> f; -12.0 -12.0 -11.8 -11.3 -11.0 -8.5 -8.3 -7.9 -7.6 -7.6"
+  },
+  {
+   "check": "voice_bass A2: colour step across the hand-over (above 2 kHz, dB)",
+   "value": 2.53,
+   "ok": null,
+   "limit": "",
+   "info": "the tilt leads one layer's colour into the other's"
+  },
+  {
+   "check": "voice_bass F#3: louder with every velocity step",
+   "value": 0.58,
+   "ok": true,
+   "limit": "> 0.2 dB",
+   "info": "-37.8 -31.2 -27.4 -24.6 -23.6 -23.2 -22.3 -20.3 -19.7 -18.8"
+  },
+  {
+   "check": "voice_bass F#3: step across the hand-over (velocity 70 -> 74)",
+   "value": 0.4,
+   "ok": true,
+   "limit": "-0.8 .. 2.5 dB",
+   "info": "layers p -> f: two recordings, each levelled to +-1 dB; the gain alone is 0.6 dB"
+  },
+  {
+   "check": "voice_bass F#3: louder over every 14 velocities or more",
+   "value": 0.58,
+   "ok": true,
+   "limit": "> 0.3 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_bass F#3: range velocity 20 -> 127",
+   "value": 18.96,
+   "ok": true,
+   "limit": ">= 15 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_bass F#3: brighter when loud (above 2 kHz, velocity 36 -> 108)",
+   "value": 4.32,
+   "ok": true,
+   "limit": ">= 1.5 dB",
+   "info": "layers p -> f; -12.3 -12.3 -12.2 -11.7 -11.5 -8.8 -8.7 -8.2 -8.0 -8.0"
+  },
+  {
+   "check": "voice_bass F#3: colour step across the hand-over (above 2 kHz, dB)",
+   "value": 2.67,
+   "ok": null,
+   "limit": "",
+   "info": "the tilt leads one layer's colour into the other's"
+  },
+  {
+   "check": "voice_bass D4: louder with every velocity step",
+   "value": 0.54,
+   "ok": true,
+   "limit": "> 0.2 dB",
+   "info": "-37.7 -31.0 -27.3 -24.5 -23.4 -22.5 -21.6 -19.4 -18.9 -18.0"
+  },
+  {
+   "check": "voice_bass D4: step across the hand-over (velocity 70 -> 74)",
+   "value": 0.95,
+   "ok": true,
+   "limit": "-0.8 .. 2.5 dB",
+   "info": "layers p -> f: two recordings, each levelled to +-1 dB; the gain alone is 0.6 dB"
+  },
+  {
+   "check": "voice_bass D4: louder over every 14 velocities or more",
+   "value": 0.54,
+   "ok": true,
+   "limit": "> 0.3 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_bass D4: range velocity 20 -> 127",
+   "value": 19.68,
+   "ok": true,
+   "limit": ">= 15 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_bass D4: brighter when loud (above 2 kHz, velocity 36 -> 108)",
+   "value": 2.97,
+   "ok": true,
+   "limit": ">= 1.5 dB",
+   "info": "layers p -> f; -12.5 -12.5 -12.3 -11.8 -11.6 -10.6 -10.4 -9.8 -9.5 -9.5"
+  },
+  {
+   "check": "voice_bass D4: colour step across the hand-over (above 2 kHz, dB)",
+   "value": 1.03,
+   "ok": null,
+   "limit": "",
+   "info": "the tilt leads one layer's colour into the other's"
+  },
+  {
+   "check": "voice_bass crescendo on one note: rise",
+   "value": 13.84,
+   "ok": true,
+   "limit": ">= 12 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_bass crescendo on one note: largest fall on the way",
+   "value": -0.02,
+   "ok": true,
+   "limit": "< 1.5 dB per 100 ms",
+   "info": "the vibrato and the loop move the level a little"
+  },
+  {
+   "check": "voice_bass crescendo on one note: clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": ""
+  },
+  {
+   "check": "voice_bass 8 s notes: clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": ""
+  },
+  {
+   "check": "voice_bass 8 s notes: pitch: worst of 12",
+   "value": -0.6,
+   "ok": true,
+   "limit": "|x|<=5.0 cents",
+   "info": "G4 vibrato"
+  },
+  {
+   "check": "voice_bass 8 s notes: loudness of 400 ms windows, highest less lowest",
+   "value": 2.29,
+   "ok": true,
+   "limit": "< 6 dB",
+   "info": "E4 vibrato (m8.159); a long tone swells and fades by itself, a loop must not pump"
+  },
+  {
+   "check": "voice_bass slurs: worst click score at 28 junctions",
+   "value": 2.18,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_bass slurs: level under the quieter note at the junction, median / worst",
+   "value": "1.4 / 2.9",
+   "ok": true,
+   "limit": "median < 4, worst < 9 dB",
+   "info": "a vibrato's own swing is in this number"
+  },
+  {
+   "check": "voice_bass slurs: pitch of the notes of the line (from 120 ms after each slur to the next): worst of 29",
+   "value": -1.29,
+   "ok": true,
+   "limit": "|x|<=8.0 cents",
+   "info": "C3 (note 9); 0.6 s notes; the first 80 ms of each are the glide"
+  },
+  {
+   "check": "voice_bass slurs: the pitch is halfway (ms after the note's start, median) / 10-90 % takes (ms)",
+   "value": "45 / 85",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "voice_bass slurs: a slurred note has no new onset (takes start in their core)",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": ""
+  },
+  {
+   "check": "voice_bass D3: nearest two vowels (third-octave spectra, rms)",
+   "value": 7.63,
+   "ok": true,
+   "limit": "> 2.5 dB",
+   "info": "median of the ten pairs 12.0 dB"
+  },
+  {
+   "check": "voice_bass A3: nearest two vowels (third-octave spectra, rms)",
+   "value": 3.78,
+   "ok": true,
+   "limit": "> 2.5 dB",
+   "info": "median of the ten pairs 9.8 dB"
+  },
+  {
+   "check": "voice_bass straight tone: vibrato left in it, median / worst (cents)",
+   "value": "6.2 / 16.0",
+   "ok": true,
+   "limit": "median < 12 cents",
+   "info": ""
+  },
+  {
+   "check": "voice_bass vibrato as recorded on held notes: width median (cents) / rate (Hz)",
+   "value": "46 / 5.1",
+   "ok": null,
+   "limit": "",
+   "info": "range 9 .. 65 cents"
+  },
+  {
+   "check": "voice_bass the default tone has more vibrato than the straight one",
+   "value": 3.96,
+   "ok": true,
+   "limit": "pitch sd > 1.5 x",
+   "info": ""
+  },
+  {
+   "check": "voice_bass a note repeated at once: the same recording again (of 10 notes)",
+   "value": 5,
+   "ok": null,
+   "limit": "",
+   "info": "where a pitch and vowel has one take of the fitting length"
+  },
+  {
+   "check": "voice_bass rejected: {'vowel': 'x'} at F#3",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "voice_bass two instances, same seed: identical samples",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "voice_bass both channels alike (mono recordings)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "voice_bass a minute of singing (130 notes): clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": ""
+  },
+  {
+   "check": "voice_bass a minute of singing: render time (s)",
+   "value": 0.6,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "voice_legato pitch sustain D2",
+   "value": -1.88,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_legato pitch sustain G2",
+   "value": 0.1,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_legato pitch sustain C3",
+   "value": -0.9,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_legato pitch sustain F3",
+   "value": -0.13,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_legato pitch sustain A#3",
+   "value": -0.24,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_legato pitch legato D2",
+   "value": -1.88,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_legato pitch legato G2",
+   "value": 0.1,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_legato pitch legato C3",
+   "value": -0.9,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_legato pitch legato F3",
+   "value": -0.13,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_legato pitch legato A#3",
+   "value": -0.24,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_legato pitch staccato D2",
+   "value": 1.95,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_legato pitch staccato G2",
+   "value": -0.18,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_legato pitch staccato C3",
+   "value": 0.19,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_legato pitch staccato F3",
+   "value": -0.16,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_legato pitch staccato A#3",
+   "value": 0.1,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "voice_legato pitch worst |cents|",
+   "value": 1.95,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "voice_legato loudness spread sustain",
+   "value": 0.46,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min F3 -20.4 / max G#3 -19.9"
+  },
+  {
+   "check": "voice_legato reference level sustain vel96",
+   "value": -20.0,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": ""
+  },
+  {
+   "check": "voice_legato loudness spread legato",
+   "value": 0.46,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min F3 -20.4 / max G#3 -19.9"
+  },
+  {
+   "check": "voice_legato dynamic range vel30->vel120",
+   "value": 15.23,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_legato peak ff (max polyphony)",
+   "value": -7.01,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "voice_legato true peak ff",
+   "value": -7.0,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "voice_legato peak ff single note",
+   "value": -11.38,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "voice_legato DC offset",
+   "value": 1.1702404659053444e-06,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": ""
+  },
+  {
+   "check": "voice_legato click at note-off sustain",
+   "value": -3.27,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_legato onset HF score sustain",
+   "value": -41.23,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "voice_legato click at note-off legato",
+   "value": -3.27,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_legato onset HF score legato",
+   "value": -41.23,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "voice_legato click at note-off staccato",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_legato click at legato junction t=1.0",
+   "value": -1.38,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_legato click at legato junction t=1.8",
+   "value": 0.99,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_legato release sustain: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "voice_legato release sustain: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_legato release sustain: t60 (s)",
+   "value": 0.24,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "voice_legato release legato: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "voice_legato release legato: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_legato release legato: t60 (s)",
+   "value": 0.24,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "voice_legato deterministic (same seed, same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "voice_legato out-of-range note rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "voice_legato velocity table (sustain, G2 C3 F3): smallest step",
+   "value": 1.17,
+   "ok": true,
+   "limit": ">= 0.5 dB",
+   "info": "from velocity 108 to 127; -38.2 -31.6 -27.8 -24.9 -22.6 -20.6 -19.3 -18.1 / -38.6 -32.0 -28.2 -25.3 -22.9 -20.9 -19.6 -18.4 / -38.8 -32.1 -28.3 -25.4 -23.0 -20.9 -19.6 -18.3"
+  },
+  {
+   "check": "voice_legato velocity table: 92 -> 108 and 108 -> 127 (ff is louder than f, fff louder than ff)",
+   "value": "1.26 / 1.17",
+   "ok": true,
+   "limit": ">= 0.5 dB each",
+   "info": ""
+  },
+  {
+   "check": "voice_legato velocity table: velocity 20 -> 127",
+   "value": 20.1,
+   "ok": true,
+   "limit": ">= 15 dB",
+   "info": "20.1 to 20.4 dB over the three registers"
+  },
+  {
+   "check": "voice_legato pitch of every sustain, 2 s: worst of 21",
+   "value": -0.66,
+   "ok": true,
+   "limit": "|x|<=5.0 cents",
+   "info": "C3"
+  },
+  {
+   "check": "voice_legato pitch of every sustain, 12 s (on its loop): worst of 21",
+   "value": -0.16,
+   "ok": true,
+   "limit": "|x|<=3.0 cents",
+   "info": "A2"
+  },
+  {
+   "check": "voice_legato pitch sd within a held note, median / worst (cents)",
+   "value": "6.0 / 20.1",
+   "ok": null,
+   "limit": "",
+   "info": "as recorded 10 to 26, and a wander of 14 to 79: the slow part is read out"
+  },
+  {
+   "check": "voice_legato 12 s notes: clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": ""
+  },
+  {
+   "check": "voice_legato 12 s notes: loudness of 400 ms windows, highest less lowest",
+   "value": 5.84,
+   "ok": true,
+   "limit": "< 6 dB",
+   "info": "G#2; the recordings swell and fade by themselves"
+  },
+  {
+   "check": "voice_legato loudness of the 21 notes at velocity 96, spread",
+   "value": 1.72,
+   "ok": true,
+   "limit": "< 3 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_legato correlation of the two channels (C3)",
+   "value": 0.979,
+   "ok": null,
+   "limit": "",
+   "info": "a stereo recording of one singer"
+  },
+  {
+   "check": "voice_legato louder with every velocity step",
+   "value": 0.67,
+   "ok": true,
+   "limit": "> 0.2 dB",
+   "info": "-39.5 -32.9 -29.0 -26.1 -25.0 -24.4 -23.4 -21.1 -20.3 -19.1"
+  },
+  {
+   "check": "voice_legato above 2 kHz, velocity 36 -> 108 (dB)",
+   "value": 2.98,
+   "ok": null,
+   "limit": "",
+   "info": "one recorded dynamic: the colour is a tilt of +-3 dB, not another recording"
+  },
+  {
+   "check": "voice_legato pitch of the short notes (four takes of every note): worst of 84",
+   "value": 3.96,
+   "ok": true,
+   "limit": "|x|<=8.0 cents",
+   "info": "D2 take 1; as recorded up to 156 cents off, and bending"
+  },
+  {
+   "check": "voice_legato short notes: loudness spread over the range",
+   "value": 1.22,
+   "ok": true,
+   "limit": "< 4 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_legato recorded slurs (58 of 347): the old note's pitch: worst of 58",
+   "value": 1.5,
+   "ok": true,
+   "limit": "|x|<=5.0 cents",
+   "info": "D2 -> D#2"
+  },
+  {
+   "check": "voice_legato recorded slurs: the new note's pitch (from 350 ms on): worst of 58",
+   "value": -0.93,
+   "ok": true,
+   "limit": "|x|<=5.0 cents",
+   "info": "C#3 -> B2; as recorded -58 .. +38 cents"
+  },
+  {
+   "check": "voice_legato recorded slurs: worst click score",
+   "value": 5.39,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_legato recorded slurs: level under the quieter note, median / worst",
+   "value": "0.5 / 2.8",
+   "ok": true,
+   "limit": "median < 4, worst < 9 dB",
+   "info": "in the recordings: median 0 to 1.4, worst 7.1"
+  },
+  {
+   "check": "voice_legato recorded slurs: level over the louder note, worst",
+   "value": 1.59,
+   "ok": true,
+   "limit": "< 3 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_legato recorded slurs: the glide's middle after the note's start, median (ms)",
+   "value": 17.9,
+   "ok": true,
+   "limit": "0 .. 70 ms",
+   "info": "range -3 .. 41; in the files 118 .. 273 ms after their start"
+  },
+  {
+   "check": "voice_legato recorded slurs: 10-90 % of the glide, median (ms)",
+   "value": 105.0,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "voice_legato unrecorded slur E2 -> G3 (crossfade): click / dip",
+   "value": "2.9 / 0.7",
+   "ok": true,
+   "limit": "< 12 dB / < 9 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_legato unrecorded slur G#3 -> F2 (crossfade): click / dip",
+   "value": "3.9 / 0.4",
+   "ok": true,
+   "limit": "< 12 dB / < 9 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_legato unrecorded slur D3 -> D3 (same note): click / dip",
+   "value": "1.6 / 0.6",
+   "ok": true,
+   "limit": "< 12 dB / < 9 dB",
+   "info": ""
+  },
+  {
+   "check": "voice_legato a line of slurs, 0.5 s notes: clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "14 of 14 slurs recorded"
+  },
+  {
+   "check": "voice_legato a line of slurs, 0.5 s notes: pitch of each note between its two glides: worst of 15",
+   "value": 3.76,
+   "ok": true,
+   "limit": "|x|<=8.0 cents",
+   "info": "A3 (note 13)"
+  },
+  {
+   "check": "voice_legato a line of slurs, 0.25 s notes: clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "14 of 14 slurs recorded"
+  },
+  {
+   "check": "voice_legato a line of slurs, 0.25 s notes: pitch between the glides (50 ms), median / worst |cents|",
+   "value": "5.9 / 20.4",
+   "ok": null,
+   "limit": "",
+   "info": "at this speed a note is hardly more than its two glides, as it is for the singer"
+  },
+  {
+   "check": "voice_legato rejected: a vowel that was not recorded",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "voice_legato two instances, same seed: identical samples",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir pitch aah A#2",
+   "value": -1.06,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "chamber_choir pitch aah D#3",
+   "value": -1.95,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "chamber_choir pitch aah G#3",
+   "value": 2.12,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "chamber_choir pitch aah C#4",
+   "value": 3.29,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "chamber_choir pitch aah F#4",
+   "value": -1.08,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "chamber_choir pitch aah B4",
+   "value": 1.41,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "chamber_choir pitch aah E5",
+   "value": -2.64,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "chamber_choir pitch aah G#5",
+   "value": -2.44,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "chamber_choir pitch ooh A#2",
+   "value": -1.37,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "chamber_choir pitch ooh D#3",
+   "value": -0.19,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "chamber_choir pitch ooh G#3",
+   "value": 0.89,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "chamber_choir pitch ooh C#4",
+   "value": 4.88,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "chamber_choir pitch ooh F#4",
+   "value": 0.37,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "chamber_choir pitch ooh B4",
+   "value": 1.7,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "chamber_choir pitch ooh E5",
+   "value": 0.75,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "chamber_choir pitch ooh G#5",
+   "value": -1.62,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "chamber_choir pitch sustain A#2",
+   "value": -1.06,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "chamber_choir pitch sustain D#3",
+   "value": -1.95,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "chamber_choir pitch sustain G#3",
+   "value": 2.12,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "chamber_choir pitch sustain C#4",
+   "value": 3.29,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "chamber_choir pitch sustain F#4",
+   "value": -1.08,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "chamber_choir pitch sustain B4",
+   "value": 1.41,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "chamber_choir pitch sustain E5",
+   "value": -2.64,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "chamber_choir pitch sustain G#5",
+   "value": -2.44,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "chamber_choir pitch legato A#2",
+   "value": -1.06,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "chamber_choir pitch legato D#3",
+   "value": -1.95,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "chamber_choir pitch legato G#3",
+   "value": 2.12,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "chamber_choir pitch legato C#4",
+   "value": 3.29,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "chamber_choir pitch legato F#4",
+   "value": -1.08,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "chamber_choir pitch legato B4",
+   "value": 1.41,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "chamber_choir pitch legato E5",
+   "value": -2.64,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "chamber_choir pitch legato G#5",
+   "value": -2.44,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "chamber_choir pitch worst |cents|",
+   "value": 4.88,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir loudness spread aah",
+   "value": 1.47,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min C#3 -20.5 / max G5 -19.1"
+  },
+  {
+   "check": "chamber_choir reference level aah vel96",
+   "value": -19.99,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir loudness spread ooh",
+   "value": 2.76,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min E3 -20.7 / max A#3 -17.9"
+  },
+  {
+   "check": "chamber_choir loudness spread sustain",
+   "value": 1.47,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min C#3 -20.5 / max G5 -19.1"
+  },
+  {
+   "check": "chamber_choir loudness spread legato",
+   "value": 1.47,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min C#3 -20.5 / max G5 -19.1"
+  },
+  {
+   "check": "chamber_choir dynamic range vel30->vel120",
+   "value": 13.88,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir peak ff (max polyphony)",
+   "value": -3.57,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir true peak ff",
+   "value": -3.56,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir peak ff single note",
+   "value": -11.21,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir DC offset",
+   "value": 1.427183883747252e-08,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir click at note-off aah",
+   "value": -2.29,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir onset HF score aah",
+   "value": -76.52,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "chamber_choir click at note-off ooh",
+   "value": -1.66,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir onset HF score ooh",
+   "value": -64.83,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "chamber_choir click at note-off sustain",
+   "value": -2.29,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir onset HF score sustain",
+   "value": -76.52,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "chamber_choir click at note-off legato",
+   "value": -2.29,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir onset HF score legato",
+   "value": -76.52,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "chamber_choir click at legato junction t=1.0",
+   "value": -2.48,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir click at legato junction t=1.8",
+   "value": -1.88,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir release aah: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir release aah: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir release aah: t60 (s)",
+   "value": 0.25,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir release ooh: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir release ooh: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir release ooh: t60 (s)",
+   "value": 0.25,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir release sustain: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir release sustain: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir release sustain: t60 (s)",
+   "value": 0.25,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir release legato: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir release legato: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir release legato: t60 (s)",
+   "value": 0.25,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir deterministic (same seed, same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir out-of-range note rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir velocity table (sustain, F#3 D#4 C5): smallest step",
+   "value": 0.92,
+   "ok": true,
+   "limit": ">= 0.5 dB",
+   "info": "from velocity 108 to 127; -38.0 -31.3 -27.6 -24.8 -22.7 -20.9 -19.8 -18.9 / -37.5 -30.9 -27.2 -24.4 -22.2 -20.5 -19.4 -18.5 / -36.4 -29.8 -26.0 -23.2 -21.0 -19.1 -18.0 -17.1"
+  },
+  {
+   "check": "chamber_choir velocity table: 92 -> 108 and 108 -> 127 (ff is louder than f, fff louder than ff)",
+   "value": "1.01 / 0.92",
+   "ok": true,
+   "limit": ">= 0.5 dB each",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir velocity table: velocity 20 -> 127",
+   "value": 19.0,
+   "ok": true,
+   "limit": ">= 15 dB",
+   "info": "19.0 to 19.3 dB over the three registers"
+  },
+  {
+   "check": "chamber_choir part S A#3..G#5: singers on a note, fewest / most",
+   "value": "2 / 7",
+   "ok": null,
+   "limit": "",
+   "info": "of 7: f1 f2 f3 f4 f6 f7 f9"
+  },
+  {
+   "check": "chamber_choir part S: at least two singers on every note and vowel",
+   "value": 2,
+   "ok": true,
+   "limit": ">= 2",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir part S: pitch of the unison (YIN mean), aah and ooh: worst of 24",
+   "value": 2.6,
+   "ok": true,
+   "limit": "|x|<=5.0 cents",
+   "info": "D4 ooh (7 singers); every singer is on pitch to a cent and then put off by about 6: the mean of the sum is a weighted one"
+  },
+  {
+   "check": "chamber_choir part S: pitch sd of the unison, median (cents)",
+   "value": 7.6,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir part S: the unison beats (loudness sd over 50 ms windows), median",
+   "value": 2.01,
+   "ok": true,
+   "limit": "0.4 .. 3.5 dB",
+   "info": "one voice alone: 0.2 to 0.6; the synthesised choir: 1.5 to 4.3"
+  },
+  {
+   "check": "chamber_choir part S: correlation of the two channels, median",
+   "value": 0.58,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir part S: loudness spread over the part's range",
+   "value": 2.97,
+   "ok": true,
+   "limit": "< 6 dB",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir part A A#3..G5: singers on a note, fewest / most",
+   "value": "2 / 3",
+   "ok": null,
+   "limit": "",
+   "info": "of 3: f5 f8 m9"
+  },
+  {
+   "check": "chamber_choir part A: at least two singers on every note and vowel",
+   "value": 2,
+   "ok": true,
+   "limit": ">= 2",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir part A: pitch of the unison (YIN mean), aah and ooh: worst of 22",
+   "value": 2.89,
+   "ok": true,
+   "limit": "|x|<=5.0 cents",
+   "info": "A#3 ooh (3 singers); every singer is on pitch to a cent and then put off by about 6: the mean of the sum is a weighted one"
+  },
+  {
+   "check": "chamber_choir part A: pitch sd of the unison, median (cents)",
+   "value": 5.9,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir part A: the unison beats (loudness sd over 50 ms windows), median",
+   "value": 1.84,
+   "ok": true,
+   "limit": "0.4 .. 3.5 dB",
+   "info": "one voice alone: 0.2 to 0.6; the synthesised choir: 1.5 to 4.3"
+  },
+  {
+   "check": "chamber_choir part A: correlation of the two channels, median",
+   "value": 0.59,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir part A: loudness spread over the part's range",
+   "value": 3.79,
+   "ok": true,
+   "limit": "< 6 dB",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir part T A#2..F#4: singers on a note, fewest / most",
+   "value": "2 / 4",
+   "ok": null,
+   "limit": "",
+   "info": "of 4: m2 m3 m7 m11"
+  },
+  {
+   "check": "chamber_choir part T: at least two singers on every note and vowel",
+   "value": 2,
+   "ok": true,
+   "limit": ">= 2",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir part T: pitch of the unison (YIN mean), aah and ooh: worst of 22",
+   "value": 4.89,
+   "ok": true,
+   "limit": "|x|<=5.0 cents",
+   "info": "C4 ooh (4 singers); every singer is on pitch to a cent and then put off by about 6: the mean of the sum is a weighted one"
+  },
+  {
+   "check": "chamber_choir part T: pitch sd of the unison, median (cents)",
+   "value": 10.8,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir part T: the unison beats (loudness sd over 50 ms windows), median",
+   "value": 1.51,
+   "ok": true,
+   "limit": "0.4 .. 3.5 dB",
+   "info": "one voice alone: 0.2 to 0.6; the synthesised choir: 1.5 to 4.3"
+  },
+  {
+   "check": "chamber_choir part T: correlation of the two channels, median",
+   "value": 0.81,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir part T: loudness spread over the part's range",
+   "value": 2.48,
+   "ok": true,
+   "limit": "< 6 dB",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir part B A#2..G4: singers on a note, fewest / most",
+   "value": "4 / 6",
+   "ok": null,
+   "limit": "",
+   "info": "of 6: m1 m4 m5 m6 m8 m10"
+  },
+  {
+   "check": "chamber_choir part B: at least two singers on every note and vowel",
+   "value": 4,
+   "ok": true,
+   "limit": ">= 2",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir part B: pitch of the unison (YIN mean), aah and ooh: worst of 22",
+   "value": -3.55,
+   "ok": true,
+   "limit": "|x|<=5.0 cents",
+   "info": "C4 ooh (6 singers); every singer is on pitch to a cent and then put off by about 6: the mean of the sum is a weighted one"
+  },
+  {
+   "check": "chamber_choir part B: pitch sd of the unison, median (cents)",
+   "value": 6.2,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir part B: the unison beats (loudness sd over 50 ms windows), median",
+   "value": 1.45,
+   "ok": true,
+   "limit": "0.4 .. 3.5 dB",
+   "info": "one voice alone: 0.2 to 0.6; the synthesised choir: 1.5 to 4.3"
+  },
+  {
+   "check": "chamber_choir part B: correlation of the two channels, median",
+   "value": 0.8,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir part B: loudness spread over the part's range",
+   "value": 2.47,
+   "ok": true,
+   "limit": "< 6 dB",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir seven sopranos against three altos on G4",
+   "value": 1.1,
+   "ok": true,
+   "limit": "|d| < 2.5 dB",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir a chord C3 G3 E4 C5 without parts: all four sing",
+   "value": "ABST",
+   "ok": true,
+   "limit": "ABST",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir params.part is obeyed",
+   "value": "T",
+   "ok": true,
+   "limit": "T",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir rejected: G#5 for the basses",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir a divided part: singers per line, none in both",
+   "value": "4/3",
+   "ok": true,
+   "limit": "two lines, disjoint",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir a slurred phrase: one part",
+   "value": "A",
+   "ok": true,
+   "limit": "one",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir a slurred phrase: worst click score / deepest dip",
+   "value": "1.4 / 6.5",
+   "ok": true,
+   "limit": "< 12 dB / < 8 dB",
+   "info": "the unison's own beating is in the dip (its lowest 50 ms in half a second)"
+  },
+  {
+   "check": "chamber_choir the sopranos divided (E4 and G4) against the sopranos on G4",
+   "value": -0.67,
+   "ok": true,
+   "limit": "|d| < 2 dB",
+   "info": "each of the two notes has 3 dB less"
+  },
+  {
+   "check": "chamber_choir eight notes at velocity 127 against four",
+   "value": -0.32,
+   "ok": true,
+   "limit": "|d| < 1.5 dB",
+   "info": "-12.9 and -12.5 LUFS"
+  },
+  {
+   "check": "chamber_choir velocity 127, five chords and three seeds: highest peak",
+   "value": -2.3,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": "eight notes, close, seed 1; true peak -2.28 dBTP; lowest -4.58"
+  },
+  {
+   "check": "chamber_choir eight notes at velocity 127: peak",
+   "value": -3.33,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": "true peak -3.32"
+  },
+  {
+   "check": "chamber_choir eight notes: correlation of the two channels",
+   "value": 0.55,
+   "ok": true,
+   "limit": "< 0.8",
+   "info": "the synthesised choir: 0.31"
+  },
+  {
+   "check": "chamber_choir eight notes: what a mono sum loses",
+   "value": -1.08,
+   "ok": true,
+   "limit": "> -3 dB",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir a chord on five vowels: nearest two (third-octave spectra, rms)",
+   "value": 5.76,
+   "ok": true,
+   "limit": "> 2 dB",
+   "info": "median of the ten pairs 8.3 dB"
+  },
+  {
+   "check": "chamber_choir unison pitch, worst note with seeds 1, 2, 3 (cents)",
+   "value": "3.3/3.9/4.8",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir two instances, same seed: identical samples",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir 30 s of six-part chords: clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": ""
+  },
+  {
+   "check": "chamber_choir 30 s of six-part chords: render time (s)",
+   "value": 3.9,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  }
+ ]
+}

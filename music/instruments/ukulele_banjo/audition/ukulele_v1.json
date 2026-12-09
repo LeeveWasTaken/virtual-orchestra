@@ -1,0 +1,96 @@
+{
+ "instrument": "ukulele",
+ "tag": "v1",
+ "seconds": 72.52002083333333,
+ "dry": {
+  "lufs_integrated": -18.061193186305555,
+  "lufs_momentary_max": -12.47794401672795,
+  "peak_dbfs": -1.6829354763031006,
+  "true_peak_dbtp": -1.6446198287438447,
+  "dc": [
+   -4.674665373157568e-07,
+   -4.674665373157568e-07
+  ],
+  "bands_db": {
+   "sub": -68.20433379162854,
+   "low": -16.266490712039815,
+   "low_mid": -1.161805421084074,
+   "mid": -6.796353318816857,
+   "high": -27.03835773910949
+  },
+  "centroid_hz": 597.8283962775675,
+  "clicks": [
+   [
+    65.72,
+    21.53929284416044
+   ],
+   [
+    66.02,
+    25.262902435816763
+   ],
+   [
+    66.32,
+    25.654587604855696
+   ],
+   [
+    66.62,
+    25.8938539023268
+   ]
+  ]
+ },
+ "wet_trim_db": 0.0,
+ "marks": [
+  [
+   0.3,
+   "scale C4-C6 (each note stopped by the next on its string)"
+  ],
+  [
+   7.88,
+   "arpeggio, let ring"
+  ],
+  [
+   12.18,
+   "strums: down down-up -up down-up (C Am F G7)"
+  ],
+  [
+   21.38,
+   "one slow strum down, one up (40 ms a string)"
+  ],
+  [
+   24.979999999999997,
+   "strums with the chuck on 2 and 4"
+  ],
+  [
+   34.18,
+   "picked pattern (thumb 4-3, fingers 2-1), let ring"
+  ],
+  [
+   45.92,
+   "the same phrase, velocity 36 (p)"
+  ],
+  [
+   50.02,
+   "the same phrase, velocity 76 (mf)"
+  ],
+  [
+   54.120000000000005,
+   "the same phrase, velocity 118 (ff)"
+  ],
+  [
+   58.220000000000006,
+   "the same phrase, damped (staccato)"
+  ],
+  [
+   62.32000000000001,
+   "one note eight times, rising velocity"
+  ],
+  [
+   65.72000000000001,
+   "tap, chuck (four each, rising)"
+  ],
+  [
+   69.02000000000001,
+   "last chord, let ring"
+  ]
+ ]
+}

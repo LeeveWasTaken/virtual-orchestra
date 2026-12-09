@@ -1,0 +1,976 @@
+{
+ "_doc": "The loop mixer's default settings (music/mix/mix.py), for a piece that loops (loop = true, mixer = \"loop\"); such a piece names its own config in piece.toml (steps.mix_config), with its paths, sections and stingers. These are the seats, EQ, hall, stem buses, mastering and checks the loop mixer was tuned with; the paths point into music/mix/_work/loop/ (git-ignored), for test material. Every mix setting as data. Units: gain/send/stage in dB (null = off), pan -1..+1, width 0..1, hpf/lpf [Hz, Butterworth order], eq [[kind, f0 Hz, Q, gain dB], ...] (core.dsp.biquad kinds). 'instruments' is keyed by instrument id; 'track_rules' (regex on the track name, applied in order) override it. Seating, widths and sends follow music/CONTRACT.md section 6.",
+ "version": 1,
+ "paths": {
+  "tracks": "music/mix/_work/loop/tracks",
+  "events": "music/mix/_work/loop/tracks/events.json",
+  "out": "music/mix/_work/loop/mix",
+  "stingers_in": "music/mix/_work/loop/stingers",
+  "stingers_out": "music/mix/_work/loop/stingers_mix",
+  "report": "music/mix/_work/loop/mix_report.json",
+  "spectrogram": "music/mix/_work/loop/mix_spectrogram.png",
+  "loudness_plot": "music/mix/_work/loop/mix_loudness.png"
+ },
+ "stem_of": [
+  [
+   "tubular_bells",
+   "synth"
+  ],
+  [
+   "church_bell",
+   "synth"
+  ],
+  [
+   "organ*",
+   "keys"
+  ],
+  [
+   "synth_*",
+   "synth"
+  ],
+  [
+   "celesta",
+   "synth"
+  ],
+  [
+   "glockenspiel",
+   "synth"
+  ],
+  [
+   "music_box",
+   "synth"
+  ],
+  [
+   "coins",
+   "synth"
+  ],
+  [
+   "piano_*",
+   "keys"
+  ],
+  [
+   "harp",
+   "keys"
+  ],
+  [
+   "choir",
+   "choir"
+  ],
+  [
+   "violins",
+   "high"
+  ],
+  [
+   "violas",
+   "high"
+  ],
+  [
+   "flute",
+   "high"
+  ],
+  [
+   "oboe",
+   "high"
+  ],
+  [
+   "clarinet",
+   "high"
+  ],
+  [
+   "bassoon",
+   "high"
+  ],
+  [
+   "cellos",
+   "low"
+  ],
+  [
+   "basses",
+   "low"
+  ],
+  [
+   "horns",
+   "low"
+  ],
+  [
+   "trumpets",
+   "low"
+  ],
+  [
+   "trombones",
+   "low"
+  ],
+  [
+   "tuba",
+   "low"
+  ],
+  [
+   "timpani",
+   "perc"
+  ],
+  [
+   "taiko",
+   "perc"
+  ],
+  [
+   "bass_drum",
+   "perc"
+  ],
+  [
+   "snare",
+   "perc"
+  ],
+  [
+   "cymbals",
+   "perc"
+  ],
+  [
+   "fx",
+   "perc"
+  ]
+ ],
+ "stems": [
+  "synth",
+  "keys",
+  "choir",
+  "high",
+  "low",
+  "perc"
+ ],
+ "instruments": {
+  "violins": {
+   "gain": 0.0,
+   "pan": -0.55,
+   "width": 0.6,
+   "send": -13,
+   "stage": -20,
+   "hpf": [
+    150,
+    2
+   ],
+   "eq": [
+    [
+     "peak",
+     320,
+     1.0,
+     -1.5
+    ]
+   ]
+  },
+  "violas": {
+   "gain": -1.0,
+   "pan": 0.15,
+   "width": 0.6,
+   "send": -13,
+   "stage": -20,
+   "hpf": [
+    110,
+    2
+   ],
+   "eq": [
+    [
+     "peak",
+     300,
+     1.0,
+     -2.0
+    ]
+   ]
+  },
+  "cellos": {
+   "gain": -0.5,
+   "pan": 0.4,
+   "width": 0.6,
+   "send": -13,
+   "stage": -20,
+   "hpf": [
+    55,
+    2
+   ],
+   "eq": [
+    [
+     "peak",
+     250,
+     1.1,
+     -2.5
+    ],
+    [
+     "peak",
+     2000,
+     1.0,
+     1.5
+    ]
+   ]
+  },
+  "basses": {
+   "gain": -1.5,
+   "pan": 0.6,
+   "width": 0.5,
+   "send": -14,
+   "stage": -20,
+   "hpf": [
+    38,
+    2
+   ],
+   "eq": [
+    [
+     "peak",
+     200,
+     1.0,
+     -2.5
+    ]
+   ]
+  },
+  "flute": {
+   "gain": -3.0,
+   "pan": -0.15,
+   "width": 0.3,
+   "send": -11,
+   "stage": -18,
+   "hpf": [
+    220,
+    2
+   ],
+   "eq": [
+    [
+     "highshelf",
+     6000,
+     0.7,
+     1.5
+    ]
+   ]
+  },
+  "oboe": {
+   "gain": -3.0,
+   "pan": 0.1,
+   "width": 0.3,
+   "send": -11,
+   "stage": -18,
+   "hpf": [
+    200,
+    2
+   ],
+   "eq": []
+  },
+  "clarinet": {
+   "gain": -2.0,
+   "pan": -0.1,
+   "width": 0.3,
+   "send": -11,
+   "stage": -18,
+   "hpf": [
+    140,
+    2
+   ],
+   "eq": [
+    [
+     "peak",
+     320,
+     1.0,
+     -2.0
+    ],
+    [
+     "peak",
+     2500,
+     1.0,
+     1.5
+    ]
+   ]
+  },
+  "bassoon": {
+   "gain": -3.0,
+   "pan": 0.15,
+   "width": 0.3,
+   "send": -11,
+   "stage": -18,
+   "hpf": [
+    55,
+    2
+   ],
+   "eq": [
+    [
+     "peak",
+     280,
+     1.0,
+     -3.0
+    ],
+    [
+     "peak",
+     1800,
+     1.0,
+     1.5
+    ]
+   ]
+  },
+  "horns": {
+   "gain": -1.5,
+   "pan": -0.4,
+   "width": 0.5,
+   "send": -9,
+   "stage": -16,
+   "hpf": [
+    80,
+    2
+   ],
+   "eq": [
+    [
+     "peak",
+     330,
+     0.9,
+     -3.5
+    ]
+   ]
+  },
+  "trumpets": {
+   "gain": -2.5,
+   "pan": 0.2,
+   "width": 0.4,
+   "send": -10,
+   "stage": -16,
+   "hpf": [
+    150,
+    2
+   ],
+   "eq": [
+    [
+     "peak",
+     450,
+     1.0,
+     -1.0
+    ]
+   ]
+  },
+  "trombones": {
+   "gain": -5.5,
+   "pan": 0.45,
+   "width": 0.5,
+   "send": -10,
+   "stage": -16,
+   "hpf": [
+    70,
+    2
+   ],
+   "eq": [
+    [
+     "peak",
+     300,
+     1.0,
+     -3.0
+    ]
+   ]
+  },
+  "tuba": {
+   "gain": -5.5,
+   "pan": 0.55,
+   "width": 0.3,
+   "send": -11,
+   "stage": -16,
+   "hpf": [
+    45,
+    2
+   ],
+   "eq": [
+    [
+     "peak",
+     220,
+     1.0,
+     -3.0
+    ]
+   ]
+  },
+  "timpani": {
+   "gain": -3.5,
+   "pan": -0.1,
+   "width": 0.5,
+   "send": -9,
+   "stage": -14,
+   "hpf": [
+    40,
+    2
+   ],
+   "eq": [
+    [
+     "peak",
+     280,
+     1.0,
+     -2.5
+    ]
+   ]
+  },
+  "taiko": {
+   "gain": -4.5,
+   "pan": 0.0,
+   "width": 0.8,
+   "send": -8,
+   "stage": -14,
+   "hpf": [
+    40,
+    2
+   ],
+   "eq": [
+    [
+     "lowshelf",
+     80,
+     0.7,
+     -2.0
+    ],
+    [
+     "peak",
+     350,
+     1.0,
+     -2.0
+    ]
+   ]
+  },
+  "bass_drum": {
+   "gain": -5.0,
+   "pan": 0.0,
+   "width": 0.8,
+   "send": -8,
+   "stage": -14,
+   "hpf": [
+    45,
+    2
+   ],
+   "eq": [
+    [
+     "lowshelf",
+     70,
+     0.7,
+     -3.0
+    ],
+    [
+     "peak",
+     300,
+     1.0,
+     -2.0
+    ]
+   ]
+  },
+  "snare": {
+   "gain": -4.0,
+   "pan": 0.2,
+   "width": 0.4,
+   "send": -10,
+   "stage": -14,
+   "hpf": [
+    120,
+    2
+   ],
+   "eq": []
+  },
+  "cymbals": {
+   "gain": -5.0,
+   "pan": 0.0,
+   "width": 1.0,
+   "send": -8,
+   "stage": -14,
+   "hpf": [
+    250,
+    2
+   ],
+   "eq": []
+  },
+  "fx": {
+   "gain": -8.0,
+   "pan": 0.0,
+   "width": 1.0,
+   "send": -8,
+   "stage": null,
+   "hpf": [
+    35,
+    2
+   ],
+   "eq": []
+  },
+  "choir": {
+   "gain": -1.5,
+   "pan": 0.0,
+   "width": 1.0,
+   "send": -5,
+   "stage": -14,
+   "hpf": [
+    110,
+    2
+   ],
+   "eq": [
+    [
+     "peak",
+     320,
+     0.8,
+     -3.0
+    ],
+    [
+     "peak",
+     2500,
+     1.0,
+     1.0
+    ]
+   ]
+  },
+  "harp": {
+   "gain": -3.0,
+   "pan": -0.65,
+   "width": 0.5,
+   "send": -11,
+   "stage": -18,
+   "hpf": [
+    70,
+    2
+   ],
+   "eq": [
+    [
+     "peak",
+     280,
+     1.0,
+     -3.0
+    ]
+   ]
+  },
+  "piano_concert": {
+   "gain": -4.5,
+   "pan": -0.3,
+   "width": 0.7,
+   "send": -12,
+   "stage": -18,
+   "hpf": [
+    50,
+    2
+   ],
+   "eq": [
+    [
+     "peak",
+     280,
+     0.9,
+     -3.0
+    ]
+   ]
+  },
+  "piano_felt": {
+   "gain": 0.0,
+   "pan": -0.3,
+   "width": 0.7,
+   "send": -12,
+   "stage": -18,
+   "hpf": [
+    60,
+    2
+   ],
+   "eq": [
+    [
+     "peak",
+     280,
+     0.9,
+     -2.5
+    ]
+   ]
+  },
+  "celesta": {
+   "gain": -4.0,
+   "pan": -0.45,
+   "width": 0.8,
+   "send": -8,
+   "stage": -16,
+   "hpf": [
+    300,
+    2
+   ],
+   "eq": []
+  },
+  "glockenspiel": {
+   "gain": -9.0,
+   "pan": -0.45,
+   "width": 0.8,
+   "send": -8,
+   "stage": -16,
+   "hpf": [
+    500,
+    2
+   ],
+   "eq": [
+    [
+     "highshelf",
+     8000,
+     0.7,
+     1.0
+    ]
+   ]
+  },
+  "music_box": {
+   "gain": -4.0,
+   "pan": -0.45,
+   "width": 0.8,
+   "send": -8,
+   "stage": -16,
+   "hpf": [
+    400,
+    2
+   ],
+   "eq": []
+  },
+  "coins": {
+   "gain": -6.0,
+   "pan": 0.0,
+   "width": 1.0,
+   "send": -8,
+   "stage": -16,
+   "hpf": [
+    400,
+    2
+   ],
+   "eq": []
+  },
+  "synth_pad": {
+   "gain": -7.0,
+   "pan": 0.0,
+   "width": 1.0,
+   "send": -14,
+   "stage": null,
+   "hpf": [
+    150,
+    2
+   ],
+   "eq": [
+    [
+     "peak",
+     280,
+     0.8,
+     -4.0
+    ]
+   ]
+  },
+  "synth_arp": {
+   "gain": -7.0,
+   "pan": 0.0,
+   "width": 1.0,
+   "send": -14,
+   "stage": null,
+   "hpf": [
+    200,
+    2
+   ],
+   "eq": [
+    [
+     "peak",
+     350,
+     1.0,
+     -2.0
+    ]
+   ]
+  },
+  "synth_sub": {
+   "gain": -10.5,
+   "pan": 0.0,
+   "width": 0.0,
+   "send": null,
+   "stage": null,
+   "hpf": [
+    28,
+    2
+   ],
+   "eq": [],
+   "lpf": [
+    110,
+    4
+   ]
+  },
+  "organ": {
+   "gain": -3.0,
+   "pan": 0.0,
+   "width": 1.0,
+   "send": -5,
+   "stage": -12,
+   "hpf": [
+    50,
+    2
+   ],
+   "eq": [
+    [
+     "peak",
+     250,
+     0.7,
+     -4.5
+    ]
+   ]
+  },
+  "organ_pedal": {
+   "gain": -3.0,
+   "pan": 0.0,
+   "width": 1.0,
+   "send": -5,
+   "stage": -12,
+   "hpf": [
+    28,
+    2
+   ],
+   "eq": [
+    [
+     "peak",
+     220,
+     0.8,
+     -4.5
+    ]
+   ]
+  },
+  "church_bell": {
+   "gain": -4.0,
+   "pan": 0.3,
+   "width": 0.6,
+   "send": -4,
+   "stage": -10,
+   "hpf": [
+    90,
+    2
+   ],
+   "eq": [
+    [
+     "peak",
+     250,
+     1.0,
+     -2.0
+    ]
+   ]
+  },
+  "tubular_bells": {
+   "gain": -5.0,
+   "pan": 0.3,
+   "width": 0.6,
+   "send": -4,
+   "stage": -10,
+   "hpf": [
+    150,
+    2
+   ],
+   "eq": []
+  }
+ },
+ "track_rules": [
+  {
+   "match": "^(violins?|vln|vn)[ _-]?(2|ii|b|second)$",
+   "set": {
+    "pan": -0.25
+   }
+  },
+  {
+   "match": "^(violins?|vln|vn)[ _-]?(1|i|a|first)$",
+   "set": {
+    "pan": -0.55
+   }
+  },
+  {
+   "match": "_lh$",
+   "set": {
+    "hpf": [
+     65,
+     2
+    ],
+    "eq": [
+     [
+      "peak",
+      250,
+      1.0,
+      -3.0
+     ]
+    ]
+   }
+  }
+ ],
+ "rides": {
+  "_doc": "fader rides on the dry render, per track: [[t_s, gain_db], ...], raised-cosine between points, applied before the fold (so a ride at the loop end also scales the tails folded onto bar 1)"
+ },
+ "section_xfade": 1.0,
+ "section_strips": {
+  "_doc": "per-section channel strips, per track: in the sections named (role or name) the track's strip is crossfaded (section_xfade s, centred on the boundary, periodic) into the main strip updated with these settings. None by default."
+ },
+ "default_instrument": {
+  "gain": -6.0,
+  "pan": 0.0,
+  "width": 0.8,
+  "send": -10,
+  "stage": -18,
+  "hpf": [
+   40,
+   2
+  ],
+  "eq": []
+ },
+ "hall": {
+  "rt60": 3.2,
+  "predelay": 0.035,
+  "seed": 7,
+  "brightness": 0.8,
+  "return_hpf": [
+   200,
+   2
+  ],
+  "return_eq": [
+   [
+    "peak",
+    380,
+    0.9,
+    -2.0
+   ],
+   [
+    "highshelf",
+    7000,
+    0.7,
+    -1.0
+   ]
+  ]
+ },
+ "stage": {
+  "length": 0.075,
+  "seed": 11,
+  "taps": 14
+ },
+ "stem_bus": {
+  "synth": {
+   "gain": 0.0,
+   "eq": [],
+   "comp": {
+    "threshold_rel": 4.0,
+    "ratio": 1.5,
+    "knee": 6.0,
+    "attack": 0.03,
+    "release": 0.4,
+    "rms_time": 0.05
+   }
+  },
+  "keys": {
+   "gain": 0.0,
+   "eq": [],
+   "comp": {
+    "threshold_rel": 4.0,
+    "ratio": 1.5,
+    "knee": 6.0,
+    "attack": 0.02,
+    "release": 0.3,
+    "rms_time": 0.05
+   }
+  },
+  "choir": {
+   "gain": 0.0,
+   "eq": [],
+   "comp": {
+    "threshold_rel": 3.0,
+    "ratio": 1.5,
+    "knee": 6.0,
+    "attack": 0.05,
+    "release": 0.5,
+    "rms_time": 0.08
+   }
+  },
+  "high": {
+   "gain": 0.0,
+   "eq": [],
+   "comp": {
+    "threshold_rel": 4.0,
+    "ratio": 1.4,
+    "knee": 6.0,
+    "attack": 0.04,
+    "release": 0.5,
+    "rms_time": 0.08
+   }
+  },
+  "low": {
+   "gain": 0.0,
+   "eq": [],
+   "comp": {
+    "threshold_rel": 4.0,
+    "ratio": 1.4,
+    "knee": 6.0,
+    "attack": 0.04,
+    "release": 0.5,
+    "rms_time": 0.08
+   }
+  },
+  "perc": {
+   "gain": 0.0,
+   "eq": [],
+   "comp": {
+    "threshold_rel": 6.0,
+    "ratio": 1.6,
+    "knee": 6.0,
+    "attack": 0.01,
+    "release": 0.25,
+    "rms_time": 0.02
+   }
+  }
+ },
+ "master": {
+  "mono_bass_hz": 120,
+  "eq": [],
+  "glue": {
+   "threshold_rel": 3.0,
+   "ratio": 1.3,
+   "knee": 8.0,
+   "attack": 0.06,
+   "release": 0.8,
+   "rms_time": 0.1
+  },
+  "limiter": {
+   "ceiling_dbtp": -1.3,
+   "lookahead": 0.004,
+   "release": 0.12
+  },
+  "target_lufs": -14.0
+ },
+ "stingers": {
+  "names": [],
+  "targets_mmax_lufs": {},
+  "limiter": {
+   "ceiling_dbtp": -3.3,
+   "lookahead": 0.004,
+   "release": 0.12
+  },
+  "glue": {
+   "threshold_rel": 3.0,
+   "ratio": 1.3,
+   "knee": 8.0,
+   "attack": 0.03,
+   "release": 0.4,
+   "rms_time": 0.05
+  },
+  "placeholders": {},
+  "fade_out": 0.6,
+  "end_rel_db": -50.0,
+  "max_seconds": 6.0,
+  "fade_out_capped": 2.0
+ },
+ "input": {
+  "_doc": "a dry render whose last 50 ms are above tail_cut_level_dbfs was cut by render.py's --tail: its last tail_cut_fade s are faded out (and the track is flagged) instead of leaving a step",
+  "tail_cut_level_dbfs": -70.0,
+  "tail_cut_fade": 0.25
+ },
+ "checks": {
+  "lufs_tolerance": 0.5,
+  "max_true_peak_dbtp": -1.0,
+  "seam_click_db": 6.0,
+  "seam_momentary_diff_db": 1.5,
+  "seam_jump_ratio": 3.0,
+  "stem_residual_db": -60.0,
+  "arc_min_range_db": 3.0,
+  "stinger_tolerance_db": 1.0,
+  "stinger_max_true_peak_dbtp": -3.0,
+  "low_mid_band_hz": [
+   200,
+   500
+  ],
+  "stinger_max_seconds": 6.0,
+  "small_speaker_hpf_hz": 150,
+  "small_speaker_max_loss_db": 10.0,
+  "ownership_bands_hz": [
+   [
+    30,
+    60
+   ],
+   [
+    60,
+    120
+   ],
+   [
+    150,
+    400
+   ]
+  ]
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "instrument": "coins",
+ "tag": "v1",
+ "seconds": 70.80002083333333,
+ "dry": {
+  "lufs_integrated": -21.982757176876998,
+  "lufs_momentary_max": -15.251696112489848,
+  "peak_dbfs": -4.370901584625244,
+  "true_peak_dbtp": -4.3653741923149,
+  "dc": [
+   -6.558264505540626e-08,
+   -7.51983986258517e-08
+  ],
+  "bands_db": {
+   "sub": -67.07016627639003,
+   "low": -59.97679950054295,
+   "low_mid": -51.84743489666461,
+   "mid": -10.299977488618357,
+   "high": -0.42602000229433395
+  },
+  "centroid_hz": 7686.471815465152,
+  "clicks": [
+   [
+    36.632,
+    25.860965839925598
+   ]
+  ]
+ },
+ "wet_trim_db": 0.0,
+ "marks": [
+  [
+   0.3,
+   "60 mark tree sweep down"
+  ],
+  [
+   10.9,
+   "61 mark tree sweep up"
+  ],
+  [
+   21.5,
+   "62 coins clinking on stone"
+  ],
+  [
+   26.099999999999998,
+   "63 bell tree stroke"
+  ],
+  [
+   36.7,
+   "sweep lengths 61"
+  ],
+  [
+   52.2,
+   "align=end into downbeat"
+  ],
+  [
+   58.7,
+   "coin motif D A Bb A (62, pitches)"
+  ]
+ ]
+}

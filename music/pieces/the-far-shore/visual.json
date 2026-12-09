@@ -1,0 +1,51 @@
+{
+ "_doc": "How the app shows each track of The Far Shore. Read by music/export/stream_export.py. Families group tracks by colour (The Tithe's colours, so a horn is the orange of the brass in every piece); a 'seat' override is added to the seat computed from the mix's pan and hall send (CONTRACT section 6): x = left/right, z = front (0) to back (1+), y = height above the floor. 'players' is what the stage draws: the string sections the instruments model, the winds in pairs, four horns, three trumpets and trombones, one tuba, one player each for the two soloists (they stand in front: the mix seats them there), the harp, the celesta, the glockenspiel and the tubular bells, and the twenty singers of the chamber choir on a riser behind the orchestra. 'motif_name' is what the app calls the idea whose statements the score declares: the theme.",
+ "families": {
+  "bells": {"label": "Bells", "colour": "#D9ECFF", "order": 1},
+  "woodwinds": {"label": "Woodwinds", "colour": "#7CCB8F", "order": 2},
+  "brass": {"label": "Brass", "colour": "#EE7A3B", "order": 3},
+  "percussion": {"label": "Percussion", "colour": "#E0435A", "order": 4},
+  "keys": {"label": "Harp & Celesta", "colour": "#3FC8D4", "order": 5},
+  "choir": {"label": "Choir", "colour": "#B7A6F2", "order": 5.5},
+  "strings": {"label": "Strings", "colour": "#E9C46A", "order": 6}
+ },
+ "tracks": {
+  "glockenspiel": {"name": "Glockenspiel", "short": "Glock", "family": "bells", "players": 1},
+  "bells": {"name": "Tubular Bells", "short": "Bells", "family": "bells", "players": 1},
+  "flutes": {"name": "Flutes", "short": "Fl", "family": "woodwinds", "players": 2},
+  "oboes": {"name": "Oboes", "short": "Ob", "family": "woodwinds", "players": 2},
+  "clarinets": {"name": "Clarinets", "short": "Cl", "family": "woodwinds", "players": 2},
+  "bassoons": {"name": "Bassoons", "short": "Bsn", "family": "woodwinds", "players": 2},
+  "horns": {"name": "Horns", "short": "Hn", "family": "brass", "players": 4},
+  "trumpets": {"name": "Trumpets", "short": "Tpt", "family": "brass", "players": 3},
+  "trombones": {"name": "Trombones", "short": "Tbn", "family": "brass", "players": 3},
+  "tuba": {"name": "Tuba", "short": "Tba", "family": "brass", "players": 1},
+  "timpani": {"name": "Timpani", "short": "Timp", "family": "percussion", "players": 4, "seat": {"z": 0.05}},
+  "bass_drum": {"name": "Bass Drum", "short": "BD", "family": "percussion", "players": 1, "seat": {"x": 0.02}},
+  "cymbals": {"name": "Cymbals & Tam-tam", "short": "Cym", "family": "percussion", "players": 2, "seat": {"x": 0.2}},
+  "harp": {"name": "Harp", "short": "Hp", "family": "keys", "players": 1},
+  "celesta": {"name": "Celesta", "short": "Cel", "family": "keys", "players": 1, "seat": {"x": 0.12}},
+  "choir": {"name": "Chamber Choir", "short": "Choir", "family": "choir", "players": 20, "seat": {"y": 0.16}},
+  "solo_violin": {"name": "Solo Violin", "short": "Vln solo", "family": "strings", "players": 1, "seat": {"z": -0.06}},
+  "solo_cello": {"name": "Solo Cello", "short": "Vc solo", "family": "strings", "players": 1, "seat": {"z": -0.06}},
+  "violins1": {"name": "Violins I", "short": "Vln I", "family": "strings", "players": 14},
+  "violins2": {"name": "Violins II", "short": "Vln II", "family": "strings", "players": 12},
+  "violas": {"name": "Violas", "short": "Vla", "family": "strings", "players": 10},
+  "cellos": {"name": "Cellos", "short": "Vc", "family": "strings", "players": 8},
+  "basses": {"name": "Basses", "short": "Cb", "family": "strings", "players": 6}
+ },
+ "keymaps": {
+  "cymbals": {"49": "Clash cymbals", "51": "Suspended cymbal", "52": "Tam-tam"},
+  "bass_drum": {"35": "Bass drum"}
+ },
+ "unpitched": ["cymbals", "bass_drum"],
+ "motif_name": "The theme",
+ "stem_labels": {"strings": "Strings", "soloists": "Solo violin & cello", "woodwinds": "Woodwinds", "brass": "Brass",
+                 "percussion": "Percussion", "colour": "Harp, celesta & bells", "choir": "Choir"},
+ "seat_rules": {
+  "_doc": "seat from the mix: depth = (send - send_front) / (send_back - send_front), clamped 0..1; angle = pan * angle_per_pan (radians); radius = r_front + depth * (r_back - r_front); x = radius * sin(angle) * x_stretch, z = radius * cos(angle). Seats closer than min_distance are pushed apart along x.",
+  "send_front": -14, "send_back": -4, "angle_per_pan": 1.25, "r_front": 0.3, "r_back": 1.0, "x_stretch": 1.75,
+  "no_send_depth": 0.0, "min_distance": 0.13
+ },
+ "audio": {"codec": "libopus", "bitrate_kbps": 96, "envelope_hz": 50, "envelope_floor_db": -80}
+}

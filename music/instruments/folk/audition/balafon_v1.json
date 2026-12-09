@@ -1,0 +1,63 @@
+{
+ "instrument": "balafon",
+ "tag": "v1",
+ "seconds": 50.29002083333334,
+ "dry": {
+  "lufs_integrated": -19.36956177573046,
+  "lufs_momentary_max": -15.592010115863705,
+  "peak_dbfs": -1.5,
+  "true_peak_dbtp": -1.4733040135622266,
+  "dc": [
+   -6.528930586234014e-07,
+   -4.227934256127692e-07
+  ],
+  "bands_db": {
+   "sub": -72.8985954906165,
+   "low": -42.597630309698864,
+   "low_mid": -4.328898432499546,
+   "mid": -2.0452496675965435,
+   "high": -21.903131427379115
+  },
+  "centroid_hz": 1143.5544353879711,
+  "clicks": []
+ },
+ "wet_trim_db": 0.0,
+ "marks": [
+  [
+   0.3,
+   "scale, trad mallets"
+  ],
+  [
+   7.05,
+   "scale, hard mallets"
+  ],
+  [
+   13.8,
+   "scale, soft mallets"
+  ],
+  [
+   20.55,
+   "leitmotif (rolled landing)"
+  ],
+  [
+   29.55,
+   "arpeggios, chord"
+  ],
+  [
+   37.36,
+   "three dynamics pp"
+  ],
+  [
+   39.46,
+   "three dynamics mf"
+  ],
+  [
+   41.56,
+   "three dynamics ff"
+  ],
+  [
+   44.260000000000005,
+   "crescendo roll, two mallets a fifth apart"
+  ]
+ ]
+}

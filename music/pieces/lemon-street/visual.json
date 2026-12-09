@@ -1,0 +1,35 @@
+{
+ "_doc": "How the app shows each track of Lemon Street. Read by music/export/stream_export.py. Families group tracks by colour (The Tithe's colours, so a saxophone is the green of the woodwinds in every piece); a 'seat' override is added to the seat computed from the mix's pan and hall send: x = left/right, z = front (0) to back, y = height. This band's sends all lie in front of the orchestra's front row (-14 dB), so the mix alone would put six players on one line: the overrides set the depth of a band on a small stage (the tenor in front, vibraphone and Rhodes behind it to either side, the guitar at the left edge, bass and drums at the back). 'Drums (brushes)' and 'Drums (sticks)' are ONE drummer on one kit: two tracks because the engine has one id per pair of sticks; they sit side by side. Players are people: one each. 'motif_name' is what the app calls the idea whose statements the score declares (s.motif): the head of the tune.",
+ "families": {
+  "woodwinds": {"label": "Saxophone", "colour": "#7CCB8F", "order": 1},
+  "mallets": {"label": "Vibraphone", "colour": "#D9ECFF", "order": 2},
+  "keys": {"label": "Rhodes", "colour": "#3FC8D4", "order": 3},
+  "strings": {"label": "Guitar & Bass", "colour": "#E9C46A", "order": 4},
+  "percussion": {"label": "Drums", "colour": "#E0435A", "order": 5}
+ },
+ "tracks": {
+  "sax": {"name": "Tenor Saxophone", "short": "Ten", "family": "woodwinds", "players": 1, "seat": {"z": -0.08}},
+  "vibes": {"name": "Vibraphone", "short": "Vib", "family": "mallets", "players": 1, "seat": {"z": 0.12}},
+  "rhodes": {"name": "Rhodes", "short": "Rh", "family": "keys", "players": 1, "seat": {"z": 0.12}},
+  "guitar": {"name": "Nylon Guitar", "short": "Gtr", "family": "strings", "players": 1, "seat": {"z": 0.0}},
+  "bass": {"name": "Upright Bass", "short": "Bass", "family": "strings", "players": 1, "seat": {"x": 0.24, "z": 0.34}},
+  "brushes": {"name": "Drums (brushes)", "short": "Br", "family": "percussion", "players": 1, "seat": {"x": -0.13, "z": 0.46}},
+  "sticks": {"name": "Drums (sticks)", "short": "Dr", "family": "percussion", "players": 1, "seat": {"x": 0.02, "z": 0.46}}
+ },
+ "keymaps": {
+  "brushes": {"36": "Kick", "37": "Sidestick", "38": "Snare (brush)", "42": "Hi-hat (brush)", "43": "Floor tom (brush)",
+              "44": "Hi-hat pedal", "45": "Rack tom (brush)", "65": "Ride with rivets (brush)"},
+  "sticks": {"36": "Kick", "37": "Sidestick", "38": "Snare", "41": "Floor tom 22 in", "42": "Hi-hat", "43": "Floor tom 18 in",
+             "44": "Hi-hat pedal", "46": "Hi-hat open", "47": "Rack tom 15 in", "49": "Crash", "50": "Rack tom 14 in",
+             "51": "Ride", "57": "Crash with rivets", "59": "Ride, crashed"}
+ },
+ "unpitched": ["brushes", "sticks"],
+ "motif_name": "The tune",
+ "stem_labels": {"lead": "Tenor", "vibes": "Vibraphone", "chords": "Guitar & Rhodes", "bass": "Bass", "drums": "Drums"},
+ "seat_rules": {
+  "_doc": "seat from the mix: depth = (send - send_front) / (send_back - send_front), clamped 0..1; angle = pan * angle_per_pan (radians); radius = r_front + depth * (r_back - r_front); x = radius * sin(angle) * x_stretch, z = radius * cos(angle). Seats closer than min_distance are pushed apart along x.",
+  "send_front": -14, "send_back": -4, "angle_per_pan": 1.25, "r_front": 0.3, "r_back": 1.0, "x_stretch": 1.75,
+  "no_send_depth": 0.0, "min_distance": 0.13
+ },
+ "audio": {"codec": "libopus", "bitrate_kbps": 96, "envelope_hz": 50, "envelope_floor_db": -80}
+}

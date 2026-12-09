@@ -1,0 +1,379 @@
+{
+ "instrument": "aux_percussion",
+ "tag": "v1",
+ "seconds": 131.05,
+ "dry": {
+  "lufs_integrated": -19.400302638847013,
+  "lufs_momentary_max": -13.14045491769112,
+  "peak_dbfs": -1.8055272102355957,
+  "true_peak_dbtp": -1.7999997084419865,
+  "dc": [
+   -4.852199557118818e-09,
+   1.0891393629888828e-07
+  ],
+  "bands_db": {
+   "sub": -66.06581330734267,
+   "low": -32.38971899506345,
+   "low_mid": -13.65200425589286,
+   "mid": -4.805765899720361,
+   "high": -2.064128299705325
+  },
+  "centroid_hz": 6309.705344354347,
+  "clicks": [
+   [
+    8.101,
+    23.183803534737322
+   ],
+   [
+    8.651,
+    18.260589016894315
+   ],
+   [
+    9.2,
+    19.514964588448017
+   ]
+  ]
+ },
+ "wet_trim_db": 0.0,
+ "marks": [
+  [
+   0.3,
+   "28 slapstick"
+  ],
+  [
+   2.2,
+   "30 ratchet"
+  ],
+  [
+   8.1,
+   "39 hand clap, one player"
+  ],
+  [
+   10.000000000000002,
+   "40 hand claps, a group"
+  ],
+  [
+   11.900000000000004,
+   "42 hi-hat closed"
+  ],
+  [
+   13.800000000000006,
+   "44 hi-hat pedal"
+  ],
+  [
+   15.700000000000008,
+   "46 hi-hat open"
+  ],
+  [
+   21.65000000000001,
+   "54 tambourine"
+  ],
+  [
+   27.55000000000001,
+   "55 tambourine single shake"
+  ],
+  [
+   29.450000000000014,
+   "56 cowbell"
+  ],
+  [
+   31.350000000000016,
+   "58 vibraslap"
+  ],
+  [
+   36.100000000000016,
+   "67 agogo bell high"
+  ],
+  [
+   38.75000000000001,
+   "68 agogo bell low"
+  ],
+  [
+   42.00000000000001,
+   "69 cabasa"
+  ],
+  [
+   47.9,
+   "70 maracas"
+  ],
+  [
+   53.79999999999999,
+   "73 guiro short scrape"
+  ],
+  [
+   55.69999999999998,
+   "74 guiro long scrape"
+  ],
+  [
+   58.94999999999998,
+   "75 claves"
+  ],
+  [
+   60.84999999999997,
+   "76 woodblock high"
+  ],
+  [
+   62.749999999999964,
+   "77 woodblock low"
+  ],
+  [
+   64.64999999999996,
+   "79 triangle closed"
+  ],
+  [
+   66.54999999999995,
+   "80 triangle damped"
+  ],
+  [
+   68.44999999999995,
+   "81 triangle open"
+  ],
+  [
+   81.39999999999993,
+   "82 shaker"
+  ],
+  [
+   87.29999999999993,
+   "83 sleigh bells"
+  ],
+  [
+   95.14999999999992,
+   "groove 100 BPM"
+  ]
+ ],
+ "events": {
+  "every_key_alone": 84,
+  "groove": 371
+ },
+ "bus_limiter_gain_reduction_db": -4.11,
+ "levels": {
+  "28": {
+   "name": "slapstick (whip)",
+   "hit_level_db": -10.45,
+   "roll_level_db": null,
+   "distinct_takes_per_layer": [
+    2,
+    2
+   ]
+  },
+  "30": {
+   "name": "ratchet (hit = one short crank)",
+   "hit_level_db": -1.37,
+   "roll_level_db": 0.0,
+   "distinct_takes_per_layer": [
+    2
+   ]
+  },
+  "39": {
+   "name": "hand clap, one player",
+   "hit_level_db": -11.01,
+   "roll_level_db": null,
+   "distinct_takes_per_layer": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "40": {
+   "name": "hand claps, a group",
+   "hit_level_db": -5.57,
+   "roll_level_db": null,
+   "distinct_takes_per_layer": [
+    6
+   ]
+  },
+  "42": {
+   "name": "hi-hat closed",
+   "hit_level_db": 0.0,
+   "roll_level_db": null,
+   "distinct_takes_per_layer": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  "44": {
+   "name": "hi-hat pedal (foot close)",
+   "hit_level_db": -1.73,
+   "roll_level_db": null,
+   "distinct_takes_per_layer": [
+    2
+   ]
+  },
+  "46": {
+   "name": "hi-hat open",
+   "hit_level_db": 0.0,
+   "roll_level_db": null,
+   "distinct_takes_per_layer": [
+    2
+   ]
+  },
+  "54": {
+   "name": "tambourine (hit = struck, roll = shake roll)",
+   "hit_level_db": 0.0,
+   "roll_level_db": 0.0,
+   "distinct_takes_per_layer": [
+    2,
+    2
+   ]
+  },
+  "55": {
+   "name": "tambourine single shake (jingles only)",
+   "hit_level_db": 0.0,
+   "roll_level_db": null,
+   "distinct_takes_per_layer": [
+    2
+   ]
+  },
+  "56": {
+   "name": "cowbell",
+   "hit_level_db": -4.98,
+   "roll_level_db": null,
+   "distinct_takes_per_layer": [
+    1,
+    1,
+    2,
+    2
+   ]
+  },
+  "58": {
+   "name": "vibraslap",
+   "hit_level_db": 0.0,
+   "roll_level_db": null,
+   "distinct_takes_per_layer": [
+    4
+   ]
+  },
+  "67": {
+   "name": "agogo bell high",
+   "hit_level_db": -0.95,
+   "roll_level_db": null,
+   "distinct_takes_per_layer": [
+    1,
+    1,
+    1
+   ]
+  },
+  "68": {
+   "name": "agogo bell low",
+   "hit_level_db": 0.0,
+   "roll_level_db": null,
+   "distinct_takes_per_layer": [
+    1,
+    1
+   ]
+  },
+  "69": {
+   "name": "cabasa (hit = one twist)",
+   "hit_level_db": 0.0,
+   "roll_level_db": 0.0,
+   "distinct_takes_per_layer": [
+    2,
+    2
+   ]
+  },
+  "70": {
+   "name": "maracas (hit = one shake)",
+   "hit_level_db": -6.96,
+   "roll_level_db": -2.44,
+   "distinct_takes_per_layer": [
+    4
+   ]
+  },
+  "73": {
+   "name": "guiro short scrape",
+   "hit_level_db": 0.0,
+   "roll_level_db": null,
+   "distinct_takes_per_layer": [
+    5
+   ]
+  },
+  "74": {
+   "name": "guiro long scrape",
+   "hit_level_db": 0.0,
+   "roll_level_db": null,
+   "distinct_takes_per_layer": [
+    2
+   ]
+  },
+  "75": {
+   "name": "claves",
+   "hit_level_db": -7.99,
+   "roll_level_db": null,
+   "distinct_takes_per_layer": [
+    1,
+    1,
+    2
+   ]
+  },
+  "76": {
+   "name": "woodblock high",
+   "hit_level_db": -3.56,
+   "roll_level_db": null,
+   "distinct_takes_per_layer": [
+    2,
+    2,
+    1,
+    2
+   ]
+  },
+  "77": {
+   "name": "woodblock low",
+   "hit_level_db": -3.17,
+   "roll_level_db": null,
+   "distinct_takes_per_layer": [
+    2,
+    2,
+    1,
+    2
+   ]
+  },
+  "79": {
+   "name": "triangle closed (fully muted, a dry tick)",
+   "hit_level_db": -5.2,
+   "roll_level_db": null,
+   "distinct_takes_per_layer": [
+    2,
+    2
+   ]
+  },
+  "80": {
+   "name": "triangle damped (muted by the hand, a short ping)",
+   "hit_level_db": 0.0,
+   "roll_level_db": null,
+   "distinct_takes_per_layer": [
+    2,
+    2
+   ]
+  },
+  "81": {
+   "name": "triangle open",
+   "hit_level_db": 0.0,
+   "roll_level_db": 0.0,
+   "distinct_takes_per_layer": [
+    2,
+    2
+   ]
+  },
+  "82": {
+   "name": "shaker (hit = one shake; accent when loud)",
+   "hit_level_db": -2.15,
+   "roll_level_db": null,
+   "distinct_takes_per_layer": [
+    2,
+    2,
+    2
+   ]
+  },
+  "83": {
+   "name": "sleigh bells (hit = one shake)",
+   "hit_level_db": 0.0,
+   "roll_level_db": 0.0,
+   "distinct_takes_per_layer": [
+    2
+   ]
+  }
+ }
+}

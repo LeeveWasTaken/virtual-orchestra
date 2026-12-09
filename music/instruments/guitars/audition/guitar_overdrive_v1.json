@@ -1,0 +1,252 @@
+{
+ "instrument": "guitar_overdrive",
+ "tag": "v1",
+ "seconds": 91.8,
+ "dry": {
+  "lufs_integrated": -20.35697271077745,
+  "lufs_momentary_max": -15.435698713801324,
+  "peak_dbfs": -8.043749809265137,
+  "true_peak_dbtp": -7.980393023224609,
+  "dc": [
+   6.187979342966771e-07,
+   6.187979342966771e-07
+  ],
+  "bands_db": {
+   "sub": -39.60095687069833,
+   "low": -10.028979926911273,
+   "low_mid": -4.226326022111262,
+   "mid": -2.9417756937787827,
+   "high": -18.326198176880155
+  },
+  "centroid_hz": 1232.3779070101464,
+  "clicks": []
+ },
+ "wet_trim_db": 0.0,
+ "marks": [
+  [
+   0.3,
+   "crunch: touched (vel 46)"
+  ],
+  [
+   11.3,
+   "crunch: hit (vel 112)"
+  ],
+  [
+   24.8,
+   "rhythm: power chords"
+  ],
+  [
+   33.3,
+   "rhythm: palm mutes"
+  ],
+  [
+   45.9,
+   "lead: leitmotif, bends and vibrato"
+  ],
+  [
+   55.4,
+   "lead: run with hammer-ons"
+  ],
+  [
+   62.1,
+   "riff p (vel 40)"
+  ],
+  [
+   67.69999999999999,
+   "riff mf (vel 80)"
+  ],
+  [
+   73.29999999999998,
+   "riff ff (vel 118)"
+  ],
+  [
+   79.29999999999998,
+   "Dm chord: crunch"
+  ],
+  [
+   82.29999999999998,
+   "Dm chord: rhythm"
+  ],
+  [
+   85.29999999999998,
+   "Dm chord: lead"
+  ],
+  [
+   88.29999999999998,
+   "D5: lead + noise"
+  ]
+ ],
+ "guitar": {
+  "notes": 403,
+  "limiter_gain_reduction_db": 0.0,
+  "strings": {
+   "1": 42,
+   "2": 73,
+   "3": 84,
+   "4": 84,
+   "5": 99,
+   "6": 21
+  },
+  "takes_used": 165,
+  "layers": {
+   "f": 247,
+   "mf": 91,
+   "p": 65
+  },
+  "slurred_notes": 11,
+  "notes_ended_by_a_new_pluck": 397
+ },
+ "amplifier": {
+  "sections": [
+   {
+    "section": "crunch: touched (vel 46)",
+    "sound": "crunch",
+    "strokes": 32,
+    "lufs_momentary_max": -23.14,
+    "compression_db": 1.8,
+    "stroke_gain_db": [
+     -4.46,
+     -1.44
+    ]
+   },
+   {
+    "section": "crunch: hit (vel 112)",
+    "sound": "crunch",
+    "strokes": 25,
+    "lufs_momentary_max": -15.44,
+    "compression_db": 5.5,
+    "stroke_gain_db": [
+     -3.81,
+     -1.46
+    ]
+   },
+   {
+    "section": "rhythm: power chords",
+    "sound": "rhythm",
+    "strokes": 13,
+    "lufs_momentary_max": -17.84,
+    "compression_db": 16.3,
+    "stroke_gain_db": [
+     -6.8,
+     -4.71
+    ]
+   },
+   {
+    "section": "rhythm: palm mutes",
+    "sound": "rhythm",
+    "strokes": 61,
+    "lufs_momentary_max": -17.34,
+    "compression_db": 14.6,
+    "stroke_gain_db": [
+     -7.32,
+     -5.36
+    ]
+   },
+   {
+    "section": "lead: leitmotif, bends and vibrato",
+    "sound": "lead",
+    "strokes": 9,
+    "lufs_momentary_max": -18.73,
+    "compression_db": 29.7,
+    "stroke_gain_db": [
+     -8.1,
+     -7.46
+    ]
+   },
+   {
+    "section": "lead: run with hammer-ons",
+    "sound": "lead",
+    "strokes": 17,
+    "lufs_momentary_max": -19.33,
+    "compression_db": 29.9,
+    "stroke_gain_db": [
+     -9.54,
+     -7.35
+    ]
+   },
+   {
+    "section": "riff p (vel 40)",
+    "sound": "rhythm",
+    "strokes": 12,
+    "lufs_momentary_max": -22.91,
+    "compression_db": 6.3,
+    "stroke_gain_db": [
+     -7.41,
+     -6.01
+    ]
+   },
+   {
+    "section": "riff mf (vel 80)",
+    "sound": "rhythm",
+    "strokes": 12,
+    "lufs_momentary_max": -19.32,
+    "compression_db": 12.1,
+    "stroke_gain_db": [
+     -8.14,
+     -5.96
+    ]
+   },
+   {
+    "section": "riff ff (vel 118)",
+    "sound": "rhythm",
+    "strokes": 12,
+    "lufs_momentary_max": -17.3,
+    "compression_db": 17.4,
+    "stroke_gain_db": [
+     -6.24,
+     -4.89
+    ]
+   },
+   {
+    "section": "Dm chord: crunch",
+    "sound": "crunch",
+    "strokes": 1,
+    "lufs_momentary_max": -16.72,
+    "compression_db": 4.3,
+    "stroke_gain_db": [
+     -2.21,
+     -2.21
+    ]
+   },
+   {
+    "section": "Dm chord: rhythm",
+    "sound": "rhythm",
+    "strokes": 1,
+    "lufs_momentary_max": -17.2,
+    "compression_db": 13.7,
+    "stroke_gain_db": [
+     -5.93,
+     -5.93
+    ]
+   },
+   {
+    "section": "Dm chord: lead",
+    "sound": "lead",
+    "strokes": 1,
+    "lufs_momentary_max": -19.3,
+    "compression_db": 28.3,
+    "stroke_gain_db": [
+     -7.75,
+     -7.75
+    ]
+   },
+   {
+    "section": "D5: lead + noise",
+    "sound": "lead",
+    "strokes": 1,
+    "lufs_momentary_max": -19.2,
+    "compression_db": 29.2,
+    "stroke_gain_db": [
+     -7.25,
+     -7.25
+    ]
+   }
+  ],
+  "amp_version": "a1",
+  "alias_floor_top_note_db": {
+   "crunch": -151.1,
+   "rhythm": -125.6,
+   "lead": -110.4
+  }
+ }
+}

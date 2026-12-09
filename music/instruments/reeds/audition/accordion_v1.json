@@ -1,0 +1,75 @@
+{
+ "instrument": "accordion",
+ "tag": "v1",
+ "seconds": 98.403125,
+ "dry": {
+  "lufs_integrated": -18.376746163589058,
+  "lufs_momentary_max": -9.107662757948827,
+  "peak_dbfs": -2.906233787536621,
+  "true_peak_dbtp": -2.810531309939392,
+  "dc": [
+   1.2179679267399404e-07,
+   1.2179679267399404e-07
+  ],
+  "bands_db": {
+   "sub": -33.528637639952954,
+   "low": -13.845053492038662,
+   "low_mid": -2.7159577941464894,
+   "mid": -3.877989042563892,
+   "high": -18.610051041461848
+  },
+  "centroid_hz": 1012.7924675969689,
+  "clicks": []
+ },
+ "wet_trim_db": 0.0,
+ "marks": [
+  [
+   0.3,
+   "scale C3-C6"
+  ],
+  [
+   8.01875,
+   "bass scale E1-E2"
+  ],
+  [
+   11.51875,
+   "chords"
+  ],
+  [
+   18.71875,
+   "chord swell"
+  ],
+  [
+   25.91875,
+   "long note swell"
+  ],
+  [
+   32.11875,
+   "waltz (dry)"
+  ],
+  [
+   45.31875,
+   "waltz (musette)"
+  ],
+  [
+   58.518750000000004,
+   "musette / tremolo / swing"
+  ],
+  [
+   66.51875,
+   "phrase pp (v40)"
+  ],
+  [
+   75.21875,
+   "phrase mf (v80)"
+  ],
+  [
+   83.91875,
+   "phrase ff (v120)"
+  ],
+  [
+   92.61875,
+   "marcato, staccato"
+  ]
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "instrument": "banjo",
+ "tag": "v1",
+ "seconds": 54.01272916666667,
+ "dry": {
+  "lufs_integrated": -18.470439020793094,
+  "lufs_momentary_max": -13.274299023384241,
+  "peak_dbfs": -1.5,
+  "true_peak_dbtp": -1.4851114307311328,
+  "dc": [
+   1.4601742277897359e-05,
+   1.6674259403772835e-05
+  ],
+  "bands_db": {
+   "sub": -45.52237181105284,
+   "low": -9.041228745237785,
+   "low_mid": -0.9058955736348238,
+   "mid": -11.986382547283023,
+   "high": -36.370125850125234
+  },
+  "centroid_hz": 486.5557539382831,
+  "clicks": []
+ },
+ "wet_trim_db": -0.6976517771765578,
+ "marks": [
+  [
+   0.3,
+   "scale E2-D5 (each note stopped by the next on its string)"
+  ],
+  [
+   8.879999999999999,
+   "arpeggio, let ring"
+  ],
+  [
+   12.479999999999999,
+   "strums: down down-up -up down-up (G C D7 G)"
+  ],
+  [
+   21.679999999999996,
+   "one slow strum down, one up (35 ms a string)"
+  ],
+  [
+   25.08,
+   "picked pattern over strings 4-3-2-1, sixteenths at 132, let ring (G C D7 G)"
+  ],
+  [
+   33.552727272727275,
+   "the same phrase, velocity 36 (p)"
+  ],
+  [
+   37.23272727272727,
+   "the same phrase, velocity 76 (mf)"
+  ],
+  [
+   40.91272727272726,
+   "the same phrase, velocity 118 (ff)"
+  ],
+  [
+   44.59272727272725,
+   "the same phrase, damped (staccato)"
+  ],
+  [
+   48.272727272727245,
+   "one note eight times, rising velocity"
+  ],
+  [
+   51.51272727272725,
+   "last chord, let ring"
+  ]
+ ]
+}

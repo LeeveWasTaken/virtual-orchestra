@@ -1,0 +1,51 @@
+# The Far Shore: a symphonic poem for orchestra, two soloists and wordless choir. The first original for the whole
+# orchestra, composed with the composition kit (music/compose) and mixed by the streaming mixer. One unit ("main").
+# Read by music/vo.py.
+id = "the-far-shore"
+title = "The Far Shore"
+subtitle = "a symphonic poem"
+composer = "Claude (virtual orchestra)"
+kind = "original"            # composed here
+loop = false                 # it ends: a solo violin leaves the call open on a high A
+length_seconds = 397.11      # the music (134 bars); the unit is longer by the last notes' ring and the hall
+key = "D major"              # the storm is in D minor, the stillness in B-flat major
+mixer = "stream"             # music/mix/stream_mix.py (see mix_config.json for the profile)
+scene = "hall"               # the visualizer's room: an orchestra in a concert hall
+version = "v1"
+
+# The samples behind the 23 tracks (CREDITS.md has every library of the orchestra; VocalSet's licence asks for its
+# line wherever the choir is heard).
+[[credits]]
+what = "Chamber choir"
+source = "Julia Wilkins, Prem Seetharaman, Alison Wahl and Bryan Pardo, \"VocalSet: A Singing Voice Dataset\", Proc. ISMIR 2018, doi:10.5281/zenodo.1442513. Notes were cut from the exercises, retuned, levelled and looped; the singers are anonymous in the dataset."
+licence = "CC BY 4.0"
+
+[[credits]]
+what = "Strings, solo violin, woodwinds, brass, harp"
+source = "VS Chamber Orchestra: Community Edition (VSCO 2 CE), Versilian Studios"
+licence = "CC0 1.0"
+
+[[credits]]
+what = "Timpani, cymbals and tam-tam, bass drum, glockenspiel, tubular bells"
+source = "Versilian Community Sample Library (VCSL) and VSCO 2 CE, Versilian Studios"
+licence = "CC0 1.0"
+
+[[credits]]
+what = "Solo cello"
+source = "Karoryfer x bigcat cello, Karoryfer Samples and bigcat instruments"
+licence = "CC0 1.0"
+
+[[credits]]
+what = "Celesta"
+source = "our own synthesis (music/instruments/bells)"
+licence = "our own code"
+
+[steps]
+score = ["score.py"]             # the score as code (the kit) -> events.json + score.mid
+check = "check.py"               # playability, the form, the dynamics and the orchestration as written
+mix_config = "mix_config.json"   # merged over music/mix/stream_config.json: stems, balance, loudness
+
+[[steps.render]]                 # one dry WAV per track in music/out/the-far-shore/tracks
+events = "events.json"
+out = "tracks"
+tail = 12.0                      # the last bell and the last chord of the harp ring out

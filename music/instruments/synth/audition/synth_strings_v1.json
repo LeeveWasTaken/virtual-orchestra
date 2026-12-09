@@ -1,0 +1,73 @@
+{
+ "instrument": "synth_strings",
+ "tag": "v1",
+ "seconds": 89.8,
+ "dry": {
+  "lufs_integrated": -16.328661283315633,
+  "lufs_momentary_max": -10.885059276780039,
+  "peak_dbfs": -2.000000238418579,
+  "true_peak_dbtp": -1.9429561397466926,
+  "dc": [
+   -1.650621849935912e-07,
+   -2.5295889212138026e-07
+  ],
+  "bands_db": {
+   "sub": -48.518322954221425,
+   "low": -4.185069991383425,
+   "low_mid": -3.829423890877421,
+   "mid": -7.066302056291319,
+   "high": -21.030967723637147
+  },
+  "centroid_hz": 585.8778481329852,
+  "clicks": []
+ },
+ "wet_trim_db": 0.0,
+ "marks": [
+  [
+   0.3,
+   "scale"
+  ],
+  [
+   6.4875,
+   "chord"
+  ],
+  [
+   11.4875,
+   "crescendo"
+  ],
+  [
+   18.9875,
+   "leitmotif"
+  ],
+  [
+   30.0,
+   "progression"
+  ],
+  [
+   52.5,
+   "filter sweep"
+  ],
+  [
+   62.5,
+   "vel 40 / 80 / 120"
+  ],
+  [
+   77.5,
+   "short notes, then a swell"
+  ]
+ ],
+ "synth_extra": {
+  "limiter_gr_db": 0.6638073084137512,
+  "alias_floor_top_note_db": {
+   "strings": -124.18489909891147
+  },
+  "find_clicks_flags": 0,
+  "find_clicks_at_note_offs": 0,
+  "worst_note_off_click_score_db": 4.431519889797027,
+  "worst_junction_click_score_db": null,
+  "mono_fold_down_db": 0.7477496821895286,
+  "mono_worst_band_db": 1.038202439183091,
+  "side_mid_db": -7.515220789558089,
+  "lr_corr": 0.7020943046187379
+ }
+}

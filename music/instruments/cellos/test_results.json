@@ -1,0 +1,1014 @@
+{
+ "name": "cellos",
+ "failures": 0,
+ "rows": [
+  {
+   "check": "loudness spread sustain",
+   "value": 1.42,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min F#2 -20.4 / max C4 -19.0"
+  },
+  {
+   "check": "reference level sustain vel96",
+   "value": -19.97,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": ""
+  },
+  {
+   "check": "loudness spread legato",
+   "value": 1.42,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min F#2 -20.4 / max C4 -19.0"
+  },
+  {
+   "check": "loudness spread tremolo",
+   "value": 0.32,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min F#3 -20.1 / max F#2 -19.8"
+  },
+  {
+   "check": "dynamic range vel30->vel120",
+   "value": 18.06,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": ""
+  },
+  {
+   "check": "peak ff (max polyphony)",
+   "value": -1.69,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "true peak ff",
+   "value": -1.68,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "peak ff single note",
+   "value": -5.71,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "DC offset",
+   "value": 5.619796463697683e-07,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": ""
+  },
+  {
+   "check": "click at note-off sustain",
+   "value": -2.06,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "onset HF score sustain",
+   "value": -23.13,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "click at note-off legato",
+   "value": -2.06,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "onset HF score legato",
+   "value": -23.13,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "click at note-off staccato",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "click at note-off pizzicato",
+   "value": -1.08,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "click at note-off tremolo",
+   "value": -0.67,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "onset HF score tremolo",
+   "value": -14.86,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "click at legato junction t=1.0",
+   "value": 1.11,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "click at legato junction t=1.8",
+   "value": 0.17,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "release sustain: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "release sustain: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "release sustain: t60 (s)",
+   "value": 0.49,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "release legato: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "release legato: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "release legato: t60 (s)",
+   "value": 0.49,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "release tremolo: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "release tremolo: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "release tremolo: t60 (s)",
+   "value": 0.44,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "deterministic (same seed, same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "out-of-range note rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "pitch(YIN) sustain C2",
+   "value": -0.14,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "measure_f0 +1.4, YIN spread 1.1"
+  },
+  {
+   "check": "pitch(YIN) sustain F2",
+   "value": 0.43,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "measure_f0 +11.6, YIN spread 4.5"
+  },
+  {
+   "check": "pitch(YIN) sustain A#2",
+   "value": 0.25,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "measure_f0 +3.9, YIN spread 3.1"
+  },
+  {
+   "check": "pitch(YIN) sustain D#3",
+   "value": 0.99,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "measure_f0 -0.7, YIN spread 3.4"
+  },
+  {
+   "check": "pitch(YIN) sustain G#3",
+   "value": -0.27,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "measure_f0 -3.9, YIN spread 4.9"
+  },
+  {
+   "check": "pitch(YIN) sustain C#4",
+   "value": -0.64,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "measure_f0 -0.8, YIN spread 7.7"
+  },
+  {
+   "check": "pitch(YIN) sustain F#4",
+   "value": 0.42,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "measure_f0 +0.1, YIN spread 4.7"
+  },
+  {
+   "check": "pitch(YIN) sustain B4",
+   "value": 0.86,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "measure_f0 +0.9, YIN spread 5.3"
+  },
+  {
+   "check": "pitch(YIN) sustain E5",
+   "value": 0.95,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "measure_f0 -0.3, YIN spread 7.9"
+  },
+  {
+   "check": "pitch(YIN) sustain G5",
+   "value": 0.84,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "measure_f0 +0.6, YIN spread 7.1"
+  },
+  {
+   "check": "pitch(YIN) legato C2",
+   "value": -0.14,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "measure_f0 +1.4, YIN spread 1.1"
+  },
+  {
+   "check": "pitch(YIN) legato F2",
+   "value": 0.43,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "measure_f0 +11.6, YIN spread 4.5"
+  },
+  {
+   "check": "pitch(YIN) legato A#2",
+   "value": 0.25,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "measure_f0 +3.9, YIN spread 3.1"
+  },
+  {
+   "check": "pitch(YIN) legato D#3",
+   "value": 0.99,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "measure_f0 -0.7, YIN spread 3.4"
+  },
+  {
+   "check": "pitch(YIN) legato G#3",
+   "value": -0.27,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "measure_f0 -3.9, YIN spread 4.9"
+  },
+  {
+   "check": "pitch(YIN) legato C#4",
+   "value": -0.64,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "measure_f0 -0.8, YIN spread 7.7"
+  },
+  {
+   "check": "pitch(YIN) legato F#4",
+   "value": 0.42,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "measure_f0 +0.1, YIN spread 4.7"
+  },
+  {
+   "check": "pitch(YIN) legato B4",
+   "value": 0.86,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "measure_f0 +0.9, YIN spread 5.3"
+  },
+  {
+   "check": "pitch(YIN) legato E5",
+   "value": 0.95,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "measure_f0 -0.3, YIN spread 7.9"
+  },
+  {
+   "check": "pitch(YIN) legato G5",
+   "value": 0.84,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "measure_f0 +0.6, YIN spread 7.1"
+  },
+  {
+   "check": "pitch(YIN) staccato C2",
+   "value": 1.84,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "measure_f0 -4.0, YIN spread 9.3"
+  },
+  {
+   "check": "pitch(YIN) staccato F2",
+   "value": 0.06,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "measure_f0 -5.5, YIN spread 4.5"
+  },
+  {
+   "check": "pitch(YIN) staccato A#2",
+   "value": -0.01,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "measure_f0 -13.1, YIN spread 3.9"
+  },
+  {
+   "check": "pitch(YIN) staccato D#3",
+   "value": 0.62,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "measure_f0 -24.0, YIN spread 4.1"
+  },
+  {
+   "check": "pitch(YIN) staccato G#3",
+   "value": 0.04,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "measure_f0 +1.9, YIN spread 1.4"
+  },
+  {
+   "check": "pitch(YIN) staccato C#4",
+   "value": 0.42,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "measure_f0 +9.2, YIN spread 4.3"
+  },
+  {
+   "check": "pitch(YIN) staccato F#4",
+   "value": 0.25,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "measure_f0 -12.0, YIN spread 5.0"
+  },
+  {
+   "check": "pitch(YIN) staccato B4",
+   "value": -0.01,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "measure_f0 -6.4, YIN spread 2.9"
+  },
+  {
+   "check": "pitch(YIN) staccato E5",
+   "value": -0.32,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "measure_f0 +6.2, YIN spread 6.6"
+  },
+  {
+   "check": "pitch(YIN) staccato G5",
+   "value": -0.01,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "measure_f0 -10.8, YIN spread 3.0"
+  },
+  {
+   "check": "pitch(YIN) pizzicato C2",
+   "value": -0.39,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "measure_f0 -4.7, YIN spread 6.3"
+  },
+  {
+   "check": "pitch(YIN) pizzicato F2",
+   "value": 0.17,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "measure_f0 -16.3, YIN spread 8.8"
+  },
+  {
+   "check": "pitch(YIN) pizzicato A#2",
+   "value": 0.04,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "measure_f0 +0.1, YIN spread 10.6"
+  },
+  {
+   "check": "pitch(YIN) pizzicato D#3",
+   "value": 0.81,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "measure_f0 +14.1, YIN spread 9.4"
+  },
+  {
+   "check": "pitch(YIN) pizzicato G#3",
+   "value": -0.56,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "measure_f0 +11.3, YIN spread 8.4"
+  },
+  {
+   "check": "pitch(YIN) pizzicato C#4",
+   "value": -1.14,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "measure_f0 -27.1, YIN spread 6.4"
+  },
+  {
+   "check": "pitch(YIN) pizzicato F#4",
+   "value": -0.84,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "measure_f0 +14.2, YIN spread 13.6"
+  },
+  {
+   "check": "pitch(YIN) pizzicato B4",
+   "value": -0.15,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "measure_f0 -2.7, YIN spread 10.0"
+  },
+  {
+   "check": "pitch(YIN) pizzicato E5",
+   "value": -0.68,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "measure_f0 +3.2, YIN spread 9.6"
+  },
+  {
+   "check": "pitch(YIN) pizzicato G5",
+   "value": 0.26,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "measure_f0 -6.3, YIN spread 8.6"
+  },
+  {
+   "check": "pitch(YIN) tremolo C2",
+   "value": -1.81,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "measure_f0 +11.2, YIN spread 6.2"
+  },
+  {
+   "check": "pitch(YIN) tremolo F2",
+   "value": -0.14,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "measure_f0 +40.1, YIN spread 6.5"
+  },
+  {
+   "check": "pitch(YIN) tremolo A#2",
+   "value": 1.03,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "measure_f0 -12.8, YIN spread 5.1"
+  },
+  {
+   "check": "pitch(YIN) tremolo D#3",
+   "value": -4.13,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "measure_f0 +12.3, YIN spread 7.0"
+  },
+  {
+   "check": "pitch(YIN) tremolo G#3",
+   "value": -0.35,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "measure_f0 -50.8, YIN spread 2.8"
+  },
+  {
+   "check": "pitch(YIN) tremolo C#4",
+   "value": 0.81,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "measure_f0 -15.2, YIN spread 3.0"
+  },
+  {
+   "check": "pitch(YIN) tremolo F#4",
+   "value": 0.32,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "measure_f0 -9.9, YIN spread 3.8"
+  },
+  {
+   "check": "pitch(YIN) tremolo B4",
+   "value": 0.56,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "measure_f0 +29.0, YIN spread 4.5"
+  },
+  {
+   "check": "pitch(YIN) tremolo E5",
+   "value": 0.26,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "measure_f0 -13.7, YIN spread 6.8"
+  },
+  {
+   "check": "pitch(YIN) tremolo G5",
+   "value": 1.04,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "measure_f0 -13.3, YIN spread 6.5"
+  },
+  {
+   "check": "pitch(YIN) worst |cents|",
+   "value": 4.13,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "estimator validation: YIN RMS error (synthetic sections)",
+   "value": 1.05,
+   "ok": true,
+   "limit": "<= 2.5 cents",
+   "info": "max 2.7"
+  },
+  {
+   "check": "estimator validation: measure_f0 RMS error",
+   "value": 6.48,
+   "ok": null,
+   "limit": "",
+   "info": "max 12.4 cents"
+  },
+  {
+   "check": "loudness spread staccato",
+   "value": 0.57,
+   "ok": true,
+   "limit": "<= 6 dB",
+   "info": "min A4 -24.5 / max F#4 -23.9"
+  },
+  {
+   "check": "single-note level staccato vel96 (median)",
+   "value": -24.25,
+   "ok": null,
+   "limit": "",
+   "info": "LUFS(M max)"
+  },
+  {
+   "check": "reference level staccato: line of eighths vel96",
+   "value": -20.84,
+   "ok": true,
+   "limit": "-21.0+-2 LUFS(M max)",
+   "info": "short notes are calibrated as a running line (README)"
+  },
+  {
+   "check": "dynamic range staccato vel30->vel120",
+   "value": 15.41,
+   "ok": true,
+   "limit": ">= 10 dB",
+   "info": ""
+  },
+  {
+   "check": "timbre staccato: centroid ratio vel120/vel30 (D3)",
+   "value": 1.26,
+   "ok": true,
+   "limit": ">= 1.2",
+   "info": ""
+  },
+  {
+   "check": "timbre staccato: centroid ratio vel120/vel30 (D2)",
+   "value": 1.3,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "timbre staccato: centroid ratio vel120/vel30 (D4)",
+   "value": 1.83,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "peak ff staccato (chord + run)",
+   "value": -3.36,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "true peak ff staccato",
+   "value": -3.33,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "release staccato: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "loudness spread pizzicato",
+   "value": 0.62,
+   "ok": true,
+   "limit": "<= 6 dB",
+   "info": "min A4 -25.6 / max D#4 -25.0"
+  },
+  {
+   "check": "single-note level pizzicato vel96 (median)",
+   "value": -25.31,
+   "ok": null,
+   "limit": "",
+   "info": "LUFS(M max)"
+  },
+  {
+   "check": "reference level pizzicato: line of eighths vel96",
+   "value": -22.02,
+   "ok": true,
+   "limit": "-22.0+-2 LUFS(M max)",
+   "info": "short notes are calibrated as a running line (README)"
+  },
+  {
+   "check": "dynamic range pizzicato vel30->vel120",
+   "value": 16.96,
+   "ok": true,
+   "limit": ">= 10 dB",
+   "info": ""
+  },
+  {
+   "check": "timbre pizzicato: centroid ratio vel120/vel30 (D3)",
+   "value": 1.23,
+   "ok": true,
+   "limit": ">= 1.2",
+   "info": ""
+  },
+  {
+   "check": "timbre pizzicato: centroid ratio vel120/vel30 (D2)",
+   "value": 0.7,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "timbre pizzicato: centroid ratio vel120/vel30 (D4)",
+   "value": 1.18,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "peak ff pizzicato (chord + run)",
+   "value": -2.28,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "true peak ff pizzicato",
+   "value": -2.28,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "release pizzicato: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "timbre sustain: centroid ratio vel120/vel30",
+   "value": 1.29,
+   "ok": true,
+   "limit": ">= 1.25",
+   "info": ""
+  },
+  {
+   "check": "staccato attack (PAT) on the grid: mean offset",
+   "value": -0.0,
+   "ok": true,
+   "limit": "|ms|<=1.5",
+   "info": "80 notes, all round robins, 5 registers, vel 55..112"
+  },
+  {
+   "check": "staccato attack (PAT) spread (std)",
+   "value": 0.29,
+   "ok": true,
+   "limit": "<= 2 ms",
+   "info": ""
+  },
+  {
+   "check": "staccato attack (PAT) worst |offset|",
+   "value": 1.88,
+   "ok": true,
+   "limit": "<= 5 ms",
+   "info": ""
+  },
+  {
+   "check": "staccato energy start (bow scrape) before the grid",
+   "value": -45.05,
+   "ok": true,
+   "limit": ">= -74 ms and <= 0",
+   "info": "mean -31.7, latest -16.6 ms"
+  },
+  {
+   "check": "staccato -6 dB point (10 ms env) after grid: mean / std (ms)",
+   "value": "25.4 / 14.5",
+   "ok": null,
+   "limit": "",
+   "info": "where the body of the stroke peaks"
+  },
+  {
+   "check": "ostinato 16ths: attack (PAT) vs grid, worst |offset|",
+   "value": 0.04,
+   "ok": true,
+   "limit": "<= 5 ms",
+   "info": "mean +0.00 std 0.01 ms, 64 notes, chokes + RR active"
+  },
+  {
+   "check": "ostinato 16ths: HF-band attack detector on the mix, std vs grid (ms)",
+   "value": 8.66,
+   "ok": null,
+   "limit": "",
+   "info": "mean -11.3 ms; a perceptual proxy, blurred by the previous note's ring"
+  },
+  {
+   "check": "ostinato evenness: peak-level std at equal velocity",
+   "value": 1.29,
+   "ok": true,
+   "limit": "<= 1.6 dB",
+   "info": "accent (108) vs 88: +2.4 dB"
+  },
+  {
+   "check": "ostinato: isolated HF spikes (find_clicks)",
+   "value": 0,
+   "ok": null,
+   "limit": "",
+   "info": "attacks are expected to register"
+  },
+  {
+   "check": "repeated D3 staccato: adjacent-note waveform correlation max",
+   "value": 0.472,
+   "ok": true,
+   "limit": "< 0.97 (never the same sample twice)",
+   "info": "mean 0.20"
+  },
+  {
+   "check": "repeated D3 staccato: distinct recordings in 16 notes",
+   "value": 7,
+   "ok": true,
+   "limit": ">= 4",
+   "info": ""
+  },
+  {
+   "check": "20 s sustain D3 vel96: slow level range",
+   "value": 2.94,
+   "ok": true,
+   "limit": "<= 4 dB (1 s avg)",
+   "info": "momentary std 0.76 dB (first 6 s: 0.69)"
+  },
+  {
+   "check": "20 s sustain D3 vel96: periodicity of level (autocorr 1-6 s)",
+   "value": 0.28,
+   "ok": true,
+   "limit": "< 0.6 (no loop pulse)",
+   "info": ""
+  },
+  {
+   "check": "20 s sustain D3 vel96: clicks in the held note",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": ""
+  },
+  {
+   "check": "20 s sustain A2 vel50: slow level range",
+   "value": 1.87,
+   "ok": true,
+   "limit": "<= 4 dB (1 s avg)",
+   "info": "momentary std 0.63 dB (first 6 s: 0.51)"
+  },
+  {
+   "check": "20 s sustain A2 vel50: periodicity of level (autocorr 1-6 s)",
+   "value": 0.3,
+   "ok": true,
+   "limit": "< 0.6 (no loop pulse)",
+   "info": ""
+  },
+  {
+   "check": "20 s sustain A2 vel50: clicks in the held note",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": ""
+  },
+  {
+   "check": "20 s sustain E4 vel110: slow level range",
+   "value": 1.96,
+   "ok": true,
+   "limit": "<= 4 dB (1 s avg)",
+   "info": "momentary std 0.62 dB (first 6 s: 0.57)"
+  },
+  {
+   "check": "20 s sustain E4 vel110: periodicity of level (autocorr 1-6 s)",
+   "value": 0.18,
+   "ok": true,
+   "limit": "< 0.6 (no loop pulse)",
+   "info": ""
+  },
+  {
+   "check": "20 s sustain E4 vel110: clicks in the held note",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": ""
+  },
+  {
+   "check": "legato junctions: worst click score",
+   "value": 3.07,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "20 junctions"
+  },
+  {
+   "check": "legato junctions: worst level excursion at the join (dB, includes the velocity change)",
+   "value": 8.26,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "legato joins at equal velocity: worst bump",
+   "value": 4.1,
+   "ok": true,
+   "limit": "<= 4.5 dB (no re-accent)",
+   "info": "mean +1.1 dB, 21 joins, 50 ms loudness"
+  },
+  {
+   "check": "legato joins at equal velocity: worst dip",
+   "value": -3.09,
+   "ok": true,
+   "limit": ">= -4.5 dB (no hole)",
+   "info": "mean -1.7 dB"
+  },
+  {
+   "check": "sustain f: start accent over the held level (worst)",
+   "value": 2.72,
+   "ok": true,
+   "limit": "<= 3.5 dB",
+   "info": "mean 1.8 dB, 15 pitches, vel 110, 100 ms loudness"
+  },
+  {
+   "check": "crescendo pp->ff: rise",
+   "value": 16.84,
+   "ok": true,
+   "limit": ">= 15 dB",
+   "info": ""
+  },
+  {
+   "check": "crescendo pp->ff: no dips",
+   "value": 0.0,
+   "ok": true,
+   "limit": "<= 1.5 dB",
+   "info": ""
+  },
+  {
+   "check": "crescendo: brightens (centroid end/start)",
+   "value": 1.73,
+   "ok": true,
+   "limit": ">= 1.25",
+   "info": ""
+  },
+  {
+   "check": "note starts: steepest step in the first ms / the sound's own (p99, next 24 ms)",
+   "value": 1.12,
+   "ok": true,
+   "limit": "<= 1.5 (no hard edge)",
+   "info": "all 145 zones; worst sus/susvib_B3_v1_1.wav"
+  },
+  {
+   "check": "deterministic ostinato (same seed)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "seed changes the round-robin draw",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "range enforced sustain (36..79)",
+   "value": 2,
+   "ok": true,
+   "limit": "both ends rejected",
+   "info": ""
+  },
+  {
+   "check": "range enforced legato (36..79)",
+   "value": 2,
+   "ok": true,
+   "limit": "both ends rejected",
+   "info": ""
+  },
+  {
+   "check": "range enforced staccato (36..79)",
+   "value": 2,
+   "ok": true,
+   "limit": "both ends rejected",
+   "info": ""
+  },
+  {
+   "check": "range enforced pizzicato (36..79)",
+   "value": 2,
+   "ok": true,
+   "limit": "both ends rejected",
+   "info": ""
+  },
+  {
+   "check": "range enforced tremolo (36..79)",
+   "value": 2,
+   "ok": true,
+   "limit": "both ends rejected",
+   "info": ""
+  },
+  {
+   "check": "polyphony > 3 rejected",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "speed: 120 s of 16th ostinato (768 notes)",
+   "value": 2.04,
+   "ok": true,
+   "limit": "< 30 s",
+   "info": ""
+  },
+  {
+   "check": "speed: 120 s of 3-voice legato chords",
+   "value": 5.11,
+   "ok": true,
+   "limit": "< 30 s",
+   "info": ""
+  },
+  {
+   "check": "total test time (s)",
+   "value": 20.9,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  }
+ ]
+}

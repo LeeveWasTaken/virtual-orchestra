@@ -1,0 +1,59 @@
+{
+ "instrument": "folk_harp",
+ "tag": "v1",
+ "seconds": 49.44,
+ "dry": {
+  "lufs_integrated": -20.437840277454256,
+  "lufs_momentary_max": -12.508851194429726,
+  "peak_dbfs": -2.572287082672119,
+  "true_peak_dbtp": -2.5655936391725715,
+  "dc": [
+   1.176176016651754e-06,
+   2.3767280431229725e-07
+  ],
+  "bands_db": {
+   "sub": -42.9450429707978,
+   "low": -7.849557019402748,
+   "low_mid": -1.5583771987450792,
+   "mid": -8.721396899255557,
+   "high": -25.052307683114137
+  },
+  "centroid_hz": 530.9471919878523,
+  "clicks": []
+ },
+ "wet_trim_db": 0.0,
+ "marks": [
+  [
+   0.3,
+   "scale"
+  ],
+  [
+   10.21,
+   "leitmotif"
+  ],
+  [
+   19.21,
+   "arpeggios, chord"
+  ],
+  [
+   27.020000000000003,
+   "three dynamics pp"
+  ],
+  [
+   29.120000000000005,
+   "three dynamics mf"
+  ],
+  [
+   31.220000000000006,
+   "three dynamics ff"
+  ],
+  [
+   33.92000000000001,
+   "glissando, let ring (params.ring)"
+  ],
+  [
+   39.45000000000001,
+   "stopped (staccato)"
+  ]
+ ]
+}

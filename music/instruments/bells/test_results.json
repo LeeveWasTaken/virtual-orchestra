@@ -1,0 +1,1445 @@
+{
+ "name": "bells",
+ "failures": 0,
+ "seconds": 27.8,
+ "reports": [
+  {
+   "name": "celesta",
+   "failures": 0,
+   "rows": [
+    {
+     "check": "pitch sustain C4",
+     "value": 0.17,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch sustain F4",
+     "value": 0.14,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch sustain A#4",
+     "value": 0.08,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch sustain D#5",
+     "value": 0.02,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch sustain G#5",
+     "value": -0.04,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch sustain C#6",
+     "value": -0.03,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch sustain F#6",
+     "value": -0.0,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch sustain B6",
+     "value": -0.01,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch sustain E7",
+     "value": -0.0,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch sustain A7",
+     "value": -0.01,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch sustain C8",
+     "value": -0.0,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch staccato C4",
+     "value": 0.26,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch staccato F4",
+     "value": 0.32,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch staccato A#4",
+     "value": 0.2,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch staccato D#5",
+     "value": 0.23,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch staccato G#5",
+     "value": 0.26,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch staccato C#6",
+     "value": 0.15,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch staccato F#6",
+     "value": 0.1,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch staccato B6",
+     "value": 0.11,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch staccato E7",
+     "value": 0.1,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch staccato A7",
+     "value": 0.06,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch staccato C8",
+     "value": 0.06,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch hit C4",
+     "value": 0.29,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch hit F4",
+     "value": 0.31,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch hit A#4",
+     "value": 0.21,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch hit D#5",
+     "value": 0.25,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch hit G#5",
+     "value": 0.21,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch hit C#6",
+     "value": 0.11,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch hit F#6",
+     "value": 0.08,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch hit B6",
+     "value": 0.1,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch hit E7",
+     "value": 0.07,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch hit A7",
+     "value": 0.03,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch hit C8",
+     "value": 0.03,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch worst |cents|",
+     "value": 0.32,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "loudness spread sustain",
+     "value": 0.93,
+     "ok": true,
+     "limit": "<= 6.0 dB",
+     "info": "min C4 -20.9 / max F#4 -20.0"
+    },
+    {
+     "check": "reference level sustain vel96",
+     "value": -20.59,
+     "ok": true,
+     "limit": "-20.0+-2.0 LUFS(M max)",
+     "info": ""
+    },
+    {
+     "check": "dynamic range vel30->vel120",
+     "value": 15.55,
+     "ok": true,
+     "limit": ">= 10.0 dB",
+     "info": ""
+    },
+    {
+     "check": "peak ff (max polyphony)",
+     "value": -1.3,
+     "ok": true,
+     "limit": "< -1 dBFS",
+     "info": ""
+    },
+    {
+     "check": "true peak ff",
+     "value": -1.14,
+     "ok": true,
+     "limit": "< -0.5 dBTP",
+     "info": ""
+    },
+    {
+     "check": "peak ff single note",
+     "value": -10.86,
+     "ok": true,
+     "limit": "<= -3 dBFS",
+     "info": ""
+    },
+    {
+     "check": "DC offset",
+     "value": 4.327394703403493e-06,
+     "ok": true,
+     "limit": "< 1e-3 (-60 dBFS)",
+     "info": ""
+    },
+    {
+     "check": "click at note-off sustain",
+     "value": -0.82,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "onset HF score sustain",
+     "value": -3.15,
+     "ok": null,
+     "limit": "",
+     "info": "a natural attack scores high; a click is a spike"
+    },
+    {
+     "check": "click at note-off staccato",
+     "value": 0.0,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "release sustain: tail reaches silence",
+     "value": -200.0,
+     "ok": true,
+     "limit": "end < -70 dBFS",
+     "info": ""
+    },
+    {
+     "check": "release sustain: no re-swell",
+     "value": 0.0,
+     "ok": true,
+     "limit": "rise < 4 dB",
+     "info": ""
+    },
+    {
+     "check": "release sustain: t60 (s)",
+     "value": 0.35,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "deterministic (same seed, same samples)",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "out-of-range note rejected",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": ""
+    },
+    {
+     "check": "pitch sustain every semitone C4-C8 (worst)",
+     "value": 0.21,
+     "ok": true,
+     "limit": "|c|<=5",
+     "info": "G#4"
+    },
+    {
+     "check": "timbre: centroid vel120 / vel30 (C6)",
+     "value": 1.105,
+     "ok": true,
+     "limit": ">= 1.08",
+     "info": "1047 -> 1157 Hz"
+    },
+    {
+     "check": "hit C4: natural T60 (s)",
+     "value": 3.44,
+     "ok": true,
+     "limit": "0.5..4.5 s",
+     "info": ""
+    },
+    {
+     "check": "hit C4: tail fits (end level)",
+     "value": -122.0,
+     "ok": true,
+     "limit": "< -70 dBFS",
+     "info": ""
+    },
+    {
+     "check": "hit C5: natural T60 (s)",
+     "value": 2.53,
+     "ok": true,
+     "limit": "0.5..4.5 s",
+     "info": ""
+    },
+    {
+     "check": "hit C5: tail fits (end level)",
+     "value": -155.7,
+     "ok": true,
+     "limit": "< -70 dBFS",
+     "info": ""
+    },
+    {
+     "check": "hit C6: natural T60 (s)",
+     "value": 1.86,
+     "ok": true,
+     "limit": "0.5..4.5 s",
+     "info": ""
+    },
+    {
+     "check": "hit C6: tail fits (end level)",
+     "value": -200.0,
+     "ok": true,
+     "limit": "< -70 dBFS",
+     "info": ""
+    },
+    {
+     "check": "hit C7: natural T60 (s)",
+     "value": 1.29,
+     "ok": true,
+     "limit": "0.5..4.5 s",
+     "info": ""
+    },
+    {
+     "check": "hit C7: tail fits (end level)",
+     "value": -200.0,
+     "ok": true,
+     "limit": "< -70 dBFS",
+     "info": ""
+    },
+    {
+     "check": "hit C8: natural T60 (s)",
+     "value": 1.01,
+     "ok": true,
+     "limit": "0.5..4.5 s",
+     "info": ""
+    },
+    {
+     "check": "hit C8: tail fits (end level)",
+     "value": -200.0,
+     "ok": true,
+     "limit": "< -70 dBFS",
+     "info": ""
+    },
+    {
+     "check": "hit: T60 shortens up the range (C4 > C6 > C8)",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "damper C4: drop 0.5 s after note-off",
+     "value": 75.7,
+     "ok": true,
+     "limit": ">= 30 dB",
+     "info": ""
+    },
+    {
+     "check": "damper C6: drop 0.5 s after note-off",
+     "value": 149.4,
+     "ok": true,
+     "limit": ">= 30 dB",
+     "info": ""
+    },
+    {
+     "check": "damper C8: drop 0.5 s after note-off",
+     "value": 120.4,
+     "ok": true,
+     "limit": ">= 30 dB",
+     "info": ""
+    },
+    {
+     "check": "clicks away from onsets (re-strikes + phrase)",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": "[]"
+    },
+    {
+     "check": "limiter idle: single note vel127",
+     "value": 0.0,
+     "ok": true,
+     "limit": "0 dB",
+     "info": ""
+    },
+    {
+     "check": "limiter idle: 4-note chord vel100",
+     "value": 0.0,
+     "ok": true,
+     "limit": "0 dB",
+     "info": ""
+    },
+    {
+     "check": "limiter gain reduction: 8-note fff chord (dB)",
+     "value": 4.6,
+     "ok": null,
+     "limit": "",
+     "info": "documented exception handler"
+    },
+    {
+     "check": "9 simultaneous notes rejected",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": ""
+    },
+    {
+     "check": "coin motif D7 vel52 hit: pitch",
+     "value": 0.04,
+     "ok": true,
+     "limit": "|c|<=5",
+     "info": ""
+    },
+    {
+     "check": "coin motif A7 vel52 hit: pitch",
+     "value": 0.03,
+     "ok": true,
+     "limit": "|c|<=5",
+     "info": ""
+    },
+    {
+     "check": "coin motif A#7 vel52 hit: pitch",
+     "value": 0.02,
+     "ok": true,
+     "limit": "|c|<=5",
+     "info": ""
+    },
+    {
+     "check": "render speed: 120 s of 4-voice eighths (1536 notes)",
+     "value": 3.8,
+     "ok": true,
+     "limit": "< 40 s",
+     "info": ""
+    }
+   ]
+  },
+  {
+   "name": "glockenspiel",
+   "failures": 0,
+   "rows": [
+    {
+     "check": "pitch sustain G5",
+     "value": 0.05,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch sustain C6",
+     "value": 0.07,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch sustain F6",
+     "value": 0.03,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch sustain A#6",
+     "value": 0.15,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch sustain D#7",
+     "value": 0.17,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch sustain G#7",
+     "value": 0.07,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch sustain C8",
+     "value": -0.16,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch hit G5",
+     "value": -0.06,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch hit C6",
+     "value": 0.06,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch hit F6",
+     "value": -0.04,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch hit A#6",
+     "value": 0.05,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch hit D#7",
+     "value": 0.0,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch hit G#7",
+     "value": 0.0,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch hit C8",
+     "value": -0.12,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch worst |cents|",
+     "value": 0.17,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "loudness spread sustain",
+     "value": 0.6,
+     "ok": true,
+     "limit": "<= 6.0 dB",
+     "info": "min C8 -20.6 / max A#6 -20.0"
+    },
+    {
+     "check": "reference level sustain vel96",
+     "value": -20.01,
+     "ok": true,
+     "limit": "-20.0+-2.0 LUFS(M max)",
+     "info": ""
+    },
+    {
+     "check": "dynamic range vel30->vel120",
+     "value": 14.91,
+     "ok": true,
+     "limit": ">= 10.0 dB",
+     "info": ""
+    },
+    {
+     "check": "peak ff (max polyphony)",
+     "value": -1.8,
+     "ok": true,
+     "limit": "< -1 dBFS",
+     "info": ""
+    },
+    {
+     "check": "true peak ff",
+     "value": -1.14,
+     "ok": true,
+     "limit": "< -0.5 dBTP",
+     "info": ""
+    },
+    {
+     "check": "peak ff single note",
+     "value": -6.82,
+     "ok": true,
+     "limit": "<= -3 dBFS",
+     "info": ""
+    },
+    {
+     "check": "DC offset",
+     "value": 6.121430457989495e-09,
+     "ok": true,
+     "limit": "< 1e-3 (-60 dBFS)",
+     "info": ""
+    },
+    {
+     "check": "click at note-off sustain",
+     "value": -2.59,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "onset HF score sustain",
+     "value": -55.56,
+     "ok": null,
+     "limit": "",
+     "info": "a natural attack scores high; a click is a spike"
+    },
+    {
+     "check": "release sustain: tail reaches silence",
+     "value": -200.0,
+     "ok": true,
+     "limit": "end < -70 dBFS",
+     "info": ""
+    },
+    {
+     "check": "release sustain: no re-swell",
+     "value": 0.0,
+     "ok": true,
+     "limit": "rise < 4 dB",
+     "info": ""
+    },
+    {
+     "check": "release sustain: t60 (s)",
+     "value": 0.31,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "deterministic (same seed, same samples)",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "out-of-range note rejected",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": ""
+    },
+    {
+     "check": "pitch sustain every semitone G5-C8 (worst)",
+     "value": 0.1,
+     "ok": true,
+     "limit": "|c|<=5",
+     "info": "D#7"
+    },
+    {
+     "check": "timbre: centroid vel120 / vel30 (A6)",
+     "value": 2.733,
+     "ok": true,
+     "limit": ">= 1.08",
+     "info": "2782 -> 7604 Hz"
+    },
+    {
+     "check": "velocity -> level monotonic (A6, vel 20..116)",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": "-33.2 -30.5 -28.0 -25.7 -23.6 -21.6 -19.8 -18.2 -16.9"
+    },
+    {
+     "check": "round robin: repeated note differs (corr)",
+     "value": -0.197,
+     "ok": true,
+     "limit": "< 0.98",
+     "info": ""
+    },
+    {
+     "check": "hit G5: tail fits",
+     "value": -200.0,
+     "ok": true,
+     "limit": "< -70 dBFS",
+     "info": ""
+    },
+    {
+     "check": "hit G5: largest rise in the free ring (dB)",
+     "value": 0.6,
+     "ok": null,
+     "limit": "",
+     "info": "natural beating of the recorded bar (let ring, no note-off release)"
+    },
+    {
+     "check": "hit C7: tail fits",
+     "value": -200.0,
+     "ok": true,
+     "limit": "< -70 dBFS",
+     "info": ""
+    },
+    {
+     "check": "hit C7: largest rise in the free ring (dB)",
+     "value": 4.97,
+     "ok": null,
+     "limit": "",
+     "info": "natural beating of the recorded bar (let ring, no note-off release)"
+    },
+    {
+     "check": "hit C8: tail fits",
+     "value": -200.0,
+     "ok": true,
+     "limit": "< -70 dBFS",
+     "info": ""
+    },
+    {
+     "check": "hit C8: largest rise in the free ring (dB)",
+     "value": 2.12,
+     "ok": null,
+     "limit": "",
+     "info": "natural beating of the recorded bar (let ring, no note-off release)"
+    },
+    {
+     "check": "chord onset within 0..4 ms of the written time",
+     "value": 2.4,
+     "ok": true,
+     "limit": "ms",
+     "info": ""
+    },
+    {
+     "check": "limiter idle: single note vel127",
+     "value": 0.0,
+     "ok": true,
+     "limit": "0 dB",
+     "info": ""
+    },
+    {
+     "check": "limiter gain reduction: 4-note fff chord (dB)",
+     "value": 4.22,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "clicks away from onsets (phrase)",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": "[]"
+    },
+    {
+     "check": "render speed: 120 s of 2-voice eighths (768 notes)",
+     "value": 1.31,
+     "ok": true,
+     "limit": "< 40 s",
+     "info": ""
+    }
+   ]
+  },
+  {
+   "name": "music_box",
+   "failures": 0,
+   "rows": [
+    {
+     "check": "pitch hit C5",
+     "value": 0.12,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch hit F5",
+     "value": -0.05,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch hit A#5",
+     "value": 0.02,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch hit D#6",
+     "value": -0.02,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch hit G#6",
+     "value": -0.0,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch hit C#7",
+     "value": 0.0,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch hit F#7",
+     "value": -0.0,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch hit B7",
+     "value": 0.0,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch hit C8",
+     "value": -0.0,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch worst |cents|",
+     "value": 0.12,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "loudness spread hit",
+     "value": 0.05,
+     "ok": true,
+     "limit": "<= 6.0 dB",
+     "info": "min D#6 -20.0 / max C5 -20.0"
+    },
+    {
+     "check": "reference level hit vel96",
+     "value": -20.01,
+     "ok": true,
+     "limit": "-20.0+-2.0 LUFS(M max)",
+     "info": ""
+    },
+    {
+     "check": "reference level hit vel96",
+     "value": -20.01,
+     "ok": true,
+     "limit": "-20.0+-2.0 LUFS(M max)",
+     "info": ""
+    },
+    {
+     "check": "dynamic range vel30->vel120",
+     "value": 13.91,
+     "ok": true,
+     "limit": ">= 10.0 dB",
+     "info": ""
+    },
+    {
+     "check": "peak ff (max polyphony)",
+     "value": -1.3,
+     "ok": true,
+     "limit": "< -1 dBFS",
+     "info": ""
+    },
+    {
+     "check": "true peak ff",
+     "value": -1.29,
+     "ok": true,
+     "limit": "< -0.5 dBTP",
+     "info": ""
+    },
+    {
+     "check": "peak ff single note",
+     "value": -7.82,
+     "ok": true,
+     "limit": "<= -3 dBFS",
+     "info": ""
+    },
+    {
+     "check": "DC offset",
+     "value": 2.1011039125405066e-12,
+     "ok": true,
+     "limit": "< 1e-3 (-60 dBFS)",
+     "info": ""
+    },
+    {
+     "check": "release hit: tail reaches silence",
+     "value": -200.0,
+     "ok": true,
+     "limit": "end < -70 dBFS",
+     "info": ""
+    },
+    {
+     "check": "release hit: no re-swell",
+     "value": 0.0,
+     "ok": true,
+     "limit": "rise < 4 dB",
+     "info": ""
+    },
+    {
+     "check": "release hit: t60 (s)",
+     "value": 1.73,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "deterministic (same seed, same samples)",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "out-of-range note rejected",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": ""
+    },
+    {
+     "check": "pitch hit every semitone C5-C8 (worst)",
+     "value": 0.12,
+     "ok": true,
+     "limit": "|c|<=5",
+     "info": "C5"
+    },
+    {
+     "check": "timbre: centroid vel120 / vel30 (F#6)",
+     "value": 1.197,
+     "ok": true,
+     "limit": ">= 1.08",
+     "info": "1498 -> 1793 Hz"
+    },
+    {
+     "check": "C5: tail fits",
+     "value": -134.9,
+     "ok": true,
+     "limit": "< -70 dBFS",
+     "info": ""
+    },
+    {
+     "check": "C5: no re-swell",
+     "value": 0.0,
+     "ok": true,
+     "limit": "< 4 dB",
+     "info": ""
+    },
+    {
+     "check": "C8: tail fits",
+     "value": -200.0,
+     "ok": true,
+     "limit": "< -70 dBFS",
+     "info": ""
+    },
+    {
+     "check": "C8: no re-swell",
+     "value": 0.0,
+     "ok": true,
+     "limit": "< 4 dB",
+     "info": ""
+    },
+    {
+     "check": "clicks away from plucks (re-plucks + phrase)",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": "[]"
+    },
+    {
+     "check": "onset wander |max| (ms)",
+     "value": 3.1,
+     "ok": true,
+     "limit": "<= 5 ms",
+     "info": ""
+    },
+    {
+     "check": "render speed: 120 s of 3-voice eighths (1152 notes)",
+     "value": 7.01,
+     "ok": true,
+     "limit": "< 40 s",
+     "info": ""
+    }
+   ]
+  },
+  {
+   "name": "coins",
+   "failures": 0,
+   "rows": [
+    {
+     "check": "pitch worst |cents|",
+     "value": 0.0,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "loudness spread hit",
+     "value": 0.2,
+     "ok": true,
+     "limit": "<= 6.0 dB",
+     "info": "min D#4 -20.4 / max C4 -20.2"
+    },
+    {
+     "check": "reference level hit vel96",
+     "value": -20.3,
+     "ok": true,
+     "limit": "-20.0+-2.0 LUFS(M max)",
+     "info": ""
+    },
+    {
+     "check": "reference level hit vel96",
+     "value": -19.37,
+     "ok": true,
+     "limit": "-20.0+-2.0 LUFS(M max)",
+     "info": ""
+    },
+    {
+     "check": "dynamic range vel30->vel120",
+     "value": 15.83,
+     "ok": true,
+     "limit": ">= 10.0 dB",
+     "info": ""
+    },
+    {
+     "check": "peak ff (max polyphony)",
+     "value": -3.65,
+     "ok": true,
+     "limit": "< -1 dBFS",
+     "info": ""
+    },
+    {
+     "check": "true peak ff",
+     "value": -3.22,
+     "ok": true,
+     "limit": "< -0.5 dBTP",
+     "info": ""
+    },
+    {
+     "check": "peak ff single note",
+     "value": -4.05,
+     "ok": true,
+     "limit": "<= -3 dBFS",
+     "info": ""
+    },
+    {
+     "check": "DC offset",
+     "value": 8.395690265958325e-07,
+     "ok": true,
+     "limit": "< 1e-3 (-60 dBFS)",
+     "info": ""
+    },
+    {
+     "check": "release hit: tail reaches silence",
+     "value": -200.0,
+     "ok": true,
+     "limit": "end < -70 dBFS",
+     "info": ""
+    },
+    {
+     "check": "release hit: no re-swell",
+     "value": 0.0,
+     "ok": true,
+     "limit": "rise < 4 dB",
+     "info": ""
+    },
+    {
+     "check": "release hit: t60 (s)",
+     "value": 0.11,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "deterministic (same seed, same samples)",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "key 60 level vel96",
+     "value": -20.2,
+     "ok": true,
+     "limit": "-20+-3 LUFS(M max)",
+     "info": "mark tree sweep down"
+    },
+    {
+     "check": "key 60 dynamic range vel30->120",
+     "value": 20.43,
+     "ok": true,
+     "limit": ">= 10 dB",
+     "info": ""
+    },
+    {
+     "check": "key 60 brighter at vel120",
+     "value": 1.076,
+     "ok": true,
+     "limit": ">= 1.03",
+     "info": "7821 -> 8419 Hz"
+    },
+    {
+     "check": "key 60 peak vel127",
+     "value": -5.68,
+     "ok": true,
+     "limit": "<= -3 dBFS",
+     "info": ""
+    },
+    {
+     "check": "key 60 DC",
+     "value": 1.1196516945345997e-12,
+     "ok": true,
+     "limit": "< 1e-3",
+     "info": ""
+    },
+    {
+     "check": "key 60 tail fits",
+     "value": -200.0,
+     "ok": true,
+     "limit": "< -70 dBFS",
+     "info": ""
+    },
+    {
+     "check": "key 60 no click at buffer end",
+     "value": 0.0,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "key 61 level vel96",
+     "value": -20.2,
+     "ok": true,
+     "limit": "-20+-3 LUFS(M max)",
+     "info": "mark tree sweep up"
+    },
+    {
+     "check": "key 61 dynamic range vel30->120",
+     "value": 20.4,
+     "ok": true,
+     "limit": ">= 10 dB",
+     "info": ""
+    },
+    {
+     "check": "key 61 brighter at vel120",
+     "value": 1.067,
+     "ok": true,
+     "limit": ">= 1.03",
+     "info": "7949 -> 8485 Hz"
+    },
+    {
+     "check": "key 61 peak vel127",
+     "value": -6.59,
+     "ok": true,
+     "limit": "<= -3 dBFS",
+     "info": ""
+    },
+    {
+     "check": "key 61 DC",
+     "value": 8.56021055838294e-12,
+     "ok": true,
+     "limit": "< 1e-3",
+     "info": ""
+    },
+    {
+     "check": "key 61 tail fits",
+     "value": -200.0,
+     "ok": true,
+     "limit": "< -70 dBFS",
+     "info": ""
+    },
+    {
+     "check": "key 61 no click at buffer end",
+     "value": 0.0,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "key 62 level vel96",
+     "value": -19.37,
+     "ok": true,
+     "limit": "-20+-3 LUFS(M max)",
+     "info": "coins clinking on stone (tuned, procedural)"
+    },
+    {
+     "check": "key 62 dynamic range vel30->120",
+     "value": 15.87,
+     "ok": true,
+     "limit": ">= 10 dB",
+     "info": ""
+    },
+    {
+     "check": "key 62 brighter at vel120",
+     "value": 1.27,
+     "ok": true,
+     "limit": ">= 1.03",
+     "info": "5083 -> 6453 Hz"
+    },
+    {
+     "check": "key 62 peak vel127",
+     "value": -7.7,
+     "ok": true,
+     "limit": "<= -3 dBFS",
+     "info": ""
+    },
+    {
+     "check": "key 62 DC",
+     "value": 7.657925661003163e-07,
+     "ok": true,
+     "limit": "< 1e-3",
+     "info": ""
+    },
+    {
+     "check": "key 62 tail fits",
+     "value": -200.0,
+     "ok": true,
+     "limit": "< -70 dBFS",
+     "info": ""
+    },
+    {
+     "check": "key 62 no click at buffer end",
+     "value": 0.0,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "key 63 level vel96",
+     "value": -20.4,
+     "ok": true,
+     "limit": "-20+-3 LUFS(M max)",
+     "info": "bell tree stroke"
+    },
+    {
+     "check": "key 63 dynamic range vel30->120",
+     "value": 20.28,
+     "ok": true,
+     "limit": ">= 10 dB",
+     "info": ""
+    },
+    {
+     "check": "key 63 brighter at vel120",
+     "value": 1.116,
+     "ok": true,
+     "limit": ">= 1.03",
+     "info": "7314 -> 8163 Hz"
+    },
+    {
+     "check": "key 63 peak vel127",
+     "value": -8.16,
+     "ok": true,
+     "limit": "<= -3 dBFS",
+     "info": ""
+    },
+    {
+     "check": "key 63 DC",
+     "value": 4.385212666512243e-11,
+     "ok": true,
+     "limit": "< 1e-3",
+     "info": ""
+    },
+    {
+     "check": "key 63 tail fits",
+     "value": -200.0,
+     "ok": true,
+     "limit": "< -70 dBFS",
+     "info": ""
+    },
+    {
+     "check": "key 63 no click at buffer end",
+     "value": 0.0,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "take for a 0.5 s up-sweep = fastAsc",
+     "value": "windchimes_fastAsc1.wav",
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "take for a 4.5 s up-sweep = slowAsc",
+     "value": "windchimes_slowAsc1.wav",
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "align=end: loudness peak near event end (s)",
+     "value": 0.0,
+     "ok": true,
+     "limit": "|dt| <= 0.4 s",
+     "info": ""
+    },
+    {
+     "check": "key 60 0.5 s sweep: loudest moment at the event end (s)",
+     "value": 0.0,
+     "ok": true,
+     "limit": "|dt| <= 0.25 s",
+     "info": ""
+    },
+    {
+     "check": "key 60 1.0 s sweep: loudest moment at the event end (s)",
+     "value": 0.0,
+     "ok": true,
+     "limit": "|dt| <= 0.25 s",
+     "info": ""
+    },
+    {
+     "check": "coin tuned to D7",
+     "value": -0.04,
+     "ok": true,
+     "limit": "|c|<=5",
+     "info": ""
+    },
+    {
+     "check": "coin tuned to A7",
+     "value": 0.0,
+     "ok": true,
+     "limit": "|c|<=5",
+     "info": ""
+    },
+    {
+     "check": "coin tuned to A#7",
+     "value": 0.0,
+     "ok": true,
+     "limit": "|c|<=5",
+     "info": ""
+    },
+    {
+     "check": "unmapped key rejected",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": ""
+    },
+    {
+     "check": "6 overlapping strokes: peak",
+     "value": -7.23,
+     "ok": true,
+     "limit": "< -1 dBFS",
+     "info": ""
+    },
+    {
+     "check": "6 overlapping strokes: true peak",
+     "value": -6.78,
+     "ok": true,
+     "limit": "< -0.5 dBTP",
+     "info": ""
+    }
+   ]
+  }
+ ]
+}

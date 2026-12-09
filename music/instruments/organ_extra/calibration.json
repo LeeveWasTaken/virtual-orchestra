@@ -1,0 +1,3536 @@
+{
+ "prep_version": 1,
+ "library": "vcsl",
+ "folder": "Aerophones/Edge-blown Aerophones/Renaissance Organ",
+ "zones": [
+  {
+   "id": "8:C1",
+   "stop": "8",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/8'/RenOrgan_8foot_Room_C1_rr1.wav",
+   "filekey": 36,
+   "nominal": 36,
+   "hp_hz": 35.97,
+   "use": true,
+   "onset": 0.0,
+   "rel": 7.06,
+   "end": 7.3725,
+   "lag": 26.041,
+   "flip": false,
+   "corr_before": 0.893,
+   "corr_after": 0.942,
+   "bal_db": -1.06,
+   "held_db": -35.89,
+   "held_ptp_db": 1.52,
+   "rank_cents": {
+    "1": -4.67
+   },
+   "rank_db": {
+    "1": 0.0
+   },
+   "tune_cents": -4.67,
+   "sound": 35.95332,
+   "breath_db": 26.3,
+   "loop": {
+    "ls": 1.27163,
+    "le": 6.76,
+    "xfade": 0.12,
+    "rho": 0.9953,
+    "level_step_db": 0.23
+   },
+   "gain_db": 15.45
+  },
+  {
+   "id": "8:D1",
+   "stop": "8",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/8'/RenOrgan_8foot_Room_D1_rr1.wav",
+   "filekey": 38,
+   "nominal": 38,
+   "hp_hz": 40.38,
+   "use": true,
+   "onset": 0.025,
+   "rel": 8.14,
+   "end": 8.9536,
+   "lag": 27.702,
+   "flip": false,
+   "corr_before": 0.946,
+   "corr_after": 0.983,
+   "bal_db": 0.06,
+   "held_db": -25.32,
+   "held_ptp_db": 0.52,
+   "rank_cents": {
+    "1": -2.7
+   },
+   "rank_db": {
+    "1": 0.0
+   },
+   "tune_cents": -2.7,
+   "sound": 37.97299,
+   "breath_db": 35.9,
+   "loop": {
+    "ls": 1.67437,
+    "le": 7.84,
+    "xfade": 0.12,
+    "rho": 0.9995,
+    "level_step_db": 0.15
+   },
+   "gain_db": 4.8
+  },
+  {
+   "id": "8:E1",
+   "stop": "8",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/8'/RenOrgan_8foot_Room_E1_rr1.wav",
+   "filekey": 40,
+   "nominal": 40,
+   "hp_hz": 45.32,
+   "use": true,
+   "onset": 0.005,
+   "rel": 8.015,
+   "end": 8.8104,
+   "lag": 0.349,
+   "flip": false,
+   "corr_before": 0.929,
+   "corr_after": 0.929,
+   "bal_db": -0.93,
+   "held_db": -27.08,
+   "held_ptp_db": 1.14,
+   "rank_cents": {
+    "1": -1.76
+   },
+   "rank_db": {
+    "1": 0.0
+   },
+   "tune_cents": -1.76,
+   "sound": 39.98239,
+   "breath_db": 33.7,
+   "loop": {
+    "ls": 1.88471,
+    "le": 7.715,
+    "xfade": 0.12,
+    "rho": 0.9992,
+    "level_step_db": 0.08
+   },
+   "gain_db": 5.88
+  },
+  {
+   "id": "8:F#1",
+   "stop": "8",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/8'/RenOrgan_8foot_Room_F#1_rr1.wav",
+   "filekey": 42,
+   "nominal": 42,
+   "hp_hz": 50.87,
+   "use": true,
+   "onset": 0.005,
+   "rel": 7.72,
+   "end": 8.508,
+   "lag": -29.893,
+   "flip": false,
+   "corr_before": 0.632,
+   "corr_after": 0.931,
+   "bal_db": 3.21,
+   "held_db": -31.8,
+   "held_ptp_db": 1.49,
+   "rank_cents": {
+    "1": -1.45
+   },
+   "rank_db": {
+    "1": 0.0
+   },
+   "tune_cents": -1.45,
+   "sound": 41.98548,
+   "breath_db": 29.7,
+   "loop": {
+    "ls": 1.59729,
+    "le": 7.42,
+    "xfade": 0.12,
+    "rho": 0.9965,
+    "level_step_db": 0.46
+   },
+   "gain_db": 9.54
+  },
+  {
+   "id": "8:G#1",
+   "stop": "8",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/8'/RenOrgan_8foot_Room_G#1_rr1.wav",
+   "filekey": 44,
+   "nominal": 44,
+   "hp_hz": 57.1,
+   "use": true,
+   "onset": 0.0,
+   "rel": 6.42,
+   "end": 7.299,
+   "lag": -7.213,
+   "flip": false,
+   "corr_before": 0.985,
+   "corr_after": 0.991,
+   "bal_db": 7.95,
+   "held_db": -25.84,
+   "held_ptp_db": 0.88,
+   "rank_cents": {
+    "1": -1.8
+   },
+   "rank_db": {
+    "1": 0.0
+   },
+   "tune_cents": -1.8,
+   "sound": 43.98195,
+   "breath_db": 30.7,
+   "loop": {
+    "ls": 1.40494,
+    "le": 6.12,
+    "xfade": 0.12,
+    "rho": 0.9988,
+    "level_step_db": 0.03
+   },
+   "gain_db": 3.67
+  },
+  {
+   "id": "8:A#1",
+   "stop": "8",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/8'/RenOrgan_8foot_Room_A#1_rr1.wav",
+   "filekey": 46,
+   "nominal": 46,
+   "hp_hz": 64.1,
+   "use": true,
+   "onset": 0.0,
+   "rel": 7.84,
+   "end": 8.6869,
+   "lag": 17.141,
+   "flip": false,
+   "corr_before": 0.963,
+   "corr_after": 0.997,
+   "bal_db": -1.18,
+   "held_db": -18.22,
+   "held_ptp_db": 0.66,
+   "rank_cents": {
+    "1": -1.63
+   },
+   "rank_db": {
+    "1": 0.0
+   },
+   "tune_cents": -1.63,
+   "sound": 45.98365,
+   "breath_db": 38.5,
+   "loop": {
+    "ls": 0.97779,
+    "le": 7.54,
+    "xfade": 0.12,
+    "rho": 0.9999,
+    "level_step_db": -0.02
+   },
+   "gain_db": -3.35
+  },
+  {
+   "id": "8:C2",
+   "stop": "8",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/8'/RenOrgan_8foot_Room_C2_rr1.wav",
+   "filekey": 48,
+   "nominal": 48,
+   "hp_hz": 71.95,
+   "use": true,
+   "onset": 0.005,
+   "rel": 7.925,
+   "end": 8.761,
+   "lag": 3.798,
+   "flip": false,
+   "corr_before": 0.949,
+   "corr_after": 0.95,
+   "bal_db": 0.72,
+   "held_db": -27.92,
+   "held_ptp_db": 0.73,
+   "rank_cents": {
+    "1": -0.98
+   },
+   "rank_db": {
+    "1": 0.0
+   },
+   "tune_cents": -0.98,
+   "sound": 47.9902,
+   "breath_db": 31.0,
+   "loop": {
+    "ls": 1.05542,
+    "le": 7.625,
+    "xfade": 0.12,
+    "rho": 0.999,
+    "level_step_db": -0.08
+   },
+   "gain_db": 6.1
+  },
+  {
+   "id": "8:D2",
+   "stop": "8",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/8'/RenOrgan_8foot_Room_D2_rr1.wav",
+   "filekey": 50,
+   "nominal": 50,
+   "hp_hz": 80.76,
+   "use": true,
+   "onset": 0.0,
+   "rel": 6.965,
+   "end": 7.6542,
+   "lag": 2.708,
+   "flip": false,
+   "corr_before": 0.951,
+   "corr_after": 0.952,
+   "bal_db": 1.72,
+   "held_db": -26.21,
+   "held_ptp_db": 0.77,
+   "rank_cents": {
+    "1": -0.43
+   },
+   "rank_db": {
+    "1": 0.0
+   },
+   "tune_cents": -0.43,
+   "sound": 49.9957,
+   "breath_db": 33.1,
+   "loop": {
+    "ls": 1.297,
+    "le": 6.665,
+    "xfade": 0.12,
+    "rho": 0.9995,
+    "level_step_db": -0.14
+   },
+   "gain_db": 4.22
+  },
+  {
+   "id": "8:E2",
+   "stop": "8",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/8'/RenOrgan_8foot_Room_E2_rr1.wav",
+   "filekey": 52,
+   "nominal": 52,
+   "hp_hz": 90.65,
+   "use": true,
+   "onset": 0.005,
+   "rel": 9.415,
+   "end": 10.2253,
+   "lag": 25.473,
+   "flip": false,
+   "corr_before": 0.821,
+   "corr_after": 0.986,
+   "bal_db": 0.37,
+   "held_db": -25.06,
+   "held_ptp_db": 0.43,
+   "rank_cents": {
+    "1": -0.34
+   },
+   "rank_db": {
+    "1": 0.0
+   },
+   "tune_cents": -0.34,
+   "sound": 51.9966,
+   "breath_db": 36.1,
+   "loop": {
+    "ls": 1.89927,
+    "le": 9.11498,
+    "xfade": 0.12,
+    "rho": 0.9996,
+    "level_step_db": 0.1
+   },
+   "gain_db": 3.08
+  },
+  {
+   "id": "8:F#2",
+   "stop": "8",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/8'/RenOrgan_8foot_Room_F#2_rr1.wav",
+   "filekey": 54,
+   "nominal": 54,
+   "hp_hz": 101.75,
+   "use": true,
+   "onset": 0.005,
+   "rel": 7.875,
+   "end": 8.4881,
+   "lag": 23.424,
+   "flip": false,
+   "corr_before": 0.837,
+   "corr_after": 0.993,
+   "bal_db": -0.41,
+   "held_db": -27.28,
+   "held_ptp_db": 0.38,
+   "rank_cents": {
+    "1": -0.58
+   },
+   "rank_db": {
+    "1": 0.0
+   },
+   "tune_cents": -0.58,
+   "sound": 53.99423,
+   "breath_db": 35.5,
+   "loop": {
+    "ls": 1.62171,
+    "le": 7.575,
+    "xfade": 0.12,
+    "rho": 0.9996,
+    "level_step_db": 0.2
+   },
+   "gain_db": 5.09
+  },
+  {
+   "id": "8:G#2",
+   "stop": "8",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/8'/RenOrgan_8foot_Room_G#2_rr1.wav",
+   "filekey": 56,
+   "nominal": 56,
+   "hp_hz": 114.21,
+   "use": true,
+   "onset": 0.005,
+   "rel": 7.91,
+   "end": 8.682,
+   "lag": 17.82,
+   "flip": false,
+   "corr_before": 0.884,
+   "corr_after": 0.998,
+   "bal_db": -1.23,
+   "held_db": -29.34,
+   "held_ptp_db": 0.49,
+   "rank_cents": {
+    "1": -0.34
+   },
+   "rank_db": {
+    "1": 0.0
+   },
+   "tune_cents": -0.34,
+   "sound": 55.99656,
+   "breath_db": 32.0,
+   "loop": {
+    "ls": 0.84254,
+    "le": 7.61,
+    "xfade": 0.12,
+    "rho": 0.9995,
+    "level_step_db": 0.13
+   },
+   "gain_db": 7.14
+  },
+  {
+   "id": "8:A#2",
+   "stop": "8",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/8'/RenOrgan_8foot_Room_A#2_rr1.wav",
+   "filekey": 58,
+   "nominal": 58,
+   "hp_hz": 128.2,
+   "use": true,
+   "onset": 0.0,
+   "rel": 7.9,
+   "end": 8.6915,
+   "lag": -21.764,
+   "flip": false,
+   "corr_before": 0.715,
+   "corr_after": 0.766,
+   "bal_db": -6.62,
+   "held_db": -36.39,
+   "held_ptp_db": 1.28,
+   "rank_cents": {
+    "1": -0.16
+   },
+   "rank_db": {
+    "1": 0.0
+   },
+   "tune_cents": -0.16,
+   "sound": 57.99837,
+   "breath_db": 25.6,
+   "loop": {
+    "ls": 1.82475,
+    "le": 7.6,
+    "xfade": 0.12,
+    "rho": 0.9973,
+    "level_step_db": -0.08
+   },
+   "gain_db": 14.04
+  },
+  {
+   "id": "8:C3",
+   "stop": "8",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/8'/RenOrgan_8foot_Room_C3_rr1.wav",
+   "filekey": 60,
+   "nominal": 60,
+   "hp_hz": 143.89,
+   "use": true,
+   "onset": 0.0,
+   "rel": 7.91,
+   "end": 8.6324,
+   "lag": 12.768,
+   "flip": false,
+   "corr_before": 0.902,
+   "corr_after": 0.997,
+   "bal_db": -2.32,
+   "held_db": -22.01,
+   "held_ptp_db": 0.36,
+   "rank_cents": {
+    "1": -0.11
+   },
+   "rank_db": {
+    "1": 0.0
+   },
+   "tune_cents": -0.11,
+   "sound": 59.99892,
+   "breath_db": 37.9,
+   "loop": {
+    "ls": 1.58217,
+    "le": 7.61,
+    "xfade": 0.12,
+    "rho": 0.9997,
+    "level_step_db": 0.14
+   },
+   "gain_db": -0.26
+  },
+  {
+   "id": "8:D3",
+   "stop": "8",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/8'/RenOrgan_8foot_Room_D3_rr1.wav",
+   "filekey": 62,
+   "nominal": 62,
+   "hp_hz": 161.52,
+   "use": true,
+   "onset": 0.0,
+   "rel": 7.655,
+   "end": 8.3441,
+   "lag": 7.825,
+   "flip": false,
+   "corr_before": 0.921,
+   "corr_after": 0.982,
+   "bal_db": 2.15,
+   "held_db": -32.09,
+   "held_ptp_db": 0.26,
+   "rank_cents": {
+    "1": -0.36
+   },
+   "rank_db": {
+    "1": 0.0
+   },
+   "tune_cents": -0.36,
+   "sound": 61.99636,
+   "breath_db": 30.4,
+   "loop": {
+    "ls": 1.91233,
+    "le": 7.355,
+    "xfade": 0.12,
+    "rho": 0.999,
+    "level_step_db": -0.05
+   },
+   "gain_db": 9.82
+  },
+  {
+   "id": "8:E3",
+   "stop": "8",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/8'/RenOrgan_8foot_Room_E3_rr1.wav",
+   "filekey": 64,
+   "nominal": 64,
+   "hp_hz": 181.3,
+   "use": true,
+   "onset": 0.0,
+   "rel": 8.23,
+   "end": 8.8812,
+   "lag": 30.462,
+   "flip": false,
+   "corr_before": 0.457,
+   "corr_after": 0.872,
+   "bal_db": -2.49,
+   "held_db": -33.69,
+   "held_ptp_db": 0.32,
+   "rank_cents": {
+    "1": -0.84
+   },
+   "rank_db": {
+    "1": 0.0
+   },
+   "tune_cents": -0.84,
+   "sound": 63.99157,
+   "breath_db": 31.1,
+   "loop": {
+    "ls": 1.24652,
+    "le": 7.93,
+    "xfade": 0.12,
+    "rho": 0.9991,
+    "level_step_db": -0.1
+   },
+   "gain_db": 11.19
+  },
+  {
+   "id": "8:F#3",
+   "stop": "8",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/8'/RenOrgan_8foot_Room_F#3_rr1.wav",
+   "filekey": 66,
+   "nominal": 66,
+   "hp_hz": 203.5,
+   "use": true,
+   "onset": 0.0,
+   "rel": 8.115,
+   "end": 8.8375,
+   "lag": 0.073,
+   "flip": false,
+   "corr_before": 0.986,
+   "corr_after": 0.986,
+   "bal_db": 2.37,
+   "held_db": -28.44,
+   "held_ptp_db": 0.21,
+   "rank_cents": {
+    "1": -0.5
+   },
+   "rank_db": {
+    "1": 0.0
+   },
+   "tune_cents": -0.5,
+   "sound": 65.995,
+   "breath_db": 34.3,
+   "loop": {
+    "ls": 1.91083,
+    "le": 7.815,
+    "xfade": 0.12,
+    "rho": 0.9995,
+    "level_step_db": 0.02
+   },
+   "gain_db": 6.13
+  },
+  {
+   "id": "8:G#3",
+   "stop": "8",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/8'/RenOrgan_8foot_Room_G#3_rr1.wav",
+   "filekey": 68,
+   "nominal": 68,
+   "hp_hz": 228.42,
+   "use": true,
+   "onset": 0.0,
+   "rel": 7.68,
+   "end": 8.5211,
+   "lag": 25.963,
+   "flip": true,
+   "corr_before": -0.052,
+   "corr_after": 0.976,
+   "bal_db": -0.18,
+   "held_db": -35.08,
+   "held_ptp_db": 0.33,
+   "rank_cents": {
+    "1": -0.3
+   },
+   "rank_db": {
+    "1": 0.0
+   },
+   "tune_cents": -0.3,
+   "sound": 67.99704,
+   "breath_db": 26.5,
+   "loop": {
+    "ls": 0.77448,
+    "le": 7.38,
+    "xfade": 0.12,
+    "rho": 0.9981,
+    "level_step_db": -0.09
+   },
+   "gain_db": 12.53
+  },
+  {
+   "id": "8:A#3",
+   "stop": "8",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/8'/RenOrgan_8foot_Room_A#3_rr1.wav",
+   "filekey": 70,
+   "nominal": 70,
+   "hp_hz": 256.39,
+   "use": true,
+   "onset": 0.0,
+   "rel": 6.855,
+   "end": 7.6561,
+   "lag": 19.797,
+   "flip": false,
+   "corr_before": 0.279,
+   "corr_after": 0.96,
+   "bal_db": 2.15,
+   "held_db": -33.31,
+   "held_ptp_db": 0.57,
+   "rank_cents": {
+    "1": -0.29
+   },
+   "rank_db": {
+    "1": 0.0
+   },
+   "tune_cents": -0.29,
+   "sound": 69.99709,
+   "breath_db": 28.2,
+   "loop": {
+    "ls": 1.0541,
+    "le": 6.555,
+    "xfade": 0.12,
+    "rho": 0.9986,
+    "level_step_db": 0.05
+   },
+   "gain_db": 10.39
+  },
+  {
+   "id": "8:C4",
+   "stop": "8",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/8'/RenOrgan_8foot_Room_C4_rr1.wav",
+   "filekey": 72,
+   "nominal": 72,
+   "hp_hz": 287.79,
+   "use": true,
+   "onset": 0.005,
+   "rel": 6.415,
+   "end": 7.1799,
+   "lag": 11.579,
+   "flip": false,
+   "corr_before": 0.694,
+   "corr_after": 0.99,
+   "bal_db": -9.86,
+   "held_db": -28.55,
+   "held_ptp_db": 0.49,
+   "rank_cents": {
+    "1": -0.79
+   },
+   "rank_db": {
+    "1": 0.0
+   },
+   "tune_cents": -0.79,
+   "sound": 71.99212,
+   "breath_db": 24.3,
+   "loop": {
+    "ls": 0.92419,
+    "le": 6.115,
+    "xfade": 0.12,
+    "rho": 0.9973,
+    "level_step_db": 0.1
+   },
+   "gain_db": 6.14
+  },
+  {
+   "id": "8:D4",
+   "stop": "8",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/8'/RenOrgan_8foot_Room_D4_rr1.wav",
+   "filekey": 74,
+   "nominal": 74,
+   "hp_hz": 323.03,
+   "use": true,
+   "onset": 0.005,
+   "rel": 5.83,
+   "end": 6.6258,
+   "lag": 11.13,
+   "flip": false,
+   "corr_before": 0.655,
+   "corr_after": 0.999,
+   "bal_db": -5.45,
+   "held_db": -22.08,
+   "held_ptp_db": 0.14,
+   "rank_cents": {
+    "1": -0.22
+   },
+   "rank_db": {
+    "1": 0.0
+   },
+   "tune_cents": -0.22,
+   "sound": 73.99777,
+   "breath_db": 32.2,
+   "loop": {
+    "ls": 0.90331,
+    "le": 5.53,
+    "xfade": 0.12,
+    "rho": 0.9996,
+    "level_step_db": 0.03
+   },
+   "gain_db": -0.32
+  },
+  {
+   "id": "8:E4",
+   "stop": "8",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/8'/RenOrgan_8foot_Room_E4_rr1.wav",
+   "filekey": 76,
+   "nominal": 76,
+   "hp_hz": 362.59,
+   "use": true,
+   "onset": 0.005,
+   "rel": 7.325,
+   "end": 8.1039,
+   "lag": 7.15,
+   "flip": false,
+   "corr_before": 0.815,
+   "corr_after": 0.999,
+   "bal_db": 2.46,
+   "held_db": -24.66,
+   "held_ptp_db": 0.26,
+   "rank_cents": {
+    "1": -0.15
+   },
+   "rank_db": {
+    "1": 0.0
+   },
+   "tune_cents": -0.15,
+   "sound": 75.99848,
+   "breath_db": 32.7,
+   "loop": {
+    "ls": 0.97835,
+    "le": 7.025,
+    "xfade": 0.12,
+    "rho": 0.9994,
+    "level_step_db": 0.02
+   },
+   "gain_db": 2.14
+  },
+  {
+   "id": "8:F#4",
+   "stop": "8",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/8'/RenOrgan_8foot_Room_F#4_rr1.wav",
+   "filekey": 78,
+   "nominal": 78,
+   "hp_hz": 406.99,
+   "use": true,
+   "onset": 0.0,
+   "rel": 5.7,
+   "end": 6.4919,
+   "lag": 13.071,
+   "flip": false,
+   "corr_before": 0.3,
+   "corr_after": 0.998,
+   "bal_db": -2.55,
+   "held_db": -29.1,
+   "held_ptp_db": 0.43,
+   "rank_cents": {
+    "1": -1.29
+   },
+   "rank_db": {
+    "1": 0.0
+   },
+   "tune_cents": -1.29,
+   "sound": 77.9871,
+   "breath_db": 34.2,
+   "loop": {
+    "ls": 1.86221,
+    "le": 5.4,
+    "xfade": 0.12,
+    "rho": 0.9991,
+    "level_step_db": 0.05
+   },
+   "gain_db": 6.49
+  },
+  {
+   "id": "8:G#4",
+   "stop": "8",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/8'/RenOrgan_8foot_Room_G#4_rr1.wav",
+   "filekey": 80,
+   "nominal": 80,
+   "hp_hz": 456.84,
+   "use": true,
+   "onset": 0.0,
+   "rel": 5.79,
+   "end": 6.6099,
+   "lag": 10.775,
+   "flip": false,
+   "corr_before": 0.383,
+   "corr_after": 0.996,
+   "bal_db": -0.05,
+   "held_db": -34.94,
+   "held_ptp_db": 0.39,
+   "rank_cents": {
+    "1": -0.07
+   },
+   "rank_db": {
+    "1": 0.0
+   },
+   "tune_cents": -0.07,
+   "sound": 79.99933,
+   "breath_db": 27.9,
+   "loop": {
+    "ls": 1.29765,
+    "le": 5.49,
+    "xfade": 0.12,
+    "rho": 0.9984,
+    "level_step_db": 0.16
+   },
+   "gain_db": 12.12
+  },
+  {
+   "id": "8:A#4",
+   "stop": "8",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/8'/RenOrgan_8foot_Room_A#4_rr1.wav",
+   "filekey": 82,
+   "nominal": 82,
+   "hp_hz": 512.78,
+   "use": true,
+   "onset": 0.005,
+   "rel": 5.975,
+   "end": 6.3587,
+   "lag": 3.619,
+   "flip": false,
+   "corr_before": 0.9,
+   "corr_after": 0.995,
+   "bal_db": 4.22,
+   "held_db": -35.82,
+   "held_ptp_db": 0.68,
+   "rank_cents": {
+    "1": -0.26
+   },
+   "rank_db": {
+    "1": 0.0
+   },
+   "tune_cents": -0.26,
+   "sound": 81.99744,
+   "breath_db": 29.0,
+   "loop": {
+    "ls": 1.40558,
+    "le": 5.675,
+    "xfade": 0.12,
+    "rho": 0.9982,
+    "level_step_db": 0.11
+   },
+   "gain_db": 12.76
+  },
+  {
+   "id": "8:C5",
+   "stop": "8",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/8'/RenOrgan_8foot_Room_C5_rr1.wav",
+   "filekey": 84,
+   "nominal": 84,
+   "hp_hz": 575.58,
+   "use": false,
+   "onset": 0.005,
+   "rel": 5.86,
+   "end": 6.2469,
+   "lag": 0.021,
+   "flip": true,
+   "corr_before": -0.815,
+   "corr_after": 0.815,
+   "bal_db": 13.28,
+   "held_db": -45.32,
+   "held_ptp_db": 1.45,
+   "rank_cents": {
+    "1": 0.67
+   },
+   "rank_db": {
+    "1": 0.0
+   },
+   "tune_cents": 0.67,
+   "sound": 84.00666,
+   "breath_db": 15.2,
+   "loop": {
+    "ls": 1.63885,
+    "le": 5.56,
+    "xfade": 0.12,
+    "rho": 0.9824,
+    "level_step_db": 0.04
+   },
+   "gain_db": 0.0,
+   "reason": "held level -45 dB (the rank's median is -29), only 15 dB above its noise: played by the 4' rank an octave lower in key"
+  },
+  {
+   "id": "8:D5",
+   "stop": "8",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/8'/RenOrgan_8foot_Room_D5_rr1.wav",
+   "filekey": 86,
+   "nominal": 86,
+   "hp_hz": 646.06,
+   "use": false,
+   "onset": 0.0,
+   "rel": 6.385,
+   "end": 6.662,
+   "lag": -3.642,
+   "flip": true,
+   "corr_before": -0.805,
+   "corr_after": 0.902,
+   "bal_db": 0.2,
+   "held_db": -45.8,
+   "held_ptp_db": 2.17,
+   "rank_cents": {
+    "1": -0.63
+   },
+   "rank_db": {
+    "1": 0.0
+   },
+   "tune_cents": -0.63,
+   "sound": 85.9937,
+   "breath_db": 21.1,
+   "loop": {
+    "ls": 1.5034,
+    "le": 6.085,
+    "xfade": 0.12,
+    "rho": 0.9909,
+    "level_step_db": 0.03
+   },
+   "gain_db": 0.0,
+   "reason": "held level -46 dB (the rank's median is -29), only 21 dB above its noise: played by the 4' rank an octave lower in key"
+  },
+  {
+   "id": "8:E5",
+   "stop": "8",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/8'/RenOrgan_8foot_Room_E5_rr1.wav",
+   "filekey": 88,
+   "nominal": 88,
+   "hp_hz": 725.18,
+   "use": false,
+   "onset": 0.0,
+   "rel": 6.73,
+   "end": 7.0438,
+   "lag": -2.174,
+   "flip": true,
+   "corr_before": -0.835,
+   "corr_after": 0.908,
+   "bal_db": 0.32,
+   "held_db": -43.01,
+   "held_ptp_db": 0.57,
+   "rank_cents": {
+    "1": -0.13
+   },
+   "rank_db": {
+    "1": 0.0
+   },
+   "tune_cents": -0.13,
+   "sound": 87.99872,
+   "breath_db": 18.9,
+   "loop": {
+    "ls": 1.19792,
+    "le": 6.43,
+    "xfade": 0.12,
+    "rho": 0.99,
+    "level_step_db": -0.33
+   },
+   "gain_db": 0.0,
+   "reason": "held level -43 dB (the rank's median is -29), only 19 dB above its noise: played by the 4' rank an octave lower in key"
+  },
+  {
+   "id": "4:C1",
+   "stop": "4",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/4'/RenOrgan_4foot_Room_C1_rr1.wav",
+   "filekey": 36,
+   "nominal": 48,
+   "hp_hz": 71.95,
+   "use": true,
+   "onset": 0.0,
+   "rel": 5.66,
+   "end": 6.1558,
+   "lag": -0.233,
+   "flip": false,
+   "corr_before": 0.997,
+   "corr_after": 0.997,
+   "bal_db": -0.11,
+   "held_db": -27.87,
+   "held_ptp_db": 0.74,
+   "rank_cents": {
+    "2": -1.77
+   },
+   "rank_db": {
+    "2": 0.0
+   },
+   "tune_cents": -1.77,
+   "sound": 47.98228,
+   "breath_db": 31.3,
+   "loop": {
+    "ls": 1.67962,
+    "le": 5.36,
+    "xfade": 0.12,
+    "rho": 0.9989,
+    "level_step_db": 0.16
+   },
+   "gain_db": 3.06
+  },
+  {
+   "id": "4:D1",
+   "stop": "4",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/4'/RenOrgan_4foot_Room_D1_rr1.wav",
+   "filekey": 38,
+   "nominal": 50,
+   "hp_hz": 80.76,
+   "use": true,
+   "onset": 0.0,
+   "rel": 5.9,
+   "end": 6.5064,
+   "lag": -8.727,
+   "flip": false,
+   "corr_before": 0.975,
+   "corr_after": 0.994,
+   "bal_db": 5.47,
+   "held_db": -31.35,
+   "held_ptp_db": 0.68,
+   "rank_cents": {
+    "2": -1.42
+   },
+   "rank_db": {
+    "2": 0.0
+   },
+   "tune_cents": -1.42,
+   "sound": 49.9858,
+   "breath_db": 28.5,
+   "loop": {
+    "ls": 1.32598,
+    "le": 5.6,
+    "xfade": 0.12,
+    "rho": 0.9984,
+    "level_step_db": 0.19
+   },
+   "gain_db": 6.44
+  },
+  {
+   "id": "4:E1",
+   "stop": "4",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/4'/RenOrgan_4foot_Room_E1_rr1.wav",
+   "filekey": 40,
+   "nominal": 52,
+   "hp_hz": 90.65,
+   "use": true,
+   "onset": 0.0,
+   "rel": 5.9,
+   "end": 6.4873,
+   "lag": 32.415,
+   "flip": false,
+   "corr_before": 0.745,
+   "corr_after": 0.994,
+   "bal_db": -5.05,
+   "held_db": -26.21,
+   "held_ptp_db": 0.45,
+   "rank_cents": {
+    "2": -0.6
+   },
+   "rank_db": {
+    "2": 0.0
+   },
+   "tune_cents": -0.6,
+   "sound": 51.99405,
+   "breath_db": 35.5,
+   "loop": {
+    "ls": 0.82344,
+    "le": 5.6,
+    "xfade": 0.12,
+    "rho": 0.9996,
+    "level_step_db": -0.07
+   },
+   "gain_db": 1.21
+  },
+  {
+   "id": "4:F#1",
+   "stop": "4",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/4'/RenOrgan_4foot_Room_F#1_rr1.wav",
+   "filekey": 42,
+   "nominal": 54,
+   "hp_hz": 101.75,
+   "use": true,
+   "onset": 0.005,
+   "rel": 6.725,
+   "end": 7.3813,
+   "lag": 18.272,
+   "flip": false,
+   "corr_before": 0.891,
+   "corr_after": 0.984,
+   "bal_db": -1.56,
+   "held_db": -22.79,
+   "held_ptp_db": 0.45,
+   "rank_cents": {
+    "2": -1.22
+   },
+   "rank_db": {
+    "2": 0.0
+   },
+   "tune_cents": -1.22,
+   "sound": 53.98776,
+   "breath_db": 37.9,
+   "loop": {
+    "ls": 0.97235,
+    "le": 6.425,
+    "xfade": 0.12,
+    "rho": 0.9994,
+    "level_step_db": 0.08
+   },
+   "gain_db": -2.43
+  },
+  {
+   "id": "4:G#1",
+   "stop": "4",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/4'/RenOrgan_4foot_Room_G#1_rr1.wav",
+   "filekey": 44,
+   "nominal": 56,
+   "hp_hz": 114.21,
+   "use": true,
+   "onset": 0.0,
+   "rel": 6.095,
+   "end": 6.723,
+   "lag": 6.601,
+   "flip": false,
+   "corr_before": 0.982,
+   "corr_after": 0.998,
+   "bal_db": -1.75,
+   "held_db": -25.74,
+   "held_ptp_db": 0.33,
+   "rank_cents": {
+    "2": -0.5
+   },
+   "rank_db": {
+    "2": 0.0
+   },
+   "tune_cents": -0.5,
+   "sound": 55.995,
+   "breath_db": 34.5,
+   "loop": {
+    "ls": 0.94415,
+    "le": 5.795,
+    "xfade": 0.12,
+    "rho": 0.9995,
+    "level_step_db": -0.03
+   },
+   "gain_db": 0.66
+  },
+  {
+   "id": "4:A#1",
+   "stop": "4",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/4'/RenOrgan_4foot_Room_A#1_rr1.wav",
+   "filekey": 46,
+   "nominal": 58,
+   "hp_hz": 128.2,
+   "use": true,
+   "onset": 0.0,
+   "rel": 6.32,
+   "end": 6.9843,
+   "lag": -43.217,
+   "flip": false,
+   "corr_before": 0.405,
+   "corr_after": 0.885,
+   "bal_db": 2.21,
+   "held_db": -33.51,
+   "held_ptp_db": 2.19,
+   "rank_cents": {
+    "2": -0.89
+   },
+   "rank_db": {
+    "2": 0.0
+   },
+   "tune_cents": -0.89,
+   "sound": 57.99113,
+   "breath_db": 28.0,
+   "loop": {
+    "ls": 1.11965,
+    "le": 6.02,
+    "xfade": 0.12,
+    "rho": 0.9979,
+    "level_step_db": 0.08
+   },
+   "gain_db": 7.53
+  },
+  {
+   "id": "4:C2",
+   "stop": "4",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/4'/RenOrgan_4foot_Room_C2_rr1.wav",
+   "filekey": 48,
+   "nominal": 60,
+   "hp_hz": 143.89,
+   "use": true,
+   "onset": 0.0,
+   "rel": 5.795,
+   "end": 6.4411,
+   "lag": 7.177,
+   "flip": false,
+   "corr_before": 0.968,
+   "corr_after": 0.999,
+   "bal_db": 1.18,
+   "held_db": -26.17,
+   "held_ptp_db": 0.37,
+   "rank_cents": {
+    "2": -0.34
+   },
+   "rank_db": {
+    "2": 0.0
+   },
+   "tune_cents": -0.34,
+   "sound": 59.99662,
+   "breath_db": 35.3,
+   "loop": {
+    "ls": 1.0409,
+    "le": 5.495,
+    "xfade": 0.12,
+    "rho": 0.9995,
+    "level_step_db": 0.01
+   },
+   "gain_db": 0.99
+  },
+  {
+   "id": "4:D2",
+   "stop": "4",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/4'/RenOrgan_4foot_Room_D2_rr1.wav",
+   "filekey": 50,
+   "nominal": 62,
+   "hp_hz": 161.52,
+   "use": true,
+   "onset": 0.0,
+   "rel": 6.185,
+   "end": 6.8868,
+   "lag": 27.092,
+   "flip": true,
+   "corr_before": 0.575,
+   "corr_after": 0.7,
+   "bal_db": 5.09,
+   "held_db": -39.65,
+   "held_ptp_db": 1.57,
+   "rank_cents": {
+    "2": 0.24
+   },
+   "rank_db": {
+    "2": 0.0
+   },
+   "tune_cents": 0.24,
+   "sound": 62.00238,
+   "breath_db": 26.5,
+   "loop": {
+    "ls": 0.99552,
+    "le": 5.885,
+    "xfade": 0.12,
+    "rho": 0.9967,
+    "level_step_db": 0.46
+   },
+   "gain_db": 13.5
+  },
+  {
+   "id": "4:E2",
+   "stop": "4",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/4'/RenOrgan_4foot_Room_E2_rr1.wav",
+   "filekey": 52,
+   "nominal": 64,
+   "hp_hz": 181.3,
+   "use": true,
+   "onset": 0.005,
+   "rel": 6.215,
+   "end": 6.8734,
+   "lag": 8.134,
+   "flip": false,
+   "corr_before": 0.93,
+   "corr_after": 0.994,
+   "bal_db": -0.79,
+   "held_db": -27.13,
+   "held_ptp_db": 0.46,
+   "rank_cents": {
+    "2": -0.05
+   },
+   "rank_db": {
+    "2": 0.0
+   },
+   "tune_cents": -0.05,
+   "sound": 63.99945,
+   "breath_db": 37.5,
+   "loop": {
+    "ls": 1.61912,
+    "le": 5.915,
+    "xfade": 0.12,
+    "rho": 0.9998,
+    "level_step_db": -0.03
+   },
+   "gain_db": 1.8
+  },
+  {
+   "id": "4:F#2",
+   "stop": "4",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/4'/RenOrgan_4foot_Room_F#2_rr1.wav",
+   "filekey": 54,
+   "nominal": 66,
+   "hp_hz": 203.5,
+   "use": true,
+   "onset": 0.005,
+   "rel": 6.33,
+   "end": 7.0659,
+   "lag": -28.872,
+   "flip": false,
+   "corr_before": 0.183,
+   "corr_after": 0.995,
+   "bal_db": 4.4,
+   "held_db": -30.16,
+   "held_ptp_db": 0.37,
+   "rank_cents": {
+    "2": -0.07
+   },
+   "rank_db": {
+    "2": 0.0
+   },
+   "tune_cents": -0.07,
+   "sound": 65.99931,
+   "breath_db": 34.9,
+   "loop": {
+    "ls": 0.99467,
+    "le": 6.03,
+    "xfade": 0.12,
+    "rho": 0.9997,
+    "level_step_db": 0.04
+   },
+   "gain_db": 4.89
+  },
+  {
+   "id": "4:G#2",
+   "stop": "4",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/4'/RenOrgan_4foot_Room_G#2_rr1.wav",
+   "filekey": 56,
+   "nominal": 68,
+   "hp_hz": 228.42,
+   "use": true,
+   "onset": 0.0,
+   "rel": 6.405,
+   "end": 7.0253,
+   "lag": 0.62,
+   "flip": true,
+   "corr_before": -0.788,
+   "corr_after": 0.788,
+   "bal_db": 12.31,
+   "held_db": -36.34,
+   "held_ptp_db": 0.57,
+   "rank_cents": {
+    "2": -0.06
+   },
+   "rank_db": {
+    "2": 0.0
+   },
+   "tune_cents": -0.06,
+   "sound": 67.99936,
+   "breath_db": 28.8,
+   "loop": {
+    "ls": 0.79763,
+    "le": 6.105,
+    "xfade": 0.12,
+    "rho": 0.9987,
+    "level_step_db": 0.24
+   },
+   "gain_db": 10.79
+  },
+  {
+   "id": "4:A#2",
+   "stop": "4",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/4'/RenOrgan_4foot_Room_A#2_rr1.wav",
+   "filekey": 58,
+   "nominal": 70,
+   "hp_hz": 256.39,
+   "use": true,
+   "onset": 0.005,
+   "rel": 5.4,
+   "end": 6.0046,
+   "lag": 0.519,
+   "flip": false,
+   "corr_before": 0.997,
+   "corr_after": 0.997,
+   "bal_db": -0.82,
+   "held_db": -28.11,
+   "held_ptp_db": 0.28,
+   "rank_cents": {
+    "2": 0.03
+   },
+   "rank_db": {
+    "2": 0.0
+   },
+   "tune_cents": 0.03,
+   "sound": 70.0003,
+   "breath_db": 34.8,
+   "loop": {
+    "ls": 1.17633,
+    "le": 5.1,
+    "xfade": 0.12,
+    "rho": 0.9994,
+    "level_step_db": -0.13
+   },
+   "gain_db": 2.69
+  },
+  {
+   "id": "4:C3",
+   "stop": "4",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/4'/RenOrgan_4foot_Room_C3_rr1.wav",
+   "filekey": 60,
+   "nominal": 72,
+   "hp_hz": 287.79,
+   "use": true,
+   "onset": 0.0,
+   "rel": 5.69,
+   "end": 6.3683,
+   "lag": 8.371,
+   "flip": false,
+   "corr_before": 0.839,
+   "corr_after": 0.998,
+   "bal_db": -0.26,
+   "held_db": -26.74,
+   "held_ptp_db": 0.56,
+   "rank_cents": {
+    "2": -0.29
+   },
+   "rank_db": {
+    "2": 0.0
+   },
+   "tune_cents": -0.29,
+   "sound": 71.9971,
+   "breath_db": 34.4,
+   "loop": {
+    "ls": 1.05281,
+    "le": 5.39,
+    "xfade": 0.12,
+    "rho": 0.9995,
+    "level_step_db": -0.07
+   },
+   "gain_db": 1.4
+  },
+  {
+   "id": "4:D3",
+   "stop": "4",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/4'/RenOrgan_4foot_Room_D3_rr1.wav",
+   "filekey": 62,
+   "nominal": 74,
+   "hp_hz": 323.03,
+   "use": true,
+   "onset": 0.0,
+   "rel": 5.985,
+   "end": 6.5519,
+   "lag": 2.874,
+   "flip": false,
+   "corr_before": 0.974,
+   "corr_after": 0.998,
+   "bal_db": 0.41,
+   "held_db": -26.48,
+   "held_ptp_db": 0.23,
+   "rank_cents": {
+    "2": 0.03
+   },
+   "rank_db": {
+    "2": 0.0
+   },
+   "tune_cents": 0.03,
+   "sound": 74.00034,
+   "breath_db": 33.1,
+   "loop": {
+    "ls": 0.81883,
+    "le": 5.685,
+    "xfade": 0.12,
+    "rho": 0.9996,
+    "level_step_db": -0.14
+   },
+   "gain_db": 1.0
+  },
+  {
+   "id": "4:E3",
+   "stop": "4",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/4'/RenOrgan_4foot_Room_E3_rr1.wav",
+   "filekey": 64,
+   "nominal": 76,
+   "hp_hz": 362.59,
+   "use": true,
+   "onset": 0.0,
+   "rel": 5.93,
+   "end": 6.5068,
+   "lag": 0.27,
+   "flip": false,
+   "corr_before": 0.997,
+   "corr_after": 0.997,
+   "bal_db": 3.19,
+   "held_db": -32.59,
+   "held_ptp_db": 0.45,
+   "rank_cents": {
+    "2": -0.3
+   },
+   "rank_db": {
+    "2": 0.0
+   },
+   "tune_cents": -0.3,
+   "sound": 75.997,
+   "breath_db": 27.2,
+   "loop": {
+    "ls": 1.90538,
+    "le": 5.63,
+    "xfade": 0.12,
+    "rho": 0.9983,
+    "level_step_db": 0.09
+   },
+   "gain_db": 7.05
+  },
+  {
+   "id": "4:F#3",
+   "stop": "4",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/4'/RenOrgan_4foot_Room_F#3_rr1.wav",
+   "filekey": 66,
+   "nominal": 78,
+   "hp_hz": 406.99,
+   "use": true,
+   "onset": 0.0,
+   "rel": 5.685,
+   "end": 6.2789,
+   "lag": -7.435,
+   "flip": false,
+   "corr_before": 0.749,
+   "corr_after": 0.993,
+   "bal_db": -1.39,
+   "held_db": -35.03,
+   "held_ptp_db": 0.64,
+   "rank_cents": {
+    "2": -1.37
+   },
+   "rank_db": {
+    "2": 0.0
+   },
+   "tune_cents": -1.37,
+   "sound": 77.98628,
+   "breath_db": 30.7,
+   "loop": {
+    "ls": 1.69431,
+    "le": 5.385,
+    "xfade": 0.12,
+    "rho": 0.999,
+    "level_step_db": 0.01
+   },
+   "gain_db": 9.28
+  },
+  {
+   "id": "4:G#3",
+   "stop": "4",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/4'/RenOrgan_4foot_Room_G#3_rr1.wav",
+   "filekey": 68,
+   "nominal": 80,
+   "hp_hz": 456.84,
+   "use": true,
+   "onset": 0.0,
+   "rel": 5.645,
+   "end": 6.2042,
+   "lag": 3.734,
+   "flip": false,
+   "corr_before": 0.897,
+   "corr_after": 0.978,
+   "bal_db": -3.09,
+   "held_db": -33.69,
+   "held_ptp_db": 1.62,
+   "rank_cents": {
+    "2": -0.18
+   },
+   "rank_db": {
+    "2": 0.0
+   },
+   "tune_cents": -0.18,
+   "sound": 79.9982,
+   "breath_db": 27.8,
+   "loop": {
+    "ls": 1.1946,
+    "le": 5.345,
+    "xfade": 0.12,
+    "rho": 0.9977,
+    "level_step_db": -0.05
+   },
+   "gain_db": 7.72
+  },
+  {
+   "id": "4:A#3",
+   "stop": "4",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/4'/RenOrgan_4foot_Room_A#3_rr1.wav",
+   "filekey": 70,
+   "nominal": 82,
+   "hp_hz": 512.78,
+   "use": true,
+   "onset": 0.0,
+   "rel": 5.825,
+   "end": 6.3346,
+   "lag": 7.649,
+   "flip": false,
+   "corr_before": 0.57,
+   "corr_after": 0.985,
+   "bal_db": -3.85,
+   "held_db": -31.94,
+   "held_ptp_db": 1.14,
+   "rank_cents": {
+    "2": -0.53
+   },
+   "rank_db": {
+    "2": 0.0
+   },
+   "tune_cents": -0.53,
+   "sound": 81.99472,
+   "breath_db": 28.9,
+   "loop": {
+    "ls": 1.75675,
+    "le": 5.525,
+    "xfade": 0.12,
+    "rho": 0.9981,
+    "level_step_db": 0.14
+   },
+   "gain_db": 5.57
+  },
+  {
+   "id": "4:C4",
+   "stop": "4",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/4'/RenOrgan_4foot_Room_C4_rr1.wav",
+   "filekey": 72,
+   "nominal": 84,
+   "hp_hz": 575.58,
+   "use": true,
+   "onset": 0.0,
+   "rel": 6.005,
+   "end": 6.5287,
+   "lag": -12.851,
+   "flip": true,
+   "corr_before": 0.18,
+   "corr_after": 0.989,
+   "bal_db": -7.23,
+   "held_db": -31.82,
+   "held_ptp_db": 0.87,
+   "rank_cents": {
+    "2": 0.0
+   },
+   "rank_db": {
+    "2": 0.0
+   },
+   "tune_cents": 0.0,
+   "sound": 84.00003,
+   "breath_db": 27.0,
+   "loop": {
+    "ls": 1.53021,
+    "le": 5.705,
+    "xfade": 0.12,
+    "rho": 0.9981,
+    "level_step_db": 0.08
+   },
+   "gain_db": 5.55
+  },
+  {
+   "id": "4:D4",
+   "stop": "4",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/4'/RenOrgan_4foot_Room_D4_rr1.wav",
+   "filekey": 74,
+   "nominal": 86,
+   "hp_hz": 646.06,
+   "use": true,
+   "onset": 0.0,
+   "rel": 6.205,
+   "end": 6.6599,
+   "lag": 6.468,
+   "flip": false,
+   "corr_before": 0.532,
+   "corr_after": 0.992,
+   "bal_db": 5.43,
+   "held_db": -29.14,
+   "held_ptp_db": 0.52,
+   "rank_cents": {
+    "2": 0.24
+   },
+   "rank_db": {
+    "2": 0.0
+   },
+   "tune_cents": 0.24,
+   "sound": 86.00244,
+   "breath_db": 29.1,
+   "loop": {
+    "ls": 1.86508,
+    "le": 5.905,
+    "xfade": 0.12,
+    "rho": 0.9988,
+    "level_step_db": 0.08
+   },
+   "gain_db": 2.55
+  },
+  {
+   "id": "4:E4",
+   "stop": "4",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/4'/RenOrgan_4foot_Room_E4_rr1.wav",
+   "filekey": 76,
+   "nominal": 88,
+   "hp_hz": 725.18,
+   "use": true,
+   "onset": 0.0,
+   "rel": 6.075,
+   "end": 6.5067,
+   "lag": -1.196,
+   "flip": false,
+   "corr_before": 0.967,
+   "corr_after": 0.987,
+   "bal_db": -5.86,
+   "held_db": -34.79,
+   "held_ptp_db": 0.21,
+   "rank_cents": {
+    "2": 0.04
+   },
+   "rank_db": {
+    "2": 0.0
+   },
+   "tune_cents": 0.04,
+   "sound": 88.00044,
+   "breath_db": 29.9,
+   "loop": {
+    "ls": 1.17204,
+    "le": 5.775,
+    "xfade": 0.12,
+    "rho": 0.9986,
+    "level_step_db": -0.01
+   },
+   "gain_db": 7.89
+  },
+  {
+   "id": "4:F#4",
+   "stop": "4",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/4'/RenOrgan_4foot_Room_F#4_rr1.wav",
+   "filekey": 78,
+   "nominal": 90,
+   "hp_hz": 813.99,
+   "use": true,
+   "onset": 0.0,
+   "rel": 5.61,
+   "end": 6.0636,
+   "lag": 7.686,
+   "flip": false,
+   "corr_before": 0.103,
+   "corr_after": 0.977,
+   "bal_db": 3.27,
+   "held_db": -35.5,
+   "held_ptp_db": 2.29,
+   "rank_cents": {
+    "2": -0.09
+   },
+   "rank_db": {
+    "2": 0.0
+   },
+   "tune_cents": -0.09,
+   "sound": 89.99915,
+   "breath_db": 23.9,
+   "loop": {
+    "ls": 1.53219,
+    "le": 5.31,
+    "xfade": 0.12,
+    "rho": 0.9966,
+    "level_step_db": -0.23
+   },
+   "gain_db": 7.5
+  },
+  {
+   "id": "4:G#4",
+   "stop": "4",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/4'/RenOrgan_4foot_Room_G#4_rr1.wav",
+   "filekey": 80,
+   "nominal": 92,
+   "hp_hz": 913.67,
+   "use": true,
+   "onset": 0.0,
+   "rel": 5.62,
+   "end": 6.0943,
+   "lag": -3.242,
+   "flip": true,
+   "corr_before": -0.757,
+   "corr_after": 0.987,
+   "bal_db": -1.53,
+   "held_db": -33.92,
+   "held_ptp_db": 1.65,
+   "rank_cents": {
+    "2": -0.11
+   },
+   "rank_db": {
+    "2": 0.0
+   },
+   "tune_cents": -0.11,
+   "sound": 91.99894,
+   "breath_db": 29.8,
+   "loop": {
+    "ls": 1.32744,
+    "le": 5.32,
+    "xfade": 0.12,
+    "rho": 0.998,
+    "level_step_db": -0.3
+   },
+   "gain_db": 5.77
+  },
+  {
+   "id": "4:A#4",
+   "stop": "4",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/4'/RenOrgan_4foot_Room_A#4_rr1.wav",
+   "filekey": 82,
+   "nominal": 94,
+   "hp_hz": 1025.56,
+   "use": true,
+   "onset": 0.0,
+   "rel": 5.73,
+   "end": 6.2196,
+   "lag": -1.974,
+   "flip": true,
+   "corr_before": -0.862,
+   "corr_after": 0.973,
+   "bal_db": -6.55,
+   "held_db": -35.56,
+   "held_ptp_db": 0.99,
+   "rank_cents": {
+    "2": 0.21
+   },
+   "rank_db": {
+    "2": 0.0
+   },
+   "tune_cents": 0.21,
+   "sound": 94.00206,
+   "breath_db": 30.3,
+   "loop": {
+    "ls": 1.4816,
+    "le": 5.43,
+    "xfade": 0.12,
+    "rho": 0.9986,
+    "level_step_db": 0.01
+   },
+   "gain_db": 7.02
+  },
+  {
+   "id": "4:C5",
+   "stop": "4",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/4'/RenOrgan_4foot_Room_C5_rr1.wav",
+   "filekey": 84,
+   "nominal": 96,
+   "hp_hz": 1151.15,
+   "use": true,
+   "onset": 0.0,
+   "rel": 5.915,
+   "end": 6.3635,
+   "lag": -7.148,
+   "flip": true,
+   "corr_before": 0.305,
+   "corr_after": 0.941,
+   "bal_db": -5.13,
+   "held_db": -39.7,
+   "held_ptp_db": 1.0,
+   "rank_cents": {
+    "2": -0.15
+   },
+   "rank_db": {
+    "2": 0.0
+   },
+   "tune_cents": -0.15,
+   "sound": 95.99848,
+   "breath_db": 25.9,
+   "loop": {
+    "ls": 1.89508,
+    "le": 5.615,
+    "xfade": 0.12,
+    "rho": 0.9974,
+    "level_step_db": -0.07
+   },
+   "gain_db": 11.12
+  },
+  {
+   "id": "4:D5",
+   "stop": "4",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/4'/RenOrgan_4foot_Room_D5_rr1.wav",
+   "filekey": 86,
+   "nominal": 98,
+   "hp_hz": 1292.12,
+   "use": false,
+   "onset": 0.0,
+   "rel": 6.075,
+   "end": 6.5257,
+   "lag": 3.979,
+   "flip": false,
+   "corr_before": 0.301,
+   "corr_after": 0.869,
+   "bal_db": 13.7,
+   "held_db": -40.99,
+   "held_ptp_db": 6.13,
+   "reason": "its held level swings by 6.1 dB (an unsteady pipe, or two beating)",
+   "rank_cents": {
+    "2": 0.14
+   },
+   "rank_db": {
+    "2": 0.0
+   },
+   "tune_cents": 0.14,
+   "sound": 98.00139,
+   "breath_db": 23.2,
+   "loop": {
+    "ls": 1.7756,
+    "le": 5.775,
+    "xfade": 0.12,
+    "rho": 0.9948,
+    "level_step_db": 1.23
+   },
+   "gain_db": 0.0
+  },
+  {
+   "id": "4:E5",
+   "stop": "4",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/4'/RenOrgan_4foot_Room_E5_rr1.wav",
+   "filekey": 88,
+   "nominal": 100,
+   "hp_hz": 1450.36,
+   "use": true,
+   "onset": 0.005,
+   "rel": 5.905,
+   "end": 6.3365,
+   "lag": 2.877,
+   "flip": true,
+   "corr_before": -0.535,
+   "corr_after": 0.982,
+   "bal_db": -13.69,
+   "held_db": -37.48,
+   "held_ptp_db": 0.87,
+   "rank_cents": {
+    "2": -0.17
+   },
+   "rank_db": {
+    "2": 0.0
+   },
+   "tune_cents": -0.17,
+   "sound": 99.99835,
+   "breath_db": 28.6,
+   "loop": {
+    "ls": 1.30992,
+    "le": 5.605,
+    "xfade": 0.12,
+    "rho": 0.9983,
+    "level_step_db": -0.31
+   },
+   "gain_db": 8.54
+  },
+  {
+   "id": "full:C1",
+   "stop": "full",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_C1_rr1.wav",
+   "filekey": 36,
+   "nominal": 36,
+   "hp_hz": 35.97,
+   "use": true,
+   "onset": 0.0,
+   "rel": 5.095,
+   "end": 5.5309,
+   "lag": -19.924,
+   "flip": false,
+   "corr_before": 0.599,
+   "corr_after": 0.695,
+   "bal_db": 4.82,
+   "held_db": -23.72,
+   "held_ptp_db": 0.79,
+   "ranks": [
+    "1x",
+    "2x",
+    "4x"
+   ],
+   "rank_spread": 9.17,
+   "rank_cents": {
+    "1": -7.34,
+    "2": -3.14,
+    "4": 1.83
+   },
+   "rank_db": {
+    "1": -8.3,
+    "2": 0.0,
+    "4": -0.7
+   },
+   "tune_cents": -4.34,
+   "sound": 35.9566,
+   "breath_db": 32.0,
+   "loop": {
+    "ls": 1.01913,
+    "le": 4.795,
+    "xfade": 0.6,
+    "rho": 0.9599,
+    "level_step_db": -0.03
+   },
+   "gain_db": 4.75
+  },
+  {
+   "id": "full:D1",
+   "stop": "full",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_D1_rr1.wav",
+   "filekey": 38,
+   "nominal": 38,
+   "hp_hz": 40.38,
+   "use": false,
+   "onset": 0.0,
+   "rel": 7.265,
+   "end": 7.991,
+   "lag": 21.864,
+   "flip": false,
+   "corr_before": 0.796,
+   "corr_after": 0.883,
+   "bal_db": 0.11,
+   "held_db": -22.82,
+   "held_ptp_db": 1.85,
+   "ranks": [
+    "1x",
+    "2x",
+    "4x"
+   ],
+   "rank_spread": 26.72,
+   "reason": "its ranks are 27 cents apart (1x -16.6, 2x -18.7, 4x +8.0): no tuning puts all of them within 5 cents",
+   "rank_cents": {
+    "1": -16.57,
+    "2": -18.7,
+    "4": 8.02
+   },
+   "rank_db": {
+    "1": 0.0,
+    "2": -6.1,
+    "4": -7.5
+   },
+   "tune_cents": -13.86,
+   "sound": 37.86144,
+   "breath_db": 35.2,
+   "loop": {
+    "ls": 1.5335,
+    "le": 6.965,
+    "xfade": 0.6,
+    "rho": 0.723,
+    "level_step_db": -1.27
+   },
+   "gain_db": 0.0
+  },
+  {
+   "id": "full:E1",
+   "stop": "full",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_E1_rr1.wav",
+   "filekey": 40,
+   "nominal": 40,
+   "hp_hz": 45.32,
+   "use": true,
+   "onset": 0.0,
+   "rel": 5.6,
+   "end": 6.1609,
+   "lag": -4.547,
+   "flip": false,
+   "corr_before": 0.725,
+   "corr_after": 0.733,
+   "bal_db": -1.0,
+   "held_db": -21.62,
+   "held_ptp_db": 0.59,
+   "ranks": [
+    "1x",
+    "2x",
+    "3x",
+    "4x",
+    "8x"
+   ],
+   "rank_spread": 2.37,
+   "rank_cents": {
+    "1": 2.11,
+    "2": -0.26,
+    "3": 0.14,
+    "4": -0.2,
+    "8": -0.19
+   },
+   "rank_db": {
+    "1": -0.5,
+    "2": 0.0,
+    "3": -11.3,
+    "4": -0.0,
+    "8": -9.4
+   },
+   "tune_cents": 0.49,
+   "sound": 40.00493,
+   "breath_db": 35.0,
+   "loop": {
+    "ls": 1.05827,
+    "le": 5.3,
+    "xfade": 0.6,
+    "rho": 0.9701,
+    "level_step_db": -0.01
+   },
+   "gain_db": 2.82
+  },
+  {
+   "id": "full:F#1",
+   "stop": "full",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_F#1_rr1.wav",
+   "filekey": 42,
+   "nominal": 42,
+   "hp_hz": 50.87,
+   "use": true,
+   "onset": 0.005,
+   "rel": 5.66,
+   "end": 6.1645,
+   "lag": 14.293,
+   "flip": false,
+   "corr_before": 0.761,
+   "corr_after": 0.836,
+   "bal_db": -2.54,
+   "held_db": -21.17,
+   "held_ptp_db": 0.6,
+   "ranks": [
+    "1x",
+    "2x",
+    "3x",
+    "4x"
+   ],
+   "rank_spread": 1.96,
+   "rank_cents": {
+    "1": 0.56,
+    "2": -1.1,
+    "3": -1.4,
+    "4": -0.66
+   },
+   "rank_db": {
+    "1": -10.8,
+    "2": 0.0,
+    "3": -12.6,
+    "4": -4.8
+   },
+   "tune_cents": -0.9,
+   "sound": 41.99097,
+   "breath_db": 36.0,
+   "loop": {
+    "ls": 3.79194,
+    "le": 5.36,
+    "xfade": 0.6,
+    "rho": 0.9464,
+    "level_step_db": 0.05
+   },
+   "gain_db": 1.89
+  },
+  {
+   "id": "full:G#1",
+   "stop": "full",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_G#1_rr1.wav",
+   "filekey": 44,
+   "nominal": 44,
+   "hp_hz": 57.1,
+   "use": true,
+   "onset": 0.0,
+   "rel": 5.845,
+   "end": 6.433,
+   "lag": 9.064,
+   "flip": false,
+   "corr_before": 0.631,
+   "corr_after": 0.648,
+   "bal_db": 1.75,
+   "held_db": -21.48,
+   "held_ptp_db": 0.61,
+   "ranks": [
+    "1x",
+    "2x",
+    "4x",
+    "8x"
+   ],
+   "rank_spread": 6.69,
+   "rank_cents": {
+    "1": -4.61,
+    "2": 2.08,
+    "4": -1.17,
+    "8": -1.17
+   },
+   "rank_db": {
+    "1": 0.0,
+    "2": -0.1,
+    "4": -8.0,
+    "8": -13.4
+   },
+   "tune_cents": -1.61,
+   "sound": 43.98391,
+   "breath_db": 32.9,
+   "loop": {
+    "ls": 2.89925,
+    "le": 5.545,
+    "xfade": 0.6,
+    "rho": 0.9469,
+    "level_step_db": 0.06
+   },
+   "gain_db": 2.63
+  },
+  {
+   "id": "full:A#1",
+   "stop": "full",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_A#1_rr1.wav",
+   "filekey": 46,
+   "nominal": 46,
+   "hp_hz": 64.1,
+   "use": true,
+   "onset": 0.005,
+   "rel": 5.425,
+   "end": 5.9813,
+   "lag": 2.9,
+   "flip": false,
+   "corr_before": 0.93,
+   "corr_after": 0.934,
+   "bal_db": -0.01,
+   "held_db": -17.29,
+   "held_ptp_db": 0.5,
+   "ranks": [
+    "1x",
+    "4x"
+   ],
+   "rank_spread": 1.82,
+   "rank_cents": {
+    "1": 0.64,
+    "4": -1.19
+   },
+   "rank_db": {
+    "1": 0.0,
+    "4": -6.4
+   },
+   "tune_cents": 0.3,
+   "sound": 46.00298,
+   "breath_db": 37.1,
+   "loop": {
+    "ls": 0.93046,
+    "le": 5.125,
+    "xfade": 0.6,
+    "rho": 0.9893,
+    "level_step_db": 0.07
+   },
+   "gain_db": -1.48
+  },
+  {
+   "id": "full:C2",
+   "stop": "full",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_C2_rr1.wav",
+   "filekey": 48,
+   "nominal": 48,
+   "hp_hz": 71.95,
+   "use": true,
+   "onset": 0.0,
+   "rel": 5.65,
+   "end": 6.0961,
+   "lag": -3.393,
+   "flip": false,
+   "corr_before": 0.895,
+   "corr_after": 0.906,
+   "bal_db": 3.29,
+   "held_db": -20.99,
+   "held_ptp_db": 0.28,
+   "ranks": [
+    "1x",
+    "2x",
+    "4x"
+   ],
+   "rank_spread": 2.61,
+   "rank_cents": {
+    "1": -2.7,
+    "2": -0.09,
+    "4": -0.22
+   },
+   "rank_db": {
+    "1": -2.7,
+    "2": 0.0,
+    "4": -0.8
+   },
+   "tune_cents": -0.73,
+   "sound": 47.99273,
+   "breath_db": 36.0,
+   "loop": {
+    "ls": 2.31854,
+    "le": 5.35,
+    "xfade": 0.6,
+    "rho": 0.9684,
+    "level_step_db": 0.03
+   },
+   "gain_db": 1.82
+  },
+  {
+   "id": "full:D2",
+   "stop": "full",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_D2_rr1.wav",
+   "filekey": 50,
+   "nominal": 50,
+   "hp_hz": 80.76,
+   "use": true,
+   "onset": 0.0,
+   "rel": 5.71,
+   "end": 6.1096,
+   "lag": -8.733,
+   "flip": false,
+   "corr_before": 0.769,
+   "corr_after": 0.852,
+   "bal_db": -0.03,
+   "held_db": -23.87,
+   "held_ptp_db": 0.44,
+   "ranks": [
+    "1x",
+    "2x",
+    "4x"
+   ],
+   "rank_spread": 1.99,
+   "rank_cents": {
+    "1": -1.65,
+    "2": 0.34,
+    "4": 0.27
+   },
+   "rank_db": {
+    "1": 0.0,
+    "2": -12.0,
+    "4": -1.7
+   },
+   "tune_cents": -0.83,
+   "sound": 49.9917,
+   "breath_db": 33.6,
+   "loop": {
+    "ls": 2.13119,
+    "le": 5.41,
+    "xfade": 0.6,
+    "rho": 0.9838,
+    "level_step_db": -0.04
+   },
+   "gain_db": 4.74
+  },
+  {
+   "id": "full:E2",
+   "stop": "full",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_E2_rr1.wav",
+   "filekey": 52,
+   "nominal": 52,
+   "hp_hz": 90.65,
+   "use": true,
+   "onset": 0.005,
+   "rel": 5.62,
+   "end": 6.1432,
+   "lag": 5.202,
+   "flip": false,
+   "corr_before": 0.903,
+   "corr_after": 0.946,
+   "bal_db": -0.56,
+   "held_db": -21.44,
+   "held_ptp_db": 0.29,
+   "ranks": [
+    "1x",
+    "2x",
+    "4x"
+   ],
+   "rank_spread": 2.83,
+   "rank_cents": {
+    "1": 0.01,
+    "2": -2.34,
+    "4": 0.48
+   },
+   "rank_db": {
+    "1": 0.0,
+    "2": -2.0,
+    "4": -0.5
+   },
+   "tune_cents": -0.41,
+   "sound": 51.99589,
+   "breath_db": 36.8,
+   "loop": {
+    "ls": 0.90873,
+    "le": 5.32,
+    "xfade": 0.6,
+    "rho": 0.9572,
+    "level_step_db": -0.11
+   },
+   "gain_db": 2.27
+  },
+  {
+   "id": "full:F#2",
+   "stop": "full",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_F#2_rr1.wav",
+   "filekey": 54,
+   "nominal": 54,
+   "hp_hz": 101.75,
+   "use": true,
+   "onset": 0.0,
+   "rel": 5.66,
+   "end": 6.0438,
+   "lag": 12.117,
+   "flip": false,
+   "corr_before": 0.467,
+   "corr_after": 0.596,
+   "bal_db": 1.23,
+   "held_db": -23.65,
+   "held_ptp_db": 0.25,
+   "ranks": [
+    "1x",
+    "2x",
+    "4x"
+   ],
+   "rank_spread": 0.49,
+   "rank_cents": {
+    "1": -0.29,
+    "2": 0.15,
+    "4": 0.2
+   },
+   "rank_db": {
+    "1": 0.0,
+    "2": -6.1,
+    "4": -3.0
+   },
+   "tune_cents": -0.09,
+   "sound": 53.99911,
+   "breath_db": 35.0,
+   "loop": {
+    "ls": 3.98712,
+    "le": 5.36,
+    "xfade": 0.6,
+    "rho": 0.9715,
+    "level_step_db": -0.03
+   },
+   "gain_db": 4.36
+  },
+  {
+   "id": "full:G#2",
+   "stop": "full",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_G#2_rr1.wav",
+   "filekey": 56,
+   "nominal": 56,
+   "hp_hz": 114.21,
+   "use": true,
+   "onset": 0.0,
+   "rel": 5.68,
+   "end": 6.0439,
+   "lag": 54.587,
+   "flip": false,
+   "corr_before": 0.531,
+   "corr_after": 0.635,
+   "bal_db": 3.04,
+   "held_db": -26.39,
+   "held_ptp_db": 0.24,
+   "ranks": [
+    "1x",
+    "2x",
+    "4x"
+   ],
+   "rank_spread": 2.69,
+   "rank_cents": {
+    "1": -0.57,
+    "2": 2.11,
+    "4": 0.01
+   },
+   "rank_db": {
+    "1": -2.2,
+    "2": -3.6,
+    "4": 0.0
+   },
+   "tune_cents": 0.29,
+   "sound": 56.0029,
+   "breath_db": 33.4,
+   "loop": {
+    "ls": 2.34,
+    "le": 5.38,
+    "xfade": 0.6,
+    "rho": 0.9543,
+    "level_step_db": -0.04
+   },
+   "gain_db": 6.93
+  },
+  {
+   "id": "full:A#2",
+   "stop": "full",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_A#2_rr1.wav",
+   "filekey": 58,
+   "nominal": 58,
+   "hp_hz": 128.2,
+   "use": true,
+   "onset": 0.0,
+   "rel": 5.175,
+   "end": 5.5661,
+   "lag": 5.777,
+   "flip": false,
+   "corr_before": 0.785,
+   "corr_after": 0.87,
+   "bal_db": -0.61,
+   "held_db": -24.92,
+   "held_ptp_db": 0.31,
+   "ranks": [
+    "1x",
+    "2x",
+    "4x"
+   ],
+   "rank_spread": 1.6,
+   "rank_cents": {
+    "1": -0.63,
+    "2": 0.97,
+    "4": -0.61
+   },
+   "rank_db": {
+    "1": -5.2,
+    "2": 0.0,
+    "4": -3.5
+   },
+   "tune_cents": 0.29,
+   "sound": 58.00291,
+   "breath_db": 33.9,
+   "loop": {
+    "ls": 2.4114,
+    "le": 4.875,
+    "xfade": 0.6,
+    "rho": 0.9748,
+    "level_step_db": -0.05
+   },
+   "gain_db": 5.48
+  },
+  {
+   "id": "full:C3",
+   "stop": "full",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_C3_rr1.wav",
+   "filekey": 60,
+   "nominal": 60,
+   "hp_hz": 143.89,
+   "use": false,
+   "onset": 0.0,
+   "rel": 5.39,
+   "end": 5.6714,
+   "lag": 6.609,
+   "flip": false,
+   "corr_before": 0.822,
+   "corr_after": 0.901,
+   "bal_db": 0.05,
+   "held_db": -19.8,
+   "held_ptp_db": 0.47,
+   "ranks": [
+    "1x",
+    "2x",
+    "4x"
+   ],
+   "rank_spread": 17.35,
+   "reason": "its ranks are 17 cents apart (1x +15.9, 2x -1.4, 4x -1.5): no tuning puts all of them within 5 cents",
+   "rank_cents": {
+    "1": 15.9,
+    "2": -1.42,
+    "4": -1.45
+   },
+   "rank_db": {
+    "1": 0.0,
+    "2": -3.0,
+    "4": -9.0
+   },
+   "tune_cents": 12.9,
+   "sound": 60.12899,
+   "breath_db": 36.4,
+   "loop": {
+    "ls": 2.47717,
+    "le": 5.09,
+    "xfade": 0.6,
+    "rho": 0.985,
+    "level_step_db": 0.05
+   },
+   "gain_db": 0.0
+  },
+  {
+   "id": "full:D3",
+   "stop": "full",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_D3_rr1.wav",
+   "filekey": 62,
+   "nominal": 62,
+   "hp_hz": 161.52,
+   "use": true,
+   "onset": 0.0,
+   "rel": 5.735,
+   "end": 6.1013,
+   "lag": 5.854,
+   "flip": false,
+   "corr_before": 0.728,
+   "corr_after": 0.958,
+   "bal_db": 0.08,
+   "held_db": -21.14,
+   "held_ptp_db": 0.2,
+   "ranks": [
+    "1x",
+    "2x",
+    "4x"
+   ],
+   "rank_spread": 0.24,
+   "rank_cents": {
+    "1": 0.62,
+    "2": 0.39,
+    "4": 0.39
+   },
+   "rank_db": {
+    "1": -8.0,
+    "2": -1.5,
+    "4": 0.0
+   },
+   "tune_cents": 0.41,
+   "sound": 62.00408,
+   "breath_db": 35.0,
+   "loop": {
+    "ls": 3.7805,
+    "le": 5.435,
+    "xfade": 0.6,
+    "rho": 0.9804,
+    "level_step_db": -0.05
+   },
+   "gain_db": 1.08
+  },
+  {
+   "id": "full:E3",
+   "stop": "full",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_E3_rr1.wav",
+   "filekey": 64,
+   "nominal": 64,
+   "hp_hz": 181.3,
+   "use": true,
+   "onset": 0.0,
+   "rel": 5.5,
+   "end": 5.8476,
+   "lag": 7.816,
+   "flip": false,
+   "corr_before": 0.217,
+   "corr_after": 0.869,
+   "bal_db": -0.65,
+   "held_db": -23.38,
+   "held_ptp_db": 0.3,
+   "ranks": [
+    "1x",
+    "2x",
+    "4x",
+    "6x"
+   ],
+   "rank_spread": 2.93,
+   "rank_cents": {
+    "1": -2.89,
+    "2": 0.04,
+    "4": 0.04,
+    "6": -1.97
+   },
+   "rank_db": {
+    "1": -12.1,
+    "2": -7.0,
+    "4": 0.0,
+    "6": -9.8
+   },
+   "tune_cents": -0.1,
+   "sound": 63.99899,
+   "breath_db": 32.1,
+   "loop": {
+    "ls": 0.90885,
+    "le": 5.2,
+    "xfade": 0.6,
+    "rho": 0.9728,
+    "level_step_db": 0.01
+   },
+   "gain_db": 2.56
+  },
+  {
+   "id": "full:F#3",
+   "stop": "full",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_F#3_rr1.wav",
+   "filekey": 66,
+   "nominal": 66,
+   "hp_hz": 203.5,
+   "use": true,
+   "onset": 0.0,
+   "rel": 5.475,
+   "end": 5.8235,
+   "lag": 4.227,
+   "flip": false,
+   "corr_before": 0.721,
+   "corr_after": 0.872,
+   "bal_db": -1.08,
+   "held_db": -23.62,
+   "held_ptp_db": 0.22,
+   "ranks": [
+    "1x",
+    "2x",
+    "4x",
+    "6x"
+   ],
+   "rank_spread": 4.26,
+   "rank_cents": {
+    "1": -3.83,
+    "2": -1.31,
+    "4": 0.43,
+    "6": -3.27
+   },
+   "rank_db": {
+    "1": 0.0,
+    "2": -8.7,
+    "4": -1.5,
+    "6": -7.9
+   },
+   "tune_cents": -2.01,
+   "sound": 65.97992,
+   "breath_db": 33.4,
+   "loop": {
+    "ls": 2.42292,
+    "le": 5.175,
+    "xfade": 0.6,
+    "rho": 0.9657,
+    "level_step_db": 0.05
+   },
+   "gain_db": 3.06
+  },
+  {
+   "id": "full:G#3",
+   "stop": "full",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_G#3_rr1.wav",
+   "filekey": 68,
+   "nominal": 68,
+   "hp_hz": 228.42,
+   "use": true,
+   "onset": 0.0,
+   "rel": 5.41,
+   "end": 5.7617,
+   "lag": -19.374,
+   "flip": true,
+   "corr_before": 0.23,
+   "corr_after": 0.596,
+   "bal_db": 2.15,
+   "held_db": -26.74,
+   "held_ptp_db": 0.57,
+   "ranks": [
+    "1x",
+    "2x",
+    "4x",
+    "6x"
+   ],
+   "rank_spread": 4.77,
+   "rank_cents": {
+    "1": 0.37,
+    "2": 0.36,
+    "4": 0.37,
+    "6": -4.4
+   },
+   "rank_db": {
+    "1": -1.3,
+    "2": -1.2,
+    "4": 0.0,
+    "6": -6.2
+   },
+   "tune_cents": 0.37,
+   "sound": 68.00368,
+   "breath_db": 29.5,
+   "loop": {
+    "ls": 0.96694,
+    "le": 5.11,
+    "xfade": 0.6,
+    "rho": 0.981,
+    "level_step_db": 0.01
+   },
+   "gain_db": 5.62
+  },
+  {
+   "id": "full:A#3",
+   "stop": "full",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_A#3_rr1.wav",
+   "filekey": 70,
+   "nominal": 70,
+   "hp_hz": 256.39,
+   "use": true,
+   "onset": 0.0,
+   "rel": 5.41,
+   "end": 5.7262,
+   "lag": 9.687,
+   "flip": false,
+   "corr_before": 0.025,
+   "corr_after": 0.674,
+   "bal_db": 0.85,
+   "held_db": -25.09,
+   "held_ptp_db": 0.64,
+   "ranks": [
+    "1x",
+    "2x",
+    "4x",
+    "6x"
+   ],
+   "rank_spread": 2.84,
+   "rank_cents": {
+    "1": 0.25,
+    "2": -2.24,
+    "4": 0.6,
+    "6": -1.71
+   },
+   "rank_db": {
+    "1": 0.0,
+    "2": -3.3,
+    "4": -2.2,
+    "6": -8.7
+   },
+   "tune_cents": -0.22,
+   "sound": 69.99784,
+   "breath_db": 30.4,
+   "loop": {
+    "ls": 0.98306,
+    "le": 5.11,
+    "xfade": 0.6,
+    "rho": 0.9137,
+    "level_step_db": 0.06
+   },
+   "gain_db": 4.13
+  },
+  {
+   "id": "full:C4",
+   "stop": "full",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_C4_rr1.wav",
+   "filekey": 72,
+   "nominal": 72,
+   "hp_hz": 287.79,
+   "use": true,
+   "onset": 0.0,
+   "rel": 5.31,
+   "end": 5.6677,
+   "lag": 4.824,
+   "flip": false,
+   "corr_before": 0.467,
+   "corr_after": 0.757,
+   "bal_db": -2.58,
+   "held_db": -24.09,
+   "held_ptp_db": 0.4,
+   "ranks": [
+    "1x",
+    "2x",
+    "4x",
+    "6x"
+   ],
+   "rank_spread": 7.2,
+   "rank_cents": {
+    "1": 1.36,
+    "2": 1.26,
+    "4": 1.15,
+    "6": -5.84
+   },
+   "rank_db": {
+    "1": 0.0,
+    "2": -4.5,
+    "4": -4.8,
+    "6": -6.4
+   },
+   "tune_cents": 1.3,
+   "sound": 72.01298,
+   "breath_db": 27.4,
+   "loop": {
+    "ls": 3.47258,
+    "le": 5.01,
+    "xfade": 0.6,
+    "rho": 0.926,
+    "level_step_db": -0.05
+   },
+   "gain_db": 3.06
+  },
+  {
+   "id": "full:D4",
+   "stop": "full",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_D4_rr1.wav",
+   "filekey": 74,
+   "nominal": 74,
+   "hp_hz": 323.03,
+   "use": true,
+   "onset": 0.0,
+   "rel": 5.045,
+   "end": 5.4294,
+   "lag": 6.559,
+   "flip": false,
+   "corr_before": 0.537,
+   "corr_after": 0.833,
+   "bal_db": -2.89,
+   "held_db": -19.62,
+   "held_ptp_db": 0.18,
+   "ranks": [
+    "1x",
+    "2x",
+    "4x"
+   ],
+   "rank_spread": 2.24,
+   "rank_cents": {
+    "1": -0.22,
+    "2": -1.04,
+    "4": 1.2
+   },
+   "rank_db": {
+    "1": 0.0,
+    "2": -6.5,
+    "4": -9.2
+   },
+   "tune_cents": -0.23,
+   "sound": 73.99771,
+   "breath_db": 32.2,
+   "loop": {
+    "ls": 1.03937,
+    "le": 4.745,
+    "xfade": 0.6,
+    "rho": 0.9689,
+    "level_step_db": -0.01
+   },
+   "gain_db": -0.42
+  },
+  {
+   "id": "full:E4",
+   "stop": "full",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_E4_rr1.wav",
+   "filekey": 76,
+   "nominal": 76,
+   "hp_hz": 362.59,
+   "use": true,
+   "onset": 0.0,
+   "rel": 5.075,
+   "end": 5.4279,
+   "lag": 7.276,
+   "flip": false,
+   "corr_before": 0.464,
+   "corr_after": 0.82,
+   "bal_db": 1.09,
+   "held_db": -23.05,
+   "held_ptp_db": 0.32,
+   "ranks": [
+    "1x",
+    "2x",
+    "4x",
+    "6x"
+   ],
+   "rank_spread": 4.65,
+   "rank_cents": {
+    "1": -0.12,
+    "2": -0.26,
+    "4": 2.23,
+    "6": -2.41
+   },
+   "rank_db": {
+    "1": 0.0,
+    "2": -12.2,
+    "4": -8.7,
+    "6": -12.4
+   },
+   "tune_cents": 0.14,
+   "sound": 76.00135,
+   "breath_db": 31.3,
+   "loop": {
+    "ls": 3.07894,
+    "le": 4.775,
+    "xfade": 0.6,
+    "rho": 0.9598,
+    "level_step_db": 0.05
+   },
+   "gain_db": 2.23
+  },
+  {
+   "id": "full:F#4",
+   "stop": "full",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_F#4_rr1.wav",
+   "filekey": 78,
+   "nominal": 78,
+   "hp_hz": 406.99,
+   "use": true,
+   "onset": 0.0,
+   "rel": 5.3,
+   "end": 5.67,
+   "lag": 8.69,
+   "flip": false,
+   "corr_before": -0.066,
+   "corr_after": 0.639,
+   "bal_db": 3.89,
+   "held_db": -25.63,
+   "held_ptp_db": 0.72,
+   "ranks": [
+    "1x",
+    "2x",
+    "4x",
+    "6x"
+   ],
+   "rank_spread": 2.38,
+   "rank_cents": {
+    "1": -1.96,
+    "2": 0.34,
+    "4": 0.33,
+    "6": -2.03
+   },
+   "rank_db": {
+    "1": 0.0,
+    "2": -2.6,
+    "4": -1.2,
+    "6": -2.1
+   },
+   "tune_cents": -0.66,
+   "sound": 77.99339,
+   "breath_db": 27.9,
+   "loop": {
+    "ls": 3.10194,
+    "le": 5.0,
+    "xfade": 0.6,
+    "rho": 0.7594,
+    "level_step_db": 0.22
+   },
+   "gain_db": 3.34
+  },
+  {
+   "id": "full:G#4",
+   "stop": "full",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_G#4_rr1.wav",
+   "filekey": 80,
+   "nominal": 80,
+   "hp_hz": 456.84,
+   "use": true,
+   "onset": 0.0,
+   "rel": 5.46,
+   "end": 5.9189,
+   "lag": 6.961,
+   "flip": false,
+   "corr_before": -0.455,
+   "corr_after": 0.726,
+   "bal_db": 2.56,
+   "held_db": -25.1,
+   "held_ptp_db": 0.42,
+   "ranks": [
+    "1x",
+    "2x",
+    "4x",
+    "6x"
+   ],
+   "rank_spread": 5.46,
+   "rank_cents": {
+    "1": -0.89,
+    "2": -0.85,
+    "4": 2.65,
+    "6": -2.81
+   },
+   "rank_db": {
+    "1": -2.9,
+    "2": -2.3,
+    "4": 0.0,
+    "6": -4.3
+   },
+   "tune_cents": 0.8,
+   "sound": 80.00805,
+   "breath_db": 28.3,
+   "loop": {
+    "ls": 1.72471,
+    "le": 5.16,
+    "xfade": 0.6,
+    "rho": 0.9306,
+    "level_step_db": -0.16
+   },
+   "gain_db": 2.34
+  },
+  {
+   "id": "full:A#4",
+   "stop": "full",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_A#4_rr1.wav",
+   "filekey": 82,
+   "nominal": 82,
+   "hp_hz": 512.78,
+   "use": false,
+   "onset": 0.0,
+   "rel": 4.965,
+   "end": 5.3662,
+   "lag": 9.472,
+   "flip": false,
+   "corr_before": 0.39,
+   "corr_after": 0.676,
+   "bal_db": 0.19,
+   "held_db": -25.88,
+   "held_ptp_db": 0.93,
+   "ranks": [
+    "1x",
+    "2x",
+    "4x",
+    "6x"
+   ],
+   "rank_spread": 36.03,
+   "reason": "its ranks are 36 cents apart (1x -12.9, 2x -6.9, 4x -10.2, 6x +23.2): no tuning puts all of them within 5 cents",
+   "rank_cents": {
+    "1": -12.86,
+    "2": -6.94,
+    "4": -10.17,
+    "6": 23.17
+   },
+   "rank_db": {
+    "1": -3.2,
+    "2": -2.1,
+    "4": 0.0,
+    "6": -10.0
+   },
+   "tune_cents": -9.86,
+   "sound": 81.90141,
+   "breath_db": 25.5,
+   "loop": {
+    "ls": 0.99973,
+    "le": 4.665,
+    "xfade": 0.6,
+    "rho": 0.8439,
+    "level_step_db": -0.17
+   },
+   "gain_db": 0.0
+  },
+  {
+   "id": "full:C5",
+   "stop": "full",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_C5_rr1.wav",
+   "filekey": 84,
+   "nominal": 84,
+   "hp_hz": 575.58,
+   "use": false,
+   "onset": 0.0,
+   "rel": 5.425,
+   "end": 5.7657,
+   "lag": 4.725,
+   "flip": false,
+   "corr_before": -0.522,
+   "corr_after": 0.671,
+   "bal_db": -1.87,
+   "held_db": -28.51,
+   "held_ptp_db": 6.47,
+   "reason": "its held level swings by 6.5 dB (an unsteady pipe, or two beating)",
+   "ranks": [
+    "2x",
+    "4x"
+   ],
+   "rank_spread": 2.88,
+   "rank_cents": {
+    "2": 2.54,
+    "4": -0.35
+   },
+   "rank_db": {
+    "2": -7.3,
+    "4": 0.0
+   },
+   "tune_cents": 0.1,
+   "sound": 84.00103,
+   "breath_db": 28.1,
+   "loop": {
+    "ls": 2.84696,
+    "le": 5.125,
+    "xfade": 0.6,
+    "rho": 0.8239,
+    "level_step_db": -0.53
+   },
+   "gain_db": 0.0
+  },
+  {
+   "id": "full:D5",
+   "stop": "full",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_D5_rr1.wav",
+   "filekey": 86,
+   "nominal": 86,
+   "hp_hz": 646.06,
+   "use": true,
+   "onset": 0.0,
+   "rel": 5.1,
+   "end": 5.4013,
+   "lag": 1.931,
+   "flip": true,
+   "corr_before": -0.333,
+   "corr_after": 0.717,
+   "bal_db": 5.67,
+   "held_db": -32.05,
+   "held_ptp_db": 2.55,
+   "ranks": [
+    "1x",
+    "2x",
+    "4x"
+   ],
+   "rank_spread": 2.54,
+   "rank_cents": {
+    "1": 1.85,
+    "2": 1.9,
+    "4": -0.65
+   },
+   "rank_db": {
+    "1": -6.8,
+    "2": -4.3,
+    "4": 0.0
+   },
+   "tune_cents": 0.28,
+   "sound": 86.00283,
+   "breath_db": 22.5,
+   "loop": {
+    "ls": 1.03537,
+    "le": 4.8,
+    "xfade": 0.6,
+    "rho": 0.9378,
+    "level_step_db": -0.65
+   },
+   "gain_db": 9.14
+  },
+  {
+   "id": "full:E5",
+   "stop": "full",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/Full/RenOrgan_Full_Room_E5_rr1.wav",
+   "filekey": 88,
+   "nominal": 88,
+   "hp_hz": 725.18,
+   "use": true,
+   "onset": 0.0,
+   "rel": 5.07,
+   "end": 5.3942,
+   "lag": 10.994,
+   "flip": false,
+   "corr_before": 0.159,
+   "corr_after": 0.741,
+   "bal_db": -0.61,
+   "held_db": -27.84,
+   "held_ptp_db": 0.62,
+   "ranks": [
+    "1x",
+    "2x",
+    "4x"
+   ],
+   "rank_spread": 2.06,
+   "rank_cents": {
+    "1": -7.9,
+    "2": -5.9,
+    "4": -7.96
+   },
+   "rank_db": {
+    "1": -7.9,
+    "2": -1.1,
+    "4": 0.0
+   },
+   "tune_cents": -7.14,
+   "sound": 87.92861,
+   "breath_db": 23.4,
+   "loop": {
+    "ls": 2.87121,
+    "le": 4.77,
+    "xfade": 0.6,
+    "rho": 0.8637,
+    "level_step_db": 0.02
+   },
+   "gain_db": 4.54
+  },
+  {
+   "id": "8<-4:C4",
+   "stop": "8",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/4'/RenOrgan_4foot_Room_C4_rr1.wav",
+   "filekey": 72,
+   "nominal": 84,
+   "hp_hz": 575.58,
+   "use": true,
+   "onset": 0.0,
+   "rel": 6.005,
+   "end": 6.5287,
+   "lag": -12.851,
+   "flip": true,
+   "corr_before": 0.18,
+   "corr_after": 0.989,
+   "bal_db": -7.23,
+   "held_db": -31.82,
+   "held_ptp_db": 0.87,
+   "rank_cents": {
+    "2": 0.0
+   },
+   "rank_db": {
+    "2": 0.0
+   },
+   "tune_cents": 0.0,
+   "sound": 84.00003,
+   "breath_db": 27.0,
+   "loop": {
+    "ls": 1.53021,
+    "le": 5.705,
+    "xfade": 0.12,
+    "rho": 0.9981,
+    "level_step_db": 0.08
+   },
+   "gain_db": 8.55,
+   "borrowed": true
+  },
+  {
+   "id": "8<-4:D4",
+   "stop": "8",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/4'/RenOrgan_4foot_Room_D4_rr1.wav",
+   "filekey": 74,
+   "nominal": 86,
+   "hp_hz": 646.06,
+   "use": true,
+   "onset": 0.0,
+   "rel": 6.205,
+   "end": 6.6599,
+   "lag": 6.468,
+   "flip": false,
+   "corr_before": 0.532,
+   "corr_after": 0.992,
+   "bal_db": 5.43,
+   "held_db": -29.14,
+   "held_ptp_db": 0.52,
+   "rank_cents": {
+    "2": 0.24
+   },
+   "rank_db": {
+    "2": 0.0
+   },
+   "tune_cents": 0.24,
+   "sound": 86.00244,
+   "breath_db": 29.1,
+   "loop": {
+    "ls": 1.86508,
+    "le": 5.905,
+    "xfade": 0.12,
+    "rho": 0.9988,
+    "level_step_db": 0.08
+   },
+   "gain_db": 5.55,
+   "borrowed": true
+  },
+  {
+   "id": "8<-4:E4",
+   "stop": "8",
+   "file": "Aerophones/Edge-blown Aerophones/Renaissance Organ/4'/RenOrgan_4foot_Room_E4_rr1.wav",
+   "filekey": 76,
+   "nominal": 88,
+   "hp_hz": 725.18,
+   "use": true,
+   "onset": 0.0,
+   "rel": 6.075,
+   "end": 6.5067,
+   "lag": -1.196,
+   "flip": false,
+   "corr_before": 0.967,
+   "corr_after": 0.987,
+   "bal_db": -5.86,
+   "held_db": -34.79,
+   "held_ptp_db": 0.21,
+   "rank_cents": {
+    "2": 0.04
+   },
+   "rank_db": {
+    "2": 0.0
+   },
+   "tune_cents": 0.04,
+   "sound": 88.00044,
+   "breath_db": 29.9,
+   "loop": {
+    "ls": 1.17204,
+    "le": 5.775,
+    "xfade": 0.12,
+    "rho": 0.9986,
+    "level_step_db": -0.01
+   },
+   "gain_db": 10.89,
+   "borrowed": true
+  }
+ ],
+ "organ_drawbar": {
+  "pitch": [
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96
+  ],
+  "gain_db": [
+   -0.77,
+   -0.85,
+   -0.99,
+   -1.14,
+   -1.33,
+   -1.47,
+   -1.68,
+   -1.8,
+   -1.96,
+   -2.01,
+   -1.59,
+   -1.09,
+   -0.65,
+   -0.13,
+   0.32,
+   0.25,
+   0.17,
+   0.11,
+   0.04,
+   -0.03,
+   -0.1,
+   -0.13,
+   -0.18,
+   -0.21,
+   -0.22,
+   -0.19,
+   -0.17,
+   -0.11,
+   -0.03,
+   0.12,
+   0.22,
+   0.32,
+   0.42,
+   0.5,
+   0.6,
+   0.68,
+   0.82,
+   1.02,
+   1.17,
+   1.3,
+   1.51,
+   1.68,
+   1.78,
+   1.95,
+   2.14,
+   2.25,
+   2.47,
+   2.6,
+   2.68,
+   2.67,
+   2.77,
+   2.7,
+   2.73,
+   2.86,
+   3.03,
+   2.98,
+   3.1,
+   3.21,
+   3.28,
+   3.32,
+   3.48
+  ],
+  "raw_lufs": [
+   -19.33,
+   -19.04,
+   -19.13,
+   -18.94,
+   -18.63,
+   -18.57,
+   -18.05,
+   -18.46,
+   -17.86,
+   -18.08,
+   -17.75,
+   -17.82,
+   -20.52,
+   -20.36,
+   -20.32,
+   -20.32,
+   -20.1,
+   -20.15,
+   -19.96,
+   -20.05,
+   -19.95,
+   -19.74,
+   -19.81,
+   -19.78,
+   -19.81,
+   -19.79,
+   -19.69,
+   -19.97,
+   -19.87,
+   -20.14,
+   -20.18,
+   -20.44,
+   -20.49,
+   -20.34,
+   -20.64,
+   -20.58,
+   -20.94,
+   -20.92,
+   -21.04,
+   -21.63,
+   -21.31,
+   -21.61,
+   -21.94,
+   -21.93,
+   -22.1,
+   -22.15,
+   -22.56,
+   -22.52,
+   -23.01,
+   -22.75,
+   -22.56,
+   -22.52,
+   -23.03,
+   -22.63,
+   -22.92,
+   -23.2,
+   -23.36,
+   -22.79,
+   -23.25,
+   -23.44,
+   -23.57
+  ]
+ }
+}

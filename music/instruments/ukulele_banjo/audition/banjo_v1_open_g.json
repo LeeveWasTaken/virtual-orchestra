@@ -1,0 +1,51 @@
+{
+ "instrument": "banjo",
+ "tag": "v1_open_g",
+ "seconds": 42.362854166666665,
+ "dry": {
+  "lufs_integrated": -18.266353714463566,
+  "lufs_momentary_max": -13.841999700574522,
+  "peak_dbfs": -1.5,
+  "true_peak_dbtp": -1.4944726451092991,
+  "dc": [
+   2.818314300590545e-05,
+   3.215210601542607e-05
+  ],
+  "bands_db": {
+   "sub": -45.57669643479077,
+   "low": -9.627589852373864,
+   "low_mid": -0.8382594798241728,
+   "mid": -11.784335832068866,
+   "high": -36.44356277547152
+  },
+  "centroid_hz": 497.59888621598947,
+  "clicks": []
+ },
+ "wet_trim_db": -0.14185048459742,
+ "marks": [
+  [
+   0.3,
+   "scale D3-D5, G major"
+  ],
+  [
+   7.300000000000001,
+   "strums: down down-up -up down-up (G C D7 G)"
+  ],
+  [
+   16.5,
+   "forward roll 3-2-5 / 3-2-1-5, sixteenths at 132, let ring"
+  ],
+  [
+   24.972727272727273,
+   "the same roll at 184"
+  ],
+  [
+   31.390118577075096,
+   "the same roll at 132, soft (velocity 40)"
+  ],
+  [
+   39.86284584980237,
+   "last chord, let ring"
+  ]
+ ]
+}

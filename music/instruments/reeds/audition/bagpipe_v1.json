@@ -1,0 +1,71 @@
+{
+ "instrument": "bagpipe",
+ "tag": "v1",
+ "seconds": 92.17502083333333,
+ "dry": {
+  "lufs_integrated": -21.017972942262073,
+  "lufs_momentary_max": -17.220793518561006,
+  "peak_dbfs": -11.791467666625977,
+  "true_peak_dbtp": -11.651729165388376,
+  "dc": [
+   -2.5428069474717984e-08,
+   -2.5428069474717984e-08
+  ],
+  "bands_db": {
+   "sub": -57.56827803336057,
+   "low": -13.845302613280895,
+   "low_mid": -7.991450512193694,
+   "mid": -1.5410052329208597,
+   "high": -10.059450314579816
+  },
+  "centroid_hz": 2007.3552370730715,
+  "clicks": []
+ },
+ "wet_trim_db": 0.0,
+ "marks": [
+  [
+   0.3,
+   "chanter scale F4-A5"
+  ],
+  [
+   7.2375,
+   "chromatic F4-A5"
+  ],
+  [
+   13.55,
+   "separate notes (the takes alternate)"
+  ],
+  [
+   19.35,
+   "drones alone"
+  ],
+  [
+   24.35,
+   "tune over the drones"
+  ],
+  [
+   40.462500000000006,
+   "the same in its own scale"
+  ],
+  [
+   56.57500000000001,
+   "long note, swell (level only)"
+  ],
+  [
+   62.57500000000001,
+   "drones a fifth down (transposed)"
+  ],
+  [
+   66.57500000000002,
+   "phrase pp (v40)"
+  ],
+  [
+   75.27500000000002,
+   "phrase mf (v80)"
+  ],
+  [
+   83.97500000000002,
+   "phrase ff (v120)"
+  ]
+ ]
+}

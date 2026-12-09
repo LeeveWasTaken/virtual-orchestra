@@ -1,0 +1,29 @@
+{
+ "_doc": "Lemon Street: what differs from the streaming mixer's defaults (music/mix/stream_config.json, merged key by key). The defaults seat an orchestra in a concert hall; this is a band of six in a studio. Nothing here was judged by ear: every number is reasoned from the instruments' READMEs and from measurements (analysis.py, mix_check.json).",
+ "_profile": "game: the mastering of a record (stem compressors, mono lows, glue, -14 LUFS, a true-peak limiter). The classical profile sets one gain by the loudest peak; with a drum kit that peak is a single rimshot or kick, and the piece would sit 6 to 8 dB under The Tithe in the same library.",
+ "_stems": "The default stems are the orchestra's (a saxophone in 'high', vibraphone and drum kit together in 'perc', guitar and Rhodes in 'keys'). With the game profile every stem has its own compressor, so the kit would duck the vibraphone. The stems here are the band's: the tenor, the vibraphone, the chord instruments (guitar and Rhodes), the bass, the drums (brushes and sticks are one drummer). The score names them (events.json: meta.stems).",
+ "_seats": "Seen from the room: drums and bass in the middle (pan 0, as the defaults), the tenor just right of centre and driest of the melody instruments (a soloist at the front: the saxophone README's 'as soloists: pan 0, send -13'), the vibraphone left of centre, the guitar further left, the Rhodes on the right (width 1.0, so its pan tremolo keeps its swing). The defaults would put guitar and Rhodes on the same seat (pan -0.2), the vibraphone in the percussion's back row (send -9) and give brushes and sticks two different rooms (-12 and -14) although they are one drummer on one kit: both get -15 here. Sends are 1 to 4 dB lower than an orchestra's because six close instruments should sound close; the guitar (recorded in an anechoic room, so with no room of its own) gets the most early reflections (stage -15).",
+ "_room": "The default hall rings 2.4 s. A kit that plays eight strokes a second and a walking bass would be washed out in it (the drum kit's README says so), and the app draws this piece in its studio. So: the same synthetic room generator (core.reverb.hall_ir, our own code) at 1.1 s with a 12 ms pre-delay: a live room.",
+ "_balance": "Every instrument is calibrated to the same loudness for one note at velocity 96, so a four-note Rhodes pad is as loud as a saxophone line and a brush kit as loud as its soloist. Measured on the dry renders (analysis.py --dry), section by section, the Rhodes sat 1 to 4 dB above the tenor where it only accompanies. The gains below, with the velocities of the score, put the tune's leader on top in every section (the tenor; the guitar in the bridge; the vibraphone in its solo) and the others where a small band has them, in dB under the leader: a second melody voice 3 to 9, the bass 3 to 8, the drums 5 to 11, the guitar's chords 4 to 9, the Rhodes 6 to 13. analysis.py checks these windows on the finished mix. The Rhodes is struck at mezzo-forte and above (below velocity 60 its recordings are almost a sine: no tine) and turned down 13 dB here instead; the stick kit is up 1 dB because its kick and snare are written softly (its cymbals carry 22 dB of crest and set the peaks).",
+ "_loudness": "-16.5 LUFS, not the game profile's -14: at -14 the limiter took 6.1 dB off the downbeats of the last head (kick, rim, hi-hat, bass and the melody together), and a limiter that deep ducks the saxophone with every drum stroke. At -16.5 it takes 2.9 dB at most and more than 1.5 dB for 0.07 % of the time (The Tithe: 2.3 dB). Beethoven 5 sits at -16.4 in this library.",
+ "profile": "game",
+ "stems": ["lead", "vibes", "chords", "bass", "drums"],
+ "stem_bus": {
+  "lead": {"gain": 0.0, "eq": [], "comp": {"threshold_rel": 4.0, "ratio": 1.4, "knee": 6.0, "attack": 0.04, "release": 0.5, "rms_time": 0.08}},
+  "vibes": {"gain": 0.0, "eq": [], "comp": {"threshold_rel": 4.0, "ratio": 1.5, "knee": 6.0, "attack": 0.02, "release": 0.3, "rms_time": 0.05}},
+  "chords": {"gain": 0.0, "eq": [], "comp": {"threshold_rel": 4.0, "ratio": 1.5, "knee": 6.0, "attack": 0.02, "release": 0.3, "rms_time": 0.05}},
+  "bass": {"gain": 0.0, "eq": [], "comp": {"threshold_rel": 4.0, "ratio": 1.4, "knee": 6.0, "attack": 0.04, "release": 0.5, "rms_time": 0.08}},
+  "drums": {"gain": 0.0, "eq": [], "comp": {"threshold_rel": 6.0, "ratio": 1.6, "knee": 6.0, "attack": 0.01, "release": 0.25, "rms_time": 0.02}}
+ },
+ "instruments": {
+  "tenor_sax": {"gain": 2.5, "pan": 0.08, "width": 0.3, "send": -14, "stage": -16, "hpf": [80, 2]},
+  "vibraphone": {"gain": 0.0, "pan": -0.28, "width": 0.6, "send": -13, "stage": -16, "hpf": [120, 2]},
+  "guitar_classical": {"gain": -3.5, "pan": -0.5, "width": 0.3, "send": -13, "stage": -15, "hpf": [70, 2]},
+  "rhodes": {"gain": -13.0, "pan": 0.45, "width": 1.0, "send": -15, "stage": -18, "hpf": [27, 2]},
+  "bass_upright": {"gain": -2.0, "pan": 0.0, "width": 0.0, "send": -20, "stage": -20, "hpf": [30, 2]},
+  "drumkit_brushes": {"gain": -3.0, "pan": 0.0, "width": 0.7, "send": -15, "stage": -16, "hpf": [30, 2]},
+  "drumkit": {"gain": 1.0, "pan": 0.0, "width": 0.7, "send": -15, "stage": -16, "hpf": [30, 2]}
+ },
+ "hall": {"rt60": 1.1, "predelay": 0.012},
+ "master": {"target_lufs": -16.5}
+}

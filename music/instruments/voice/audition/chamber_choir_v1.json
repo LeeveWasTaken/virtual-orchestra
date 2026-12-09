@@ -1,0 +1,188 @@
+{
+ "instrument": "chamber_choir",
+ "tag": "v1",
+ "seconds": 98.79091666666666,
+ "dry": {
+  "lufs_integrated": -17.824193507643603,
+  "lufs_momentary_max": -12.379026905020797,
+  "peak_dbfs": -2.8628573417663574,
+  "true_peak_dbtp": -2.857329859883146,
+  "dc": [
+   -6.142804264724731e-09,
+   -1.8832778699866944e-08
+  ],
+  "bands_db": {
+   "sub": -77.42211733684974,
+   "low": -12.81961382999723,
+   "low_mid": -1.5260000586820737,
+   "mid": -6.146006023885896,
+   "high": -29.46133278724914
+  },
+  "centroid_hz": 669.2228663789323,
+  "clicks": []
+ },
+ "wet_trim_db": 0.0,
+ "marks": [
+  [
+   0.3,
+   "part S alone"
+  ],
+  [
+   6.55,
+   "part A alone"
+  ],
+  [
+   12.81,
+   "part T alone"
+  ],
+  [
+   19.06,
+   "part B alone"
+  ],
+  [
+   25.32,
+   "chorale on aah"
+  ],
+  [
+   44.7,
+   "chorale on ooh"
+  ],
+  [
+   64.08,
+   "swell"
+  ],
+  [
+   71.28,
+   "one chord on a e i o u"
+  ],
+  [
+   83.08,
+   "leitmotif in octaves"
+  ],
+  [
+   95.19,
+   "eight parts, ff"
+  ]
+ ],
+ "sections": {
+  "part S alone": {
+   "notes": 6,
+   "from_s": 0.3,
+   "to_s": 5.75,
+   "pitch_worst_cents": 3.89,
+   "lufs_momentary_max": -21.28,
+   "lufs_momentary_median": -23.45,
+   "channel_correlation": 0.49
+  },
+  "part A alone": {
+   "notes": 6,
+   "from_s": 6.55,
+   "to_s": 12.01,
+   "pitch_worst_cents": 1.8,
+   "lufs_momentary_max": -21.0,
+   "lufs_momentary_median": -22.33,
+   "channel_correlation": 0.47
+  },
+  "part T alone": {
+   "notes": 6,
+   "from_s": 12.81,
+   "to_s": 18.26,
+   "pitch_worst_cents": 2.18,
+   "lufs_momentary_max": -20.2,
+   "lufs_momentary_median": -22.19,
+   "channel_correlation": 0.77
+  },
+  "part B alone": {
+   "notes": 6,
+   "from_s": 19.06,
+   "to_s": 24.52,
+   "pitch_worst_cents": 3.4,
+   "lufs_momentary_max": -21.43,
+   "lufs_momentary_median": -23.83,
+   "channel_correlation": 0.67
+  },
+  "chorale on aah": {
+   "notes": 32,
+   "from_s": 25.32,
+   "to_s": 43.39,
+   "lufs_momentary_max": -15.85,
+   "lufs_momentary_median": -16.85,
+   "channel_correlation": 0.57
+  },
+  "chorale on ooh": {
+   "notes": 32,
+   "from_s": 44.7,
+   "to_s": 62.77,
+   "lufs_momentary_max": -13.84,
+   "lufs_momentary_median": -16.78,
+   "channel_correlation": 0.75
+  },
+  "swell": {
+   "notes": 4,
+   "from_s": 64.08,
+   "to_s": 70.08,
+   "lufs_momentary_max": -13.27,
+   "lufs_momentary_median": -17.62,
+   "lufs_at_s": {
+    "0.5": -27.1,
+    "1.5": -19.5,
+    "2.5": -15.5,
+    "3.5": -13.3,
+    "4.5": -15.5,
+    "5.5": -22.5
+   },
+   "above_2khz_db_at_s": {
+    "0.5": -17.9,
+    "2.5": -16.6,
+    "5.5": -18.4
+   },
+   "channel_correlation": 0.58
+  },
+  "one chord on a e i o u": {
+   "notes": 20,
+   "from_s": 71.28,
+   "to_s": 82.08,
+   "lufs_momentary_max": -15.58,
+   "lufs_momentary_median": -16.66,
+   "channel_correlation": 0.67
+  },
+  "leitmotif in octaves": {
+   "notes": 18,
+   "from_s": 83.08,
+   "to_s": 93.99,
+   "lufs_momentary_max": -17.75,
+   "lufs_momentary_median": -19.09,
+   "channel_correlation": 0.64
+  },
+  "eight parts, ff": {
+   "notes": 8,
+   "from_s": 95.19,
+   "to_s": 98.19,
+   "lufs_momentary_max": -12.38,
+   "lufs_momentary_median": -12.98,
+   "channel_correlation": 0.6
+  },
+  "singers": [
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "f6",
+   "f7",
+   "f8",
+   "f9",
+   "m1",
+   "m10",
+   "m11",
+   "m2",
+   "m3",
+   "m4",
+   "m5",
+   "m6",
+   "m7",
+   "m8",
+   "m9"
+  ]
+ }
+}

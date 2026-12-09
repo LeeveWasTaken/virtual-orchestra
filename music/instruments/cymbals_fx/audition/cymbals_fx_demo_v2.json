@@ -1,0 +1,51 @@
+{
+ "instrument": "cymbals_fx_demo",
+ "tag": "v2",
+ "seconds": 44.0,
+ "dry": {
+  "lufs_integrated": -19.06931621611842,
+  "lufs_momentary_max": -10.436513549645923,
+  "peak_dbfs": -1.5,
+  "true_peak_dbtp": -1.1312114940416702,
+  "dc": [
+   1.1130372841012148e-05,
+   1.8735838712071313e-05
+  ],
+  "bands_db": {
+   "sub": -8.308341687466168,
+   "low": -7.015433681258188,
+   "low_mid": -5.687621192008594,
+   "mid": -7.08724555567641,
+   "high": -7.346630243223402
+  },
+  "centroid_hz": 1994.8854509602852,
+  "clicks": []
+ },
+ "wet_trim_db": 0.0,
+ "marks": [
+  [
+   0.5,
+   "tam-tam swell + reverse"
+  ],
+  [
+   5.5,
+   "impact+crash"
+  ],
+  [
+   10.5,
+   "swell->clash"
+  ],
+  [
+   14.25,
+   "riser"
+  ],
+  [
+   18.0,
+   "climax"
+  ],
+  [
+   20.5,
+   "downlifter"
+  ]
+ ]
+}

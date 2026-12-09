@@ -1,0 +1,91 @@
+{
+ "instrument": "synth_keys",
+ "tag": "v3",
+ "seconds": 102.0,
+ "dry": {
+  "lufs_integrated": -19.922624061054655,
+  "lufs_momentary_max": -12.006775874407792,
+  "peak_dbfs": -2.000000238418579,
+  "true_peak_dbtp": -1.8153021445317916,
+  "dc": [
+   1.286263681350356e-08,
+   -2.235443488827085e-07
+  ],
+  "bands_db": {
+   "sub": -41.76435594709103,
+   "low": -7.2897079658131725,
+   "low_mid": -2.2066849344986297,
+   "mid": -6.965275696726472,
+   "high": -19.79695722604523
+  },
+  "centroid_hz": 673.3551579268675,
+  "clicks": []
+ },
+ "wet_trim_db": 0.0,
+ "marks": [
+  [
+   0.3,
+   "scale"
+  ],
+  [
+   6.4875,
+   "chord"
+  ],
+  [
+   11.4875,
+   "crescendo"
+  ],
+  [
+   18.9875,
+   "leitmotif"
+  ],
+  [
+   30.0,
+   "pluck"
+  ],
+  [
+   42.5,
+   "epiano"
+  ],
+  [
+   55.0,
+   "bell"
+  ],
+  [
+   65.0,
+   "filter sweep (pluck)"
+  ],
+  [
+   72.5,
+   "FM index sweep (epiano)"
+  ],
+  [
+   80.0,
+   "pluck vel 40/80/120"
+  ],
+  [
+   87.5,
+   "epiano vel 40/80/120"
+  ],
+  [
+   95.0,
+   "bell vel 40/80/120"
+  ]
+ ],
+ "synth_extra": {
+  "limiter_gr_db": 0.6984845488936902,
+  "alias_floor_top_note_db": {
+   "pluck": -132.81490541067822,
+   "epiano": -154.7017664588813,
+   "bell": -128.4000820587882
+  },
+  "find_clicks_flags": 0,
+  "find_clicks_at_note_offs": 0,
+  "worst_note_off_click_score_db": 2.0255412739255445,
+  "worst_slur_click_score_db": null,
+  "mono_fold_down_db": 0.2873492704135252,
+  "mono_worst_band_db": 0.46962163621716424,
+  "side_mid_db": -11.764021122642232,
+  "lr_corr": 0.8750877767823334
+ }
+}

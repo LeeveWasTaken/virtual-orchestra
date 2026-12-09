@@ -1,0 +1,11 @@
+# The engine's Python dependencies (Python 3.12), pinned to the versions every measurement in this repo was made
+# with. A fresh environment: `uv venv .venv --python 3.12` then `uv pip install -r music/requirements.txt`.
+# ffmpeg (with libvorbis and libopus) is needed separately, for the exports only.
+numpy==2.4.3
+scipy==1.18.1
+soundfile==0.14.0
+numba==0.67.0
+llvmlite==0.49.0
+matplotlib==3.11.2
+pyloudnorm==0.2.0
+psutil==7.2.2

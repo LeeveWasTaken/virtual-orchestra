@@ -1,0 +1,49 @@
+{
+ "tag": "v1",
+ "parts": {
+  "cello_solo": {
+   "pan": 0.3,
+   "send_db": -12.0,
+   "lufs_integrated": -25.177768969121143,
+   "lufs_momentary_max": -20.8372858558379,
+   "peak_dbfs": -14.020701338125924
+  },
+  "viola_solo": {
+   "pan": -0.2,
+   "send_db": -12.0,
+   "lufs_integrated": -26.03448856887179,
+   "lufs_momentary_max": -22.543080510650324,
+   "peak_dbfs": -17.76252984016992
+  }
+ },
+ "seconds": 30.0,
+ "dry": {
+  "lufs_integrated": -22.709720735248197,
+  "lufs_momentary_max": -19.098636791764978,
+  "peak_dbfs": -11.325276841776823,
+  "true_peak_dbtp": -11.30932729661879,
+  "bands_db": {
+   "sub": -47.58836950912374,
+   "low": -6.4484584285085855,
+   "low_mid": -3.1714431192429346,
+   "mid": -5.598248663874298,
+   "high": -17.933487661615533
+  },
+  "clicks": []
+ },
+ "viola_minus_cello_lufs": -0.8567195997506474,
+ "marks": [
+  [
+   0.3,
+   "viola sings"
+  ],
+  [
+   9.9,
+   "cello sings"
+  ],
+  [
+   19.5,
+   "cadence"
+  ]
+ ]
+}

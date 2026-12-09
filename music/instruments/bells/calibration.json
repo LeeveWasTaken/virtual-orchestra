@@ -1,0 +1,369 @@
+{
+ "celesta_gain_db": {
+  "100": -15.492,
+  "101": -13.868,
+  "102": -14.644,
+  "103": -13.664,
+  "104": -13.124,
+  "105": -14.46,
+  "106": -14.789,
+  "107": -12.7,
+  "108": -13.111,
+  "60": -14.548,
+  "61": -14.543,
+  "62": -14.979,
+  "63": -13.099,
+  "64": -12.096,
+  "65": -13.059,
+  "66": -12.254,
+  "67": -13.855,
+  "68": -13.646,
+  "69": -13.752,
+  "70": -13.006,
+  "71": -13.114,
+  "72": -14.274,
+  "73": -14.044,
+  "74": -15.091,
+  "75": -15.15,
+  "76": -13.683,
+  "77": -13.398,
+  "78": -13.692,
+  "79": -13.745,
+  "80": -15.024,
+  "81": -14.949,
+  "82": -13.974,
+  "83": -12.615,
+  "84": -12.62,
+  "85": -14.666,
+  "86": -14.045,
+  "87": -14.256,
+  "88": -13.97,
+  "89": -12.322,
+  "90": -13.911,
+  "91": -13.252,
+  "92": -14.937,
+  "93": -14.124,
+  "94": -15.297,
+  "95": -15.47,
+  "96": -13.583,
+  "97": -12.117,
+  "98": -13.688,
+  "99": -14.239
+ },
+ "coins_key_trim_db": {
+  "60": 5.374,
+  "61": 5.364,
+  "62": -12.956,
+  "63": 5.146
+ },
+ "coins_samples": {
+  "60:0": {
+   "file": "windchimes_desc1.wav",
+   "lufs_mmax": -33.05,
+   "seconds": 7.5,
+   "sweep_s": 2.45
+  },
+  "60:1": {
+   "file": "windchimes_slowDesc1.wav",
+   "lufs_mmax": -37.44,
+   "seconds": 7.5,
+   "sweep_s": 4.65
+  },
+  "61:0": {
+   "file": "windchimes_fastAsc1.wav",
+   "lufs_mmax": -24.39,
+   "seconds": 7.5,
+   "sweep_s": 0.35
+  },
+  "61:1": {
+   "file": "windchimes_asc1.wav",
+   "lufs_mmax": -30.19,
+   "seconds": 7.5,
+   "sweep_s": 1.4
+  },
+  "61:2": {
+   "file": "windchimes_slowAsc1.wav",
+   "lufs_mmax": -34.74,
+   "seconds": 7.5,
+   "sweep_s": 4.6
+  },
+  "63:0": {
+   "file": "BellTree_Stroke_1_Mid.wav",
+   "lufs_mmax": -49.98,
+   "seconds": 4.56,
+   "sweep_s": 1.4
+  },
+  "63:1": {
+   "file": "BellTree_Stroke_3_Mid.wav",
+   "lufs_mmax": -42.77,
+   "seconds": 5.65,
+   "sweep_s": 0.45
+  },
+  "63:2": {
+   "file": "BellTree_Stroke_4_Mid.wav",
+   "lufs_mmax": -44.23,
+   "seconds": 5.13,
+   "sweep_s": 0.75
+  },
+  "63:3": {
+   "file": "BellTree_Stroke_6_Mid.wav",
+   "lufs_mmax": -39.07,
+   "seconds": 5.89,
+   "sweep_s": 0.25
+  },
+  "63:4": {
+   "file": "BellTree_Stroke_10_Mid.wav",
+   "lufs_mmax": -51.29,
+   "seconds": 5.7,
+   "sweep_s": 1.55
+  },
+  "63:5": {
+   "file": "BellTree_Stroke4_v1_Sum.wav",
+   "lufs_mmax": -48.3,
+   "seconds": 5.95,
+   "sweep_s": 1.5
+  }
+ },
+ "glockenspiel": {
+  "pairs": {
+   "103:0.22-0.6": 0.865,
+   "108:0.22-0.6": 0.483,
+   "108:0.6-0.95": -0.23,
+   "79:0.22-0.6": 0.608,
+   "79:0.6-0.95": 0.322,
+   "84:0.22-0.6": 0.498,
+   "84:0.6-0.95": 0.236,
+   "91:0.22-0.6": 0.716,
+   "91:0.6-0.95": 0.262,
+   "96:0.22-0.6": 0.371,
+   "96:0.6-0.95": 0.825
+  },
+  "reference_lufs": -20.0,
+  "samples": {
+   "glock_loud_C5_01.wav": {
+    "cents": 11.61,
+    "layer": "loud",
+    "lufs_mmax": -34.53,
+    "nominal_midi": 84,
+    "root": 84.1161,
+    "seconds": 7.5,
+    "shift": 6
+   },
+   "glock_loud_C6_01.wav": {
+    "cents": 15.04,
+    "layer": "loud",
+    "lufs_mmax": -34.17,
+    "nominal_midi": 96,
+    "root": 96.1504,
+    "seconds": 7.5,
+    "shift": 2
+   },
+   "glock_loud_C7_01.wav": {
+    "cents": 24.27,
+    "layer": "loud",
+    "lufs_mmax": -40.14,
+    "nominal_midi": 108,
+    "root": 108.2427,
+    "seconds": 2.63,
+    "shift": -5
+   },
+   "glock_loud_G4_01.wav": {
+    "cents": 7.8,
+    "layer": "loud",
+    "lufs_mmax": -35.34,
+    "nominal_midi": 79,
+    "root": 79.078,
+    "seconds": 7.5,
+    "shift": 2
+   },
+   "glock_loud_G5_01.wav": {
+    "cents": 11.84,
+    "layer": "loud",
+    "lufs_mmax": -32.49,
+    "nominal_midi": 91,
+    "root": 91.1184,
+    "seconds": 7.5,
+    "shift": 4
+   },
+   "glock_medium_C5_01.wav": {
+    "cents": 11.75,
+    "layer": "medium",
+    "lufs_mmax": -38.19,
+    "nominal_midi": 84,
+    "root": 84.1175,
+    "seconds": 7.2,
+    "shift": 0
+   },
+   "glock_medium_C6_01.wav": {
+    "cents": 15.35,
+    "layer": "medium",
+    "lufs_mmax": -39.17,
+    "nominal_midi": 96,
+    "root": 96.1535,
+    "seconds": 7.2,
+    "shift": 0
+   },
+   "glock_medium_C7_01.wav": {
+    "cents": 24.35,
+    "layer": "medium",
+    "lufs_mmax": -43.65,
+    "nominal_midi": 108,
+    "root": 108.2435,
+    "seconds": 2.79,
+    "shift": 0
+   },
+   "glock_medium_G4_01.wav": {
+    "cents": 8.2,
+    "layer": "medium",
+    "lufs_mmax": -37.64,
+    "nominal_midi": 79,
+    "root": 79.082,
+    "seconds": 7.2,
+    "shift": 0
+   },
+   "glock_medium_G5_01.wav": {
+    "cents": 11.87,
+    "layer": "medium",
+    "lufs_mmax": -38.49,
+    "nominal_midi": 91,
+    "root": 91.1187,
+    "seconds": 6.95,
+    "shift": 0
+   },
+   "glock_medium_G6_01.wav": {
+    "cents": 15.71,
+    "layer": "medium",
+    "lufs_mmax": -38.0,
+    "nominal_midi": 103,
+    "root": 103.1571,
+    "seconds": 4.77,
+    "shift": 0
+   },
+   "glock_soft_C5_02.wav": {
+    "cents": 12.25,
+    "layer": "soft",
+    "lufs_mmax": -46.39,
+    "nominal_midi": 84,
+    "root": 84.1225,
+    "seconds": 4.02,
+    "shift": -26
+   },
+   "glock_soft_C6_01.wav": {
+    "cents": 15.5,
+    "layer": "soft",
+    "lufs_mmax": -45.65,
+    "nominal_midi": 96,
+    "root": 96.155,
+    "seconds": 4.01,
+    "shift": 8
+   },
+   "glock_soft_C7_03.wav": {
+    "cents": 24.41,
+    "layer": "soft",
+    "lufs_mmax": -44.52,
+    "nominal_midi": 108,
+    "root": 108.2441,
+    "seconds": 4.0,
+    "shift": -3
+   },
+   "glock_soft_G4_01.wav": {
+    "cents": 8.36,
+    "layer": "soft",
+    "lufs_mmax": -45.45,
+    "nominal_midi": 79,
+    "root": 79.0836,
+    "seconds": 4.01,
+    "shift": 26
+   },
+   "glock_soft_G5_01.wav": {
+    "cents": 12.03,
+    "layer": "soft",
+    "lufs_mmax": -46.04,
+    "nominal_midi": 91,
+    "root": 91.1203,
+    "seconds": 4.0,
+    "shift": -17
+   },
+   "glock_soft_G6_01.wav": {
+    "cents": 15.79,
+    "layer": "soft",
+    "lufs_mmax": -43.69,
+    "nominal_midi": 103,
+    "root": 103.1579,
+    "seconds": 3.31,
+    "shift": -5
+   }
+  }
+ },
+ "glockenspiel_pitch_trim_db": {
+  "100": 2.567,
+  "101": 2.681,
+  "102": 2.812,
+  "103": 2.947,
+  "104": 3.088,
+  "105": 3.243,
+  "106": 2.56,
+  "107": 2.792,
+  "108": 3.028,
+  "79": 2.923,
+  "80": 3.145,
+  "81": 3.368,
+  "82": 3.262,
+  "83": 3.38,
+  "84": 3.49,
+  "85": 3.591,
+  "86": 3.682,
+  "87": 3.76,
+  "88": 2.572,
+  "89": 2.741,
+  "90": 2.904,
+  "91": 3.064,
+  "92": 3.222,
+  "93": 3.378,
+  "94": 2.632,
+  "95": 2.836,
+  "96": 3.042,
+  "97": 3.248,
+  "98": 3.452,
+  "99": 3.657
+ },
+ "music_box_gain_db": {
+  "100": -15.889,
+  "101": -17.017,
+  "102": -18.507,
+  "103": -14.366,
+  "104": -15.897,
+  "105": -14.527,
+  "106": -15.291,
+  "107": -15.8,
+  "108": -14.885,
+  "72": -15.509,
+  "73": -15.008,
+  "74": -15.095,
+  "75": -15.18,
+  "76": -14.601,
+  "77": -16.228,
+  "78": -15.923,
+  "79": -17.203,
+  "80": -16.789,
+  "81": -17.802,
+  "82": -16.961,
+  "83": -16.012,
+  "84": -17.129,
+  "85": -16.24,
+  "86": -17.587,
+  "87": -16.732,
+  "88": -17.537,
+  "89": -16.431,
+  "90": -16.23,
+  "91": -15.776,
+  "92": -16.71,
+  "93": -17.347,
+  "94": -17.614,
+  "95": -17.884,
+  "96": -18.055,
+  "97": -17.376,
+  "98": -16.79,
+  "99": -17.434
+ }
+}

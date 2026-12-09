@@ -1,0 +1,1833 @@
+{
+ "name": "cymbals_fx",
+ "failures": 0,
+ "rows": [
+  {
+   "check": "pitch worst |cents|",
+   "value": 0.0,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "loudness spread hit",
+   "value": 0.03,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min F#3 -20.0 / max E3 -20.0"
+  },
+  {
+   "check": "reference level hit vel96",
+   "value": -19.97,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": ""
+  },
+  {
+   "check": "reference level hit vel96",
+   "value": -19.95,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": ""
+  },
+  {
+   "check": "dynamic range vel30->vel120",
+   "value": 23.85,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": ""
+  },
+  {
+   "check": "peak ff (max polyphony)",
+   "value": -5.62,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "true peak ff",
+   "value": -5.58,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "peak ff single note",
+   "value": -7.91,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "DC offset",
+   "value": 1.3467228940407683e-05,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": ""
+  },
+  {
+   "check": "click at note-off choke",
+   "value": -3.33,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "click at note-off roll",
+   "value": -2.09,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "click at note-off swell",
+   "value": -4.48,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "release hit: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "release hit: no re-swell",
+   "value": 3.35,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "release hit: t60 (s)",
+   "value": 14.27,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "deterministic (same seed, same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "pitch worst |cents|",
+   "value": 0.0,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "dynamic range vel30->vel120",
+   "value": 24.42,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": ""
+  },
+  {
+   "check": "peak ff (max polyphony)",
+   "value": -3.5,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "true peak ff",
+   "value": -2.98,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "peak ff single note",
+   "value": -3.5,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "DC offset",
+   "value": 3.4083570706132135e-06,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": ""
+  },
+  {
+   "check": "click at note-off swell",
+   "value": -0.34,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "release hit: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "release hit: no re-swell",
+   "value": 0.24,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "release hit: t60 (s)",
+   "value": 4.19,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "deterministic (same seed, same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "ref level cymbals 49 hit vel96 (2.0s)",
+   "value": -19.72,
+   "ok": true,
+   "limit": "-20+-2 LUFS(M max)",
+   "info": "seeds -19.9/-19.6"
+  },
+  {
+   "check": "ref level cymbals 49 choke vel96 (0.5s)",
+   "value": -19.72,
+   "ok": true,
+   "limit": "-20+-2 LUFS(M max)",
+   "info": "seeds -19.9/-19.6"
+  },
+  {
+   "check": "ref level cymbals 51 hit vel96 (2.0s)",
+   "value": -19.7,
+   "ok": true,
+   "limit": "-20+-2 LUFS(M max)",
+   "info": "seeds -19.9/-19.6"
+  },
+  {
+   "check": "ref level cymbals 51 roll vel96 (2.5s)",
+   "value": -19.66,
+   "ok": true,
+   "limit": "-20+-2 LUFS(M max)",
+   "info": "seeds -19.7/-19.7"
+  },
+  {
+   "check": "ref level cymbals 51 swell vel96 (2.5s)",
+   "value": -20.11,
+   "ok": true,
+   "limit": "-20+-2 LUFS(M max)",
+   "info": "seeds -20.1/-20.1"
+  },
+  {
+   "check": "ref level cymbals 53 hit vel96 (2.0s)",
+   "value": -19.72,
+   "ok": true,
+   "limit": "-20+-2 LUFS(M max)",
+   "info": "seeds -19.9/-19.6"
+  },
+  {
+   "check": "ref level cymbals 52 hit vel96 (2.0s)",
+   "value": -19.73,
+   "ok": true,
+   "limit": "-20+-2 LUFS(M max)",
+   "info": "seeds -19.9/-19.6"
+  },
+  {
+   "check": "ref level cymbals 52 swell vel96 (2.5s)",
+   "value": -20.0,
+   "ok": true,
+   "limit": "-20+-2 LUFS(M max)",
+   "info": "seeds -20.0/-20.0"
+  },
+  {
+   "check": "ref level cymbals 54 hit vel96 (2.0s)",
+   "value": -19.72,
+   "ok": true,
+   "limit": "-20+-2 LUFS(M max)",
+   "info": "seeds -19.9/-19.6"
+  },
+  {
+   "check": "ref level fx 60 swell vel96 (2.5s)",
+   "value": -20.0,
+   "ok": true,
+   "limit": "-20+-2 LUFS(M max)",
+   "info": "seeds -20.0/-20.0"
+  },
+  {
+   "check": "ref level fx 61 swell vel96 (2.5s)",
+   "value": -20.0,
+   "ok": true,
+   "limit": "-20+-2 LUFS(M max)",
+   "info": "seeds -20.0/-20.0"
+  },
+  {
+   "check": "ref level fx 36 hit vel96 (2.0s)",
+   "value": -19.96,
+   "ok": true,
+   "limit": "-20+-2 LUFS(M max)",
+   "info": "seeds -19.6/-20.3"
+  },
+  {
+   "check": "ref level fx 38 hit vel96 (2.0s)",
+   "value": -19.94,
+   "ok": true,
+   "limit": "-20+-2 LUFS(M max)",
+   "info": "seeds -20.1/-19.8"
+  },
+  {
+   "check": "ref level fx 40 hit vel96 (2.0s)",
+   "value": -20.0,
+   "ok": true,
+   "limit": "-20+-2 LUFS(M max)",
+   "info": "seeds -20.0/-20.0"
+  },
+  {
+   "check": "swell peak cymbals 51 D=1.0s",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|err|<=30 ms",
+   "info": "ms vs event end"
+  },
+  {
+   "check": "swell peak cymbals 51 D=2.0s",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|err|<=30 ms",
+   "info": "ms vs event end"
+  },
+  {
+   "check": "swell peak cymbals 51 D=2.5s",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|err|<=30 ms",
+   "info": "ms vs event end"
+  },
+  {
+   "check": "swell peak cymbals 51 D=4.0s",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|err|<=30 ms",
+   "info": "ms vs event end"
+  },
+  {
+   "check": "swell peak cymbals 51 D=5.0s",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|err|<=30 ms",
+   "info": "ms vs event end"
+  },
+  {
+   "check": "swell peak cymbals 51 D=7.5s",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|err|<=30 ms",
+   "info": "ms vs event end"
+  },
+  {
+   "check": "swell peak cymbals 51 D=2.5s v40 seed0",
+   "value": -5.0,
+   "ok": true,
+   "limit": "|err|<=30 ms",
+   "info": ""
+  },
+  {
+   "check": "swell peak cymbals 51 D=2.5s v127 seed0",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|err|<=30 ms",
+   "info": ""
+  },
+  {
+   "check": "swell peak cymbals 51 D=4.0s v96 seed1",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|err|<=30 ms",
+   "info": ""
+  },
+  {
+   "check": "swell peak cymbals 51 D=5.0s v96 seed2",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|err|<=30 ms",
+   "info": ""
+  },
+  {
+   "check": "swell peak cymbals 52 D=1.0s",
+   "value": 8.0,
+   "ok": true,
+   "limit": "|err|<=30 ms",
+   "info": "ms vs event end"
+  },
+  {
+   "check": "swell peak cymbals 52 D=2.0s",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|err|<=30 ms",
+   "info": "ms vs event end"
+  },
+  {
+   "check": "swell peak cymbals 52 D=2.5s",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|err|<=30 ms",
+   "info": "ms vs event end"
+  },
+  {
+   "check": "swell peak cymbals 52 D=4.0s",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|err|<=30 ms",
+   "info": "ms vs event end"
+  },
+  {
+   "check": "swell peak cymbals 52 D=5.0s",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|err|<=30 ms",
+   "info": "ms vs event end"
+  },
+  {
+   "check": "swell peak cymbals 52 D=7.5s",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|err|<=30 ms",
+   "info": "ms vs event end"
+  },
+  {
+   "check": "swell peak cymbals 52 D=2.5s v40 seed0",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|err|<=30 ms",
+   "info": ""
+  },
+  {
+   "check": "swell peak cymbals 52 D=2.5s v127 seed0",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|err|<=30 ms",
+   "info": ""
+  },
+  {
+   "check": "swell peak cymbals 52 D=4.0s v96 seed1",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|err|<=30 ms",
+   "info": ""
+  },
+  {
+   "check": "swell peak cymbals 52 D=5.0s v96 seed2",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|err|<=30 ms",
+   "info": ""
+  },
+  {
+   "check": "swell peak fx 60 D=1.0s",
+   "value": -9.0,
+   "ok": true,
+   "limit": "|err|<=30 ms",
+   "info": "ms vs event end"
+  },
+  {
+   "check": "swell peak fx 60 D=2.0s",
+   "value": -13.0,
+   "ok": true,
+   "limit": "|err|<=30 ms",
+   "info": "ms vs event end"
+  },
+  {
+   "check": "swell peak fx 60 D=2.5s",
+   "value": -18.0,
+   "ok": true,
+   "limit": "|err|<=30 ms",
+   "info": "ms vs event end"
+  },
+  {
+   "check": "swell peak fx 60 D=4.0s",
+   "value": -21.0,
+   "ok": true,
+   "limit": "|err|<=30 ms",
+   "info": "ms vs event end"
+  },
+  {
+   "check": "swell peak fx 60 D=5.0s",
+   "value": -17.0,
+   "ok": true,
+   "limit": "|err|<=30 ms",
+   "info": "ms vs event end"
+  },
+  {
+   "check": "swell peak fx 60 D=7.5s",
+   "value": -18.0,
+   "ok": true,
+   "limit": "|err|<=30 ms",
+   "info": "ms vs event end"
+  },
+  {
+   "check": "swell peak fx 60 D=2.5s v40 seed0",
+   "value": -12.0,
+   "ok": true,
+   "limit": "|err|<=30 ms",
+   "info": ""
+  },
+  {
+   "check": "swell peak fx 60 D=2.5s v127 seed0",
+   "value": -18.0,
+   "ok": true,
+   "limit": "|err|<=30 ms",
+   "info": ""
+  },
+  {
+   "check": "swell peak fx 60 D=4.0s v96 seed1",
+   "value": -18.0,
+   "ok": true,
+   "limit": "|err|<=30 ms",
+   "info": ""
+  },
+  {
+   "check": "swell peak fx 60 D=5.0s v96 seed2",
+   "value": -15.0,
+   "ok": true,
+   "limit": "|err|<=30 ms",
+   "info": ""
+  },
+  {
+   "check": "swell peak fx 61 D=1.0s",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|err|<=30 ms",
+   "info": "ms vs event end"
+  },
+  {
+   "check": "swell peak fx 61 D=2.0s",
+   "value": -9.0,
+   "ok": true,
+   "limit": "|err|<=30 ms",
+   "info": "ms vs event end"
+  },
+  {
+   "check": "swell peak fx 61 D=2.5s",
+   "value": -9.0,
+   "ok": true,
+   "limit": "|err|<=30 ms",
+   "info": "ms vs event end"
+  },
+  {
+   "check": "swell peak fx 61 D=4.0s",
+   "value": -9.0,
+   "ok": true,
+   "limit": "|err|<=30 ms",
+   "info": "ms vs event end"
+  },
+  {
+   "check": "swell peak fx 61 D=5.0s",
+   "value": -9.0,
+   "ok": true,
+   "limit": "|err|<=30 ms",
+   "info": "ms vs event end"
+  },
+  {
+   "check": "swell peak fx 61 D=7.5s",
+   "value": -9.0,
+   "ok": true,
+   "limit": "|err|<=30 ms",
+   "info": "ms vs event end"
+  },
+  {
+   "check": "swell peak fx 61 D=2.5s v40 seed0",
+   "value": -9.0,
+   "ok": true,
+   "limit": "|err|<=30 ms",
+   "info": ""
+  },
+  {
+   "check": "swell peak fx 61 D=2.5s v127 seed0",
+   "value": -9.0,
+   "ok": true,
+   "limit": "|err|<=30 ms",
+   "info": ""
+  },
+  {
+   "check": "swell peak fx 61 D=4.0s v96 seed1",
+   "value": -13.0,
+   "ok": true,
+   "limit": "|err|<=30 ms",
+   "info": ""
+  },
+  {
+   "check": "swell peak fx 61 D=5.0s v96 seed2",
+   "value": -9.0,
+   "ok": true,
+   "limit": "|err|<=30 ms",
+   "info": ""
+  },
+  {
+   "check": "swell peak worst |err| (ms)",
+   "value": 21.0,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "onset cymbals 49 hit v40",
+   "value": -0.83,
+   "ok": true,
+   "limit": "|err|<=3 ms",
+   "info": "energy within 30 dB of max"
+  },
+  {
+   "check": "onset cymbals 49 hit v110",
+   "value": -0.83,
+   "ok": true,
+   "limit": "|err|<=3 ms",
+   "info": "energy within 30 dB of max"
+  },
+  {
+   "check": "onset cymbals 49 choke v40",
+   "value": -0.83,
+   "ok": true,
+   "limit": "|err|<=3 ms",
+   "info": "energy within 30 dB of max"
+  },
+  {
+   "check": "onset cymbals 49 choke v110",
+   "value": -0.83,
+   "ok": true,
+   "limit": "|err|<=3 ms",
+   "info": "energy within 30 dB of max"
+  },
+  {
+   "check": "onset cymbals 51 hit v40",
+   "value": 0.21,
+   "ok": true,
+   "limit": "|err|<=3 ms",
+   "info": "energy within 30 dB of max"
+  },
+  {
+   "check": "onset cymbals 51 hit v110",
+   "value": 1.04,
+   "ok": true,
+   "limit": "|err|<=3 ms",
+   "info": "energy within 30 dB of max"
+  },
+  {
+   "check": "onset cymbals 53 hit v40",
+   "value": -0.83,
+   "ok": true,
+   "limit": "|err|<=3 ms",
+   "info": "energy within 30 dB of max"
+  },
+  {
+   "check": "onset cymbals 53 hit v110",
+   "value": -0.83,
+   "ok": true,
+   "limit": "|err|<=3 ms",
+   "info": "energy within 30 dB of max"
+  },
+  {
+   "check": "onset cymbals 52 hit v40",
+   "value": 1.67,
+   "ok": true,
+   "limit": "|err|<=3 ms",
+   "info": "energy within 30 dB of max"
+  },
+  {
+   "check": "onset cymbals 52 hit v110",
+   "value": 1.25,
+   "ok": true,
+   "limit": "|err|<=3 ms",
+   "info": "energy within 30 dB of max"
+  },
+  {
+   "check": "onset cymbals 54 hit v40",
+   "value": 0.83,
+   "ok": true,
+   "limit": "|err|<=3 ms",
+   "info": "energy within 30 dB of max"
+  },
+  {
+   "check": "onset cymbals 54 hit v110",
+   "value": 1.25,
+   "ok": true,
+   "limit": "|err|<=3 ms",
+   "info": "energy within 30 dB of max"
+  },
+  {
+   "check": "onset fx 36 hit v40",
+   "value": -0.21,
+   "ok": true,
+   "limit": "|err|<=3 ms",
+   "info": "energy within 30 dB of max"
+  },
+  {
+   "check": "onset fx 36 hit v110",
+   "value": -0.42,
+   "ok": true,
+   "limit": "|err|<=3 ms",
+   "info": "energy within 30 dB of max"
+  },
+  {
+   "check": "onset fx 38 hit v40",
+   "value": -0.42,
+   "ok": true,
+   "limit": "|err|<=3 ms",
+   "info": "energy within 30 dB of max"
+  },
+  {
+   "check": "onset fx 38 hit v110",
+   "value": -0.62,
+   "ok": true,
+   "limit": "|err|<=3 ms",
+   "info": "energy within 30 dB of max"
+  },
+  {
+   "check": "onset fx 40 hit v40",
+   "value": 1.04,
+   "ok": true,
+   "limit": "|err|<=3 ms",
+   "info": "energy within 30 dB of max"
+  },
+  {
+   "check": "onset fx 40 hit v110",
+   "value": 1.04,
+   "ok": true,
+   "limit": "|err|<=3 ms",
+   "info": "energy within 30 dB of max"
+  },
+  {
+   "check": "velocity level monotonic cymbals 49 hit",
+   "value": 3.88,
+   "ok": true,
+   "limit": "every step > +0.5 dB",
+   "info": "-44.7 -32.6 -25.4 -20.2 -16.3"
+  },
+  {
+   "check": "velocity range cymbals 49 hit v24->v120",
+   "value": 28.3,
+   "ok": true,
+   "limit": ">= 20 dB",
+   "info": ""
+  },
+  {
+   "check": "velocity brightness cymbals 49 hit",
+   "value": 2.28,
+   "ok": true,
+   "limit": "v120 > 1.15 x v24, no step < -12%",
+   "info": "centroid Hz 2281 2912 3721 4317 5193"
+  },
+  {
+   "check": "velocity level monotonic cymbals 49 choke",
+   "value": 3.88,
+   "ok": true,
+   "limit": "every step > +0.5 dB",
+   "info": "-44.7 -32.6 -25.4 -20.2 -16.3"
+  },
+  {
+   "check": "velocity range cymbals 49 choke v24->v120",
+   "value": 28.3,
+   "ok": true,
+   "limit": ">= 20 dB",
+   "info": ""
+  },
+  {
+   "check": "velocity brightness cymbals 49 choke",
+   "value": 2.19,
+   "ok": true,
+   "limit": "v120 > 1.15 x v24, no step < -12%",
+   "info": "centroid Hz 2405 3084 3825 4355 5256"
+  },
+  {
+   "check": "velocity level monotonic cymbals 51 hit",
+   "value": 3.97,
+   "ok": true,
+   "limit": "every step > +0.5 dB",
+   "info": "-44.0 -32.2 -25.2 -20.2 -16.3"
+  },
+  {
+   "check": "velocity range cymbals 51 hit v24->v120",
+   "value": 27.7,
+   "ok": true,
+   "limit": ">= 20 dB",
+   "info": ""
+  },
+  {
+   "check": "velocity brightness cymbals 51 hit",
+   "value": 4.5,
+   "ok": true,
+   "limit": "v120 > 1.15 x v24, no step < -12%",
+   "info": "centroid Hz 640 750 1392 2324 2877"
+  },
+  {
+   "check": "velocity level monotonic cymbals 51 roll",
+   "value": 5.64,
+   "ok": true,
+   "limit": "every step > +0.5 dB",
+   "info": "-44.4 -33.0 -25.3 -19.7 -13.9"
+  },
+  {
+   "check": "velocity range cymbals 51 roll v24->v120",
+   "value": 30.6,
+   "ok": true,
+   "limit": ">= 20 dB",
+   "info": ""
+  },
+  {
+   "check": "velocity brightness cymbals 51 roll",
+   "value": 4.74,
+   "ok": true,
+   "limit": "v120 > 1.15 x v24, no step < -12%",
+   "info": "centroid Hz 369 420 503 632 1746"
+  },
+  {
+   "check": "velocity level monotonic cymbals 51 swell",
+   "value": 4.03,
+   "ok": true,
+   "limit": "every step > +0.5 dB",
+   "info": "-44.9 -32.6 -25.3 -20.1 -16.1"
+  },
+  {
+   "check": "velocity range cymbals 51 swell v24->v120",
+   "value": 28.8,
+   "ok": true,
+   "limit": ">= 20 dB",
+   "info": ""
+  },
+  {
+   "check": "velocity brightness cymbals 51 swell",
+   "value": 1.61,
+   "ok": true,
+   "limit": "v120 > 1.15 x v24, no step < -12%",
+   "info": "centroid Hz 1637 1886 2150 2408 2629"
+  },
+  {
+   "check": "velocity level monotonic cymbals 53 hit",
+   "value": 3.75,
+   "ok": true,
+   "limit": "every step > +0.5 dB",
+   "info": "-44.3 -32.6 -25.3 -20.2 -16.5"
+  },
+  {
+   "check": "velocity range cymbals 53 hit v24->v120",
+   "value": 27.8,
+   "ok": true,
+   "limit": ">= 20 dB",
+   "info": ""
+  },
+  {
+   "check": "velocity brightness cymbals 53 hit",
+   "value": 1.93,
+   "ok": true,
+   "limit": "v120 > 1.15 x v24, no step < -12%",
+   "info": "centroid Hz 1768 2087 2464 2907 3418"
+  },
+  {
+   "check": "velocity level monotonic cymbals 52 hit",
+   "value": 3.81,
+   "ok": true,
+   "limit": "every step > +0.5 dB",
+   "info": "-44.3 -32.2 -25.2 -20.2 -16.4"
+  },
+  {
+   "check": "velocity range cymbals 52 hit v24->v120",
+   "value": 27.8,
+   "ok": true,
+   "limit": ">= 20 dB",
+   "info": ""
+  },
+  {
+   "check": "velocity brightness cymbals 52 hit",
+   "value": 10.83,
+   "ok": true,
+   "limit": "v120 > 1.15 x v24, no step < -12%",
+   "info": "centroid Hz 218 266 392 1297 2357"
+  },
+  {
+   "check": "velocity level monotonic cymbals 52 swell",
+   "value": 3.86,
+   "ok": true,
+   "limit": "every step > +0.5 dB",
+   "info": "-44.0 -32.0 -25.0 -20.0 -16.1"
+  },
+  {
+   "check": "velocity range cymbals 52 swell v24->v120",
+   "value": 27.9,
+   "ok": true,
+   "limit": ">= 20 dB",
+   "info": ""
+  },
+  {
+   "check": "velocity brightness cymbals 52 swell",
+   "value": 1.91,
+   "ok": true,
+   "limit": "v120 > 1.15 x v24, no step < -12%",
+   "info": "centroid Hz 523 612 726 862 999"
+  },
+  {
+   "check": "velocity level monotonic cymbals 54 hit",
+   "value": 3.53,
+   "ok": true,
+   "limit": "every step > +0.5 dB",
+   "info": "-44.7 -33.0 -25.6 -20.2 -16.7"
+  },
+  {
+   "check": "velocity range cymbals 54 hit v24->v120",
+   "value": 28.0,
+   "ok": true,
+   "limit": ">= 20 dB",
+   "info": ""
+  },
+  {
+   "check": "velocity brightness cymbals 54 hit",
+   "value": 4.05,
+   "ok": true,
+   "limit": "v120 > 1.15 x v24, no step < -12%",
+   "info": "centroid Hz 167 264 268 479 677"
+  },
+  {
+   "check": "velocity level monotonic fx 60 swell",
+   "value": 3.88,
+   "ok": true,
+   "limit": "every step > +0.5 dB",
+   "info": "-44.1 -32.0 -25.0 -20.0 -16.1"
+  },
+  {
+   "check": "velocity range fx 60 swell v24->v120",
+   "value": 28.0,
+   "ok": true,
+   "limit": ">= 20 dB",
+   "info": ""
+  },
+  {
+   "check": "velocity brightness fx 60 swell",
+   "value": 2.24,
+   "ok": true,
+   "limit": "v120 > 1.15 x v24, no step < -12%",
+   "info": "centroid Hz 3595 4647 5849 7031 8067"
+  },
+  {
+   "check": "velocity level monotonic fx 61 swell",
+   "value": 3.88,
+   "ok": true,
+   "limit": "every step > +0.5 dB",
+   "info": "-44.1 -32.0 -25.0 -20.0 -16.1"
+  },
+  {
+   "check": "velocity range fx 61 swell v24->v120",
+   "value": 28.0,
+   "ok": true,
+   "limit": ">= 20 dB",
+   "info": ""
+  },
+  {
+   "check": "velocity brightness fx 61 swell",
+   "value": 1.58,
+   "ok": true,
+   "limit": "v120 > 1.15 x v24, no step < -12%",
+   "info": "centroid Hz 2108 2427 2753 3065 3326"
+  },
+  {
+   "check": "velocity level monotonic fx 36 hit",
+   "value": 3.91,
+   "ok": true,
+   "limit": "every step > +0.5 dB",
+   "info": "-43.0 -32.2 -25.5 -19.9 -16.0"
+  },
+  {
+   "check": "velocity range fx 36 hit v24->v120",
+   "value": 27.0,
+   "ok": true,
+   "limit": ">= 20 dB",
+   "info": ""
+  },
+  {
+   "check": "velocity brightness fx 36 hit",
+   "value": 1.75,
+   "ok": true,
+   "limit": "v120 > 1.15 x v24, no step < -12%",
+   "info": "centroid Hz 236 328 386 395 414"
+  },
+  {
+   "check": "velocity level monotonic fx 38 hit",
+   "value": 3.93,
+   "ok": true,
+   "limit": "every step > +0.5 dB",
+   "info": "-44.8 -32.5 -25.4 -20.4 -16.4"
+  },
+  {
+   "check": "velocity range fx 38 hit v24->v120",
+   "value": 28.3,
+   "ok": true,
+   "limit": ">= 20 dB",
+   "info": ""
+  },
+  {
+   "check": "velocity brightness fx 38 hit",
+   "value": 1.88,
+   "ok": true,
+   "limit": "v120 > 1.15 x v24, no step < -12%",
+   "info": "centroid Hz 1127 1994 2068 2052 2113"
+  },
+  {
+   "check": "velocity level monotonic fx 40 hit",
+   "value": 3.88,
+   "ok": true,
+   "limit": "every step > +0.5 dB",
+   "info": "-44.1 -32.0 -25.0 -20.0 -16.1"
+  },
+  {
+   "check": "velocity range fx 40 hit v24->v120",
+   "value": 28.0,
+   "ok": true,
+   "limit": ">= 20 dB",
+   "info": ""
+  },
+  {
+   "check": "velocity brightness fx 40 hit",
+   "value": 2.2,
+   "ok": true,
+   "limit": "v120 > 1.15 x v24, no step < -12%",
+   "info": "centroid Hz 1454 1719 2085 2578 3195"
+  },
+  {
+   "check": "peak v127 cymbals 49 hit",
+   "value": -6.65,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "peak v127 cymbals 49 choke",
+   "value": -6.65,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "peak v127 cymbals 51 hit",
+   "value": -7.29,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "peak v127 cymbals 51 roll",
+   "value": -5.49,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "peak v127 cymbals 51 swell",
+   "value": -6.9,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "peak v127 cymbals 53 hit",
+   "value": -3.5,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "peak v127 cymbals 52 hit",
+   "value": -7.9,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "peak v127 cymbals 52 swell",
+   "value": -6.72,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "peak v127 cymbals 54 hit",
+   "value": -6.87,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "peak v127 fx 60 swell",
+   "value": -5.14,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "peak v127 fx 61 swell",
+   "value": -5.67,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "peak v127 fx 36 hit",
+   "value": -3.5,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "peak v127 fx 38 hit",
+   "value": -4.13,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "peak v127 fx 40 hit",
+   "value": -5.65,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "peak dense ff at max polyphony cymbals",
+   "value": -2.0,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "true peak dense ff cymbals",
+   "value": -1.56,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "DC dense passage cymbals",
+   "value": 1.6133032291896306e-05,
+   "ok": true,
+   "limit": "< 1e-3",
+   "info": ""
+  },
+  {
+   "check": "peak dense ff at max polyphony fx",
+   "value": -2.0,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "true peak dense ff fx",
+   "value": -1.16,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "DC dense passage fx",
+   "value": 4.4293953254517495e-05,
+   "ok": true,
+   "limit": "< 1e-3",
+   "info": ""
+  },
+  {
+   "check": "tail fits cymbals 49 hit",
+   "value": -240.0,
+   "ok": true,
+   "limit": "buffer end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "no chopped tail cymbals 49 hit",
+   "value": 3.8,
+   "ok": true,
+   "limit": "max 50 ms drop < 24 dB",
+   "info": ""
+  },
+  {
+   "check": "no re-swell cymbals 49 hit",
+   "value": 2.1,
+   "ok": true,
+   "limit": "< 4 dB above 0.5-1.5 s earlier",
+   "info": ""
+  },
+  {
+   "check": "modal beating cymbals 49 hit (dB, running-min rise)",
+   "value": 3.05,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "no clicks cymbals 49 hit",
+   "value": 0,
+   "ok": true,
+   "limit": "find_clicks > 15 dB",
+   "info": "[]"
+  },
+  {
+   "check": "tail fits cymbals 49 choke",
+   "value": -240.0,
+   "ok": true,
+   "limit": "buffer end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "no chopped tail cymbals 49 choke",
+   "value": 8.3,
+   "ok": true,
+   "limit": "max 50 ms drop < 24 dB",
+   "info": ""
+  },
+  {
+   "check": "no re-swell cymbals 49 choke",
+   "value": -99.0,
+   "ok": true,
+   "limit": "< 4 dB above 0.5-1.5 s earlier",
+   "info": ""
+  },
+  {
+   "check": "modal beating cymbals 49 choke (dB, running-min rise)",
+   "value": 0.0,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "no clicks cymbals 49 choke",
+   "value": 0,
+   "ok": true,
+   "limit": "find_clicks > 15 dB",
+   "info": "[]"
+  },
+  {
+   "check": "click at event end cymbals 49 choke",
+   "value": -2.09,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "tail fits cymbals 51 hit",
+   "value": -240.0,
+   "ok": true,
+   "limit": "buffer end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "no chopped tail cymbals 51 hit",
+   "value": 3.5,
+   "ok": true,
+   "limit": "max 50 ms drop < 24 dB",
+   "info": ""
+  },
+  {
+   "check": "no re-swell cymbals 51 hit",
+   "value": -2.27,
+   "ok": true,
+   "limit": "< 4 dB above 0.5-1.5 s earlier",
+   "info": ""
+  },
+  {
+   "check": "modal beating cymbals 51 hit (dB, running-min rise)",
+   "value": 4.05,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "no clicks cymbals 51 hit",
+   "value": 0,
+   "ok": true,
+   "limit": "find_clicks > 15 dB",
+   "info": "[]"
+  },
+  {
+   "check": "tail fits cymbals 51 roll",
+   "value": -240.0,
+   "ok": true,
+   "limit": "buffer end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "no chopped tail cymbals 51 roll",
+   "value": 2.6,
+   "ok": true,
+   "limit": "max 50 ms drop < 24 dB",
+   "info": ""
+  },
+  {
+   "check": "no re-swell cymbals 51 roll",
+   "value": -0.58,
+   "ok": true,
+   "limit": "< 4 dB above 0.5-1.5 s earlier",
+   "info": ""
+  },
+  {
+   "check": "modal beating cymbals 51 roll (dB, running-min rise)",
+   "value": 1.52,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "no clicks cymbals 51 roll",
+   "value": 0,
+   "ok": true,
+   "limit": "find_clicks > 15 dB",
+   "info": "[]"
+  },
+  {
+   "check": "click at event end cymbals 51 roll",
+   "value": -1.4,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "tail fits cymbals 51 swell",
+   "value": -240.0,
+   "ok": true,
+   "limit": "buffer end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "no chopped tail cymbals 51 swell",
+   "value": 3.2,
+   "ok": true,
+   "limit": "max 50 ms drop < 24 dB",
+   "info": ""
+  },
+  {
+   "check": "no re-swell cymbals 51 swell",
+   "value": -4.41,
+   "ok": true,
+   "limit": "< 4 dB above 0.5-1.5 s earlier",
+   "info": ""
+  },
+  {
+   "check": "modal beating cymbals 51 swell (dB, running-min rise)",
+   "value": 1.63,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "no clicks cymbals 51 swell",
+   "value": 0,
+   "ok": true,
+   "limit": "find_clicks > 15 dB",
+   "info": "[]"
+  },
+  {
+   "check": "click at event end cymbals 51 swell",
+   "value": -1.22,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "tail fits cymbals 53 hit",
+   "value": -240.0,
+   "ok": true,
+   "limit": "buffer end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "no chopped tail cymbals 53 hit",
+   "value": 6.2,
+   "ok": true,
+   "limit": "max 50 ms drop < 24 dB",
+   "info": ""
+  },
+  {
+   "check": "no re-swell cymbals 53 hit",
+   "value": -7.47,
+   "ok": true,
+   "limit": "< 4 dB above 0.5-1.5 s earlier",
+   "info": ""
+  },
+  {
+   "check": "modal beating cymbals 53 hit (dB, running-min rise)",
+   "value": 0.5,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "no clicks cymbals 53 hit",
+   "value": 0,
+   "ok": true,
+   "limit": "find_clicks > 15 dB",
+   "info": "[]"
+  },
+  {
+   "check": "tail fits cymbals 52 hit",
+   "value": -240.0,
+   "ok": true,
+   "limit": "buffer end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "no chopped tail cymbals 52 hit",
+   "value": 2.5,
+   "ok": true,
+   "limit": "max 50 ms drop < 24 dB",
+   "info": ""
+  },
+  {
+   "check": "no re-swell cymbals 52 hit",
+   "value": -1.49,
+   "ok": true,
+   "limit": "< 4 dB above 0.5-1.5 s earlier",
+   "info": ""
+  },
+  {
+   "check": "modal beating cymbals 52 hit (dB, running-min rise)",
+   "value": 1.67,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "no clicks cymbals 52 hit",
+   "value": 0,
+   "ok": true,
+   "limit": "find_clicks > 15 dB",
+   "info": "[]"
+  },
+  {
+   "check": "tail fits cymbals 52 swell",
+   "value": -240.0,
+   "ok": true,
+   "limit": "buffer end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "no chopped tail cymbals 52 swell",
+   "value": 2.7,
+   "ok": true,
+   "limit": "max 50 ms drop < 24 dB",
+   "info": ""
+  },
+  {
+   "check": "no re-swell cymbals 52 swell",
+   "value": -1.76,
+   "ok": true,
+   "limit": "< 4 dB above 0.5-1.5 s earlier",
+   "info": ""
+  },
+  {
+   "check": "modal beating cymbals 52 swell (dB, running-min rise)",
+   "value": 2.19,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "no clicks cymbals 52 swell",
+   "value": 0,
+   "ok": true,
+   "limit": "find_clicks > 15 dB",
+   "info": "[]"
+  },
+  {
+   "check": "click at event end cymbals 52 swell",
+   "value": -4.43,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "tail fits cymbals 54 hit",
+   "value": -240.0,
+   "ok": true,
+   "limit": "buffer end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "no chopped tail cymbals 54 hit",
+   "value": 3.1,
+   "ok": true,
+   "limit": "max 50 ms drop < 24 dB",
+   "info": ""
+  },
+  {
+   "check": "no re-swell cymbals 54 hit",
+   "value": -2.36,
+   "ok": true,
+   "limit": "< 4 dB above 0.5-1.5 s earlier",
+   "info": ""
+  },
+  {
+   "check": "modal beating cymbals 54 hit (dB, running-min rise)",
+   "value": 2.63,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "no clicks cymbals 54 hit",
+   "value": 0,
+   "ok": true,
+   "limit": "find_clicks > 15 dB",
+   "info": "[]"
+  },
+  {
+   "check": "tail fits fx 60 swell",
+   "value": -240.0,
+   "ok": true,
+   "limit": "buffer end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "no chopped tail fx 60 swell",
+   "value": 10.6,
+   "ok": true,
+   "limit": "max 50 ms drop < 24 dB",
+   "info": ""
+  },
+  {
+   "check": "no re-swell fx 60 swell",
+   "value": -99.0,
+   "ok": true,
+   "limit": "< 4 dB above 0.5-1.5 s earlier",
+   "info": ""
+  },
+  {
+   "check": "modal beating fx 60 swell (dB, running-min rise)",
+   "value": 0.0,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "no clicks fx 60 swell",
+   "value": 0,
+   "ok": true,
+   "limit": "find_clicks > 15 dB",
+   "info": "[]"
+  },
+  {
+   "check": "click at event end fx 60 swell",
+   "value": 1.31,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "tail fits fx 61 swell",
+   "value": -240.0,
+   "ok": true,
+   "limit": "buffer end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "no chopped tail fx 61 swell",
+   "value": 11.3,
+   "ok": true,
+   "limit": "max 50 ms drop < 24 dB",
+   "info": ""
+  },
+  {
+   "check": "no re-swell fx 61 swell",
+   "value": -99.0,
+   "ok": true,
+   "limit": "< 4 dB above 0.5-1.5 s earlier",
+   "info": ""
+  },
+  {
+   "check": "modal beating fx 61 swell (dB, running-min rise)",
+   "value": 0.0,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "no clicks fx 61 swell",
+   "value": 0,
+   "ok": true,
+   "limit": "find_clicks > 15 dB",
+   "info": "[]"
+  },
+  {
+   "check": "click at event end fx 61 swell",
+   "value": 5.57,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "tail fits fx 36 hit",
+   "value": -240.0,
+   "ok": true,
+   "limit": "buffer end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "no chopped tail fx 36 hit",
+   "value": 3.7,
+   "ok": true,
+   "limit": "max 50 ms drop < 24 dB",
+   "info": ""
+  },
+  {
+   "check": "no re-swell fx 36 hit",
+   "value": -12.31,
+   "ok": true,
+   "limit": "< 4 dB above 0.5-1.5 s earlier",
+   "info": ""
+  },
+  {
+   "check": "modal beating fx 36 hit (dB, running-min rise)",
+   "value": 0.0,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "no clicks fx 36 hit",
+   "value": 0,
+   "ok": true,
+   "limit": "find_clicks > 15 dB",
+   "info": "[]"
+  },
+  {
+   "check": "tail fits fx 38 hit",
+   "value": -240.0,
+   "ok": true,
+   "limit": "buffer end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "no chopped tail fx 38 hit",
+   "value": 3.3,
+   "ok": true,
+   "limit": "max 50 ms drop < 24 dB",
+   "info": ""
+  },
+  {
+   "check": "no re-swell fx 38 hit",
+   "value": -18.85,
+   "ok": true,
+   "limit": "< 4 dB above 0.5-1.5 s earlier",
+   "info": ""
+  },
+  {
+   "check": "modal beating fx 38 hit (dB, running-min rise)",
+   "value": 0.0,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "no clicks fx 38 hit",
+   "value": 0,
+   "ok": true,
+   "limit": "find_clicks > 15 dB",
+   "info": "[]"
+  },
+  {
+   "check": "tail fits fx 40 hit",
+   "value": -240.0,
+   "ok": true,
+   "limit": "buffer end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "no chopped tail fx 40 hit",
+   "value": 6.8,
+   "ok": true,
+   "limit": "max 50 ms drop < 24 dB",
+   "info": ""
+  },
+  {
+   "check": "no re-swell fx 40 hit",
+   "value": -14.87,
+   "ok": true,
+   "limit": "< 4 dB above 0.5-1.5 s earlier",
+   "info": ""
+  },
+  {
+   "check": "modal beating fx 40 hit (dB, running-min rise)",
+   "value": 0.0,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "no clicks fx 40 hit",
+   "value": 0,
+   "ok": true,
+   "limit": "find_clicks > 15 dB",
+   "info": "[]"
+  },
+  {
+   "check": "click at event end fx 40 hit",
+   "value": -0.35,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "choke: -30 dB within 0.3 s of note-off",
+   "value": 44.7,
+   "ok": true,
+   "limit": ">= 30 dB",
+   "info": ""
+  },
+  {
+   "check": "choke damps the ringing pair too",
+   "value": -113.1,
+   "ok": true,
+   "limit": "level 0.6 s after choke < -60 dBFS",
+   "info": ""
+  },
+  {
+   "check": "roll sustains for its duration",
+   "value": 1.1,
+   "ok": true,
+   "limit": "|L(2.8s)-L(1.2s)| < 6 dB",
+   "info": ""
+  },
+  {
+   "check": "roll expr crescendo (0.25 -> 1.0)",
+   "value": 19.4,
+   "ok": true,
+   "limit": "> 12 dB rise",
+   "info": ""
+  },
+  {
+   "check": "deterministic cymbals (same notes, same seed)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "seed changes round robin / noise cymbals",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "deterministic fx (same notes, same seed)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "seed changes round robin / noise fx",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "repeated hits are not identical (round robin)",
+   "value": 0,
+   "ok": true,
+   "limit": "0 identical neighbours",
+   "info": ""
+  },
+  {
+   "check": "rejects cymbals key 50 hit",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "rejects cymbals key 49 swell",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "rejects cymbals key 53 roll",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "rejects fx key 39 hit",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "rejects fx key 60 hit",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "rejects cymbals key 51.5 hit",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "every key-map entry playable (cymbals)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "in key: riser (last 1.5 s before the peak)",
+   "value": true,
+   "ok": true,
+   "limit": "top3 in [2, 9] +-15.0c, top6 in D minor +-25.0c",
+   "info": "D5+0 D6-0 A5+0 A4+0 D4-0 A3-0"
+  },
+  {
+   "check": "in key: riser (whole)",
+   "value": true,
+   "ok": true,
+   "limit": "top3 in [2, 9] +-15.0c, top6 in D minor +-25.0c",
+   "info": "D3+0 D4+0 D5-0 A3+0 A4-0 D6+0"
+  },
+  {
+   "check": "in key: iron impact (0.05-1.5 s)",
+   "value": true,
+   "ok": true,
+   "limit": "top3 in [2, 5, 9] +-15.0c, top6 in D minor +-25.0c",
+   "info": "D4+0 D3+0 A4+0 D5+1 F4+0 A3-13"
+  },
+  {
+   "check": "in key: downlifter (whole)",
+   "value": true,
+   "ok": true,
+   "limit": "top3 in [2, 9] +-15.0c, top6 in D minor +-25.0c",
+   "info": "D3+1 D4-0 D5-1 D6-0"
+  },
+  {
+   "check": "gong low partial = D3",
+   "value": -1.2,
+   "ok": true,
+   "limit": "+-10 cents",
+   "info": "146.73 Hz"
+  },
+  {
+   "check": "bell ping = A5",
+   "value": -0.0,
+   "ok": true,
+   "limit": "+-10 cents",
+   "info": "880.00 Hz"
+  }
+ ]
+}

@@ -1,0 +1,3765 @@
+{
+ "note": "written by test_small_percussion.py: per key the level rule's result (hit_level_db: 0 = reference level, negative = peak-matched), per take where its attack was found in the file, its lead-in, loudness and peak after preparation (before normalisation)",
+ "instruments": {
+  "aux_percussion": {
+   "28": {
+    "name": "slapstick (whip)",
+    "hit_level_db": -10.45,
+    "hit_target_lufs": -30.45,
+    "distinct_takes_per_layer": [
+     2,
+     2
+    ],
+    "takes": {
+     "vcsl:Idiophones/Struck Idiophones/Slapstick/slapstick_quiet_rr1.wav": {
+      "layer_vel": 52,
+      "kind": "strike",
+      "file_attack_ms": 11.21,
+      "lead_in_ms": 2.0,
+      "seconds": 0.198,
+      "limit_allowed_db": 1.53,
+      "lufs_m_max": -45.03,
+      "peak_dbfs": -18.95,
+      "true_peak_dbtp": -18.95,
+      "crest_db": 26.08
+     },
+     "vcsl:Idiophones/Struck Idiophones/Slapstick/slapstick_quiet_rr2.wav": {
+      "layer_vel": 52,
+      "kind": "strike",
+      "file_attack_ms": 16.79,
+      "lead_in_ms": 2.0,
+      "seconds": 0.318,
+      "limit_allowed_db": 1.55,
+      "lufs_m_max": -41.67,
+      "peak_dbfs": -17.26,
+      "true_peak_dbtp": -17.25,
+      "crest_db": 24.42
+     },
+     "vcsl:Idiophones/Struck Idiophones/Slapstick/slapstick_rr1.wav": {
+      "layer_vel": 112,
+      "kind": "strike",
+      "file_attack_ms": 6.62,
+      "lead_in_ms": 2.0,
+      "seconds": 0.4,
+      "limit_allowed_db": 1.46,
+      "lufs_m_max": -23.21,
+      "peak_dbfs": -1.0,
+      "true_peak_dbtp": -0.59,
+      "crest_db": 22.62
+     },
+     "vcsl:Idiophones/Struck Idiophones/Slapstick/slapstick_rr3.wav": {
+      "layer_vel": 112,
+      "kind": "strike",
+      "file_attack_ms": 24.08,
+      "lead_in_ms": 2.0,
+      "seconds": 0.41,
+      "limit_allowed_db": 1.71,
+      "lufs_m_max": -23.52,
+      "peak_dbfs": -0.88,
+      "true_peak_dbtp": -0.38,
+      "crest_db": 23.13
+     }
+    }
+   },
+   "30": {
+    "name": "ratchet (hit = one short crank)",
+    "hit_level_db": -1.37,
+    "hit_target_lufs": -21.37,
+    "distinct_takes_per_layer": [
+     2
+    ],
+    "takes": {
+     "vcsl:Idiophones/Struck Idiophones/Ratchet/Ratchet1_Crank_rr1_Mid.wav": {
+      "layer_vel": 96,
+      "kind": "strike",
+      "file_attack_ms": 12.17,
+      "lead_in_ms": 2.0,
+      "seconds": 0.86,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -36.62,
+      "peak_dbfs": -19.12,
+      "true_peak_dbtp": -17.85,
+      "crest_db": 18.77
+     },
+     "vcsl:Idiophones/Struck Idiophones/Ratchet/Ratchet1_Crank_rr3_Mid.wav": {
+      "layer_vel": 96,
+      "kind": "strike",
+      "file_attack_ms": 8.27,
+      "lead_in_ms": 2.0,
+      "seconds": 0.81,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -35.91,
+      "peak_dbfs": -19.43,
+      "true_peak_dbtp": -18.71,
+      "crest_db": 17.2
+     }
+    },
+    "roll_level_db": 0.0,
+    "roll_takes": {
+     "vcsl:Idiophones/Struck Idiophones/Ratchet/Ratchet1_Fast_rr1_Mid.wav": {
+      "layer_vel": 96,
+      "body_s": [
+       0.15,
+       4.86
+      ],
+      "stop_s": 5.16,
+      "body_lufs_median": -26.42,
+      "splice_points": 42
+     }
+    }
+   },
+   "39": {
+    "name": "hand clap, one player",
+    "hit_level_db": -11.01,
+    "hit_target_lufs": -31.01,
+    "distinct_takes_per_layer": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "takes": {
+     "vcsl:Idiophones/Struck Idiophones/Claps/SoloClap_vl1.wav": {
+      "layer_vel": 36,
+      "kind": "strike",
+      "file_attack_ms": 30.58,
+      "lead_in_ms": 2.0,
+      "seconds": 0.24,
+      "limit_allowed_db": 1.09,
+      "lufs_m_max": -39.27,
+      "peak_dbfs": -14.56,
+      "true_peak_dbtp": -14.54,
+      "crest_db": 24.73
+     },
+     "vcsl:Idiophones/Struck Idiophones/Claps/SoloClap_vl2.wav": {
+      "layer_vel": 66,
+      "kind": "strike",
+      "file_attack_ms": 52.04,
+      "lead_in_ms": 2.0,
+      "seconds": 0.2,
+      "limit_allowed_db": 1.08,
+      "lufs_m_max": -32.81,
+      "peak_dbfs": -8.91,
+      "true_peak_dbtp": -8.83,
+      "crest_db": 23.98
+     },
+     "vcsl:Idiophones/Struck Idiophones/Claps/SoloClap_vl3.wav": {
+      "layer_vel": 96,
+      "kind": "strike",
+      "file_attack_ms": 38.25,
+      "lead_in_ms": 2.0,
+      "seconds": 0.21,
+      "limit_allowed_db": 1.05,
+      "lufs_m_max": -29.0,
+      "peak_dbfs": -4.25,
+      "true_peak_dbtp": -4.25,
+      "crest_db": 24.76
+     },
+     "vcsl:Idiophones/Struck Idiophones/Claps/SoloClap_vl4.wav": {
+      "layer_vel": 122,
+      "kind": "strike",
+      "file_attack_ms": 44.85,
+      "lead_in_ms": 2.0,
+      "seconds": 0.2,
+      "limit_allowed_db": 1.09,
+      "lufs_m_max": -25.9,
+      "peak_dbfs": -0.46,
+      "true_peak_dbtp": -0.4,
+      "crest_db": 25.5
+     }
+    }
+   },
+   "40": {
+    "name": "hand claps, a group",
+    "hit_level_db": -5.57,
+    "hit_target_lufs": -25.57,
+    "distinct_takes_per_layer": [
+     6
+    ],
+    "takes": {
+     "vcsl:Idiophones/Struck Idiophones/Claps/Clap_rr1.wav": {
+      "layer_vel": 96,
+      "kind": "strike",
+      "file_attack_ms": 1.02,
+      "lead_in_ms": 2.0,
+      "seconds": 0.74,
+      "limit_allowed_db": 2.56,
+      "lufs_m_max": -20.77,
+      "peak_dbfs": 0.12,
+      "true_peak_dbtp": 0.13,
+      "crest_db": 20.9
+     },
+     "vcsl:Idiophones/Struck Idiophones/Claps/Clap_rr2.wav": {
+      "layer_vel": 96,
+      "kind": "strike",
+      "file_attack_ms": 1.67,
+      "lead_in_ms": 2.0,
+      "seconds": 0.713,
+      "limit_allowed_db": 2.28,
+      "lufs_m_max": -19.9,
+      "peak_dbfs": -0.29,
+      "true_peak_dbtp": 0.48,
+      "crest_db": 20.37
+     },
+     "vcsl:Idiophones/Struck Idiophones/Claps/Clap_rr3.wav": {
+      "layer_vel": 96,
+      "kind": "strike",
+      "file_attack_ms": 2.4,
+      "lead_in_ms": 2.0,
+      "seconds": 0.688,
+      "limit_allowed_db": 1.85,
+      "lufs_m_max": -20.62,
+      "peak_dbfs": 0.04,
+      "true_peak_dbtp": 0.2,
+      "crest_db": 20.82
+     },
+     "vcsl:Idiophones/Struck Idiophones/Claps/Clap_rr4.wav": {
+      "layer_vel": 96,
+      "kind": "strike",
+      "file_attack_ms": 2.81,
+      "lead_in_ms": 2.0,
+      "seconds": 0.768,
+      "limit_allowed_db": 1.59,
+      "lufs_m_max": -20.1,
+      "peak_dbfs": -1.17,
+      "true_peak_dbtp": -1.14,
+      "crest_db": 18.96
+     },
+     "vcsl:Idiophones/Struck Idiophones/Claps/Clap_rr5.wav": {
+      "layer_vel": 96,
+      "kind": "strike",
+      "file_attack_ms": 1.77,
+      "lead_in_ms": 2.0,
+      "seconds": 0.659,
+      "limit_allowed_db": 2.24,
+      "lufs_m_max": -20.55,
+      "peak_dbfs": -0.65,
+      "true_peak_dbtp": -0.24,
+      "crest_db": 20.32
+     },
+     "vcsl:Idiophones/Struck Idiophones/Claps/Clap_rr6.wav": {
+      "layer_vel": 96,
+      "kind": "strike",
+      "file_attack_ms": 1.9,
+      "lead_in_ms": 2.0,
+      "seconds": 0.467,
+      "limit_allowed_db": 2.36,
+      "lufs_m_max": -18.82,
+      "peak_dbfs": 0.26,
+      "true_peak_dbtp": 0.64,
+      "crest_db": 19.45
+     }
+    }
+   },
+   "42": {
+    "name": "hi-hat closed",
+    "hit_level_db": 0.0,
+    "hit_target_lufs": -20.0,
+    "distinct_takes_per_layer": [
+     2,
+     2,
+     2,
+     2
+    ],
+    "takes": {
+     "vcsl:Idiophones/Struck Idiophones/Hi-Hat Cymbal/HiHat_HitC_v1_rr1_Mid.wav": {
+      "layer_vel": 30,
+      "kind": "strike",
+      "file_attack_ms": 9.29,
+      "lead_in_ms": 2.0,
+      "seconds": 0.91,
+      "limit_allowed_db": 3.81,
+      "lufs_m_max": -53.94,
+      "peak_dbfs": -36.72,
+      "true_peak_dbtp": -36.56,
+      "crest_db": 17.39
+     },
+     "vcsl:Idiophones/Struck Idiophones/Hi-Hat Cymbal/HiHat_HitC_v1_rr2_Mid.wav": {
+      "layer_vel": 30,
+      "kind": "strike",
+      "file_attack_ms": 8.25,
+      "lead_in_ms": 2.0,
+      "seconds": 1.04,
+      "limit_allowed_db": 3.47,
+      "lufs_m_max": -51.69,
+      "peak_dbfs": -35.35,
+      "true_peak_dbtp": -35.05,
+      "crest_db": 16.65
+     },
+     "vcsl:Idiophones/Struck Idiophones/Hi-Hat Cymbal/HiHat_HitC_v2_rr1_Mid.wav": {
+      "layer_vel": 62,
+      "kind": "strike",
+      "file_attack_ms": 8.23,
+      "lead_in_ms": 2.0,
+      "seconds": 0.93,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -42.53,
+      "peak_dbfs": -23.89,
+      "true_peak_dbtp": -23.88,
+      "crest_db": 18.65
+     },
+     "vcsl:Idiophones/Struck Idiophones/Hi-Hat Cymbal/HiHat_HitC_v2_rr2_Mid.wav": {
+      "layer_vel": 62,
+      "kind": "strike",
+      "file_attack_ms": 8.31,
+      "lead_in_ms": 2.0,
+      "seconds": 0.93,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -42.94,
+      "peak_dbfs": -25.14,
+      "true_peak_dbtp": -24.46,
+      "crest_db": 18.49
+     },
+     "vcsl:Idiophones/Struck Idiophones/Hi-Hat Cymbal/HiHat_HitC_v3_rr1_Mid.wav": {
+      "layer_vel": 94,
+      "kind": "strike",
+      "file_attack_ms": 8.17,
+      "lead_in_ms": 2.0,
+      "seconds": 0.67,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -30.06,
+      "peak_dbfs": -15.79,
+      "true_peak_dbtp": -14.39,
+      "crest_db": 15.67
+     },
+     "vcsl:Idiophones/Struck Idiophones/Hi-Hat Cymbal/HiHat_HitC_v3_rr2_Mid.wav": {
+      "layer_vel": 94,
+      "kind": "strike",
+      "file_attack_ms": 8.08,
+      "lead_in_ms": 2.0,
+      "seconds": 0.66,
+      "limit_allowed_db": 2.66,
+      "lufs_m_max": -33.27,
+      "peak_dbfs": -18.94,
+      "true_peak_dbtp": -18.51,
+      "crest_db": 14.76
+     },
+     "vcsl:Idiophones/Struck Idiophones/Hi-Hat Cymbal/HiHat_HitC_v4_rr1_Mid.wav": {
+      "layer_vel": 120,
+      "kind": "strike",
+      "file_attack_ms": 8.35,
+      "lead_in_ms": 2.0,
+      "seconds": 0.64,
+      "limit_allowed_db": 2.68,
+      "lufs_m_max": -22.49,
+      "peak_dbfs": -10.43,
+      "true_peak_dbtp": -9.89,
+      "crest_db": 12.6
+     },
+     "vcsl:Idiophones/Struck Idiophones/Hi-Hat Cymbal/HiHat_HitC_v4_rr2_Mid.wav": {
+      "layer_vel": 120,
+      "kind": "strike",
+      "file_attack_ms": 8.33,
+      "lead_in_ms": 2.0,
+      "seconds": 0.64,
+      "limit_allowed_db": 3.67,
+      "lufs_m_max": -23.85,
+      "peak_dbfs": -9.87,
+      "true_peak_dbtp": -9.29,
+      "crest_db": 14.56
+     }
+    }
+   },
+   "44": {
+    "name": "hi-hat pedal (foot close)",
+    "hit_level_db": -1.73,
+    "hit_target_lufs": -21.73,
+    "distinct_takes_per_layer": [
+     2
+    ],
+    "takes": {
+     "vcsl:Idiophones/Struck Idiophones/Hi-Hat Cymbal/HiHat_Close_rr1_Mid.wav": {
+      "layer_vel": 96,
+      "kind": "strike",
+      "file_attack_ms": 20.29,
+      "lead_in_ms": 2.0,
+      "seconds": 0.58,
+      "limit_allowed_db": 2.87,
+      "lufs_m_max": -37.46,
+      "peak_dbfs": -19.46,
+      "true_peak_dbtp": -19.46,
+      "crest_db": 18.0
+     },
+     "vcsl:Idiophones/Struck Idiophones/Hi-Hat Cymbal/HiHat_Close_rr2_Mid.wav": {
+      "layer_vel": 96,
+      "kind": "strike",
+      "file_attack_ms": 27.6,
+      "lead_in_ms": 2.0,
+      "seconds": 0.6,
+      "limit_allowed_db": 3.42,
+      "lufs_m_max": -38.68,
+      "peak_dbfs": -21.47,
+      "true_peak_dbtp": -20.88,
+      "crest_db": 17.8
+     }
+    }
+   },
+   "46": {
+    "name": "hi-hat open",
+    "hit_level_db": 0.0,
+    "hit_target_lufs": -20.0,
+    "distinct_takes_per_layer": [
+     2
+    ],
+    "takes": {
+     "vcsl:Idiophones/Struck Idiophones/Hi-Hat Cymbal/HiHat_HitO_rr1_Mid.wav": {
+      "layer_vel": 96,
+      "kind": "strike",
+      "file_attack_ms": 8.58,
+      "lead_in_ms": 2.0,
+      "seconds": 2.78,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -19.88,
+      "peak_dbfs": -11.4,
+      "true_peak_dbtp": -10.81,
+      "crest_db": 9.07
+     },
+     "vcsl:Idiophones/Struck Idiophones/Hi-Hat Cymbal/HiHat_HitO_rr2_Mid.wav": {
+      "layer_vel": 96,
+      "kind": "strike",
+      "file_attack_ms": 8.71,
+      "lead_in_ms": 2.0,
+      "seconds": 2.21,
+      "limit_allowed_db": 3.09,
+      "lufs_m_max": -17.9,
+      "peak_dbfs": -9.93,
+      "true_peak_dbtp": -9.9,
+      "crest_db": 8.01
+     }
+    }
+   },
+   "54": {
+    "name": "tambourine (hit = struck, roll = shake roll)",
+    "hit_level_db": 0.0,
+    "hit_target_lufs": -20.0,
+    "distinct_takes_per_layer": [
+     2,
+     2
+    ],
+    "takes": {
+     "vsco2ce:Percussion/Tamb1-Hit_v1_rr1_Sum.wav": {
+      "layer_vel": 50,
+      "kind": "strike",
+      "file_attack_ms": 6.19,
+      "lead_in_ms": 2.0,
+      "seconds": 1.54,
+      "limit_allowed_db": 3.5,
+      "lufs_m_max": -41.43,
+      "peak_dbfs": -30.36,
+      "true_peak_dbtp": -30.04,
+      "crest_db": 11.39
+     },
+     "vsco2ce:Percussion/Tamb1-Hit_v1_rr2_Sum.wav": {
+      "layer_vel": 50,
+      "kind": "strike",
+      "file_attack_ms": 8.73,
+      "lead_in_ms": 2.0,
+      "seconds": 1.15,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -41.87,
+      "peak_dbfs": -30.26,
+      "true_peak_dbtp": -30.25,
+      "crest_db": 11.62
+     },
+     "vsco2ce:Percussion/Tamb1-Hit_v2_rr1_Sum.wav": {
+      "layer_vel": 108,
+      "kind": "strike",
+      "file_attack_ms": 4.0,
+      "lead_in_ms": 2.0,
+      "seconds": 0.84,
+      "limit_allowed_db": 2.61,
+      "lufs_m_max": -31.97,
+      "peak_dbfs": -20.41,
+      "true_peak_dbtp": -20.34,
+      "crest_db": 11.63
+     },
+     "vsco2ce:Percussion/Tamb1-Hit_v2_rr2_Sum.wav": {
+      "layer_vel": 108,
+      "kind": "strike",
+      "file_attack_ms": 2.5,
+      "lead_in_ms": 2.0,
+      "seconds": 0.96,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -30.91,
+      "peak_dbfs": -18.34,
+      "true_peak_dbtp": -17.46,
+      "crest_db": 13.45
+     }
+    },
+    "roll_level_db": 0.0,
+    "roll_takes": {
+     "vcsl:Idiophones/Struck Idiophones/Tambourine 1/Tamb1_Roll_v2_rr1_Mid.wav": {
+      "layer_vel": 64,
+      "body_s": [
+       0.19,
+       8.57
+      ],
+      "stop_s": 8.87,
+      "body_lufs_median": -38.28,
+      "splice_points": 100
+     },
+     "vcsl:Idiophones/Struck Idiophones/Tambourine 1/Tamb1_Roll_v3_rr1_Mid.wav": {
+      "layer_vel": 108,
+      "body_s": [
+       0.21,
+       7.72
+      ],
+      "stop_s": 8.02,
+      "body_lufs_median": -29.28,
+      "splice_points": 91
+     }
+    }
+   },
+   "55": {
+    "name": "tambourine single shake (jingles only)",
+    "hit_level_db": 0.0,
+    "hit_target_lufs": -20.0,
+    "distinct_takes_per_layer": [
+     2
+    ],
+    "takes": {
+     "vcsl:Idiophones/Struck Idiophones/Tambourine 1/Tamb1_Shake_rr1_Mid.wav": {
+      "layer_vel": 96,
+      "kind": "gesture",
+      "file_attack_ms": 130.0,
+      "lead_in_ms": 15.58,
+      "seconds": 0.7,
+      "limit_allowed_db": 3.6,
+      "lufs_m_max": -38.34,
+      "peak_dbfs": -25.11,
+      "true_peak_dbtp": -24.82,
+      "crest_db": 13.52
+     },
+     "vcsl:Idiophones/Struck Idiophones/Tambourine 1/Tamb1_Shake_rr2_Mid.wav": {
+      "layer_vel": 96,
+      "kind": "gesture",
+      "file_attack_ms": 65.9,
+      "lead_in_ms": 58.62,
+      "seconds": 0.91,
+      "limit_allowed_db": 3.31,
+      "lufs_m_max": -37.34,
+      "peak_dbfs": -24.99,
+      "true_peak_dbtp": -24.99,
+      "crest_db": 12.35
+     }
+    }
+   },
+   "56": {
+    "name": "cowbell",
+    "hit_level_db": -4.98,
+    "hit_target_lufs": -24.98,
+    "distinct_takes_per_layer": [
+     1,
+     1,
+     2,
+     2
+    ],
+    "takes": {
+     "vsco2ce:Percussion/Cowbell1_Hit_v1_rr1_Sum.wav": {
+      "layer_vel": 30,
+      "kind": "strike",
+      "file_attack_ms": 0.9,
+      "lead_in_ms": 2.0,
+      "seconds": 0.57,
+      "limit_allowed_db": 3.94,
+      "lufs_m_max": -51.53,
+      "peak_dbfs": -33.36,
+      "true_peak_dbtp": -33.28,
+      "crest_db": 18.25
+     },
+     "vsco2ce:Percussion/Cowbell1_Hit_v1_rr2_Sum.wav": {
+      "layer_vel": 30,
+      "kind": "strike",
+      "file_attack_ms": 0.94,
+      "lead_in_ms": 2.0,
+      "seconds": 0.56,
+      "limit_allowed_db": 3.43,
+      "lufs_m_max": -49.19,
+      "peak_dbfs": -30.92,
+      "true_peak_dbtp": -30.9,
+      "crest_db": 18.29
+     },
+     "vsco2ce:Percussion/Cowbell1_Hit_v2_rr1_Sum.wav": {
+      "layer_vel": 62,
+      "kind": "strike",
+      "file_attack_ms": 1.15,
+      "lead_in_ms": 2.0,
+      "seconds": 0.57,
+      "limit_allowed_db": 2.6,
+      "lufs_m_max": -37.05,
+      "peak_dbfs": -18.84,
+      "true_peak_dbtp": -18.78,
+      "crest_db": 18.27
+     },
+     "vsco2ce:Percussion/Cowbell1_Hit_v2_rr2_Sum.wav": {
+      "layer_vel": 62,
+      "kind": "strike",
+      "file_attack_ms": 0.98,
+      "lead_in_ms": 2.0,
+      "seconds": 0.58,
+      "limit_allowed_db": 2.46,
+      "lufs_m_max": -36.82,
+      "peak_dbfs": -19.24,
+      "true_peak_dbtp": -19.24,
+      "crest_db": 17.59
+     },
+     "vsco2ce:Percussion/Cowbell1_Hit_v3_rr1_Sum.wav": {
+      "layer_vel": 94,
+      "kind": "strike",
+      "file_attack_ms": 0.71,
+      "lead_in_ms": 2.0,
+      "seconds": 0.59,
+      "limit_allowed_db": 2.17,
+      "lufs_m_max": -32.33,
+      "peak_dbfs": -13.37,
+      "true_peak_dbtp": -13.36,
+      "crest_db": 18.97
+     },
+     "vsco2ce:Percussion/Cowbell1_Hit_v3_rr2_Sum.wav": {
+      "layer_vel": 94,
+      "kind": "strike",
+      "file_attack_ms": 0.85,
+      "lead_in_ms": 2.0,
+      "seconds": 0.59,
+      "limit_allowed_db": 2.52,
+      "lufs_m_max": -30.73,
+      "peak_dbfs": -9.84,
+      "true_peak_dbtp": -9.83,
+      "crest_db": 20.9
+     },
+     "vsco2ce:Percussion/Cowbell1_Hit_v4_rr1_Sum.wav": {
+      "layer_vel": 120,
+      "kind": "strike",
+      "file_attack_ms": 0.71,
+      "lead_in_ms": 2.0,
+      "seconds": 0.59,
+      "limit_allowed_db": 2.58,
+      "lufs_m_max": -25.79,
+      "peak_dbfs": -8.09,
+      "true_peak_dbtp": -8.01,
+      "crest_db": 17.78
+     },
+     "vsco2ce:Percussion/Cowbell1_Hit_v4_rr2_Sum.wav": {
+      "layer_vel": 120,
+      "kind": "strike",
+      "file_attack_ms": 0.62,
+      "lead_in_ms": 2.0,
+      "seconds": 0.6,
+      "limit_allowed_db": 2.5,
+      "lufs_m_max": -27.07,
+      "peak_dbfs": -9.56,
+      "true_peak_dbtp": -9.5,
+      "crest_db": 17.57
+     }
+    }
+   },
+   "58": {
+    "name": "vibraslap",
+    "hit_level_db": 0.0,
+    "hit_target_lufs": -20.0,
+    "distinct_takes_per_layer": [
+     4
+    ],
+    "takes": {
+     "vcsl:Idiophones/Struck Idiophones/Vibraslap/Legacy/vibraslap_rr1.wav": {
+      "layer_vel": 96,
+      "kind": "strike",
+      "file_attack_ms": 19.27,
+      "lead_in_ms": 2.0,
+      "seconds": 2.859,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -38.09,
+      "peak_dbfs": -22.21,
+      "true_peak_dbtp": -21.93,
+      "crest_db": 16.16
+     },
+     "vcsl:Idiophones/Struck Idiophones/Vibraslap/Legacy/vibraslap_rr2.wav": {
+      "layer_vel": 96,
+      "kind": "strike",
+      "file_attack_ms": 17.6,
+      "lead_in_ms": 2.0,
+      "seconds": 3.494,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -38.62,
+      "peak_dbfs": -28.63,
+      "true_peak_dbtp": -28.28,
+      "crest_db": 10.34
+     },
+     "vcsl:Idiophones/Struck Idiophones/Vibraslap/Legacy/vibraslap_rr3.wav": {
+      "layer_vel": 96,
+      "kind": "strike",
+      "file_attack_ms": 2.0,
+      "lead_in_ms": 2.0,
+      "seconds": 2.866,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -38.81,
+      "peak_dbfs": -25.02,
+      "true_peak_dbtp": -24.76,
+      "crest_db": 14.06
+     },
+     "vcsl:Idiophones/Struck Idiophones/Vibraslap/Legacy/vibraslap_rr4.wav": {
+      "layer_vel": 96,
+      "kind": "strike",
+      "file_attack_ms": 11.65,
+      "lead_in_ms": 2.0,
+      "seconds": 2.347,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -40.77,
+      "peak_dbfs": -27.02,
+      "true_peak_dbtp": -26.26,
+      "crest_db": 14.5
+     }
+    }
+   },
+   "67": {
+    "name": "agogo bell high",
+    "hit_level_db": -0.95,
+    "hit_target_lufs": -20.95,
+    "distinct_takes_per_layer": [
+     1,
+     1,
+     1
+    ],
+    "takes": {
+     "vcsl:Idiophones/Struck Idiophones/Agogo Bells/Agogo_High_v1_rr1_Mid.wav": {
+      "layer_vel": 40,
+      "kind": "strike",
+      "file_attack_ms": 8.6,
+      "lead_in_ms": 2.0,
+      "seconds": 0.86,
+      "limit_allowed_db": 3.74,
+      "lufs_m_max": -54.76,
+      "peak_dbfs": -36.52,
+      "true_peak_dbtp": -36.51,
+      "crest_db": 18.24
+     },
+     "vcsl:Idiophones/Struck Idiophones/Agogo Bells/Agogo_High_v2_rr1_Mid.wav": {
+      "layer_vel": 80,
+      "kind": "strike",
+      "file_attack_ms": 8.58,
+      "lead_in_ms": 2.0,
+      "seconds": 0.81,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -44.19,
+      "peak_dbfs": -26.87,
+      "true_peak_dbtp": -26.41,
+      "crest_db": 17.78
+     },
+     "vcsl:Idiophones/Struck Idiophones/Agogo Bells/Agogo_High_v3_rr1_Mid.wav": {
+      "layer_vel": 116,
+      "kind": "strike",
+      "file_attack_ms": 8.58,
+      "lead_in_ms": 2.0,
+      "seconds": 0.74,
+      "limit_allowed_db": 3.39,
+      "lufs_m_max": -36.77,
+      "peak_dbfs": -19.07,
+      "true_peak_dbtp": -19.04,
+      "crest_db": 17.73
+     }
+    }
+   },
+   "68": {
+    "name": "agogo bell low",
+    "hit_level_db": 0.0,
+    "hit_target_lufs": -20.0,
+    "distinct_takes_per_layer": [
+     1,
+     1
+    ],
+    "takes": {
+     "vcsl:Idiophones/Struck Idiophones/Agogo Bells/Agogo_Low_v1_rr1_Mid.wav": {
+      "layer_vel": 52,
+      "kind": "strike",
+      "file_attack_ms": 8.83,
+      "lead_in_ms": 2.0,
+      "seconds": 1.61,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -47.68,
+      "peak_dbfs": -33.79,
+      "true_peak_dbtp": -33.78,
+      "crest_db": 13.9
+     },
+     "vcsl:Idiophones/Struck Idiophones/Agogo Bells/Agogo_Low_v2_rr1_Mid.wav": {
+      "layer_vel": 108,
+      "kind": "strike",
+      "file_attack_ms": 8.79,
+      "lead_in_ms": 2.0,
+      "seconds": 1.65,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -36.3,
+      "peak_dbfs": -21.44,
+      "true_peak_dbtp": -20.84,
+      "crest_db": 15.46
+     }
+    }
+   },
+   "69": {
+    "name": "cabasa (hit = one twist)",
+    "hit_level_db": 0.0,
+    "hit_target_lufs": -20.0,
+    "distinct_takes_per_layer": [
+     2,
+     2
+    ],
+    "takes": {
+     "vcsl:Idiophones/Struck Idiophones/Cabasa/Cabasa1_Rub_v1_rr1_Mid.wav": {
+      "layer_vel": 56,
+      "kind": "gesture",
+      "file_attack_ms": 31.44,
+      "lead_in_ms": 25.1,
+      "seconds": 0.88,
+      "limit_allowed_db": 3.42,
+      "lufs_m_max": -47.45,
+      "peak_dbfs": -30.88,
+      "true_peak_dbtp": -30.33,
+      "crest_db": 17.12
+     },
+     "vcsl:Idiophones/Struck Idiophones/Cabasa/Cabasa1_Rub_v1_rr2_Mid.wav": {
+      "layer_vel": 56,
+      "kind": "gesture",
+      "file_attack_ms": 20.31,
+      "lead_in_ms": 17.48,
+      "seconds": 0.74,
+      "limit_allowed_db": 2.93,
+      "lufs_m_max": -44.91,
+      "peak_dbfs": -28.54,
+      "true_peak_dbtp": -28.54,
+      "crest_db": 16.37
+     },
+     "vcsl:Idiophones/Struck Idiophones/Cabasa/Cabasa1_Rub_v2_rr1_Mid.wav": {
+      "layer_vel": 108,
+      "kind": "gesture",
+      "file_attack_ms": 20.5,
+      "lead_in_ms": 15.58,
+      "seconds": 0.63,
+      "limit_allowed_db": 2.91,
+      "lufs_m_max": -33.91,
+      "peak_dbfs": -20.26,
+      "true_peak_dbtp": -20.05,
+      "crest_db": 13.87
+     },
+     "vcsl:Idiophones/Struck Idiophones/Cabasa/Cabasa1_Rub_v2_rr2_Mid.wav": {
+      "layer_vel": 108,
+      "kind": "gesture",
+      "file_attack_ms": 24.96,
+      "lead_in_ms": 19.46,
+      "seconds": 0.62,
+      "limit_allowed_db": 2.37,
+      "lufs_m_max": -33.23,
+      "peak_dbfs": -20.65,
+      "true_peak_dbtp": -20.37,
+      "crest_db": 12.87
+     }
+    },
+    "roll_level_db": 0.0,
+    "roll_takes": {
+     "vsco2ce:VSCO 1 Percussion/varMetal/various/cabasa_roll2.wav": {
+      "layer_vel": 96,
+      "body_s": [
+       0.31,
+       2.43
+      ],
+      "stop_s": 2.73,
+      "body_lufs_median": -38.8,
+      "splice_points": 20
+     }
+    }
+   },
+   "70": {
+    "name": "maracas (hit = one shake)",
+    "hit_level_db": -6.96,
+    "hit_target_lufs": -26.96,
+    "distinct_takes_per_layer": [
+     4
+    ],
+    "takes": {
+     "vsco2ce:VSCO 1 Percussion/varWood/maraca1.wav": {
+      "layer_vel": 96,
+      "kind": "gesture",
+      "file_attack_ms": 15.83,
+      "lead_in_ms": 14.6,
+      "seconds": 0.51,
+      "limit_allowed_db": 2.52,
+      "lufs_m_max": -44.53,
+      "peak_dbfs": -21.66,
+      "true_peak_dbtp": -21.66,
+      "crest_db": 22.88
+     },
+     "vsco2ce:VSCO 1 Percussion/varWood/maraca2.wav": {
+      "layer_vel": 96,
+      "kind": "gesture",
+      "file_attack_ms": 105.67,
+      "lead_in_ms": 105.67,
+      "seconds": 0.374,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -51.41,
+      "peak_dbfs": -35.06,
+      "true_peak_dbtp": -33.84,
+      "crest_db": 17.57
+     },
+     "vsco2ce:VSCO 1 Percussion/varWood/maraca4.wav": {
+      "layer_vel": 96,
+      "kind": "gesture",
+      "file_attack_ms": 26.71,
+      "lead_in_ms": 23.9,
+      "seconds": 0.288,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -45.77,
+      "peak_dbfs": -27.47,
+      "true_peak_dbtp": -26.31,
+      "crest_db": 19.46
+     },
+     "vsco2ce:VSCO 1 Percussion/varWood/maraca5.wav": {
+      "layer_vel": 96,
+      "kind": "gesture",
+      "file_attack_ms": 61.96,
+      "lead_in_ms": 32.5,
+      "seconds": 0.251,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -52.56,
+      "peak_dbfs": -36.33,
+      "true_peak_dbtp": -36.33,
+      "crest_db": 16.23
+     }
+    },
+    "roll_level_db": -2.44,
+    "roll_takes": {
+     "vsco2ce:VSCO 1 Percussion/varWood/maraca_shake.wav": {
+      "layer_vel": 96,
+      "body_s": [
+       0.49,
+       5.86
+      ],
+      "stop_s": 6.16,
+      "body_lufs_median": -40.18,
+      "splice_points": 67
+     }
+    }
+   },
+   "73": {
+    "name": "guiro short scrape",
+    "hit_level_db": 0.0,
+    "hit_target_lufs": -20.0,
+    "distinct_takes_per_layer": [
+     5
+    ],
+    "takes": {
+     "vcsl:Idiophones/Struck Idiophones/Guiro/Legacy/guiro_short.wav": {
+      "layer_vel": 96,
+      "kind": "gesture",
+      "file_attack_ms": 64.54,
+      "lead_in_ms": 57.73,
+      "seconds": 0.346,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -45.73,
+      "peak_dbfs": -31.08,
+      "true_peak_dbtp": -30.94,
+      "crest_db": 14.79
+     },
+     "vcsl:Idiophones/Struck Idiophones/Guiro/Legacy/guiro_short2.wav": {
+      "layer_vel": 96,
+      "kind": "gesture",
+      "file_attack_ms": 101.92,
+      "lead_in_ms": 81.75,
+      "seconds": 0.499,
+      "limit_allowed_db": 2.93,
+      "lufs_m_max": -46.79,
+      "peak_dbfs": -32.0,
+      "true_peak_dbtp": -31.59,
+      "crest_db": 15.19
+     },
+     "vcsl:Idiophones/Struck Idiophones/Guiro/Legacy/guiro_short3.wav": {
+      "layer_vel": 96,
+      "kind": "gesture",
+      "file_attack_ms": 135.79,
+      "lead_in_ms": 108.94,
+      "seconds": 0.399,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -50.43,
+      "peak_dbfs": -36.55,
+      "true_peak_dbtp": -36.42,
+      "crest_db": 14.01
+     },
+     "vcsl:Idiophones/Struck Idiophones/Guiro/Legacy/guiro_short4.wav": {
+      "layer_vel": 96,
+      "kind": "gesture",
+      "file_attack_ms": 103.6,
+      "lead_in_ms": 70.69,
+      "seconds": 0.393,
+      "limit_allowed_db": 2.38,
+      "lufs_m_max": -46.04,
+      "peak_dbfs": -30.99,
+      "true_peak_dbtp": -30.96,
+      "crest_db": 15.08
+     },
+     "vcsl:Idiophones/Struck Idiophones/Guiro/Legacy/guiro_short5.wav": {
+      "layer_vel": 96,
+      "kind": "gesture",
+      "file_attack_ms": 63.79,
+      "lead_in_ms": 55.38,
+      "seconds": 0.397,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -44.63,
+      "peak_dbfs": -27.96,
+      "true_peak_dbtp": -27.38,
+      "crest_db": 17.25
+     }
+    }
+   },
+   "74": {
+    "name": "guiro long scrape",
+    "hit_level_db": 0.0,
+    "hit_target_lufs": -20.0,
+    "distinct_takes_per_layer": [
+     2
+    ],
+    "takes": {
+     "vcsl:Idiophones/Struck Idiophones/Guiro/Legacy/guiro_long.wav": {
+      "layer_vel": 96,
+      "kind": "gesture",
+      "file_attack_ms": 114.5,
+      "lead_in_ms": 114.5,
+      "seconds": 0.581,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -48.3,
+      "peak_dbfs": -38.05,
+      "true_peak_dbtp": -37.87,
+      "crest_db": 10.43
+     },
+     "vcsl:Idiophones/Struck Idiophones/Guiro/Legacy/guiro_long2.wav": {
+      "layer_vel": 96,
+      "kind": "gesture",
+      "file_attack_ms": 182.9,
+      "lead_in_ms": 182.9,
+      "seconds": 0.955,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -49.41,
+      "peak_dbfs": -37.06,
+      "true_peak_dbtp": -37.05,
+      "crest_db": 12.36
+     }
+    }
+   },
+   "75": {
+    "name": "claves",
+    "hit_level_db": -7.99,
+    "hit_target_lufs": -27.99,
+    "distinct_takes_per_layer": [
+     1,
+     1,
+     2
+    ],
+    "takes": {
+     "vsco2ce:Percussion/Claves1_Hit_v1_rr1_Sum.wav": {
+      "layer_vel": 36,
+      "kind": "strike",
+      "file_attack_ms": 0.62,
+      "lead_in_ms": 2.0,
+      "seconds": 0.81,
+      "limit_allowed_db": 3.39,
+      "lufs_m_max": -55.16,
+      "peak_dbfs": -37.11,
+      "true_peak_dbtp": -37.1,
+      "crest_db": 18.05
+     },
+     "vsco2ce:Percussion/Claves1_Hit_v1_rr2_Sum.wav": {
+      "layer_vel": 36,
+      "kind": "strike",
+      "file_attack_ms": 0.5,
+      "lead_in_ms": 2.0,
+      "seconds": 0.77,
+      "limit_allowed_db": 3.01,
+      "lufs_m_max": -56.85,
+      "peak_dbfs": -39.65,
+      "true_peak_dbtp": -39.63,
+      "crest_db": 17.22
+     },
+     "vsco2ce:Percussion/Claves1_Hit_v2_rr1_Sum.wav": {
+      "layer_vel": 78,
+      "kind": "strike",
+      "file_attack_ms": 0.48,
+      "lead_in_ms": 2.0,
+      "seconds": 0.72,
+      "limit_allowed_db": 3.75,
+      "lufs_m_max": -42.72,
+      "peak_dbfs": -20.79,
+      "true_peak_dbtp": -20.73,
+      "crest_db": 21.99
+     },
+     "vsco2ce:Percussion/Claves1_Hit_v2_rr2_Sum.wav": {
+      "layer_vel": 78,
+      "kind": "strike",
+      "file_attack_ms": 0.52,
+      "lead_in_ms": 2.0,
+      "seconds": 0.67,
+      "limit_allowed_db": 3.28,
+      "lufs_m_max": -42.62,
+      "peak_dbfs": -21.13,
+      "true_peak_dbtp": -21.12,
+      "crest_db": 21.5
+     },
+     "vsco2ce:Percussion/Claves1_Hit_v3_rr1_Sum.wav": {
+      "layer_vel": 116,
+      "kind": "strike",
+      "file_attack_ms": 0.62,
+      "lead_in_ms": 2.0,
+      "seconds": 0.64,
+      "limit_allowed_db": 1.96,
+      "lufs_m_max": -34.71,
+      "peak_dbfs": -11.54,
+      "true_peak_dbtp": -11.36,
+      "crest_db": 23.34
+     },
+     "vsco2ce:Percussion/Claves1_Hit_v3_rr2_Sum.wav": {
+      "layer_vel": 116,
+      "kind": "strike",
+      "file_attack_ms": 0.52,
+      "lead_in_ms": 2.0,
+      "seconds": 0.74,
+      "limit_allowed_db": 3.56,
+      "lufs_m_max": -33.99,
+      "peak_dbfs": -13.38,
+      "true_peak_dbtp": -13.31,
+      "crest_db": 20.68
+     }
+    }
+   },
+   "76": {
+    "name": "woodblock high",
+    "hit_level_db": -3.56,
+    "hit_target_lufs": -23.56,
+    "distinct_takes_per_layer": [
+     2,
+     2,
+     1,
+     2
+    ],
+    "takes": {
+     "vcsl:Idiophones/Struck Idiophones/Woodblock/wood_click_pp_rr1.wav (+4.00 st)": {
+      "layer_vel": 30,
+      "kind": "strike",
+      "file_attack_ms": 6.56,
+      "lead_in_ms": 2.0,
+      "seconds": 0.317,
+      "limit_allowed_db": 1.63,
+      "lufs_m_max": -47.82,
+      "peak_dbfs": -30.85,
+      "true_peak_dbtp": -30.84,
+      "crest_db": 16.98
+     },
+     "vcsl:Idiophones/Struck Idiophones/Woodblock/wood_click_pp_rr2.wav (+4.00 st)": {
+      "layer_vel": 30,
+      "kind": "strike",
+      "file_attack_ms": 27.9,
+      "lead_in_ms": 2.0,
+      "seconds": 0.296,
+      "limit_allowed_db": 1.55,
+      "lufs_m_max": -48.99,
+      "peak_dbfs": -31.98,
+      "true_peak_dbtp": -31.97,
+      "crest_db": 17.02
+     },
+     "vcsl:Idiophones/Struck Idiophones/Woodblock/wood_click_pp_rr3.wav (+4.00 st)": {
+      "layer_vel": 30,
+      "kind": "strike",
+      "file_attack_ms": 14.65,
+      "lead_in_ms": 2.0,
+      "seconds": 0.235,
+      "limit_allowed_db": 2.93,
+      "lufs_m_max": -47.14,
+      "peak_dbfs": -29.15,
+      "true_peak_dbtp": -29.14,
+      "crest_db": 18.0
+     },
+     "vcsl:Idiophones/Struck Idiophones/Woodblock/wood_click_mp.wav (+4.00 st)": {
+      "layer_vel": 62,
+      "kind": "strike",
+      "file_attack_ms": 23.06,
+      "lead_in_ms": 2.0,
+      "seconds": 0.383,
+      "limit_allowed_db": 1.68,
+      "lufs_m_max": -41.34,
+      "peak_dbfs": -24.63,
+      "true_peak_dbtp": -24.62,
+      "crest_db": 16.72
+     },
+     "vcsl:Idiophones/Struck Idiophones/Woodblock/wood_click3_vl1.wav (+4.00 st)": {
+      "layer_vel": 62,
+      "kind": "strike",
+      "file_attack_ms": 16.29,
+      "lead_in_ms": 2.0,
+      "seconds": 0.39,
+      "limit_allowed_db": 1.92,
+      "lufs_m_max": -34.75,
+      "peak_dbfs": -16.82,
+      "true_peak_dbtp": -16.82,
+      "crest_db": 17.93
+     },
+     "vcsl:Idiophones/Struck Idiophones/Woodblock/wood_click_f_rr1.wav (+4.00 st)": {
+      "layer_vel": 94,
+      "kind": "strike",
+      "file_attack_ms": 4.67,
+      "lead_in_ms": 2.0,
+      "seconds": 0.34,
+      "limit_allowed_db": 1.89,
+      "lufs_m_max": -27.19,
+      "peak_dbfs": -10.26,
+      "true_peak_dbtp": -10.2,
+      "crest_db": 16.99
+     },
+     "vcsl:Idiophones/Struck Idiophones/Woodblock/wood_click_f_rr2.wav (+4.00 st)": {
+      "layer_vel": 94,
+      "kind": "strike",
+      "file_attack_ms": 12.69,
+      "lead_in_ms": 2.0,
+      "seconds": 0.34,
+      "limit_allowed_db": 2.12,
+      "lufs_m_max": -28.81,
+      "peak_dbfs": -10.61,
+      "true_peak_dbtp": -10.53,
+      "crest_db": 18.29
+     },
+     "vcsl:Idiophones/Struck Idiophones/Woodblock/wood_click_ff.wav (+4.00 st)": {
+      "layer_vel": 120,
+      "kind": "strike",
+      "file_attack_ms": 14.23,
+      "lead_in_ms": 2.0,
+      "seconds": 0.34,
+      "limit_allowed_db": 2.09,
+      "lufs_m_max": -25.48,
+      "peak_dbfs": -6.44,
+      "true_peak_dbtp": -6.43,
+      "crest_db": 19.05
+     },
+     "vcsl:Idiophones/Struck Idiophones/Woodblock/wood_click3_vl2.wav (+4.00 st)": {
+      "layer_vel": 120,
+      "kind": "strike",
+      "file_attack_ms": 11.38,
+      "lead_in_ms": 2.0,
+      "seconds": 0.35,
+      "limit_allowed_db": 2.72,
+      "lufs_m_max": -31.26,
+      "peak_dbfs": -12.51,
+      "true_peak_dbtp": -12.51,
+      "crest_db": 18.75
+     }
+    }
+   },
+   "77": {
+    "name": "woodblock low",
+    "hit_level_db": -3.17,
+    "hit_target_lufs": -23.17,
+    "distinct_takes_per_layer": [
+     2,
+     2,
+     1,
+     2
+    ],
+    "takes": {
+     "vcsl:Idiophones/Struck Idiophones/Woodblock/wood_click_pp_rr1.wav": {
+      "layer_vel": 30,
+      "kind": "strike",
+      "file_attack_ms": 8.29,
+      "lead_in_ms": 2.0,
+      "seconds": 0.399,
+      "limit_allowed_db": 1.71,
+      "lufs_m_max": -47.71,
+      "peak_dbfs": -30.84,
+      "true_peak_dbtp": -30.82,
+      "crest_db": 16.88
+     },
+     "vcsl:Idiophones/Struck Idiophones/Woodblock/wood_click_pp_rr2.wav": {
+      "layer_vel": 30,
+      "kind": "strike",
+      "file_attack_ms": 35.15,
+      "lead_in_ms": 2.0,
+      "seconds": 0.372,
+      "limit_allowed_db": 1.63,
+      "lufs_m_max": -48.88,
+      "peak_dbfs": -31.98,
+      "true_peak_dbtp": -31.96,
+      "crest_db": 16.92
+     },
+     "vcsl:Idiophones/Struck Idiophones/Woodblock/wood_click_pp_rr3.wav": {
+      "layer_vel": 30,
+      "kind": "strike",
+      "file_attack_ms": 18.5,
+      "lead_in_ms": 2.0,
+      "seconds": 0.295,
+      "limit_allowed_db": 3.11,
+      "lufs_m_max": -46.98,
+      "peak_dbfs": -29.23,
+      "true_peak_dbtp": -29.19,
+      "crest_db": 17.79
+     },
+     "vcsl:Idiophones/Struck Idiophones/Woodblock/wood_click_mp.wav": {
+      "layer_vel": 62,
+      "kind": "strike",
+      "file_attack_ms": 29.1,
+      "lead_in_ms": 2.0,
+      "seconds": 0.482,
+      "limit_allowed_db": 1.74,
+      "lufs_m_max": -41.22,
+      "peak_dbfs": -24.63,
+      "true_peak_dbtp": -24.63,
+      "crest_db": 16.6
+     },
+     "vcsl:Idiophones/Struck Idiophones/Woodblock/wood_click3_vl1.wav": {
+      "layer_vel": 62,
+      "kind": "strike",
+      "file_attack_ms": 20.58,
+      "lead_in_ms": 2.0,
+      "seconds": 0.44,
+      "limit_allowed_db": 1.94,
+      "lufs_m_max": -34.33,
+      "peak_dbfs": -16.86,
+      "true_peak_dbtp": -16.85,
+      "crest_db": 17.47
+     },
+     "vcsl:Idiophones/Struck Idiophones/Woodblock/wood_click_f_rr1.wav": {
+      "layer_vel": 94,
+      "kind": "strike",
+      "file_attack_ms": 5.92,
+      "lead_in_ms": 2.0,
+      "seconds": 0.42,
+      "limit_allowed_db": 1.93,
+      "lufs_m_max": -26.99,
+      "peak_dbfs": -10.32,
+      "true_peak_dbtp": -10.29,
+      "crest_db": 16.69
+     },
+     "vcsl:Idiophones/Struck Idiophones/Woodblock/wood_click_f_rr2.wav": {
+      "layer_vel": 94,
+      "kind": "strike",
+      "file_attack_ms": 16.04,
+      "lead_in_ms": 2.0,
+      "seconds": 0.42,
+      "limit_allowed_db": 2.26,
+      "lufs_m_max": -28.57,
+      "peak_dbfs": -10.59,
+      "true_peak_dbtp": -10.58,
+      "crest_db": 17.99
+     },
+     "vcsl:Idiophones/Struck Idiophones/Woodblock/wood_click_ff.wav": {
+      "layer_vel": 120,
+      "kind": "strike",
+      "file_attack_ms": 20.06,
+      "lead_in_ms": 2.0,
+      "seconds": 0.42,
+      "limit_allowed_db": 2.24,
+      "lufs_m_max": -25.23,
+      "peak_dbfs": -6.53,
+      "true_peak_dbtp": -6.42,
+      "crest_db": 18.81
+     },
+     "vcsl:Idiophones/Struck Idiophones/Woodblock/wood_click3_vl2.wav": {
+      "layer_vel": 120,
+      "kind": "strike",
+      "file_attack_ms": 14.4,
+      "lead_in_ms": 2.0,
+      "seconds": 0.44,
+      "limit_allowed_db": 3.03,
+      "lufs_m_max": -31.03,
+      "peak_dbfs": -12.56,
+      "true_peak_dbtp": -12.55,
+      "crest_db": 18.48
+     }
+    }
+   },
+   "79": {
+    "name": "triangle closed (fully muted, a dry tick)",
+    "hit_level_db": -5.2,
+    "hit_target_lufs": -25.2,
+    "distinct_takes_per_layer": [
+     2,
+     2
+    ],
+    "takes": {
+     "vcsl:Idiophones/Struck Idiophones/Triangles/Triangle3_HitFM_v1_rr1_Mid.wav": {
+      "layer_vel": 48,
+      "kind": "strike",
+      "file_attack_ms": 8.31,
+      "lead_in_ms": 2.0,
+      "seconds": 0.64,
+      "limit_allowed_db": 2.04,
+      "lufs_m_max": -50.82,
+      "peak_dbfs": -31.69,
+      "true_peak_dbtp": -31.38,
+      "crest_db": 19.44
+     },
+     "vcsl:Idiophones/Struck Idiophones/Triangles/Triangle3_HitFM_v1_rr2_Mid.wav": {
+      "layer_vel": 48,
+      "kind": "strike",
+      "file_attack_ms": 8.33,
+      "lead_in_ms": 2.0,
+      "seconds": 0.69,
+      "limit_allowed_db": 2.23,
+      "lufs_m_max": -51.82,
+      "peak_dbfs": -33.2,
+      "true_peak_dbtp": -31.9,
+      "crest_db": 19.92
+     },
+     "vcsl:Idiophones/Struck Idiophones/Triangles/Triangle3_HitFM_v2_rr1_Mid.wav": {
+      "layer_vel": 108,
+      "kind": "strike",
+      "file_attack_ms": 8.38,
+      "lead_in_ms": 2.0,
+      "seconds": 0.62,
+      "limit_allowed_db": 2.75,
+      "lufs_m_max": -47.38,
+      "peak_dbfs": -26.04,
+      "true_peak_dbtp": -26.03,
+      "crest_db": 21.35
+     },
+     "vcsl:Idiophones/Struck Idiophones/Triangles/Triangle3_HitFM_v2_rr2_Mid.wav": {
+      "layer_vel": 108,
+      "kind": "strike",
+      "file_attack_ms": 8.44,
+      "lead_in_ms": 2.0,
+      "seconds": 0.77,
+      "limit_allowed_db": 2.78,
+      "lufs_m_max": -45.74,
+      "peak_dbfs": -26.39,
+      "true_peak_dbtp": -25.28,
+      "crest_db": 20.46
+     }
+    }
+   },
+   "80": {
+    "name": "triangle damped (muted by the hand, a short ping)",
+    "hit_level_db": 0.0,
+    "hit_target_lufs": -20.0,
+    "distinct_takes_per_layer": [
+     2,
+     2
+    ],
+    "takes": {
+     "vcsl:Idiophones/Struck Idiophones/Triangles/Triangle3_HitM_v1_rr1_Mid.wav": {
+      "layer_vel": 48,
+      "kind": "strike",
+      "file_attack_ms": 8.4,
+      "lead_in_ms": 2.0,
+      "seconds": 1.12,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -47.28,
+      "peak_dbfs": -32.6,
+      "true_peak_dbtp": -31.88,
+      "crest_db": 15.4
+     },
+     "vcsl:Idiophones/Struck Idiophones/Triangles/Triangle3_HitM_v1_rr2_Mid.wav": {
+      "layer_vel": 48,
+      "kind": "strike",
+      "file_attack_ms": 8.25,
+      "lead_in_ms": 2.0,
+      "seconds": 1.12,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -50.96,
+      "peak_dbfs": -33.55,
+      "true_peak_dbtp": -32.79,
+      "crest_db": 18.17
+     },
+     "vcsl:Idiophones/Struck Idiophones/Triangles/Triangle3_HitM_v2_rr1_Mid.wav": {
+      "layer_vel": 108,
+      "kind": "strike",
+      "file_attack_ms": 8.52,
+      "lead_in_ms": 2.0,
+      "seconds": 0.79,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -37.32,
+      "peak_dbfs": -22.11,
+      "true_peak_dbtp": -22.1,
+      "crest_db": 15.22
+     },
+     "vcsl:Idiophones/Struck Idiophones/Triangles/Triangle3_HitM_v2_rr2_Mid.wav": {
+      "layer_vel": 108,
+      "kind": "strike",
+      "file_attack_ms": 8.44,
+      "lead_in_ms": 2.0,
+      "seconds": 0.87,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -38.04,
+      "peak_dbfs": -24.28,
+      "true_peak_dbtp": -23.71,
+      "crest_db": 14.33
+     }
+    }
+   },
+   "81": {
+    "name": "triangle open",
+    "hit_level_db": 0.0,
+    "hit_target_lufs": -20.0,
+    "distinct_takes_per_layer": [
+     2,
+     2
+    ],
+    "takes": {
+     "vcsl:Idiophones/Struck Idiophones/Triangles/Triangle3_Hit_v1_rr1_Mid.wav": {
+      "layer_vel": 48,
+      "kind": "strike",
+      "file_attack_ms": 8.29,
+      "lead_in_ms": 2.0,
+      "seconds": 5.602,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -49.46,
+      "peak_dbfs": -34.8,
+      "true_peak_dbtp": -33.69,
+      "crest_db": 15.77
+     },
+     "vcsl:Idiophones/Struck Idiophones/Triangles/Triangle3_Hit_v1_rr2_Mid.wav": {
+      "layer_vel": 48,
+      "kind": "strike",
+      "file_attack_ms": 8.38,
+      "lead_in_ms": 2.0,
+      "seconds": 5.43,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -49.61,
+      "peak_dbfs": -34.72,
+      "true_peak_dbtp": -33.52,
+      "crest_db": 16.08
+     },
+     "vcsl:Idiophones/Struck Idiophones/Triangles/Triangle3_Hit_v2_rr1_Mid.wav": {
+      "layer_vel": 108,
+      "kind": "strike",
+      "file_attack_ms": 8.33,
+      "lead_in_ms": 2.0,
+      "seconds": 5.602,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -38.42,
+      "peak_dbfs": -24.34,
+      "true_peak_dbtp": -24.34,
+      "crest_db": 14.08
+     },
+     "vcsl:Idiophones/Struck Idiophones/Triangles/Triangle3_Hit_v2_rr2_Mid.wav": {
+      "layer_vel": 108,
+      "kind": "strike",
+      "file_attack_ms": 8.4,
+      "lead_in_ms": 2.0,
+      "seconds": 4.95,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -40.58,
+      "peak_dbfs": -25.91,
+      "true_peak_dbtp": -25.91,
+      "crest_db": 14.67
+     }
+    },
+    "roll_level_db": 0.0,
+    "roll_takes": {
+     "vcsl:Idiophones/Struck Idiophones/Triangles/Triangle3_Roll_v2_rr1_Mid.wav": {
+      "layer_vel": 96,
+      "body_s": [
+       0.22,
+       16.93
+      ],
+      "stop_s": 17.23,
+      "body_lufs_median": -34.7,
+      "splice_points": 154
+     }
+    }
+   },
+   "82": {
+    "name": "shaker (hit = one shake; accent when loud)",
+    "hit_level_db": -2.15,
+    "hit_target_lufs": -22.15,
+    "distinct_takes_per_layer": [
+     2,
+     2,
+     2
+    ],
+    "takes": {
+     "vcsl:Idiophones/Struck Idiophones/Shaker, Large/LShaker_Shake1U_rr1_Mid.wav": {
+      "layer_vel": 50,
+      "kind": "gesture",
+      "file_attack_ms": 137.65,
+      "lead_in_ms": 100.44,
+      "seconds": 1.01,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -41.27,
+      "peak_dbfs": -29.25,
+      "true_peak_dbtp": -29.24,
+      "crest_db": 12.03
+     },
+     "vcsl:Idiophones/Struck Idiophones/Shaker, Large/LShaker_Shake1U_rr4_Mid.wav": {
+      "layer_vel": 50,
+      "kind": "gesture",
+      "file_attack_ms": 98.19,
+      "lead_in_ms": 74.83,
+      "seconds": 0.9,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -38.98,
+      "peak_dbfs": -26.72,
+      "true_peak_dbtp": -26.03,
+      "crest_db": 12.95
+     },
+     "vcsl:Idiophones/Struck Idiophones/Shaker, Large/LShaker_Shake1D_rr2_Mid.wav": {
+      "layer_vel": 88,
+      "kind": "gesture",
+      "file_attack_ms": 84.15,
+      "lead_in_ms": 47.1,
+      "seconds": 0.85,
+      "limit_allowed_db": 2.75,
+      "lufs_m_max": -36.06,
+      "peak_dbfs": -23.61,
+      "true_peak_dbtp": -23.49,
+      "crest_db": 12.57
+     },
+     "vcsl:Idiophones/Struck Idiophones/Shaker, Large/LShaker_Shake1D_rr3_Mid.wav": {
+      "layer_vel": 88,
+      "kind": "gesture",
+      "file_attack_ms": 69.81,
+      "lead_in_ms": 44.79,
+      "seconds": 0.78,
+      "limit_allowed_db": 3.77,
+      "lufs_m_max": -34.69,
+      "peak_dbfs": -21.29,
+      "true_peak_dbtp": -21.1,
+      "crest_db": 13.59
+     },
+     "vcsl:Idiophones/Struck Idiophones/Shaker, Large/LShaker_Hit_rr1_Mid.wav": {
+      "layer_vel": 120,
+      "kind": "strike",
+      "file_attack_ms": 2.52,
+      "lead_in_ms": 2.0,
+      "seconds": 0.67,
+      "limit_allowed_db": 2.81,
+      "lufs_m_max": -29.39,
+      "peak_dbfs": -13.38,
+      "true_peak_dbtp": -12.92,
+      "crest_db": 16.46
+     },
+     "vcsl:Idiophones/Struck Idiophones/Shaker, Large/LShaker_Hit_rr2_Mid.wav": {
+      "layer_vel": 120,
+      "kind": "strike",
+      "file_attack_ms": 3.04,
+      "lead_in_ms": 2.0,
+      "seconds": 0.64,
+      "limit_allowed_db": 2.88,
+      "lufs_m_max": -30.4,
+      "peak_dbfs": -12.28,
+      "true_peak_dbtp": -11.98,
+      "crest_db": 18.43
+     }
+    },
+    "roll": {
+     "strokes_per_s": 9.0,
+     "trim_db": -3.51
+    }
+   },
+   "83": {
+    "name": "sleigh bells (hit = one shake)",
+    "hit_level_db": 0.0,
+    "hit_target_lufs": -20.0,
+    "distinct_takes_per_layer": [
+     2
+    ],
+    "takes": {
+     "vcsl:Idiophones/Struck Idiophones/Sleigh Bells/Sleighbells_Hit_rr1_Mid.wav": {
+      "layer_vel": 96,
+      "kind": "strike",
+      "file_attack_ms": 8.83,
+      "lead_in_ms": 2.0,
+      "seconds": 1.47,
+      "limit_allowed_db": 3.91,
+      "lufs_m_max": -34.55,
+      "peak_dbfs": -22.08,
+      "true_peak_dbtp": -22.07,
+      "crest_db": 12.48
+     },
+     "vcsl:Idiophones/Struck Idiophones/Sleigh Bells/Sleighbells_Hit_rr2_Mid.wav": {
+      "layer_vel": 96,
+      "kind": "strike",
+      "file_attack_ms": 8.94,
+      "lead_in_ms": 2.0,
+      "seconds": 1.2,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -34.16,
+      "peak_dbfs": -21.55,
+      "true_peak_dbtp": -21.06,
+      "crest_db": 13.1
+     }
+    },
+    "roll_level_db": 0.0,
+    "roll_takes": {
+     "vcsl:Idiophones/Struck Idiophones/Sleigh Bells/sleighbell2_shake1.wav": {
+      "layer_vel": 96,
+      "body_s": [
+       0.15,
+       4.68
+      ],
+      "stop_s": 4.98,
+      "body_lufs_median": -39.32,
+      "splice_points": 36
+     }
+    }
+   }
+  },
+  "hand_drums": {
+   "57": {
+    "name": "bongo high, muted",
+    "hit_level_db": -3.93,
+    "hit_target_lufs": -23.93,
+    "distinct_takes_per_layer": [
+     2,
+     2,
+     2
+    ],
+    "takes": {
+     "vcsl:Membranophones/Struck Membranophones/Bongos/BongoH_HitMuted1_v1_rr1_Mid.wav": {
+      "layer_vel": 40,
+      "kind": "strike",
+      "file_attack_ms": 8.56,
+      "lead_in_ms": 2.0,
+      "seconds": 0.61,
+      "limit_allowed_db": 2.9,
+      "lufs_m_max": -39.86,
+      "peak_dbfs": -19.33,
+      "true_peak_dbtp": -19.32,
+      "crest_db": 20.54
+     },
+     "vcsl:Membranophones/Struck Membranophones/Bongos/BongoH_HitMuted1_v1_rr2_Mid.wav": {
+      "layer_vel": 40,
+      "kind": "strike",
+      "file_attack_ms": 8.65,
+      "lead_in_ms": 2.0,
+      "seconds": 0.62,
+      "limit_allowed_db": 2.41,
+      "lufs_m_max": -39.0,
+      "peak_dbfs": -19.93,
+      "true_peak_dbtp": -19.92,
+      "crest_db": 19.08
+     },
+     "vcsl:Membranophones/Struck Membranophones/Bongos/BongoH_HitMuted1_v2_rr1_Mid.wav": {
+      "layer_vel": 82,
+      "kind": "strike",
+      "file_attack_ms": 9.21,
+      "lead_in_ms": 2.0,
+      "seconds": 0.72,
+      "limit_allowed_db": 2.67,
+      "lufs_m_max": -31.48,
+      "peak_dbfs": -13.07,
+      "true_peak_dbtp": -13.07,
+      "crest_db": 18.41
+     },
+     "vcsl:Membranophones/Struck Membranophones/Bongos/BongoH_HitMuted1_v2_rr2_Mid.wav": {
+      "layer_vel": 82,
+      "kind": "strike",
+      "file_attack_ms": 9.4,
+      "lead_in_ms": 2.0,
+      "seconds": 0.72,
+      "limit_allowed_db": 2.3,
+      "lufs_m_max": -31.56,
+      "peak_dbfs": -12.84,
+      "true_peak_dbtp": -12.83,
+      "crest_db": 18.73
+     },
+     "vcsl:Membranophones/Struck Membranophones/Bongos/BongoH_HitMuted1_v3_rr1_Mid.wav": {
+      "layer_vel": 116,
+      "kind": "strike",
+      "file_attack_ms": 9.1,
+      "lead_in_ms": 2.0,
+      "seconds": 0.73,
+      "limit_allowed_db": 2.77,
+      "lufs_m_max": -28.21,
+      "peak_dbfs": -10.52,
+      "true_peak_dbtp": -10.51,
+      "crest_db": 17.7
+     },
+     "vcsl:Membranophones/Struck Membranophones/Bongos/BongoH_HitMuted1_v3_rr2_Mid.wav": {
+      "layer_vel": 116,
+      "kind": "strike",
+      "file_attack_ms": 9.79,
+      "lead_in_ms": 2.0,
+      "seconds": 0.71,
+      "limit_allowed_db": 2.69,
+      "lufs_m_max": -28.65,
+      "peak_dbfs": -8.63,
+      "true_peak_dbtp": -8.63,
+      "crest_db": 20.02
+     }
+    }
+   },
+   "59": {
+    "name": "bongo low, muted",
+    "hit_level_db": -1.21,
+    "hit_target_lufs": -21.21,
+    "distinct_takes_per_layer": [
+     2,
+     2,
+     2
+    ],
+    "takes": {
+     "vcsl:Membranophones/Struck Membranophones/Bongos/BongoL_HitMuted2_v1_rr1_Mid.wav": {
+      "layer_vel": 36,
+      "kind": "strike",
+      "file_attack_ms": 9.23,
+      "lead_in_ms": 2.0,
+      "seconds": 0.6,
+      "limit_allowed_db": 2.46,
+      "lufs_m_max": -49.32,
+      "peak_dbfs": -31.62,
+      "true_peak_dbtp": -31.61,
+      "crest_db": 17.71
+     },
+     "vcsl:Membranophones/Struck Membranophones/Bongos/BongoL_HitMuted2_v1_rr2_Mid.wav": {
+      "layer_vel": 36,
+      "kind": "strike",
+      "file_attack_ms": 9.35,
+      "lead_in_ms": 2.0,
+      "seconds": 0.7,
+      "limit_allowed_db": 2.44,
+      "lufs_m_max": -53.48,
+      "peak_dbfs": -35.53,
+      "true_peak_dbtp": -35.52,
+      "crest_db": 17.96
+     },
+     "vcsl:Membranophones/Struck Membranophones/Bongos/BongoL_HitMuted2_v2_rr1_Mid.wav": {
+      "layer_vel": 82,
+      "kind": "strike",
+      "file_attack_ms": 8.85,
+      "lead_in_ms": 2.0,
+      "seconds": 0.64,
+      "limit_allowed_db": 3.89,
+      "lufs_m_max": -31.74,
+      "peak_dbfs": -12.98,
+      "true_peak_dbtp": -12.94,
+      "crest_db": 18.8
+     },
+     "vcsl:Membranophones/Struck Membranophones/Bongos/BongoL_HitMuted2_v2_rr2_Mid.wav": {
+      "layer_vel": 82,
+      "kind": "strike",
+      "file_attack_ms": 8.79,
+      "lead_in_ms": 2.0,
+      "seconds": 0.68,
+      "limit_allowed_db": 3.77,
+      "lufs_m_max": -32.44,
+      "peak_dbfs": -13.99,
+      "true_peak_dbtp": -13.97,
+      "crest_db": 18.48
+     },
+     "vcsl:Membranophones/Struck Membranophones/Bongos/BongoL_HitMuted2_v3_rr1_Mid.wav": {
+      "layer_vel": 116,
+      "kind": "strike",
+      "file_attack_ms": 8.77,
+      "lead_in_ms": 2.0,
+      "seconds": 0.71,
+      "limit_allowed_db": 2.36,
+      "lufs_m_max": -24.83,
+      "peak_dbfs": -8.6,
+      "true_peak_dbtp": -8.6,
+      "crest_db": 16.23
+     },
+     "vcsl:Membranophones/Struck Membranophones/Bongos/BongoL_HitMuted2_v3_rr2_Mid.wav": {
+      "layer_vel": 116,
+      "kind": "strike",
+      "file_attack_ms": 8.65,
+      "lead_in_ms": 2.0,
+      "seconds": 0.75,
+      "limit_allowed_db": 2.44,
+      "lufs_m_max": -23.2,
+      "peak_dbfs": -7.71,
+      "true_peak_dbtp": -7.71,
+      "crest_db": 15.49
+     }
+    }
+   },
+   "60": {
+    "name": "bongo high, open",
+    "hit_level_db": -1.09,
+    "hit_target_lufs": -21.09,
+    "distinct_takes_per_layer": [
+     2,
+     2,
+     2
+    ],
+    "takes": {
+     "vcsl:Membranophones/Struck Membranophones/Bongos/BongoH_Hit1_v1_rr1_Mid.wav": {
+      "layer_vel": 36,
+      "kind": "strike",
+      "file_attack_ms": 8.58,
+      "lead_in_ms": 2.0,
+      "seconds": 0.71,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -48.87,
+      "peak_dbfs": -30.56,
+      "true_peak_dbtp": -30.56,
+      "crest_db": 18.31
+     },
+     "vcsl:Membranophones/Struck Membranophones/Bongos/BongoH_Hit1_v1_rr2_Mid.wav": {
+      "layer_vel": 36,
+      "kind": "strike",
+      "file_attack_ms": 10.42,
+      "lead_in_ms": 2.0,
+      "seconds": 0.78,
+      "limit_allowed_db": 2.54,
+      "lufs_m_max": -47.17,
+      "peak_dbfs": -30.56,
+      "true_peak_dbtp": -30.56,
+      "crest_db": 16.61
+     },
+     "vcsl:Membranophones/Struck Membranophones/Bongos/BongoH_Hit1_v2_rr1_Mid.wav": {
+      "layer_vel": 76,
+      "kind": "strike",
+      "file_attack_ms": 10.88,
+      "lead_in_ms": 2.0,
+      "seconds": 0.72,
+      "limit_allowed_db": 2.71,
+      "lufs_m_max": -37.49,
+      "peak_dbfs": -20.43,
+      "true_peak_dbtp": -20.42,
+      "crest_db": 17.07
+     },
+     "vcsl:Membranophones/Struck Membranophones/Bongos/BongoH_Hit1_v2_rr2_Mid.wav": {
+      "layer_vel": 76,
+      "kind": "strike",
+      "file_attack_ms": 9.48,
+      "lead_in_ms": 2.0,
+      "seconds": 0.74,
+      "limit_allowed_db": 2.9,
+      "lufs_m_max": -42.69,
+      "peak_dbfs": -25.24,
+      "true_peak_dbtp": -25.23,
+      "crest_db": 17.46
+     },
+     "vcsl:Membranophones/Struck Membranophones/Bongos/BongoH_Hit1_v3_rr1_Mid.wav": {
+      "layer_vel": 116,
+      "kind": "strike",
+      "file_attack_ms": 8.83,
+      "lead_in_ms": 2.0,
+      "seconds": 0.74,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -26.45,
+      "peak_dbfs": -7.97,
+      "true_peak_dbtp": -7.97,
+      "crest_db": 18.49
+     },
+     "vcsl:Membranophones/Struck Membranophones/Bongos/BongoH_Hit1_v3_rr2_Mid.wav": {
+      "layer_vel": 116,
+      "kind": "strike",
+      "file_attack_ms": 9.15,
+      "lead_in_ms": 2.0,
+      "seconds": 0.72,
+      "limit_allowed_db": 2.43,
+      "lufs_m_max": -30.41,
+      "peak_dbfs": -14.07,
+      "true_peak_dbtp": -14.07,
+      "crest_db": 16.35
+     }
+    },
+    "roll": {
+     "strokes_per_s": 15.0,
+     "trim_db": -5.04
+    }
+   },
+   "61": {
+    "name": "bongo low, open",
+    "hit_level_db": -0.93,
+    "hit_target_lufs": -20.93,
+    "distinct_takes_per_layer": [
+     2,
+     2,
+     2
+    ],
+    "takes": {
+     "vcsl:Membranophones/Struck Membranophones/Bongos/BongoL_Hit1_v1_rr1_Mid.wav": {
+      "layer_vel": 36,
+      "kind": "strike",
+      "file_attack_ms": 9.6,
+      "lead_in_ms": 2.0,
+      "seconds": 0.77,
+      "limit_allowed_db": 2.78,
+      "lufs_m_max": -44.38,
+      "peak_dbfs": -28.58,
+      "true_peak_dbtp": -28.57,
+      "crest_db": 15.81
+     },
+     "vcsl:Membranophones/Struck Membranophones/Bongos/BongoL_Hit1_v1_rr2_Mid.wav": {
+      "layer_vel": 36,
+      "kind": "strike",
+      "file_attack_ms": 9.52,
+      "lead_in_ms": 2.0,
+      "seconds": 0.79,
+      "limit_allowed_db": 2.3,
+      "lufs_m_max": -50.16,
+      "peak_dbfs": -34.06,
+      "true_peak_dbtp": -34.05,
+      "crest_db": 16.1
+     },
+     "vcsl:Membranophones/Struck Membranophones/Bongos/BongoL_Hit1_v2_rr1_Mid.wav": {
+      "layer_vel": 76,
+      "kind": "strike",
+      "file_attack_ms": 10.81,
+      "lead_in_ms": 2.0,
+      "seconds": 0.67,
+      "limit_allowed_db": 2.97,
+      "lufs_m_max": -38.11,
+      "peak_dbfs": -20.92,
+      "true_peak_dbtp": -20.91,
+      "crest_db": 17.2
+     },
+     "vcsl:Membranophones/Struck Membranophones/Bongos/BongoL_Hit1_v2_rr2_Mid.wav": {
+      "layer_vel": 76,
+      "kind": "strike",
+      "file_attack_ms": 8.79,
+      "lead_in_ms": 2.0,
+      "seconds": 0.69,
+      "limit_allowed_db": 1.89,
+      "lufs_m_max": -31.47,
+      "peak_dbfs": -16.1,
+      "true_peak_dbtp": -16.1,
+      "crest_db": 15.38
+     },
+     "vcsl:Membranophones/Struck Membranophones/Bongos/BongoL_Hit1_v3_rr1_Mid.wav": {
+      "layer_vel": 116,
+      "kind": "strike",
+      "file_attack_ms": 11.62,
+      "lead_in_ms": 2.0,
+      "seconds": 0.67,
+      "limit_allowed_db": 3.65,
+      "lufs_m_max": -26.79,
+      "peak_dbfs": -8.82,
+      "true_peak_dbtp": -8.82,
+      "crest_db": 17.97
+     },
+     "vcsl:Membranophones/Struck Membranophones/Bongos/BongoL_Hit1_v3_rr2_Mid.wav": {
+      "layer_vel": 116,
+      "kind": "strike",
+      "file_attack_ms": 9.73,
+      "lead_in_ms": 2.0,
+      "seconds": 0.65,
+      "limit_allowed_db": 2.61,
+      "lufs_m_max": -23.74,
+      "peak_dbfs": -7.1,
+      "true_peak_dbtp": -7.09,
+      "crest_db": 16.64
+     }
+    },
+    "roll": {
+     "strokes_per_s": 14.0,
+     "trim_db": -4.7
+    }
+   },
+   "62": {
+    "name": "conga high (quinto), bass tone (palm, muted)",
+    "hit_level_db": -1.08,
+    "hit_target_lufs": -21.08,
+    "distinct_takes_per_layer": [
+     2,
+     2
+    ],
+    "takes": {
+     "vcsl:Membranophones/Struck Membranophones/Conga/Quinto_HitFM1_v1_rr1_Sum.wav": {
+      "layer_vel": 40,
+      "kind": "strike",
+      "file_attack_ms": 0.56,
+      "lead_in_ms": 2.0,
+      "seconds": 0.62,
+      "limit_allowed_db": 3.24,
+      "lufs_m_max": -54.37,
+      "peak_dbfs": -35.12,
+      "true_peak_dbtp": -35.11,
+      "crest_db": 19.26
+     },
+     "vcsl:Membranophones/Struck Membranophones/Conga/Quinto_HitFM1_v1_rr2_Sum.wav": {
+      "layer_vel": 40,
+      "kind": "strike",
+      "file_attack_ms": 0.69,
+      "lead_in_ms": 2.0,
+      "seconds": 0.55,
+      "limit_allowed_db": 3.08,
+      "lufs_m_max": -55.44,
+      "peak_dbfs": -36.73,
+      "true_peak_dbtp": -36.72,
+      "crest_db": 18.72
+     },
+     "vcsl:Membranophones/Struck Membranophones/Conga/Quinto_HitFM1_v2_rr1_Sum.wav": {
+      "layer_vel": 104,
+      "kind": "strike",
+      "file_attack_ms": 0.77,
+      "lead_in_ms": 2.0,
+      "seconds": 0.76,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -35.33,
+      "peak_dbfs": -21.03,
+      "true_peak_dbtp": -20.98,
+      "crest_db": 14.35
+     },
+     "vcsl:Membranophones/Struck Membranophones/Conga/Quinto_HitFM1_v2_rr2_Sum.wav": {
+      "layer_vel": 104,
+      "kind": "strike",
+      "file_attack_ms": 0.1,
+      "lead_in_ms": 2.0,
+      "seconds": 0.73,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -33.93,
+      "peak_dbfs": -17.7,
+      "true_peak_dbtp": -17.69,
+      "crest_db": 16.24
+     }
+    }
+   },
+   "63": {
+    "name": "conga high (quinto), open tone",
+    "hit_level_db": 0.0,
+    "hit_target_lufs": -20.0,
+    "distinct_takes_per_layer": [
+     2,
+     2,
+     2
+    ],
+    "takes": {
+     "vcsl:Membranophones/Struck Membranophones/Conga/Quinto_HitN_v1_rr1_Sum.wav": {
+      "layer_vel": 36,
+      "kind": "strike",
+      "file_attack_ms": 0.56,
+      "lead_in_ms": 2.0,
+      "seconds": 0.63,
+      "limit_allowed_db": 3.24,
+      "lufs_m_max": -42.36,
+      "peak_dbfs": -32.43,
+      "true_peak_dbtp": -32.43,
+      "crest_db": 9.94
+     },
+     "vcsl:Membranophones/Struck Membranophones/Conga/Quinto_HitN_v1_rr2_Sum.wav": {
+      "layer_vel": 36,
+      "kind": "strike",
+      "file_attack_ms": 1.33,
+      "lead_in_ms": 2.0,
+      "seconds": 0.8,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -42.89,
+      "peak_dbfs": -31.7,
+      "true_peak_dbtp": -31.69,
+      "crest_db": 11.2
+     },
+     "vcsl:Membranophones/Struck Membranophones/Conga/Quinto_HitN_v2_rr1_Sum.wav": {
+      "layer_vel": 76,
+      "kind": "strike",
+      "file_attack_ms": 0.77,
+      "lead_in_ms": 2.0,
+      "seconds": 0.71,
+      "limit_allowed_db": 2.73,
+      "lufs_m_max": -35.17,
+      "peak_dbfs": -24.2,
+      "true_peak_dbtp": -24.19,
+      "crest_db": 10.98
+     },
+     "vcsl:Membranophones/Struck Membranophones/Conga/Quinto_HitN_v2_rr2_Sum.wav": {
+      "layer_vel": 76,
+      "kind": "strike",
+      "file_attack_ms": 0.54,
+      "lead_in_ms": 2.0,
+      "seconds": 0.72,
+      "limit_allowed_db": 2.67,
+      "lufs_m_max": -35.39,
+      "peak_dbfs": -24.47,
+      "true_peak_dbtp": -24.46,
+      "crest_db": 10.93
+     },
+     "vcsl:Membranophones/Struck Membranophones/Conga/Quinto_HitN_v3_rr1_Sum.wav": {
+      "layer_vel": 116,
+      "kind": "strike",
+      "file_attack_ms": 0.54,
+      "lead_in_ms": 2.0,
+      "seconds": 0.66,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -27.79,
+      "peak_dbfs": -13.26,
+      "true_peak_dbtp": -13.26,
+      "crest_db": 14.53
+     },
+     "vcsl:Membranophones/Struck Membranophones/Conga/Quinto_HitN_v3_rr2_Sum.wav": {
+      "layer_vel": 116,
+      "kind": "strike",
+      "file_attack_ms": 1.33,
+      "lead_in_ms": 2.0,
+      "seconds": 0.72,
+      "limit_allowed_db": 3.73,
+      "lufs_m_max": -24.87,
+      "peak_dbfs": -13.54,
+      "true_peak_dbtp": -13.53,
+      "crest_db": 11.34
+     }
+    },
+    "roll": {
+     "strokes_per_s": 13.0,
+     "trim_db": -3.79
+    }
+   },
+   "64": {
+    "name": "conga low (tumba), open tone",
+    "hit_level_db": 0.0,
+    "hit_target_lufs": -20.0,
+    "distinct_takes_per_layer": [
+     1,
+     2,
+     2,
+     2
+    ],
+    "takes": {
+     "vcsl:Membranophones/Struck Membranophones/Conga/Tumba_HitN_v1_rr2_Sum.wav": {
+      "layer_vel": 34,
+      "kind": "strike",
+      "file_attack_ms": 1.75,
+      "lead_in_ms": 2.0,
+      "seconds": 0.68,
+      "limit_allowed_db": 3.67,
+      "lufs_m_max": -49.3,
+      "peak_dbfs": -34.6,
+      "true_peak_dbtp": -34.59,
+      "crest_db": 14.7
+     },
+     "vcsl:Membranophones/Struck Membranophones/Conga/Tumba_HitN_v2_rr1_Sum.wav": {
+      "layer_vel": 64,
+      "kind": "strike",
+      "file_attack_ms": 0.5,
+      "lead_in_ms": 2.0,
+      "seconds": 0.82,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -44.22,
+      "peak_dbfs": -29.83,
+      "true_peak_dbtp": -29.82,
+      "crest_db": 14.4
+     },
+     "vcsl:Membranophones/Struck Membranophones/Conga/Tumba_HitN_v2_rr2_Sum.wav": {
+      "layer_vel": 64,
+      "kind": "strike",
+      "file_attack_ms": 0.75,
+      "lead_in_ms": 2.0,
+      "seconds": 0.68,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -44.75,
+      "peak_dbfs": -29.98,
+      "true_peak_dbtp": -29.97,
+      "crest_db": 14.78
+     },
+     "vcsl:Membranophones/Struck Membranophones/Conga/Tumba_HitN_v3_rr1_Sum.wav": {
+      "layer_vel": 92,
+      "kind": "strike",
+      "file_attack_ms": 0.69,
+      "lead_in_ms": 2.0,
+      "seconds": 0.71,
+      "limit_allowed_db": 3.91,
+      "lufs_m_max": -38.54,
+      "peak_dbfs": -23.96,
+      "true_peak_dbtp": -23.96,
+      "crest_db": 14.59
+     },
+     "vcsl:Membranophones/Struck Membranophones/Conga/Tumba_HitN_v3_rr2_Sum.wav": {
+      "layer_vel": 92,
+      "kind": "strike",
+      "file_attack_ms": 0.27,
+      "lead_in_ms": 2.0,
+      "seconds": 0.67,
+      "limit_allowed_db": 3.93,
+      "lufs_m_max": -39.82,
+      "peak_dbfs": -24.58,
+      "true_peak_dbtp": -24.57,
+      "crest_db": 15.24
+     },
+     "vcsl:Membranophones/Struck Membranophones/Conga/Tumba_HitN_v4_rr1_Sum.wav": {
+      "layer_vel": 118,
+      "kind": "strike",
+      "file_attack_ms": 0.44,
+      "lead_in_ms": 2.0,
+      "seconds": 0.86,
+      "limit_allowed_db": 3.01,
+      "lufs_m_max": -35.24,
+      "peak_dbfs": -21.11,
+      "true_peak_dbtp": -21.11,
+      "crest_db": 14.13
+     },
+     "vcsl:Membranophones/Struck Membranophones/Conga/Tumba_HitN_v4_rr2_Sum.wav": {
+      "layer_vel": 118,
+      "kind": "strike",
+      "file_attack_ms": 0.94,
+      "lead_in_ms": 2.0,
+      "seconds": 0.94,
+      "limit_allowed_db": 3.64,
+      "lufs_m_max": -31.82,
+      "peak_dbfs": -16.0,
+      "true_peak_dbtp": -15.99,
+      "crest_db": 15.82
+     }
+    },
+    "roll": {
+     "strokes_per_s": 12.0,
+     "trim_db": -3.7
+    }
+   },
+   "65": {
+    "name": "conga low (tumba), bass tone (palm, muted)",
+    "hit_level_db": 0.0,
+    "hit_target_lufs": -20.0,
+    "distinct_takes_per_layer": [
+     2,
+     2,
+     2
+    ],
+    "takes": {
+     "vcsl:Membranophones/Struck Membranophones/Conga/Tumba_HitFM_v2_rr1_Sum.wav": {
+      "layer_vel": 44,
+      "kind": "strike",
+      "file_attack_ms": 1.1,
+      "lead_in_ms": 2.0,
+      "seconds": 0.49,
+      "limit_allowed_db": 2.74,
+      "lufs_m_max": -50.3,
+      "peak_dbfs": -36.23,
+      "true_peak_dbtp": -36.22,
+      "crest_db": 14.08
+     },
+     "vcsl:Membranophones/Struck Membranophones/Conga/Tumba_HitFM_v2_rr2_Sum.wav": {
+      "layer_vel": 44,
+      "kind": "strike",
+      "file_attack_ms": 1.88,
+      "lead_in_ms": 2.0,
+      "seconds": 0.516,
+      "limit_allowed_db": 1.58,
+      "lufs_m_max": -42.04,
+      "peak_dbfs": -29.83,
+      "true_peak_dbtp": -29.83,
+      "crest_db": 12.21
+     },
+     "vcsl:Membranophones/Struck Membranophones/Conga/Tumba_HitFM_v3_rr1_Sum.wav": {
+      "layer_vel": 84,
+      "kind": "strike",
+      "file_attack_ms": 0.92,
+      "lead_in_ms": 2.0,
+      "seconds": 0.523,
+      "limit_allowed_db": 2.61,
+      "lufs_m_max": -35.83,
+      "peak_dbfs": -21.7,
+      "true_peak_dbtp": -21.66,
+      "crest_db": 14.17
+     },
+     "vcsl:Membranophones/Struck Membranophones/Conga/Tumba_HitFM_v3_rr2_Sum.wav": {
+      "layer_vel": 84,
+      "kind": "strike",
+      "file_attack_ms": 0.46,
+      "lead_in_ms": 2.0,
+      "seconds": 0.558,
+      "limit_allowed_db": 3.02,
+      "lufs_m_max": -36.16,
+      "peak_dbfs": -22.29,
+      "true_peak_dbtp": -22.29,
+      "crest_db": 13.87
+     },
+     "vcsl:Membranophones/Struck Membranophones/Conga/Tumba_HitFM_v4_rr1_Sum.wav": {
+      "layer_vel": 116,
+      "kind": "strike",
+      "file_attack_ms": 0.69,
+      "lead_in_ms": 2.0,
+      "seconds": 0.72,
+      "limit_allowed_db": 3.82,
+      "lufs_m_max": -32.92,
+      "peak_dbfs": -17.12,
+      "true_peak_dbtp": -17.11,
+      "crest_db": 15.81
+     },
+     "vcsl:Membranophones/Struck Membranophones/Conga/Tumba_HitFM_v4_rr2_Sum.wav": {
+      "layer_vel": 116,
+      "kind": "strike",
+      "file_attack_ms": 0.4,
+      "lead_in_ms": 2.0,
+      "seconds": 0.81,
+      "limit_allowed_db": 3.26,
+      "lufs_m_max": -30.23,
+      "peak_dbfs": -13.88,
+      "true_peak_dbtp": -13.87,
+      "crest_db": 16.35
+     }
+    }
+   },
+   "66": {
+    "name": "conga middle, open tone",
+    "hit_level_db": 0.0,
+    "hit_target_lufs": -20.0,
+    "distinct_takes_per_layer": [
+     2,
+     2,
+     2
+    ],
+    "takes": {
+     "vcsl:Membranophones/Struck Membranophones/Conga/Conga_HitN_v1_rr1_Sum.wav": {
+      "layer_vel": 36,
+      "kind": "strike",
+      "file_attack_ms": 0.08,
+      "lead_in_ms": 2.0,
+      "seconds": 0.87,
+      "limit_allowed_db": 3.63,
+      "lufs_m_max": -46.45,
+      "peak_dbfs": -32.95,
+      "true_peak_dbtp": -32.94,
+      "crest_db": 13.51
+     },
+     "vcsl:Membranophones/Struck Membranophones/Conga/Conga_HitN_v1_rr2_Sum.wav": {
+      "layer_vel": 36,
+      "kind": "strike",
+      "file_attack_ms": 0.62,
+      "lead_in_ms": 2.0,
+      "seconds": 0.62,
+      "limit_allowed_db": 3.06,
+      "lufs_m_max": -42.27,
+      "peak_dbfs": -28.57,
+      "true_peak_dbtp": -28.56,
+      "crest_db": 13.71
+     },
+     "vcsl:Membranophones/Struck Membranophones/Conga/Conga_HitN_v2_rr1_Sum.wav": {
+      "layer_vel": 76,
+      "kind": "strike",
+      "file_attack_ms": 0.12,
+      "lead_in_ms": 2.0,
+      "seconds": 0.77,
+      "limit_allowed_db": 2.44,
+      "lufs_m_max": -34.75,
+      "peak_dbfs": -21.04,
+      "true_peak_dbtp": -21.03,
+      "crest_db": 13.72
+     },
+     "vcsl:Membranophones/Struck Membranophones/Conga/Conga_HitN_v2_rr2_Sum.wav": {
+      "layer_vel": 76,
+      "kind": "strike",
+      "file_attack_ms": 0.46,
+      "lead_in_ms": 2.0,
+      "seconds": 0.64,
+      "limit_allowed_db": 3.06,
+      "lufs_m_max": -33.49,
+      "peak_dbfs": -18.9,
+      "true_peak_dbtp": -18.9,
+      "crest_db": 14.59
+     },
+     "vcsl:Membranophones/Struck Membranophones/Conga/Conga_HitN_v3_rr1_Sum.wav": {
+      "layer_vel": 116,
+      "kind": "strike",
+      "file_attack_ms": 0.5,
+      "lead_in_ms": 2.0,
+      "seconds": 0.93,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -30.72,
+      "peak_dbfs": -15.75,
+      "true_peak_dbtp": -15.74,
+      "crest_db": 14.98
+     },
+     "vcsl:Membranophones/Struck Membranophones/Conga/Conga_HitN_v3_rr2_Sum.wav": {
+      "layer_vel": 116,
+      "kind": "strike",
+      "file_attack_ms": 0.29,
+      "lead_in_ms": 2.0,
+      "seconds": 0.88,
+      "limit_allowed_db": 2.5,
+      "lufs_m_max": -30.46,
+      "peak_dbfs": -15.93,
+      "true_peak_dbtp": -15.92,
+      "crest_db": 14.54
+     }
+    },
+    "roll": {
+     "strokes_per_s": 12.5,
+     "trim_db": -4.33
+    }
+   },
+   "67": {
+    "name": "conga middle, bass tone (palm, muted)",
+    "hit_level_db": 0.0,
+    "hit_target_lufs": -20.0,
+    "distinct_takes_per_layer": [
+     2,
+     2
+    ],
+    "takes": {
+     "vcsl:Membranophones/Struck Membranophones/Conga/Conga_HitFM_v1_rr1_Sum.wav": {
+      "layer_vel": 48,
+      "kind": "strike",
+      "file_attack_ms": 0.4,
+      "lead_in_ms": 2.0,
+      "seconds": 0.6,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -41.83,
+      "peak_dbfs": -25.83,
+      "true_peak_dbtp": -25.72,
+      "crest_db": 16.11
+     },
+     "vcsl:Membranophones/Struck Membranophones/Conga/Conga_HitFM_v1_rr2_Sum.wav": {
+      "layer_vel": 48,
+      "kind": "strike",
+      "file_attack_ms": 0.21,
+      "lead_in_ms": 2.0,
+      "seconds": 0.71,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -40.48,
+      "peak_dbfs": -26.35,
+      "true_peak_dbtp": -26.34,
+      "crest_db": 14.14
+     },
+     "vcsl:Membranophones/Struck Membranophones/Conga/Conga_HitFM_v2_rr1_Sum.wav": {
+      "layer_vel": 108,
+      "kind": "strike",
+      "file_attack_ms": 0.5,
+      "lead_in_ms": 2.0,
+      "seconds": 0.79,
+      "limit_allowed_db": 2.98,
+      "lufs_m_max": -26.44,
+      "peak_dbfs": -11.79,
+      "true_peak_dbtp": -11.79,
+      "crest_db": 14.65
+     },
+     "vcsl:Membranophones/Struck Membranophones/Conga/Conga_HitFM_v2_rr2_Sum.wav": {
+      "layer_vel": 108,
+      "kind": "strike",
+      "file_attack_ms": 0.81,
+      "lead_in_ms": 2.0,
+      "seconds": 0.67,
+      "limit_allowed_db": 2.73,
+      "lufs_m_max": -29.98,
+      "peak_dbfs": -14.95,
+      "true_peak_dbtp": -14.94,
+      "crest_db": 15.04
+     }
+    }
+   },
+   "68": {
+    "name": "darbuka dum (bass, centre)",
+    "hit_level_db": 0.0,
+    "hit_target_lufs": -20.0,
+    "distinct_takes_per_layer": [
+     2,
+     2
+    ],
+    "takes": {
+     "vcsl:Membranophones/Struck Membranophones/Darbuka/Darbuka_1_hit_vl1_rr1.wav": {
+      "layer_vel": 58,
+      "kind": "strike",
+      "file_attack_ms": 0.02,
+      "lead_in_ms": 2.0,
+      "seconds": 1.069,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -25.88,
+      "peak_dbfs": -14.61,
+      "true_peak_dbtp": -14.6,
+      "crest_db": 11.27
+     },
+     "vcsl:Membranophones/Struck Membranophones/Darbuka/Darbuka_1_hit_vl1_rr2.wav": {
+      "layer_vel": 58,
+      "kind": "strike",
+      "file_attack_ms": 0.0,
+      "lead_in_ms": 2.0,
+      "seconds": 1.202,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -25.86,
+      "peak_dbfs": -15.42,
+      "true_peak_dbtp": -15.42,
+      "crest_db": 10.45
+     },
+     "vcsl:Membranophones/Struck Membranophones/Darbuka/Darbuka_1_hit_vl2_rr1.wav": {
+      "layer_vel": 112,
+      "kind": "strike",
+      "file_attack_ms": 0.0,
+      "lead_in_ms": 2.0,
+      "seconds": 1.256,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -14.08,
+      "peak_dbfs": 0.24,
+      "true_peak_dbtp": 0.25,
+      "crest_db": 14.32
+     },
+     "vcsl:Membranophones/Struck Membranophones/Darbuka/Darbuka_1_hit_vl2_rr2.wav": {
+      "layer_vel": 112,
+      "kind": "strike",
+      "file_attack_ms": 0.0,
+      "lead_in_ms": 2.0,
+      "seconds": 1.224,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -13.84,
+      "peak_dbfs": 1.6,
+      "true_peak_dbtp": 1.61,
+      "crest_db": 15.45
+     }
+    }
+   },
+   "69": {
+    "name": "darbuka tek (rim, bright)",
+    "hit_level_db": -4.16,
+    "hit_target_lufs": -24.16,
+    "distinct_takes_per_layer": [
+     1,
+     2
+    ],
+    "takes": {
+     "vcsl:Membranophones/Struck Membranophones/Darbuka/Darbuka_2_hit_vl1_rr1.wav": {
+      "layer_vel": 58,
+      "kind": "strike",
+      "file_attack_ms": 0.96,
+      "lead_in_ms": 2.0,
+      "seconds": 0.647,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -34.06,
+      "peak_dbfs": -11.86,
+      "true_peak_dbtp": -11.8,
+      "crest_db": 22.25
+     },
+     "vcsl:Membranophones/Struck Membranophones/Darbuka/Darbuka_2_hit_vl1_rr2.wav": {
+      "layer_vel": 58,
+      "kind": "strike",
+      "file_attack_ms": 0.35,
+      "lead_in_ms": 2.0,
+      "seconds": 0.653,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -34.08,
+      "peak_dbfs": -11.88,
+      "true_peak_dbtp": -11.88,
+      "crest_db": 22.21
+     },
+     "vcsl:Membranophones/Struck Membranophones/Darbuka/Darbuka_2_hit_vl2_rr1.wav": {
+      "layer_vel": 112,
+      "kind": "strike",
+      "file_attack_ms": 0.52,
+      "lead_in_ms": 2.0,
+      "seconds": 0.53,
+      "limit_allowed_db": 3.99,
+      "lufs_m_max": -25.29,
+      "peak_dbfs": -4.54,
+      "true_peak_dbtp": -4.52,
+      "crest_db": 20.77
+     },
+     "vcsl:Membranophones/Struck Membranophones/Darbuka/Darbuka_2_hit_vl2_rr2.wav": {
+      "layer_vel": 112,
+      "kind": "strike",
+      "file_attack_ms": 0.83,
+      "lead_in_ms": 2.0,
+      "seconds": 0.51,
+      "limit_allowed_db": 2.77,
+      "lufs_m_max": -26.36,
+      "peak_dbfs": -7.44,
+      "true_peak_dbtp": -7.43,
+      "crest_db": 18.94
+     }
+    },
+    "roll": {
+     "strokes_per_s": 16.0,
+     "trim_db": -5.39
+    }
+   },
+   "70": {
+    "name": "darbuka ka (lighter rim stroke)",
+    "hit_level_db": -3.14,
+    "hit_target_lufs": -23.14,
+    "distinct_takes_per_layer": [
+     2,
+     2
+    ],
+    "takes": {
+     "vcsl:Membranophones/Struck Membranophones/Darbuka/Darbuka_3_hit_vl1_rr1.wav": {
+      "layer_vel": 58,
+      "kind": "strike",
+      "file_attack_ms": 0.12,
+      "lead_in_ms": 2.0,
+      "seconds": 0.516,
+      "limit_allowed_db": 2.21,
+      "lufs_m_max": -41.74,
+      "peak_dbfs": -24.71,
+      "true_peak_dbtp": -24.68,
+      "crest_db": 17.06
+     },
+     "vcsl:Membranophones/Struck Membranophones/Darbuka/Darbuka_3_hit_vl1_rr2.wav": {
+      "layer_vel": 58,
+      "kind": "strike",
+      "file_attack_ms": 0.33,
+      "lead_in_ms": 2.0,
+      "seconds": 0.504,
+      "limit_allowed_db": 2.87,
+      "lufs_m_max": -42.88,
+      "peak_dbfs": -23.23,
+      "true_peak_dbtp": -23.21,
+      "crest_db": 19.67
+     },
+     "vcsl:Membranophones/Struck Membranophones/Darbuka/Darbuka_3_hit_vl2_rr1.wav": {
+      "layer_vel": 112,
+      "kind": "strike",
+      "file_attack_ms": 0.02,
+      "lead_in_ms": 2.0,
+      "seconds": 0.523,
+      "limit_allowed_db": 2.42,
+      "lufs_m_max": -32.11,
+      "peak_dbfs": -13.19,
+      "true_peak_dbtp": -13.18,
+      "crest_db": 18.93
+     },
+     "vcsl:Membranophones/Struck Membranophones/Darbuka/Darbuka_3_hit_vl2_rr2.wav": {
+      "layer_vel": 112,
+      "kind": "strike",
+      "file_attack_ms": 0.0,
+      "lead_in_ms": 2.0,
+      "seconds": 0.513,
+      "limit_allowed_db": 2.47,
+      "lufs_m_max": -33.14,
+      "peak_dbfs": -14.21,
+      "true_peak_dbtp": -14.14,
+      "crest_db": 19.0
+     }
+    }
+   },
+   "71": {
+    "name": "frame drum large, open",
+    "hit_level_db": 0.0,
+    "hit_target_lufs": -20.0,
+    "distinct_takes_per_layer": [
+     2,
+     2
+    ],
+    "takes": {
+     "vcsl:Membranophones/Struck Membranophones/Frame Drum/HDrumL_Hit_v2_rr1_Sum.wav": {
+      "layer_vel": 56,
+      "kind": "strike",
+      "file_attack_ms": 2.1,
+      "lead_in_ms": 2.0,
+      "seconds": 2.62,
+      "limit_allowed_db": 2.64,
+      "lufs_m_max": -44.51,
+      "peak_dbfs": -32.8,
+      "true_peak_dbtp": -32.79,
+      "crest_db": 11.72
+     },
+     "vcsl:Membranophones/Struck Membranophones/Frame Drum/HDrumL_Hit_v2_rr2_Sum.wav": {
+      "layer_vel": 56,
+      "kind": "strike",
+      "file_attack_ms": 5.04,
+      "lead_in_ms": 2.0,
+      "seconds": 2.19,
+      "limit_allowed_db": 2.53,
+      "lufs_m_max": -40.34,
+      "peak_dbfs": -28.84,
+      "true_peak_dbtp": -28.84,
+      "crest_db": 11.51
+     },
+     "vcsl:Membranophones/Struck Membranophones/Frame Drum/HDrumL_Hit_v3_rr1_Sum.wav": {
+      "layer_vel": 110,
+      "kind": "strike",
+      "file_attack_ms": 3.25,
+      "lead_in_ms": 2.0,
+      "seconds": 1.79,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -25.8,
+      "peak_dbfs": -13.08,
+      "true_peak_dbtp": -13.05,
+      "crest_db": 12.76
+     },
+     "vcsl:Membranophones/Struck Membranophones/Frame Drum/HDrumL_Hit_v3_rr2_Sum.wav": {
+      "layer_vel": 110,
+      "kind": "strike",
+      "file_attack_ms": 3.9,
+      "lead_in_ms": 2.0,
+      "seconds": 1.64,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -27.02,
+      "peak_dbfs": -11.59,
+      "true_peak_dbtp": -11.54,
+      "crest_db": 15.48
+     }
+    },
+    "roll": {
+     "strokes_per_s": 11.0,
+     "trim_db": -2.75
+    }
+   },
+   "72": {
+    "name": "frame drum large, muted",
+    "hit_level_db": -3.36,
+    "hit_target_lufs": -23.36,
+    "distinct_takes_per_layer": [
+     2,
+     2
+    ],
+    "takes": {
+     "vcsl:Membranophones/Struck Membranophones/Frame Drum/HDrumL_HitMuted_v2_rr1_Sum.wav": {
+      "layer_vel": 56,
+      "kind": "strike",
+      "file_attack_ms": 6.31,
+      "lead_in_ms": 2.0,
+      "seconds": 1.34,
+      "limit_allowed_db": 3.8,
+      "lufs_m_max": -46.27,
+      "peak_dbfs": -31.76,
+      "true_peak_dbtp": -31.74,
+      "crest_db": 14.53
+     },
+     "vcsl:Membranophones/Struck Membranophones/Frame Drum/HDrumL_HitMuted_v2_rr2_Sum.wav": {
+      "layer_vel": 56,
+      "kind": "strike",
+      "file_attack_ms": 4.54,
+      "lead_in_ms": 2.0,
+      "seconds": 1.13,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -45.04,
+      "peak_dbfs": -27.91,
+      "true_peak_dbtp": -27.78,
+      "crest_db": 17.27
+     },
+     "vcsl:Membranophones/Struck Membranophones/Frame Drum/HDrumL_HitMuted_v3_rr1_Sum.wav": {
+      "layer_vel": 110,
+      "kind": "strike",
+      "file_attack_ms": 3.06,
+      "lead_in_ms": 2.0,
+      "seconds": 0.7,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -30.53,
+      "peak_dbfs": -9.8,
+      "true_peak_dbtp": -9.77,
+      "crest_db": 20.76
+     },
+     "vcsl:Membranophones/Struck Membranophones/Frame Drum/HDrumL_HitMuted_v3_rr2_Sum.wav": {
+      "layer_vel": 110,
+      "kind": "strike",
+      "file_attack_ms": 3.08,
+      "lead_in_ms": 2.0,
+      "seconds": 0.83,
+      "limit_allowed_db": 3.7,
+      "lufs_m_max": -29.74,
+      "peak_dbfs": -10.32,
+      "true_peak_dbtp": -10.26,
+      "crest_db": 19.47
+     }
+    }
+   },
+   "73": {
+    "name": "frame drum small, open",
+    "hit_level_db": -0.19,
+    "hit_target_lufs": -20.19,
+    "distinct_takes_per_layer": [
+     2,
+     2
+    ],
+    "takes": {
+     "vcsl:Membranophones/Struck Membranophones/Frame Drum/HDrumS_Hit_v2_rr1_Sum.wav": {
+      "layer_vel": 56,
+      "kind": "strike",
+      "file_attack_ms": 3.56,
+      "lead_in_ms": 2.0,
+      "seconds": 1.95,
+      "limit_allowed_db": 3.84,
+      "lufs_m_max": -48.75,
+      "peak_dbfs": -38.48,
+      "true_peak_dbtp": -38.47,
+      "crest_db": 10.28
+     },
+     "vcsl:Membranophones/Struck Membranophones/Frame Drum/HDrumS_Hit_v2_rr2_Sum.wav": {
+      "layer_vel": 56,
+      "kind": "strike",
+      "file_attack_ms": 1.71,
+      "lead_in_ms": 2.0,
+      "seconds": 1.6,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -49.57,
+      "peak_dbfs": -38.24,
+      "true_peak_dbtp": -38.23,
+      "crest_db": 11.33
+     },
+     "vcsl:Membranophones/Struck Membranophones/Frame Drum/HDrumS_Hit_v3_rr1_Sum.wav": {
+      "layer_vel": 110,
+      "kind": "strike",
+      "file_attack_ms": 7.69,
+      "lead_in_ms": 2.0,
+      "seconds": 1.46,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -36.49,
+      "peak_dbfs": -18.91,
+      "true_peak_dbtp": -18.9,
+      "crest_db": 17.59
+     },
+     "vcsl:Membranophones/Struck Membranophones/Frame Drum/HDrumS_Hit_v3_rr2_Sum.wav": {
+      "layer_vel": 110,
+      "kind": "strike",
+      "file_attack_ms": 5.15,
+      "lead_in_ms": 2.0,
+      "seconds": 1.87,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -34.94,
+      "peak_dbfs": -17.66,
+      "true_peak_dbtp": -17.6,
+      "crest_db": 17.34
+     }
+    },
+    "roll": {
+     "strokes_per_s": 13.0,
+     "trim_db": -2.72
+    }
+   },
+   "74": {
+    "name": "frame drum small, muted",
+    "hit_level_db": -2.11,
+    "hit_target_lufs": -22.11,
+    "distinct_takes_per_layer": [
+     2,
+     2
+    ],
+    "takes": {
+     "vcsl:Membranophones/Struck Membranophones/Frame Drum/HDrumS_HitMuted_v2_rr1_Sum.wav": {
+      "layer_vel": 56,
+      "kind": "strike",
+      "file_attack_ms": 0.19,
+      "lead_in_ms": 2.0,
+      "seconds": 0.81,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -58.24,
+      "peak_dbfs": -43.56,
+      "true_peak_dbtp": -43.55,
+      "crest_db": 14.69
+     },
+     "vcsl:Membranophones/Struck Membranophones/Frame Drum/HDrumS_HitMuted_v2_rr2_Sum.wav": {
+      "layer_vel": 56,
+      "kind": "strike",
+      "file_attack_ms": 0.17,
+      "lead_in_ms": 2.0,
+      "seconds": 0.75,
+      "limit_allowed_db": 3.89,
+      "lufs_m_max": -52.09,
+      "peak_dbfs": -38.07,
+      "true_peak_dbtp": -38.06,
+      "crest_db": 14.02
+     },
+     "vcsl:Membranophones/Struck Membranophones/Frame Drum/HDrumS_HitMuted_v3_rr1_Sum.wav": {
+      "layer_vel": 110,
+      "kind": "strike",
+      "file_attack_ms": 6.94,
+      "lead_in_ms": 2.0,
+      "seconds": 0.71,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -35.93,
+      "peak_dbfs": -16.43,
+      "true_peak_dbtp": -16.43,
+      "crest_db": 19.51
+     },
+     "vcsl:Membranophones/Struck Membranophones/Frame Drum/HDrumS_HitMuted_v3_rr2_Sum.wav": {
+      "layer_vel": 110,
+      "kind": "strike",
+      "file_attack_ms": 5.56,
+      "lead_in_ms": 2.0,
+      "seconds": 0.7,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -38.48,
+      "peak_dbfs": -21.68,
+      "true_peak_dbtp": -21.68,
+      "crest_db": 16.8
+     }
+    }
+   },
+   "75": {
+    "name": "cajon bass",
+    "hit_level_db": -1.18,
+    "hit_target_lufs": -21.18,
+    "distinct_takes_per_layer": [
+     2,
+     2,
+     2,
+     2,
+     3
+    ],
+    "takes": {
+     "vcsl:Idiophones/Struck Idiophones/Cajon/Cajon_hit2_pp_rr1.wav": {
+      "layer_vel": 28,
+      "kind": "strike",
+      "file_attack_ms": 4.69,
+      "lead_in_ms": 2.0,
+      "seconds": 0.68,
+      "limit_allowed_db": 2.61,
+      "lufs_m_max": -37.46,
+      "peak_dbfs": -22.18,
+      "true_peak_dbtp": -22.17,
+      "crest_db": 15.29
+     },
+     "vcsl:Idiophones/Struck Idiophones/Cajon/Cajon_hit2_pp_rr2.wav": {
+      "layer_vel": 28,
+      "kind": "strike",
+      "file_attack_ms": 2.33,
+      "lead_in_ms": 2.0,
+      "seconds": 0.61,
+      "limit_allowed_db": 2.67,
+      "lufs_m_max": -36.98,
+      "peak_dbfs": -21.57,
+      "true_peak_dbtp": -21.56,
+      "crest_db": 15.41
+     },
+     "vcsl:Idiophones/Struck Idiophones/Cajon/Cajon_hit3_p_rr1.wav": {
+      "layer_vel": 56,
+      "kind": "strike",
+      "file_attack_ms": 3.77,
+      "lead_in_ms": 2.0,
+      "seconds": 0.64,
+      "limit_allowed_db": 2.54,
+      "lufs_m_max": -29.21,
+      "peak_dbfs": -14.95,
+      "true_peak_dbtp": -14.94,
+      "crest_db": 14.27
+     },
+     "vcsl:Idiophones/Struck Idiophones/Cajon/Cajon_hit3_p_rr2.wav": {
+      "layer_vel": 56,
+      "kind": "strike",
+      "file_attack_ms": 3.79,
+      "lead_in_ms": 2.0,
+      "seconds": 0.62,
+      "limit_allowed_db": 2.62,
+      "lufs_m_max": -30.33,
+      "peak_dbfs": -15.36,
+      "true_peak_dbtp": -15.35,
+      "crest_db": 14.97
+     },
+     "vcsl:Idiophones/Struck Idiophones/Cajon/Cajon_hit2_mp_rr1.wav": {
+      "layer_vel": 80,
+      "kind": "strike",
+      "file_attack_ms": 0.6,
+      "lead_in_ms": 2.0,
+      "seconds": 0.46,
+      "limit_allowed_db": 2.56,
+      "lufs_m_max": -25.12,
+      "peak_dbfs": -9.22,
+      "true_peak_dbtp": -9.16,
+      "crest_db": 15.96
+     },
+     "vcsl:Idiophones/Struck Idiophones/Cajon/Cajon_hit2_mp_rr2.wav": {
+      "layer_vel": 80,
+      "kind": "strike",
+      "file_attack_ms": 0.38,
+      "lead_in_ms": 2.0,
+      "seconds": 0.58,
+      "limit_allowed_db": 2.7,
+      "lufs_m_max": -25.32,
+      "peak_dbfs": -8.97,
+      "true_peak_dbtp": -8.83,
+      "crest_db": 16.49
+     },
+     "vcsl:Idiophones/Struck Idiophones/Cajon/Cajon_hit3_mp_rr1.wav": {
+      "layer_vel": 102,
+      "kind": "strike",
+      "file_attack_ms": 5.02,
+      "lead_in_ms": 2.0,
+      "seconds": 0.5,
+      "limit_allowed_db": 2.35,
+      "lufs_m_max": -20.4,
+      "peak_dbfs": -4.2,
+      "true_peak_dbtp": -4.15,
+      "crest_db": 16.24
+     },
+     "vcsl:Idiophones/Struck Idiophones/Cajon/Cajon_hit3_mp_rr2.wav": {
+      "layer_vel": 102,
+      "kind": "strike",
+      "file_attack_ms": 3.88,
+      "lead_in_ms": 2.0,
+      "seconds": 0.65,
+      "limit_allowed_db": 2.64,
+      "lufs_m_max": -21.47,
+      "peak_dbfs": -5.91,
+      "true_peak_dbtp": -5.9,
+      "crest_db": 15.57
+     },
+     "vcsl:Idiophones/Struck Idiophones/Cajon/Cajon_hit2_f_rr1.wav": {
+      "layer_vel": 122,
+      "kind": "strike",
+      "file_attack_ms": 0.17,
+      "lead_in_ms": 2.0,
+      "seconds": 0.5,
+      "limit_allowed_db": 2.35,
+      "lufs_m_max": -19.63,
+      "peak_dbfs": -2.75,
+      "true_peak_dbtp": -2.7,
+      "crest_db": 16.93
+     },
+     "vcsl:Idiophones/Struck Idiophones/Cajon/Cajon_hit2_f_rr2.wav": {
+      "layer_vel": 122,
+      "kind": "strike",
+      "file_attack_ms": 0.5,
+      "lead_in_ms": 2.0,
+      "seconds": 0.51,
+      "limit_allowed_db": 3.33,
+      "lufs_m_max": -19.97,
+      "peak_dbfs": -2.37,
+      "true_peak_dbtp": -2.34,
+      "crest_db": 17.63
+     },
+     "vcsl:Idiophones/Struck Idiophones/Cajon/Cajon_hit3_f_rr2.wav": {
+      "layer_vel": 122,
+      "kind": "strike",
+      "file_attack_ms": 0.67,
+      "lead_in_ms": 2.0,
+      "seconds": 0.35,
+      "limit_allowed_db": 3.22,
+      "lufs_m_max": -18.44,
+      "peak_dbfs": -2.15,
+      "true_peak_dbtp": -2.14,
+      "crest_db": 16.29
+     }
+    }
+   },
+   "76": {
+    "name": "cajon slap",
+    "hit_level_db": -3.69,
+    "hit_target_lufs": -23.69,
+    "distinct_takes_per_layer": [
+     2,
+     2,
+     2
+    ],
+    "takes": {
+     "vcsl:Idiophones/Struck Idiophones/Cajon/Cajon_hit1_mp_rr1.wav": {
+      "layer_vel": 50,
+      "kind": "strike",
+      "file_attack_ms": 0.0,
+      "lead_in_ms": 2.0,
+      "seconds": 0.94,
+      "limit_allowed_db": 3.3,
+      "lufs_m_max": -34.9,
+      "peak_dbfs": -15.82,
+      "true_peak_dbtp": -15.81,
+      "crest_db": 19.09
+     },
+     "vcsl:Idiophones/Struck Idiophones/Cajon/Cajon_hit1_mp_rr2.wav": {
+      "layer_vel": 50,
+      "kind": "strike",
+      "file_attack_ms": 0.6,
+      "lead_in_ms": 2.0,
+      "seconds": 0.62,
+      "limit_allowed_db": 2.47,
+      "lufs_m_max": -35.93,
+      "peak_dbfs": -17.08,
+      "true_peak_dbtp": -17.06,
+      "crest_db": 18.86
+     },
+     "vcsl:Idiophones/Struck Idiophones/Cajon/Cajon_hit1_f_rr1.wav": {
+      "layer_vel": 90,
+      "kind": "strike",
+      "file_attack_ms": 0.85,
+      "lead_in_ms": 2.0,
+      "seconds": 0.71,
+      "limit_allowed_db": 2.12,
+      "lufs_m_max": -28.11,
+      "peak_dbfs": -9.24,
+      "true_peak_dbtp": -9.19,
+      "crest_db": 18.92
+     },
+     "vcsl:Idiophones/Struck Idiophones/Cajon/Cajon_hit1_f_rr2.wav": {
+      "layer_vel": 90,
+      "kind": "strike",
+      "file_attack_ms": 0.33,
+      "lead_in_ms": 2.0,
+      "seconds": 0.58,
+      "limit_allowed_db": 3.34,
+      "lufs_m_max": -27.43,
+      "peak_dbfs": -7.0,
+      "true_peak_dbtp": -6.99,
+      "crest_db": 20.43
+     },
+     "vcsl:Idiophones/Struck Idiophones/Cajon/Cajon_hit1_fff_rr1.wav": {
+      "layer_vel": 122,
+      "kind": "strike",
+      "file_attack_ms": 0.5,
+      "lead_in_ms": 2.0,
+      "seconds": 0.52,
+      "limit_allowed_db": 2.71,
+      "lufs_m_max": -19.26,
+      "peak_dbfs": 0.25,
+      "true_peak_dbtp": 0.25,
+      "crest_db": 19.51
+     },
+     "vcsl:Idiophones/Struck Idiophones/Cajon/Cajon_hit1_fff_rr2.wav": {
+      "layer_vel": 122,
+      "kind": "strike",
+      "file_attack_ms": 0.0,
+      "lead_in_ms": 2.0,
+      "seconds": 0.6,
+      "limit_allowed_db": 1.95,
+      "lufs_m_max": -20.78,
+      "peak_dbfs": -2.35,
+      "true_peak_dbtp": -2.35,
+      "crest_db": 18.43
+     }
+    }
+   }
+  },
+  "toms": {
+   "41": {
+    "name": "tom 4, floor (about D2)",
+    "hit_level_db": -1.17,
+    "hit_target_lufs": -21.17,
+    "distinct_takes_per_layer": [
+     5,
+     5,
+     2,
+     3,
+     4
+    ],
+    "takes": {
+     "vcsl:Membranophones/Struck Membranophones/Legacy Toms/tenor_lower/tenor_ppp_rr1.wav (-2.75 st)": {
+      "layer_vel": 28,
+      "kind": "strike",
+      "file_attack_ms": 16.31,
+      "lead_in_ms": 2.0,
+      "seconds": 1.188,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -52.2,
+      "peak_dbfs": -37.95,
+      "true_peak_dbtp": -37.95,
+      "crest_db": 14.25
+     },
+     "vcsl:Membranophones/Struck Membranophones/Legacy Toms/tenor_lower/tenor_pp_rr1.wav (-2.75 st)": {
+      "layer_vel": 28,
+      "kind": "strike",
+      "file_attack_ms": 10.06,
+      "lead_in_ms": 2.0,
+      "seconds": 1.843,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -44.27,
+      "peak_dbfs": -29.31,
+      "true_peak_dbtp": -29.3,
+      "crest_db": 14.96
+     },
+     "vcsl:Membranophones/Struck Membranophones/Legacy Toms/tenor_lower/tenor_pp_rr2.wav (-2.75 st)": {
+      "layer_vel": 28,
+      "kind": "strike",
+      "file_attack_ms": 33.19,
+      "lead_in_ms": 2.0,
+      "seconds": 1.433,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -42.44,
+      "peak_dbfs": -27.32,
+      "true_peak_dbtp": -27.31,
+      "crest_db": 15.13
+     },
+     "vcsl:Membranophones/Struck Membranophones/Legacy Toms/tenor_lower/tenor_pp_rr3.wav (-2.75 st)": {
+      "layer_vel": 28,
+      "kind": "strike",
+      "file_attack_ms": 35.96,
+      "lead_in_ms": 2.0,
+      "seconds": 1.804,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -43.61,
+      "peak_dbfs": -33.61,
+      "true_peak_dbtp": -33.6,
+      "crest_db": 10.0
+     },
+     "vcsl:Membranophones/Struck Membranophones/Legacy Toms/tenor_lower/tenor_pp_rr4.wav (-2.75 st)": {
+      "layer_vel": 28,
+      "kind": "strike",
+      "file_attack_ms": 31.81,
+      "lead_in_ms": 2.0,
+      "seconds": 1.214,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -43.89,
+      "peak_dbfs": -28.63,
+      "true_peak_dbtp": -28.63,
+      "crest_db": 15.26
+     },
+     "vcsl:Membranophones/Struck Membranophones/Legacy Toms/tenor_lower/tenor_mp_rr1.wav (-2.75 st)": {
+      "layer_vel": 66,
+      "kind": "strike",
+      "file_attack_ms": 16.73,
+      "lead_in_ms": 2.0,
+      "seconds": 2.541,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -44.27,
+      "peak_dbfs": -30.15,
+      "true_peak_dbtp": -30.15,
+      "crest_db": 14.13
+     },
+     "vcsl:Membranophones/Struck Membranophones/Legacy Toms/tenor_lower/tenor_mf_rr1.wav (-2.75 st)": {
+      "layer_vel": 66,
+      "kind": "strike",
+      "file_attack_ms": 26.15,
+      "lead_in_ms": 2.0,
+      "seconds": 2.228,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -32.2,
+      "peak_dbfs": -19.01,
+      "true_peak_dbtp": -19.0,
+      "crest_db": 13.2
+     },
+     "vcsl:Membranophones/Struck Membranophones/Legacy Toms/tenor_lower/tenor_mf_rr2.wav (-2.75 st)": {
+      "layer_vel": 66,
+      "kind": "strike",
+      "file_attack_ms": 14.67,
+      "lead_in_ms": 2.0,
+      "seconds": 1.227,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -33.96,
+      "peak_dbfs": -22.0,
+      "true_peak_dbtp": -21.99,
+      "crest_db": 11.97
+     },
+     "vcsl:Membranophones/Struck Membranophones/Legacy Toms/tenor_lower/tenor_mf_rr3.wav (-2.75 st)": {
+      "layer_vel": 66,
+      "kind": "strike",
+      "file_attack_ms": 39.5,
+      "lead_in_ms": 2.0,
+      "seconds": 2.25,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -38.34,
+      "peak_dbfs": -22.91,
+      "true_peak_dbtp": -22.9,
+      "crest_db": 15.44
+     },
+     "vcsl:Membranophones/Struck Membranophones/Legacy Toms/tenor_lower/tenor_mf_rr4.wav (-2.75 st)": {
+      "layer_vel": 66,
+      "kind": "strike",
+      "file_attack_ms": 21.04,
+      "lead_in_ms": 2.0,
+      "seconds": 2.7,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -30.69,
+      "peak_dbfs": -14.99,
+      "true_peak_dbtp": -14.99,
+      "crest_db": 15.7
+     },
+     "vcsl:Membranophones/Struck Membranophones/Legacy Toms/tenor_lower/tenor_f_rr1.wav (-2.75 st)": {
+      "layer_vel": 94,
+      "kind": "strike",
+      "file_attack_ms": 25.31,
+      "lead_in_ms": 2.0,
+      "seconds": 1.925,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -25.2,
+      "peak_dbfs": -7.72,
+      "true_peak_dbtp": -7.71,
+      "crest_db": 17.49
+     },
+     "vcsl:Membranophones/Struck Membranophones/Legacy Toms/tenor_lower/tenor_f_rr2.wav (-2.75 st)": {
+      "layer_vel": 94,
+      "kind": "strike",
+      "file_attack_ms": 39.46,
+      "lead_in_ms": 2.0,
+      "seconds": 2.767,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -27.52,
+      "peak_dbfs": -10.3,
+      "true_peak_dbtp": -10.29,
+      "crest_db": 17.23
+     },
+     "vcsl:Membranophones/Struck Membranophones/Legacy Toms/tenor_lower/tenor_ff_rr1.wav (-2.75 st)": {
+      "layer_vel": 110,
+      "kind": "strike",
+      "file_attack_ms": 37.02,
+      "lead_in_ms": 2.0,
+      "seconds": 1.609,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -21.82,
+      "peak_dbfs": -5.24,
+      "true_peak_dbtp": -5.24,
+      "crest_db": 16.58
+     },
+     "vcsl:Membranophones/Struck Membranophones/Legacy Toms/tenor_lower/tenor_ff_rr2.wav (-2.75 st)": {
+      "layer_vel": 110,
+      "kind": "strike",
+      "file_attack_ms": 27.94,
+      "lead_in_ms": 2.0,
+      "seconds": 2.54,
+      "limit_allowed_db": 3.73,
+      "lufs_m_max": -23.43,
+      "peak_dbfs": -8.09,
+      "true_peak_dbtp": -8.08,
+      "crest_db": 15.34
+     },
+     "vcsl:Membranophones/Struck Membranophones/Legacy Toms/tenor_lower/tenor_ff_rr3.wav (-2.75 st)": {
+      "layer_vel": 110,
+      "kind": "strike",
+      "file_attack_ms": 24.15,
+      "lead_in_ms": 2.0,
+      "seconds": 1.75,
+      "limit_allowed_db": 3.89,
+      "lufs_m_max": -21.34,
+      "peak_dbfs": -4.53,
+      "true_peak_dbtp": -4.52,
+      "crest_db": 16.81
+     },
+     "vcsl:Membranophones/Struck Membranophones/Legacy Toms/tenor_lower/tenor_fff_rr1.wav (-2.75 st)": {
+      "layer_vel": 124,
+      "kind": "strike",
+      "file_attack_ms": 40.42,
+      "lead_in_ms": 2.0,
+      "seconds": 1.68,
+      "limit_allowed_db": 2.47,
+      "lufs_m_max": -18.46,
+      "peak_dbfs": -2.29,
+      "true_peak_dbtp": -2.28,
+      "crest_db": 16.18
+     },
+     "vcsl:Membranophones/Struck Membranophones/Legacy Toms/tenor_lower/tenor_fff_rr2.wav (-2.75 st)": {
+      "layer_vel": 124,
+      "kind": "strike",
+      "file_attack_ms": 23.23,
+      "lead_in_ms": 2.0,
+      "seconds": 1.53,
+      "limit_allowed_db": 3.01,
+      "lufs_m_max": -18.6,
+      "peak_dbfs": -1.03,
+      "true_peak_dbtp": -1.02,
+      "crest_db": 17.58
+     },
+     "vcsl:Membranophones/Struck Membranophones/Legacy Toms/tenor_lower/tenor_fff_rr3.wav (-2.75 st)": {
+      "layer_vel": 124,
+      "kind": "strike",
+      "file_attack_ms": 36.73,
+      "lead_in_ms": 2.0,
+      "seconds": 1.77,
+      "limit_allowed_db": 3.59,
+      "lufs_m_max": -20.23,
+      "peak_dbfs": -3.72,
+      "true_peak_dbtp": -3.71,
+      "crest_db": 16.52
+     },
+     "vcsl:Membranophones/Struck Membranophones/Legacy Toms/tenor_lower/tenor_fff_rr4.wav (-2.75 st)": {
+      "layer_vel": 124,
+      "kind": "strike",
+      "file_attack_ms": 22.17,
+      "lead_in_ms": 2.0,
+      "seconds": 1.96,
+      "limit_allowed_db": 2.59,
+      "lufs_m_max": -17.94,
+      "peak_dbfs": -1.63,
+      "true_peak_dbtp": -1.62,
+      "crest_db": 16.31
+     }
+    },
+    "roll_level_db": 0.0,
+    "roll_takes": {
+     "vcsl:Membranophones/Struck Membranophones/Tom 2/Stick/TomL_RollS_v1_rr1_Mid.wav (-3.80 st)": {
+      "layer_vel": 46,
+      "body_s": [
+       0.4,
+       7.33
+      ],
+      "stop_s": 7.63,
+      "body_lufs_median": -56.67,
+      "splice_points": 53
+     },
+     "vcsl:Membranophones/Struck Membranophones/Tom 2/Stick/TomL_RollS_v2_rr1_Mid.wav (-3.80 st)": {
+      "layer_vel": 100,
+      "body_s": [
+       0.6,
+       8.88
+      ],
+      "stop_s": 9.18,
+      "body_lufs_median": -40.51,
+      "splice_points": 76
+     }
+    }
+   },
+   "45": {
+    "name": "tom 3 (about F#2)",
+    "hit_level_db": -0.44,
+    "hit_target_lufs": -20.44,
+    "distinct_takes_per_layer": [
+     2,
+     2,
+     2
+    ],
+    "takes": {
+     "vcsl:Membranophones/Struck Membranophones/Tom 2/Stick/TomL_HitS_v2_rr1_Mid.wav": {
+      "layer_vel": 46,
+      "kind": "strike",
+      "file_attack_ms": 10.17,
+      "lead_in_ms": 2.0,
+      "seconds": 1.08,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -37.86,
+      "peak_dbfs": -24.3,
+      "true_peak_dbtp": -24.29,
+      "crest_db": 13.57
+     },
+     "vcsl:Membranophones/Struck Membranophones/Tom 2/Stick/TomL_HitS_v2_rr2_Mid.wav": {
+      "layer_vel": 46,
+      "kind": "strike",
+      "file_attack_ms": 10.31,
+      "lead_in_ms": 2.0,
+      "seconds": 1.39,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -38.15,
+      "peak_dbfs": -26.19,
+      "true_peak_dbtp": -26.18,
+      "crest_db": 11.96
+     },
+     "vcsl:Membranophones/Struck Membranophones/Tom 2/Stick/TomL_HitS_v3_rr1_Mid.wav": {
+      "layer_vel": 86,
+      "kind": "strike",
+      "file_attack_ms": 10.19,
+      "lead_in_ms": 2.0,
+      "seconds": 1.25,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -29.71,
+      "peak_dbfs": -14.08,
+      "true_peak_dbtp": -14.04,
+      "crest_db": 15.67
+     },
+     "vcsl:Membranophones/Struck Membranophones/Tom 2/Stick/TomL_HitS_v3_rr2_Mid.wav": {
+      "layer_vel": 86,
+      "kind": "strike",
+      "file_attack_ms": 10.27,
+      "lead_in_ms": 2.0,
+      "seconds": 1.26,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -29.96,
+      "peak_dbfs": -14.34,
+      "true_peak_dbtp": -14.34,
+      "crest_db": 15.62
+     },
+     "vcsl:Membranophones/Struck Membranophones/Tom 2/Stick/TomL_HitS_v4_rr1_Mid.wav": {
+      "layer_vel": 118,
+      "kind": "strike",
+      "file_attack_ms": 10.35,
+      "lead_in_ms": 2.0,
+      "seconds": 1.21,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -25.68,
+      "peak_dbfs": -7.85,
+      "true_peak_dbtp": -7.85,
+      "crest_db": 17.83
+     },
+     "vcsl:Membranophones/Struck Membranophones/Tom 2/Stick/TomL_HitS_v4_rr2_Mid.wav": {
+      "layer_vel": 118,
+      "kind": "strike",
+      "file_attack_ms": 10.31,
+      "lead_in_ms": 2.0,
+      "seconds": 1.03,
+      "limit_allowed_db": 4.0,
+      "lufs_m_max": -26.43,
+      "peak_dbfs": -9.48,
+      "true_peak_dbtp": -9.48,
+      "crest_db": 16.95
+     }
+    },
+    "roll_level_db": 0.0,
+    "roll_takes": {
+     "vcsl:Membranophones/Struck Membranophones/Tom 2/Stick/TomL_RollS_v1_rr1_Mid.wav": {
+      "layer_vel": 46,
+      "body_s": [
+       0.35,
+       5.82
+      ],
+      "stop_s": 6.12,
+      "body_lufs_median": -56.0,
+      "splice_points": 42
+     },
+     "vcsl:Membranophones/Struck Membranophones/Tom 2/Stick/TomL_RollS_v2_rr1_Mid.wav": {
+      "layer_vel": 100,
+      "body_s": [
+       0.51,
+       7.07
+      ],
+      "stop_s": 7.37,
+      "body_lufs_median": -39.99,
+      "splice_points": 58
+     }
+    }
+   },
+   "47": {
+    "name": "tom 2 (about A2)",
+    "hit_level_db": 0.0,
+    "hit_target_lufs": -20.0,
+    "distinct_takes_per_layer": [
+     2,
+     2,
+     2
+    ],
+    "takes": {
+     "vcsl:Membranophones/Struck Membranophones/Tom 1/Stick/TomH_HitS_v2_rr1_Mid.wav": {
+      "layer_vel": 46,
+      "kind": "strike",
+      "file_attack_ms": 10.21,
+      "lead_in_ms": 2.0,
+      "seconds": 1.16,
+      "limit_allowed_db": 3.22,
+      "lufs_m_max": -40.66,
+      "peak_dbfs": -26.28,
+      "true_peak_dbtp": -26.27,
+      "crest_db": 14.39
+     },
+     "vcsl:Membranophones/Struck Membranophones/Tom 1/Stick/TomH_HitS_v2_rr2_Mid.wav": {
+      "layer_vel": 46,
+      "kind": "strike",
+      "file_attack_ms": 10.21,
+      "lead_in_ms": 2.0,
+      "seconds": 1.39,
+      "limit_allowed_db": 2.77,
+      "lufs_m_max": -39.27,
+      "peak_dbfs": -25.49,
+      "true_peak_dbtp": -25.48,
+      "crest_db": 13.78
+     },
+     "vcsl:Membranophones/Struck Membranophones/Tom 1/Stick/TomH_HitS_v3_rr1_Mid.wav": {
+      "layer_vel": 86,
+      "kind": "strike",
+      "file_attack_ms": 10.25,
+      "lead_in_ms": 2.0,
+      "seconds": 1.36,
+      "limit_allowed_db": 3.38,
+      "lufs_m_max": -31.14,
+      "peak_dbfs": -15.84,
+      "true_peak_dbtp": -15.83,
+      "crest_db": 15.31
+     },
+     "vcsl:Membranophones/Struck Membranophones/Tom 1/Stick/TomH_HitS_v3_rr2_Mid.wav": {
+      "layer_vel": 86,
+      "kind": "strike",
+      "file_attack_ms": 10.29,
+      "lead_in_ms": 2.0,
+      "seconds": 1.04,
+      "limit_allowed_db": 2.92,
+      "lufs_m_max": -31.64,
+      "peak_dbfs": -17.33,
+      "true_peak_dbtp": -17.32,
+      "crest_db": 14.33
+     },
+     "vcsl:Membranophones/Struck Membranophones/Tom 1/Stick/TomH_HitS_v4_rr1_Mid.wav": {
+      "layer_vel": 118,
+      "kind": "strike",
+      "file_attack_ms": 9.71,
+      "lead_in_ms": 2.0,
+      "seconds": 1.04,
+      "limit_allowed_db": 2.25,
+      "lufs_m_max": -25.41,
+      "peak_dbfs": -9.84,
+      "true_peak_dbtp": -9.83,
+      "crest_db": 15.58
+     },
+     "vcsl:Membranophones/Struck Membranophones/Tom 1/Stick/TomH_HitS_v4_rr2_Mid.wav": {
+      "layer_vel": 118,
+      "kind": "strike",
+      "file_attack_ms": 9.56,
+      "lead_in_ms": 2.0,
+      "seconds": 1.44,
+      "limit_allowed_db": 3.24,
+      "lufs_m_max": -26.09,
+      "peak_dbfs": -9.5,
+      "true_peak_dbtp": -9.49,
+      "crest_db": 16.6
+     }
+    },
+    "roll_level_db": -0.59,
+    "roll_takes": {
+     "vcsl:Membranophones/Struck Membranophones/Tom 1/Stick/TomH_RollS_v1_rr1_Mid.wav": {
+      "layer_vel": 46,
+      "body_s": [
+       1.07,
+       8.15
+      ],
+      "stop_s": 8.45,
+      "body_lufs_median": -53.4,
+      "splice_points": 86
+     },
+     "vcsl:Membranophones/Struck Membranophones/Tom 1/Stick/TomH_RollS_v2_rr1_Mid.wav": {
+      "layer_vel": 100,
+      "body_s": [
+       0.15,
+       7.56
+      ],
+      "stop_s": 7.86,
+      "body_lufs_median": -41.68,
+      "splice_points": 91
+     }
+    }
+   },
+   "50": {
+    "name": "tom 1, high (about C3)",
+    "hit_level_db": -0.81,
+    "hit_target_lufs": -20.81,
+    "distinct_takes_per_layer": [
+     2,
+     2,
+     2
+    ],
+    "takes": {
+     "vcsl:Membranophones/Struck Membranophones/Tom 1/Stick/TomH_HitS_v2_rr1_Mid.wav (+3.10 st)": {
+      "layer_vel": 46,
+      "kind": "strike",
+      "file_attack_ms": 8.52,
+      "lead_in_ms": 2.0,
+      "seconds": 1.08,
+      "limit_allowed_db": 3.1,
+      "lufs_m_max": -41.17,
+      "peak_dbfs": -26.47,
+      "true_peak_dbtp": -26.47,
+      "crest_db": 14.7
+     },
+     "vcsl:Membranophones/Struck Membranophones/Tom 1/Stick/TomH_HitS_v2_rr2_Mid.wav (+3.10 st)": {
+      "layer_vel": 46,
+      "kind": "strike",
+      "file_attack_ms": 8.52,
+      "lead_in_ms": 2.0,
+      "seconds": 0.94,
+      "limit_allowed_db": 2.91,
+      "lufs_m_max": -39.78,
+      "peak_dbfs": -25.33,
+      "true_peak_dbtp": -25.32,
+      "crest_db": 14.46
+     },
+     "vcsl:Membranophones/Struck Membranophones/Tom 1/Stick/TomH_HitS_v3_rr1_Mid.wav (+3.10 st)": {
+      "layer_vel": 86,
+      "kind": "strike",
+      "file_attack_ms": 8.54,
+      "lead_in_ms": 2.0,
+      "seconds": 1.14,
+      "limit_allowed_db": 3.24,
+      "lufs_m_max": -31.73,
+      "peak_dbfs": -15.97,
+      "true_peak_dbtp": -15.97,
+      "crest_db": 15.76
+     },
+     "vcsl:Membranophones/Struck Membranophones/Tom 1/Stick/TomH_HitS_v3_rr2_Mid.wav (+3.10 st)": {
+      "layer_vel": 86,
+      "kind": "strike",
+      "file_attack_ms": 8.58,
+      "lead_in_ms": 2.0,
+      "seconds": 0.87,
+      "limit_allowed_db": 2.92,
+      "lufs_m_max": -32.23,
+      "peak_dbfs": -17.23,
+      "true_peak_dbtp": -17.23,
+      "crest_db": 15.01
+     },
+     "vcsl:Membranophones/Struck Membranophones/Tom 1/Stick/TomH_HitS_v4_rr1_Mid.wav (+3.10 st)": {
+      "layer_vel": 118,
+      "kind": "strike",
+      "file_attack_ms": 8.08,
+      "lead_in_ms": 2.0,
+      "seconds": 0.87,
+      "limit_allowed_db": 2.16,
+      "lufs_m_max": -26.02,
+      "peak_dbfs": -9.88,
+      "true_peak_dbtp": -9.87,
+      "crest_db": 16.16
+     },
+     "vcsl:Membranophones/Struck Membranophones/Tom 1/Stick/TomH_HitS_v4_rr2_Mid.wav (+3.10 st)": {
+      "layer_vel": 118,
+      "kind": "strike",
+      "file_attack_ms": 7.98,
+      "lead_in_ms": 2.0,
+      "seconds": 1.38,
+      "limit_allowed_db": 3.18,
+      "lufs_m_max": -26.69,
+      "peak_dbfs": -9.33,
+      "true_peak_dbtp": -9.31,
+      "crest_db": 17.38
+     }
+    },
+    "roll_level_db": -0.73,
+    "roll_takes": {
+     "vcsl:Membranophones/Struck Membranophones/Tom 1/Stick/TomH_RollS_v1_rr1_Mid.wav (+3.10 st)": {
+      "layer_vel": 46,
+      "body_s": [
+       0.94,
+       6.77
+      ],
+      "stop_s": 7.07,
+      "body_lufs_median": -53.19,
+      "splice_points": 60
+     },
+     "vcsl:Membranophones/Struck Membranophones/Tom 1/Stick/TomH_RollS_v2_rr1_Mid.wav (+3.10 st)": {
+      "layer_vel": 100,
+      "body_s": [
+       0.15,
+       6.26
+      ],
+      "stop_s": 6.56,
+      "body_lufs_median": -41.54,
+      "splice_points": 74
+     }
+    }
+   }
+  }
+ }
+}

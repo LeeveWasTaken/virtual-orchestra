@@ -1,0 +1,2778 @@
+{
+ "name": "piano",
+ "failures": 0,
+ "rows": [
+  {
+   "check": "samples excluded (split fundamental)",
+   "value": 20,
+   "ok": null,
+   "limit": "",
+   "info": "NoSus/22/vl2, NoSus/26/vl2, NoSus/32/vl3, NoSus/36/vl2, NoSus/38/vl2, Sus/32/vl2, Sus/32/vl3, Sus/32/vl4, Sus/36/vl2, Sus/36/vl3, Sus/36/vl4, Sus/38/vl2, Sus/38/vl3, Sus/38/vl4, Sus/44/vl2, Sus/44/vl3, Sus/44/vl4, Sus/46/vl2, Sus/46/vl3, Sus/46/vl4"
+  },
+  {
+   "check": "piano_concert: pitch sustain A0",
+   "value": 1.28,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "harmonics"
+  },
+  {
+   "check": "piano_concert: pitch sustain D1",
+   "value": -2.5,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_concert: pitch sustain G1",
+   "value": -2.44,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "harmonics"
+  },
+  {
+   "check": "piano_concert: pitch sustain C2",
+   "value": -2.5,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_concert: pitch sustain F2",
+   "value": 0.49,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_concert: pitch sustain A#2",
+   "value": 2.5,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_concert: pitch sustain D#3",
+   "value": 0.47,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_concert: pitch sustain G#3",
+   "value": -1.46,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_concert: pitch sustain C#4",
+   "value": 0.08,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_concert: pitch sustain F#4",
+   "value": -0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_concert: pitch sustain B4",
+   "value": -0.06,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_concert: pitch sustain E5",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_concert: pitch sustain A5",
+   "value": -0.2,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_concert: pitch sustain D6",
+   "value": -0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_concert: pitch sustain G6",
+   "value": 0.01,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_concert: pitch sustain C7",
+   "value": -0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_concert: pitch sustain F7",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_concert: pitch sustain A#7",
+   "value": 0.01,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_concert: pitch sustain C8",
+   "value": 0.02,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_concert: pitch staccato A0",
+   "value": 0.02,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "harmonics"
+  },
+  {
+   "check": "piano_concert: pitch staccato D1",
+   "value": -0.24,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "harmonics"
+  },
+  {
+   "check": "piano_concert: pitch staccato G1",
+   "value": -2.53,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "harmonics"
+  },
+  {
+   "check": "piano_concert: pitch staccato C2",
+   "value": -2.92,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_concert: pitch staccato F2",
+   "value": 0.2,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_concert: pitch staccato A#2",
+   "value": 2.87,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_concert: pitch staccato D#3",
+   "value": 0.66,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_concert: pitch staccato G#3",
+   "value": 0.06,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_concert: pitch staccato C#4",
+   "value": -0.03,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_concert: pitch staccato F#4",
+   "value": 0.45,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_concert: pitch staccato B4",
+   "value": 0.07,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_concert: pitch staccato E5",
+   "value": 2.09,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_concert: pitch staccato A5",
+   "value": -1.28,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_concert: pitch staccato D6",
+   "value": -0.93,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_concert: pitch staccato G6",
+   "value": -0.03,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_concert: pitch staccato C7",
+   "value": -0.11,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_concert: pitch staccato F7",
+   "value": -0.12,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_concert: pitch staccato A#7",
+   "value": -0.01,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_concert: pitch staccato C8",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_concert: pitch worst |cents|",
+   "value": 2.92,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "piano_concert: loudness spread sustain",
+   "value": 5.27,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min C8 -24.7 / max F#6 -19.4"
+  },
+  {
+   "check": "piano_concert: reference level sustain vel96",
+   "value": -20.11,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": ""
+  },
+  {
+   "check": "piano_concert: dynamic range vel30->vel120",
+   "value": 20.79,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": ""
+  },
+  {
+   "check": "piano_concert: peak ff (max polyphony)",
+   "value": -1.4,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "piano_concert: true peak ff",
+   "value": -1.39,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "piano_concert: peak ff single note",
+   "value": -7.2,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "piano_concert: DC offset",
+   "value": 4.889101182724067e-06,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": ""
+  },
+  {
+   "check": "piano_concert: click at note-off sustain",
+   "value": -1.48,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "piano_concert: onset HF score sustain",
+   "value": -4.34,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "piano_concert: click at note-off staccato",
+   "value": -0.0,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "piano_concert: release sustain: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "piano_concert: release sustain: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "piano_concert: release sustain: t60 (s)",
+   "value": 0.44,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "piano_concert: deterministic (same seed, same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "piano_concert: out-of-range note rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "piano_concert: pitch all 88 keys, worst",
+   "value": -2.51,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "at A2 (measure_f0, vel 96)"
+  },
+  {
+   "check": "piano_concert: bass keys A0..B2 harmonic-estimate pitch, worst",
+   "value": 7.5,
+   "ok": true,
+   "limit": "|c|<=9",
+   "info": "at A2; inharmonicity puts h2..h4 a few cents sharp of the fundamental"
+  },
+  {
+   "check": "piano_concert: pitch other velocity layers, worst",
+   "value": 2.51,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "D#3 vel 40"
+  },
+  {
+   "check": "piano_concert: staccato pitch every 3rd key, worst",
+   "value": -2.92,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "C2"
+  },
+  {
+   "check": "piano_concert: loudness rises with velocity C2",
+   "value": 33.0,
+   "ok": true,
+   "limit": "monotone",
+   "info": "-50 -38 -32 -27 -24 -21 -19 -17 -17"
+  },
+  {
+   "check": "piano_concert: brightness rises with velocity C2",
+   "value": 14.0,
+   "ok": true,
+   "limit": ">= 3 dB, top near max",
+   "info": "HF dB: -34 -30 -29 -25 -24 -23 -22 -21 -20"
+  },
+  {
+   "check": "piano_concert: loudness rises with velocity D4",
+   "value": 32.5,
+   "ok": true,
+   "limit": "monotone",
+   "info": "-49 -38 -32 -27 -24 -21 -19 -18 -17"
+  },
+  {
+   "check": "piano_concert: brightness rises with velocity D4",
+   "value": 11.7,
+   "ok": true,
+   "limit": ">= 3 dB, top near max",
+   "info": "HF dB: -30 -27 -25 -22 -22 -21 -20 -19 -18"
+  },
+  {
+   "check": "piano_concert: loudness rises with velocity C6",
+   "value": 33.1,
+   "ok": true,
+   "limit": "monotone",
+   "info": "-50 -38 -32 -27 -24 -21 -19 -17 -16"
+  },
+  {
+   "check": "piano_concert: brightness rises with velocity C6",
+   "value": 6.3,
+   "ok": true,
+   "limit": ">= 3 dB, top near max",
+   "info": "HF dB: -24 -21 -21 -20 -20 -20 -20 -19 -18"
+  },
+  {
+   "check": "piano_concert: layer switch brightness jump, mean",
+   "value": 0.26,
+   "ok": true,
+   "limit": "<= 1 dB",
+   "info": "worst +0.6 dB at staccato F#2 vl3->vl4"
+  },
+  {
+   "check": "piano_concert: layer switch brightness jump, worst",
+   "value": 0.63,
+   "ok": true,
+   "limit": "<= 3 dB",
+   "info": ""
+  },
+  {
+   "check": "piano_concert: layer switch loudness jump, worst",
+   "value": 0.74,
+   "ok": true,
+   "limit": "<= 1 dB",
+   "info": ""
+  },
+  {
+   "check": "piano_concert: damper T60 bass > mid (s)",
+   "value": 3.98,
+   "ok": true,
+   "limit": "28 > 45 > 64, 81 < 28",
+   "info": "E1 1.38 A2 0.59 E4 0.35 A5 0.28"
+  },
+  {
+   "check": "piano_concert: top octave undamped (rings on) T60 (s)",
+   "value": 0.91,
+   "ok": true,
+   "limit": "> 3x damped treble",
+   "info": ""
+  },
+  {
+   "check": "piano_concert: tail fits A0 (end dBFS)",
+   "value": -200.0,
+   "ok": true,
+   "limit": "< -70 dBFS",
+   "info": "t60 1.65"
+  },
+  {
+   "check": "piano_concert: no re-swell after note-off A0",
+   "value": 1.07,
+   "ok": true,
+   "limit": "< 4 dB",
+   "info": "50 ms envelope within 40 dB of note-off (core release_report: 1.1)"
+  },
+  {
+   "check": "piano_concert: tail fits E7 (end dBFS)",
+   "value": -200.0,
+   "ok": true,
+   "limit": "< -70 dBFS",
+   "info": "t60 1.42"
+  },
+  {
+   "check": "piano_concert: no re-swell after note-off E7",
+   "value": 0.94,
+   "ok": true,
+   "limit": "< 4 dB",
+   "info": "50 ms envelope within 40 dB of note-off (core release_report: 4.8)"
+  },
+  {
+   "check": "piano_concert: tail fits C8 (end dBFS)",
+   "value": -200.0,
+   "ok": true,
+   "limit": "< -70 dBFS",
+   "info": "t60 1.31"
+  },
+  {
+   "check": "piano_concert: no re-swell after note-off C8",
+   "value": 1.52,
+   "ok": true,
+   "limit": "< 4 dB",
+   "info": "50 ms envelope within 40 dB of note-off (core release_report: 5.1)"
+  },
+  {
+   "check": "piano_concert: click score at scale note-offs, worst",
+   "value": 0.35,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "sustain D#2 off"
+  },
+  {
+   "check": "piano_concert: repeated same key, HF score at re-strikes (attacks)",
+   "value": -2.08,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "piano_concert: repeated same key does not build up",
+   "value": 1.0,
+   "ok": true,
+   "limit": "< +2 dB vs 1st strike",
+   "info": ""
+  },
+  {
+   "check": "piano_concert: find_clicks in repeated-note passage (attacks count)",
+   "value": 0,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "piano_concert: 10-note ff chord peak",
+   "value": -1.4,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": "limiter GR 6.4 dB"
+  },
+  {
+   "check": "piano_concert: 10-note ff chord true peak",
+   "value": -1.36,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "piano_concert: limiter inactive, 4-note chord vel 100",
+   "value": 0.0,
+   "ok": true,
+   "limit": "0 dB GR",
+   "info": "peak -2.8 dBFS"
+  },
+  {
+   "check": "piano_concert: single note vel 127 peak, every 4th key",
+   "value": -4.75,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "piano_concert: repeated strikes differ (waveform correlation, max)",
+   "value": 0.388,
+   "ok": true,
+   "limit": "< 0.95",
+   "info": "per-strike allpass + EQ + brightness/level jitter"
+  },
+  {
+   "check": "piano_concert: repeated strikes keep the key's voice (partial balance rms, mean)",
+   "value": 0.41,
+   "ok": true,
+   "limit": "0.1..2 dB",
+   "info": "max 0.80"
+  },
+  {
+   "check": "piano_concert: render 2 min dense writing (960 notes)",
+   "value": 6.5,
+   "ok": true,
+   "limit": "< 30 s",
+   "info": "peak -2.5 dBFS, limiter GR 0.0 dB"
+  },
+  {
+   "check": "piano_felt: pitch sustain A0",
+   "value": 1.61,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "harmonics"
+  },
+  {
+   "check": "piano_felt: pitch sustain D1",
+   "value": -2.5,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_felt: pitch sustain G1",
+   "value": -2.71,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "harmonics"
+  },
+  {
+   "check": "piano_felt: pitch sustain C2",
+   "value": -2.5,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_felt: pitch sustain F2",
+   "value": 0.67,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_felt: pitch sustain A#2",
+   "value": 2.5,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_felt: pitch sustain D#3",
+   "value": 2.18,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_felt: pitch sustain G#3",
+   "value": -1.37,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_felt: pitch sustain C#4",
+   "value": 0.05,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_felt: pitch sustain F#4",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_felt: pitch sustain B4",
+   "value": -0.07,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_felt: pitch sustain E5",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_felt: pitch sustain A5",
+   "value": 0.02,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_felt: pitch sustain D6",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_felt: pitch sustain G6",
+   "value": 0.05,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_felt: pitch sustain C7",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_felt: pitch sustain F7",
+   "value": 0.02,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_felt: pitch sustain A#7",
+   "value": 2.5,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_felt: pitch sustain C8",
+   "value": 2.5,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_felt: pitch staccato A0",
+   "value": 1.11,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "harmonics"
+  },
+  {
+   "check": "piano_felt: pitch staccato D1",
+   "value": 0.06,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "harmonics"
+  },
+  {
+   "check": "piano_felt: pitch staccato G1",
+   "value": -2.45,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "harmonics"
+  },
+  {
+   "check": "piano_felt: pitch staccato C2",
+   "value": -2.17,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_felt: pitch staccato F2",
+   "value": 0.58,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_felt: pitch staccato A#2",
+   "value": 2.52,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_felt: pitch staccato D#3",
+   "value": 0.18,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_felt: pitch staccato G#3",
+   "value": 0.13,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_felt: pitch staccato C#4",
+   "value": -0.06,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_felt: pitch staccato F#4",
+   "value": 0.47,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_felt: pitch staccato B4",
+   "value": -0.08,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_felt: pitch staccato E5",
+   "value": 1.72,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_felt: pitch staccato A5",
+   "value": -0.84,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_felt: pitch staccato D6",
+   "value": -0.11,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_felt: pitch staccato G6",
+   "value": -0.01,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_felt: pitch staccato C7",
+   "value": -0.07,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_felt: pitch staccato F7",
+   "value": -0.07,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_felt: pitch staccato A#7",
+   "value": 0.03,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_felt: pitch staccato C8",
+   "value": -0.03,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_felt: pitch worst |cents|",
+   "value": 2.71,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "piano_felt: loudness spread sustain",
+   "value": 4.01,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min C8 -23.4 / max F#6 -19.4"
+  },
+  {
+   "check": "piano_felt: reference level sustain vel96",
+   "value": -20.36,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": ""
+  },
+  {
+   "check": "piano_felt: dynamic range vel30->vel120",
+   "value": 17.59,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": ""
+  },
+  {
+   "check": "piano_felt: peak ff (max polyphony)",
+   "value": -1.4,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "piano_felt: true peak ff",
+   "value": -1.39,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "piano_felt: peak ff single note",
+   "value": -9.5,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "piano_felt: DC offset",
+   "value": 8.417145533834615e-06,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": ""
+  },
+  {
+   "check": "piano_felt: click at note-off sustain",
+   "value": -0.66,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "piano_felt: onset HF score sustain",
+   "value": -26.92,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "piano_felt: click at note-off staccato",
+   "value": -0.0,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "piano_felt: release sustain: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "piano_felt: release sustain: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "piano_felt: release sustain: t60 (s)",
+   "value": 0.58,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "piano_felt: deterministic (same seed, same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "piano_felt: out-of-range note rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "piano_felt: pitch all 88 keys, worst",
+   "value": -2.73,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "at G#1 (measure_f0, vel 96)"
+  },
+  {
+   "check": "piano_felt: bass keys A0..B2 harmonic-estimate pitch, worst",
+   "value": 7.3,
+   "ok": true,
+   "limit": "|c|<=9",
+   "info": "at A2; inharmonicity puts h2..h4 a few cents sharp of the fundamental"
+  },
+  {
+   "check": "piano_felt: pitch other velocity layers, worst",
+   "value": -2.72,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "G1 vel 70"
+  },
+  {
+   "check": "piano_felt: staccato pitch every 3rd key, worst",
+   "value": -2.46,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "A1"
+  },
+  {
+   "check": "piano_felt: loudness rises with velocity C2",
+   "value": 27.3,
+   "ok": true,
+   "limit": "monotone",
+   "info": "-45 -35 -30 -26 -23 -21 -19 -18 -17"
+  },
+  {
+   "check": "piano_felt: brightness rises with velocity C2",
+   "value": 23.9,
+   "ok": true,
+   "limit": ">= 3 dB, top near max",
+   "info": "HF dB: -78 -72 -68 -65 -60 -58 -56 -54 -54"
+  },
+  {
+   "check": "piano_felt: loudness rises with velocity D4",
+   "value": 27.1,
+   "ok": true,
+   "limit": "monotone",
+   "info": "-44 -35 -30 -26 -23 -21 -19 -18 -17"
+  },
+  {
+   "check": "piano_felt: brightness rises with velocity D4",
+   "value": 22.0,
+   "ok": true,
+   "limit": ">= 3 dB, top near max",
+   "info": "HF dB: -62 -57 -54 -51 -47 -44 -42 -41 -40"
+  },
+  {
+   "check": "piano_felt: loudness rises with velocity C6",
+   "value": 30.5,
+   "ok": true,
+   "limit": "monotone",
+   "info": "-47 -37 -31 -27 -24 -21 -19 -17 -17"
+  },
+  {
+   "check": "piano_felt: brightness rises with velocity C6",
+   "value": 11.9,
+   "ok": true,
+   "limit": ">= 3 dB, top near max",
+   "info": "HF dB: -44 -41 -38 -38 -36 -35 -34 -33 -32"
+  },
+  {
+   "check": "piano_felt: layer switch brightness jump, mean",
+   "value": 0.41,
+   "ok": true,
+   "limit": "<= 1 dB",
+   "info": "worst -0.5 dB at sustain C6 vl2->vl3"
+  },
+  {
+   "check": "piano_felt: layer switch brightness jump, worst",
+   "value": 0.53,
+   "ok": true,
+   "limit": "<= 3 dB",
+   "info": ""
+  },
+  {
+   "check": "piano_felt: layer switch loudness jump, worst",
+   "value": 0.44,
+   "ok": true,
+   "limit": "<= 1 dB",
+   "info": ""
+  },
+  {
+   "check": "piano_felt: damper T60 bass > mid (s)",
+   "value": 3.77,
+   "ok": true,
+   "limit": "28 > 45 > 64, 81 < 28",
+   "info": "E1 1.78 A2 0.72 E4 0.47 A5 0.37"
+  },
+  {
+   "check": "piano_felt: top octave undamped (rings on) T60 (s)",
+   "value": 1.45,
+   "ok": true,
+   "limit": "> 3x damped treble",
+   "info": ""
+  },
+  {
+   "check": "piano_felt: tail fits A0 (end dBFS)",
+   "value": -102.5,
+   "ok": true,
+   "limit": "< -70 dBFS",
+   "info": "t60 2.3"
+  },
+  {
+   "check": "piano_felt: no re-swell after note-off A0",
+   "value": 1.13,
+   "ok": true,
+   "limit": "< 4 dB",
+   "info": "50 ms envelope within 40 dB of note-off (core release_report: 1.1)"
+  },
+  {
+   "check": "piano_felt: tail fits E7 (end dBFS)",
+   "value": -200.0,
+   "ok": true,
+   "limit": "< -70 dBFS",
+   "info": "t60 1.95"
+  },
+  {
+   "check": "piano_felt: no re-swell after note-off E7",
+   "value": 3.48,
+   "ok": true,
+   "limit": "< 4 dB",
+   "info": "50 ms envelope within 40 dB of note-off (core release_report: 7.2)"
+  },
+  {
+   "check": "piano_felt: tail fits C8 (end dBFS)",
+   "value": -200.0,
+   "ok": true,
+   "limit": "< -70 dBFS",
+   "info": "t60 1.56"
+  },
+  {
+   "check": "piano_felt: no re-swell after note-off C8",
+   "value": 1.47,
+   "ok": true,
+   "limit": "< 4 dB",
+   "info": "50 ms envelope within 40 dB of note-off (core release_report: 3.9)"
+  },
+  {
+   "check": "piano_felt: click score at scale note-offs, worst",
+   "value": 0.03,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "sustain F#4 off"
+  },
+  {
+   "check": "piano_felt: repeated same key, HF score at re-strikes (attacks)",
+   "value": -2.88,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "piano_felt: repeated same key does not build up",
+   "value": 1.17,
+   "ok": true,
+   "limit": "< +2 dB vs 1st strike",
+   "info": ""
+  },
+  {
+   "check": "piano_felt: find_clicks in repeated-note passage (attacks count)",
+   "value": 0,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "piano_felt: 10-note ff chord peak",
+   "value": -1.4,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": "limiter GR 4.8 dB"
+  },
+  {
+   "check": "piano_felt: 10-note ff chord true peak",
+   "value": -1.38,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "piano_felt: limiter inactive, 4-note chord vel 100",
+   "value": 0.0,
+   "ok": true,
+   "limit": "0 dB GR",
+   "info": "peak -3.0 dBFS"
+  },
+  {
+   "check": "piano_felt: single note vel 127 peak, every 4th key",
+   "value": -4.34,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "piano_felt: repeated strikes differ (waveform correlation, max)",
+   "value": 0.641,
+   "ok": true,
+   "limit": "< 0.95",
+   "info": "per-strike allpass + EQ + brightness/level jitter"
+  },
+  {
+   "check": "piano_felt: repeated strikes keep the key's voice (partial balance rms, mean)",
+   "value": 0.46,
+   "ok": true,
+   "limit": "0.1..2 dB",
+   "info": "max 0.89"
+  },
+  {
+   "check": "piano_felt: render 2 min dense writing (960 notes)",
+   "value": 7.6,
+   "ok": true,
+   "limit": "< 30 s",
+   "info": "peak -1.6 dBFS, limiter GR 0.0 dB"
+  },
+  {
+   "check": "felt vs concert C2: brightness (HF share)",
+   "value": -34.5,
+   "ok": true,
+   "limit": "<= -6 dB",
+   "info": "centroid ratio 0.37; knock -18.6 dB"
+  },
+  {
+   "check": "felt vs concert C2: attack knock",
+   "value": -18.6,
+   "ok": true,
+   "limit": "<= -6 dB",
+   "info": ""
+  },
+  {
+   "check": "felt vs concert D3: brightness (HF share)",
+   "value": -25.6,
+   "ok": true,
+   "limit": "<= -6 dB",
+   "info": "centroid ratio 0.67; knock -11.9 dB"
+  },
+  {
+   "check": "felt vs concert D3: attack knock",
+   "value": -11.9,
+   "ok": true,
+   "limit": "<= -6 dB",
+   "info": ""
+  },
+  {
+   "check": "felt vs concert D4: brightness (HF share)",
+   "value": -22.9,
+   "ok": true,
+   "limit": "<= -6 dB",
+   "info": "centroid ratio 0.76; knock -14.2 dB"
+  },
+  {
+   "check": "felt vs concert D4: attack knock",
+   "value": -14.2,
+   "ok": true,
+   "limit": "<= -6 dB",
+   "info": ""
+  },
+  {
+   "check": "felt vs concert D5: brightness (HF share)",
+   "value": -24.5,
+   "ok": true,
+   "limit": "<= -6 dB",
+   "info": "centroid ratio 0.79; knock -18.3 dB"
+  },
+  {
+   "check": "felt vs concert D5: attack knock",
+   "value": -18.3,
+   "ok": true,
+   "limit": "<= -6 dB",
+   "info": ""
+  },
+  {
+   "check": "felt vs concert D6: brightness (HF share)",
+   "value": -21.0,
+   "ok": true,
+   "limit": "<= -6 dB",
+   "info": "centroid ratio 0.93; knock -23.4 dB"
+  },
+  {
+   "check": "felt vs concert D6: attack knock",
+   "value": -23.4,
+   "ok": true,
+   "limit": "<= -6 dB",
+   "info": ""
+  },
+  {
+   "check": "felt vs concert D7: brightness (HF share)",
+   "value": -13.8,
+   "ok": true,
+   "limit": "<= -6 dB",
+   "info": "centroid ratio 0.94; knock -35.9 dB"
+  },
+  {
+   "check": "felt vs concert D7: attack knock",
+   "value": -35.9,
+   "ok": true,
+   "limit": "<= -6 dB",
+   "info": ""
+  },
+  {
+   "check": "piano_kawai: recordings (VCSL Grand Piano, Kawai (CC0))",
+   "value": 193,
+   "ok": null,
+   "limit": "",
+   "info": "excluded 0; first partial moved on 0"
+  },
+  {
+   "check": "piano_kawai: pitch sustain A0",
+   "value": 0.16,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "harmonics"
+  },
+  {
+   "check": "piano_kawai: pitch sustain D1",
+   "value": -1.73,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "harmonics"
+  },
+  {
+   "check": "piano_kawai: pitch sustain G1",
+   "value": -1.93,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "harmonics"
+  },
+  {
+   "check": "piano_kawai: pitch sustain C2",
+   "value": -1.75,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "harmonics"
+  },
+  {
+   "check": "piano_kawai: pitch sustain F2",
+   "value": -2.5,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_kawai: pitch sustain A#2",
+   "value": -2.16,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_kawai: pitch sustain D#3",
+   "value": -2.5,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_kawai: pitch sustain G#3",
+   "value": -1.86,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_kawai: pitch sustain C#4",
+   "value": -0.18,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_kawai: pitch sustain F#4",
+   "value": 0.23,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_kawai: pitch sustain B4",
+   "value": 0.71,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_kawai: pitch sustain E5",
+   "value": 1.16,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_kawai: pitch sustain A5",
+   "value": 1.43,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_kawai: pitch sustain D6",
+   "value": 1.68,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_kawai: pitch sustain G6",
+   "value": 1.8,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_kawai: pitch sustain C7",
+   "value": 1.87,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_kawai: pitch sustain F7",
+   "value": 1.92,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_kawai: pitch sustain A#7",
+   "value": 1.97,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_kawai: pitch sustain C8",
+   "value": 1.96,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_kawai: pitch worst |cents|",
+   "value": 2.5,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "piano_kawai: loudness spread sustain",
+   "value": 4.62,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min A7 -24.1 / max F#6 -19.5"
+  },
+  {
+   "check": "piano_kawai: reference level sustain vel96",
+   "value": -20.3,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": ""
+  },
+  {
+   "check": "piano_kawai: dynamic range vel30->vel120",
+   "value": 20.77,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": ""
+  },
+  {
+   "check": "piano_kawai: peak ff (max polyphony)",
+   "value": -1.4,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "piano_kawai: true peak ff",
+   "value": -1.38,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "piano_kawai: peak ff single note",
+   "value": -6.09,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "piano_kawai: DC offset",
+   "value": 2.5982287490143872e-06,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": ""
+  },
+  {
+   "check": "piano_kawai: click at note-off sustain",
+   "value": -1.25,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "piano_kawai: onset HF score sustain",
+   "value": -25.74,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "piano_kawai: click at note-off staccato",
+   "value": -0.0,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "piano_kawai: release sustain: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "piano_kawai: release sustain: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "piano_kawai: release sustain: t60 (s)",
+   "value": 0.4,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "piano_kawai: deterministic (same seed, same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "piano_kawai: out-of-range note rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "piano_kawai: pitch all 88 keys, worst",
+   "value": -2.51,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "at D3 (measure_f0, vel 96)"
+  },
+  {
+   "check": "piano_kawai: bass keys A0..B2 harmonic-estimate pitch, worst",
+   "value": 4.2,
+   "ok": true,
+   "limit": "|c|<=9",
+   "info": "at G2; inharmonicity puts h2..h4 a few cents sharp of the fundamental"
+  },
+  {
+   "check": "piano_kawai: pitch at velocities 40 / 70 / 122, every 5th key, worst",
+   "value": -2.5,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "F2 vel 70"
+  },
+  {
+   "check": "piano_kawai: staccato pitch C3..C8 (centre of the first partial's strings), every key, worst",
+   "value": 4.81,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "at G#3; measure_f0's single peak: worst -8.0 at G3"
+  },
+  {
+   "check": "piano_kawai: staccato pitch A0..B2 on partials 2..4, every key, worst",
+   "value": 2.61,
+   "ok": true,
+   "limit": "|c|<=9",
+   "info": "at B2"
+  },
+  {
+   "check": "piano_kawai: staccato A0..B2, first-partial reading in 0.6 s, worst (not a pitch: see staccato_pitch)",
+   "value": -44.69,
+   "ok": null,
+   "limit": "",
+   "info": "at B0"
+  },
+  {
+   "check": "piano_kawai: loudness rises with velocity C2",
+   "value": 32.6,
+   "ok": true,
+   "limit": "monotone",
+   "info": "-49 -38 -32 -27 -24 -21 -19 -17 -17"
+  },
+  {
+   "check": "piano_kawai: brightness rises with velocity C2",
+   "value": 52.8,
+   "ok": true,
+   "limit": ">= 3 dB, top near max",
+   "info": "HF dB: -81 -69 -83 -62 -43 -39 -32 -30 -29"
+  },
+  {
+   "check": "piano_kawai: loudness rises with velocity D4",
+   "value": 32.7,
+   "ok": true,
+   "limit": "monotone",
+   "info": "-49 -38 -32 -27 -24 -21 -19 -17 -17"
+  },
+  {
+   "check": "piano_kawai: brightness rises with velocity D4",
+   "value": 39.6,
+   "ok": true,
+   "limit": ">= 3 dB, top near max",
+   "info": "HF dB: -61 -52 -49 -38 -29 -27 -24 -23 -22"
+  },
+  {
+   "check": "piano_kawai: loudness rises with velocity C6",
+   "value": 32.8,
+   "ok": true,
+   "limit": "monotone",
+   "info": "-49 -38 -32 -27 -24 -21 -19 -17 -16"
+  },
+  {
+   "check": "piano_kawai: brightness rises with velocity C6",
+   "value": 20.9,
+   "ok": true,
+   "limit": ">= 3 dB, top near max",
+   "info": "HF dB: -38 -36 -35 -29 -22 -21 -20 -18 -18"
+  },
+  {
+   "check": "piano_kawai: hand-over colour step, mean over 83 hand-overs (rms of the bands)",
+   "value": 0.9,
+   "ok": true,
+   "limit": "<= 2.5 dB",
+   "info": "worst band +4.5 dB at B4 vl2->vl3 at velocity 25"
+  },
+  {
+   "check": "piano_kawai: hand-over colour step, worst band",
+   "value": 4.52,
+   "ok": true,
+   "limit": "<= 8 dB",
+   "info": "B4 vl2->vl3 at velocity 25"
+  },
+  {
+   "check": "piano_kawai: hand-over loudness jump beside the velocity curve, worst",
+   "value": 0.09,
+   "ok": true,
+   "limit": "<= 1 dB",
+   "info": ""
+  },
+  {
+   "check": "piano_kawai: recordings per key (dynamic layers in use)",
+   "value": 2.91,
+   "ok": null,
+   "limit": "",
+   "info": "min 2, max 3"
+  },
+  {
+   "check": "piano_kawai: loudness never steps down with velocity (7 keys x 42 velocities)",
+   "value": 0,
+   "ok": true,
+   "limit": "0 steps down",
+   "info": "smallest step +0.00 dB"
+  },
+  {
+   "check": "piano_kawai: largest colour step between velocities 3 apart, 16..127 (any band)",
+   "value": 5.12,
+   "ok": true,
+   "limit": "<= 8 dB",
+   "info": "E1 velocity 43->46"
+  },
+  {
+   "check": "piano_kawai: velocity table C2 (LUFS at 16 32 48 64 80 96 112 127)",
+   "value": 31.4,
+   "ok": null,
+   "limit": "",
+   "info": "-48.0 -37.1 -30.7 -26.1 -22.7 -19.9 -18.1 -16.6"
+  },
+  {
+   "check": "piano_kawai: colour table C2 (dB above 3 kHz, same velocities)",
+   "value": 48.1,
+   "ok": null,
+   "limit": "",
+   "info": "-76.3 -88.8 -76.8 -52.6 -39.5 -36.0 -30.7 -28.3"
+  },
+  {
+   "check": "piano_kawai: velocity table C4 (LUFS at 16 32 48 64 80 96 112 127)",
+   "value": 31.5,
+   "ok": null,
+   "limit": "",
+   "info": "-48.1 -37.0 -30.7 -26.1 -22.7 -19.9 -18.1 -16.5"
+  },
+  {
+   "check": "piano_kawai: colour table C4 (dB above 3 kHz, same velocities)",
+   "value": 39.0,
+   "ok": null,
+   "limit": "",
+   "info": "-58.7 -51.5 -45.8 -30.2 -25.2 -23.2 -21.8 -19.7"
+  },
+  {
+   "check": "piano_kawai: velocity table C6 (LUFS at 16 32 48 64 80 96 112 127)",
+   "value": 31.7,
+   "ok": null,
+   "limit": "",
+   "info": "-48.1 -37.0 -30.7 -26.0 -22.7 -19.9 -18.1 -16.4"
+  },
+  {
+   "check": "piano_kawai: colour table C6 (dB above 3 kHz, same velocities)",
+   "value": 20.3,
+   "ok": null,
+   "limit": "",
+   "info": "-37.5 -35.9 -33.8 -25.1 -21.5 -20.4 -19.2 -17.2"
+  },
+  {
+   "check": "piano_kawai: loudness spread, every 2nd key, velocity 40",
+   "value": 4.34,
+   "ok": true,
+   "limit": "<= 9 dB",
+   "info": "median -33.6 LUFS, lowest A7, highest F5"
+  },
+  {
+   "check": "piano_kawai: loudness spread, all 88 keys, velocity 96",
+   "value": 4.38,
+   "ok": true,
+   "limit": "<= 6 dB",
+   "info": "median -19.9 LUFS, lowest A#7, highest C7"
+  },
+  {
+   "check": "piano_kawai: loudness spread, every 2nd key, velocity 120",
+   "value": 4.36,
+   "ok": true,
+   "limit": "<= 9 dB",
+   "info": "median -17.3 LUFS, lowest A7, highest C#7"
+  },
+  {
+   "check": "piano_kawai: loudness lost at the mixer's seat (pan -0.3, width 0.7), spread over 88 keys",
+   "value": 1.72,
+   "ok": true,
+   "limit": "<= 2.5 dB",
+   "info": "worst -2.08 dB"
+  },
+  {
+   "check": "piano_kawai: loudness lost in mono, worst key",
+   "value": -2.33,
+   "ok": true,
+   "limit": ">= -4 dB",
+   "info": "at G6"
+  },
+  {
+   "check": "piano_kawai: strike arrives (10 % of the peak above 400 Hz) at the same time on every key, spread (ms)",
+   "value": 4.54,
+   "ok": true,
+   "limit": "<= 5 ms",
+   "info": "median 2.66 ms"
+  },
+  {
+   "check": "piano_kawai: damper T60 bass > mid (s)",
+   "value": 1.57,
+   "ok": true,
+   "limit": "28 > 45 > 64, 81 < 28",
+   "info": "E1 0.59 A2 0.42 E4 0.37 A5 0.34"
+  },
+  {
+   "check": "piano_kawai: top octave undamped (rings on) T60 (s)",
+   "value": 1.15,
+   "ok": true,
+   "limit": "> 3x damped treble",
+   "info": ""
+  },
+  {
+   "check": "piano_kawai: tail fits A0 (end dBFS)",
+   "value": -200.0,
+   "ok": true,
+   "limit": "< -70 dBFS",
+   "info": "t60 0.51"
+  },
+  {
+   "check": "piano_kawai: no re-swell after note-off A0",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 4 dB",
+   "info": "50 ms envelope within 40 dB of note-off (core release_report: 0.0)"
+  },
+  {
+   "check": "piano_kawai: tail fits E7 (end dBFS)",
+   "value": -200.0,
+   "ok": true,
+   "limit": "< -70 dBFS",
+   "info": "t60 1.29"
+  },
+  {
+   "check": "piano_kawai: no re-swell after note-off E7",
+   "value": 0.68,
+   "ok": true,
+   "limit": "< 4 dB",
+   "info": "50 ms envelope within 40 dB of note-off (core release_report: 2.1)"
+  },
+  {
+   "check": "piano_kawai: tail fits C8 (end dBFS)",
+   "value": -200.0,
+   "ok": true,
+   "limit": "< -70 dBFS",
+   "info": "t60 1.32"
+  },
+  {
+   "check": "piano_kawai: no re-swell after note-off C8",
+   "value": 0.91,
+   "ok": true,
+   "limit": "< 4 dB",
+   "info": "50 ms envelope within 40 dB of note-off (core release_report: 6.4)"
+  },
+  {
+   "check": "piano_kawai: click score at scale note-offs, worst",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "piano_kawai: repeated same key, HF score at re-strikes (attacks)",
+   "value": -4.54,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "piano_kawai: repeated same key does not build up",
+   "value": 0.59,
+   "ok": true,
+   "limit": "< +2 dB vs 1st strike",
+   "info": ""
+  },
+  {
+   "check": "piano_kawai: find_clicks in repeated-note passage (attacks count)",
+   "value": 0,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "piano_kawai: 10-note ff chord peak",
+   "value": -1.4,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": "limiter GR 7.1 dB"
+  },
+  {
+   "check": "piano_kawai: 10-note ff chord true peak",
+   "value": -1.36,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "piano_kawai: limiter inactive, 4-note chord vel 100",
+   "value": 0.7633967894791442,
+   "ok": true,
+   "limit": "<= 1 dB GR",
+   "info": "peak -1.4 dBFS"
+  },
+  {
+   "check": "piano_kawai: single note vel 127 peak, every 4th key",
+   "value": -3.36,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "piano_kawai: limiter on a 4-note chord at velocity 100, 12 seeds, worst (dB)",
+   "value": 0.79,
+   "ok": true,
+   "limit": "median 0, worst <= 1 dB",
+   "info": "touched on 3 of 12 seeds"
+  },
+  {
+   "check": "piano_kawai: repeated strikes differ (waveform correlation, max)",
+   "value": 0.374,
+   "ok": true,
+   "limit": "< 0.95",
+   "info": "per-strike allpass + EQ + brightness/level jitter"
+  },
+  {
+   "check": "piano_kawai: repeated strikes keep the key's voice (partial balance rms, mean)",
+   "value": 0.43,
+   "ok": true,
+   "limit": "0.1..2 dB",
+   "info": "max 0.87"
+  },
+  {
+   "check": "piano_kawai: pedal ring between the partials C2 (dB re all, pedal 1)",
+   "value": -38.3,
+   "ok": true,
+   "limit": "rises with pedal, >= 3 dB over pedal 0",
+   "info": "pedal 0 / 0.5 / 1: -43.4 / -41.5 / -38.3"
+  },
+  {
+   "check": "piano_kawai: pedal ring between the partials C3 (dB re all, pedal 1)",
+   "value": -25.6,
+   "ok": true,
+   "limit": "rises with pedal, >= 3 dB over pedal 0",
+   "info": "pedal 0 / 0.5 / 1: -35.7 / -30.3 / -25.6"
+  },
+  {
+   "check": "piano_kawai: pedal ring between the partials C4 (dB re all, pedal 1)",
+   "value": -27.1,
+   "ok": true,
+   "limit": "rises with pedal, >= 3 dB over pedal 0",
+   "info": "pedal 0 / 0.5 / 1: -43.0 / -32.8 / -27.1"
+  },
+  {
+   "check": "piano_kawai: pedal ring between the partials C5 (dB re all, pedal 1)",
+   "value": -20.4,
+   "ok": true,
+   "limit": "rises with pedal, >= 3 dB over pedal 0",
+   "info": "pedal 0 / 0.5 / 1: -51.5 / -26.3 / -20.4"
+  },
+  {
+   "check": "piano_kawai: pedal ring between the partials C6 (dB re all, pedal 1)",
+   "value": -19.4,
+   "ok": true,
+   "limit": "rises with pedal, >= 3 dB over pedal 0",
+   "info": "pedal 0 / 0.5 / 1: -44.2 / -25.4 / -19.4"
+  },
+  {
+   "check": "piano_kawai: pedal ring adds little level (momentary max, worst key)",
+   "value": 0.05,
+   "ok": true,
+   "limit": "<= 1 dB",
+   "info": "at 1.5..2.5 s: +0.0 +0.1 +0.0 +0.1 +0.8"
+  },
+  {
+   "check": "piano_kawai: the damper stops the ring with the note (0.6..1.2 s after note-off, pedal 1 vs 0)",
+   "value": 0.08,
+   "ok": true,
+   "limit": "< 6 dB",
+   "info": "T60 after note-off 0.41 s vs 0.41 s"
+  },
+  {
+   "check": "piano_kawai: staccato has no ring (pedal ignored)",
+   "value": 1,
+   "ok": true,
+   "limit": "identical",
+   "info": ""
+  },
+  {
+   "check": "piano_kawai: the ring does not move the pitch (C4, pedal 1 vs 0)",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|c|<=1",
+   "info": ""
+  },
+  {
+   "check": "piano_kawai: same notes and seed, same samples",
+   "value": 1,
+   "ok": true,
+   "limit": "identical",
+   "info": ""
+  },
+  {
+   "check": "piano_kawai: another seed, another performance",
+   "value": 1,
+   "ok": true,
+   "limit": "differs",
+   "info": ""
+  },
+  {
+   "check": "piano_kawai: render 2 min dense writing (960 notes)",
+   "value": 10.1,
+   "ok": true,
+   "limit": "< 30 s",
+   "info": "peak -2.3 dBFS, limiter GR 0.0 dB"
+  },
+  {
+   "check": "piano_upright: recordings (Knight upright by Simon Dalzell: VCSL Upright Piano, Knight + VSCO 2 CE Keys/Upright Piano (CC0))",
+   "value": 158,
+   "ok": null,
+   "limit": "",
+   "info": "excluded 3; first partial moved on 16"
+  },
+  {
+   "check": "piano_upright: pitch sustain A0",
+   "value": -3.19,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_upright: pitch sustain D1",
+   "value": -0.5,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_upright: pitch sustain G1",
+   "value": -1.82,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_upright: pitch sustain C2",
+   "value": 3.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_upright: pitch sustain F2",
+   "value": -1.56,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_upright: pitch sustain A#2",
+   "value": -1.36,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_upright: pitch sustain D#3",
+   "value": 2.29,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_upright: pitch sustain G#3",
+   "value": -0.55,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_upright: pitch sustain C#4",
+   "value": -0.32,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_upright: pitch sustain F#4",
+   "value": 0.26,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_upright: pitch sustain B4",
+   "value": 0.75,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_upright: pitch sustain E5",
+   "value": 1.22,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_upright: pitch sustain A5",
+   "value": 1.44,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_upright: pitch sustain D6",
+   "value": 1.7,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_upright: pitch sustain G6",
+   "value": 1.81,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_upright: pitch sustain C7",
+   "value": 1.87,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_upright: pitch sustain F7",
+   "value": 1.88,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_upright: pitch sustain A#7",
+   "value": -2.5,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_upright: pitch sustain C8",
+   "value": 1.95,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "piano_upright: pitch worst |cents|",
+   "value": 3.19,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "piano_upright: loudness spread sustain",
+   "value": 5.52,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min C8 -25.0 / max F#6 -19.4"
+  },
+  {
+   "check": "piano_upright: reference level sustain vel96",
+   "value": -20.6,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": ""
+  },
+  {
+   "check": "piano_upright: dynamic range vel30->vel120",
+   "value": 18.43,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": ""
+  },
+  {
+   "check": "piano_upright: peak ff (max polyphony)",
+   "value": -1.4,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "piano_upright: true peak ff",
+   "value": -1.39,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "piano_upright: peak ff single note",
+   "value": -7.58,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "piano_upright: DC offset",
+   "value": 4.157211145594637e-05,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": ""
+  },
+  {
+   "check": "piano_upright: click at note-off sustain",
+   "value": 0.14,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "piano_upright: onset HF score sustain",
+   "value": -38.16,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "piano_upright: click at note-off staccato",
+   "value": -1.18,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "piano_upright: release sustain: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "piano_upright: release sustain: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "piano_upright: release sustain: t60 (s)",
+   "value": 0.85,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "piano_upright: deterministic (same seed, same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "piano_upright: out-of-range note rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "piano_upright: pitch all 88 keys, worst",
+   "value": -3.25,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "at A#0 (measure_f0, vel 96)"
+  },
+  {
+   "check": "piano_upright: bass keys A0..B2 harmonic-estimate pitch, worst",
+   "value": 4.2,
+   "ok": true,
+   "limit": "|c|<=9",
+   "info": "at A0; inharmonicity puts h2..h4 a few cents sharp of the fundamental"
+  },
+  {
+   "check": "piano_upright: pitch at velocities 40 / 70 / 122, every 5th key, worst",
+   "value": -3.2,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "A0 vel 70"
+  },
+  {
+   "check": "piano_upright: staccato pitch C3..C8 (centre of the first partial's strings), every key, worst",
+   "value": 4.46,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "at A#3; measure_f0's single peak: worst -5.5 at F#7"
+  },
+  {
+   "check": "piano_upright: staccato pitch A0..B2 on partials 2..4, every key, worst",
+   "value": -2.49,
+   "ok": true,
+   "limit": "|c|<=9",
+   "info": "at D#1"
+  },
+  {
+   "check": "piano_upright: staccato A0..B2, first-partial reading in 0.6 s, worst (not a pitch: see staccato_pitch)",
+   "value": 31.64,
+   "ok": null,
+   "limit": "",
+   "info": "at D#1"
+  },
+  {
+   "check": "piano_upright: loudness rises with velocity C2",
+   "value": 28.8,
+   "ok": true,
+   "limit": "monotone",
+   "info": "-46 -36 -30 -27 -24 -21 -19 -18 -17"
+  },
+  {
+   "check": "piano_upright: brightness rises with velocity C2",
+   "value": 47.8,
+   "ok": true,
+   "limit": ">= 3 dB, top near max",
+   "info": "HF dB: -93 -80 -126 -72 -65 -51 -47 -45 -45"
+  },
+  {
+   "check": "piano_upright: loudness rises with velocity D4",
+   "value": 28.8,
+   "ok": true,
+   "limit": "monotone",
+   "info": "-46 -36 -31 -27 -23 -21 -19 -18 -17"
+  },
+  {
+   "check": "piano_upright: brightness rises with velocity D4",
+   "value": 26.5,
+   "ok": true,
+   "limit": ">= 3 dB, top near max",
+   "info": "HF dB: -60 -79 -55 -51 -44 -37 -36 -34 -34"
+  },
+  {
+   "check": "piano_upright: loudness rises with velocity C6",
+   "value": 30.4,
+   "ok": true,
+   "limit": "monotone",
+   "info": "-47 -37 -31 -27 -23 -21 -19 -17 -17"
+  },
+  {
+   "check": "piano_upright: brightness rises with velocity C6",
+   "value": 11.8,
+   "ok": true,
+   "limit": ">= 3 dB, top near max",
+   "info": "HF dB: -46 -43 -40 -38 -37 -37 -37 -35 -34"
+  },
+  {
+   "check": "piano_upright: hand-over colour step, mean over 53 hand-overs (rms of the bands)",
+   "value": 1.07,
+   "ok": true,
+   "limit": "<= 2.5 dB",
+   "info": "worst band +5.0 dB at B4 vl2->vl3 at velocity 53"
+  },
+  {
+   "check": "piano_upright: hand-over colour step, worst band",
+   "value": 4.99,
+   "ok": true,
+   "limit": "<= 8 dB",
+   "info": "B4 vl2->vl3 at velocity 53"
+  },
+  {
+   "check": "piano_upright: hand-over loudness jump beside the velocity curve, worst",
+   "value": 0.1,
+   "ok": true,
+   "limit": "<= 1 dB",
+   "info": ""
+  },
+  {
+   "check": "piano_upright: recordings per key (dynamic layers in use)",
+   "value": 2.33,
+   "ok": null,
+   "limit": "",
+   "info": "min 1, max 3"
+  },
+  {
+   "check": "piano_upright: loudness never steps down with velocity (7 keys x 42 velocities)",
+   "value": 0,
+   "ok": true,
+   "limit": "0 steps down",
+   "info": "smallest step +0.00 dB"
+  },
+  {
+   "check": "piano_upright: largest colour step between velocities 3 apart, 16..127 (any band)",
+   "value": 5.19,
+   "ok": true,
+   "limit": "<= 8 dB",
+   "info": "E2 velocity 25->28"
+  },
+  {
+   "check": "piano_upright: velocity table C2 (LUFS at 16 32 48 64 80 96 112 127)",
+   "value": 27.8,
+   "ok": null,
+   "limit": "",
+   "info": "-44.7 -35.0 -29.4 -25.5 -22.4 -19.9 -18.3 -16.9"
+  },
+  {
+   "check": "piano_upright: colour table C2 (dB above 3 kHz, same velocities)",
+   "value": 42.9,
+   "ok": null,
+   "limit": "",
+   "info": "-87.6 -79.6 -110.0 -67.6 -59.7 -47.4 -46.0 -44.8"
+  },
+  {
+   "check": "piano_upright: velocity table C4 (LUFS at 16 32 48 64 80 96 112 127)",
+   "value": 27.7,
+   "ok": null,
+   "limit": "",
+   "info": "-44.6 -35.1 -29.6 -25.5 -22.3 -19.9 -18.3 -16.9"
+  },
+  {
+   "check": "piano_upright: colour table C4 (dB above 3 kHz, same velocities)",
+   "value": 12.6,
+   "ok": null,
+   "limit": "",
+   "info": "-59.5 -69.5 -73.0 -65.6 -54.5 -49.6 -48.4 -46.9"
+  },
+  {
+   "check": "piano_upright: velocity table C6 (LUFS at 16 32 48 64 80 96 112 127)",
+   "value": 29.3,
+   "ok": null,
+   "limit": "",
+   "info": "-46.0 -35.7 -29.7 -25.6 -22.4 -19.9 -18.2 -16.7"
+  },
+  {
+   "check": "piano_upright: colour table C6 (dB above 3 kHz, same velocities)",
+   "value": 11.2,
+   "ok": null,
+   "limit": "",
+   "info": "-45.5 -41.6 -39.0 -37.6 -36.9 -36.8 -35.7 -34.3"
+  },
+  {
+   "check": "piano_upright: loudness spread, every 2nd key, velocity 40",
+   "value": 4.94,
+   "ok": true,
+   "limit": "<= 9 dB",
+   "info": "median -32.1 LUFS, lowest B7, highest F4"
+  },
+  {
+   "check": "piano_upright: loudness spread, all 88 keys, velocity 96",
+   "value": 5.14,
+   "ok": true,
+   "limit": "<= 6 dB",
+   "info": "median -19.9 LUFS, lowest A#7, highest C#1"
+  },
+  {
+   "check": "piano_upright: loudness spread, every 2nd key, velocity 120",
+   "value": 5.42,
+   "ok": true,
+   "limit": "<= 9 dB",
+   "info": "median -17.5 LUFS, lowest B7, highest A6"
+  },
+  {
+   "check": "piano_upright: loudness lost at the mixer's seat (pan -0.3, width 0.7), spread over 88 keys",
+   "value": 1.58,
+   "ok": true,
+   "limit": "<= 2.5 dB",
+   "info": "worst -1.71 dB"
+  },
+  {
+   "check": "piano_upright: loudness lost in mono, worst key",
+   "value": -2.24,
+   "ok": true,
+   "limit": ">= -4 dB",
+   "info": "at A7"
+  },
+  {
+   "check": "piano_upright: strike arrives (10 % of the peak above 400 Hz) at the same time on every key, spread (ms)",
+   "value": 2.92,
+   "ok": true,
+   "limit": "<= 5 ms",
+   "info": "median 2.83 ms"
+  },
+  {
+   "check": "piano_upright: damper T60 bass > mid (s)",
+   "value": 2.63,
+   "ok": true,
+   "limit": "28 > 45 > 64, 81 < 28",
+   "info": "E1 1.90 A2 1.25 E4 0.72 A5 0.63"
+  },
+  {
+   "check": "piano_upright: top octave undamped (rings on) T60 (s)",
+   "value": 0.97,
+   "ok": true,
+   "limit": "> 1.3x damped treble",
+   "info": ""
+  },
+  {
+   "check": "piano_upright: tail fits A0 (end dBFS)",
+   "value": -200.0,
+   "ok": true,
+   "limit": "< -70 dBFS",
+   "info": "t60 2.15"
+  },
+  {
+   "check": "piano_upright: no re-swell after note-off A0",
+   "value": 0.66,
+   "ok": true,
+   "limit": "< 4 dB",
+   "info": "50 ms envelope within 40 dB of note-off (core release_report: 1.5)"
+  },
+  {
+   "check": "piano_upright: tail fits E7 (end dBFS)",
+   "value": -200.0,
+   "ok": true,
+   "limit": "< -70 dBFS",
+   "info": "t60 1.2"
+  },
+  {
+   "check": "piano_upright: no re-swell after note-off E7",
+   "value": 1.96,
+   "ok": true,
+   "limit": "< 4 dB",
+   "info": "50 ms envelope within 40 dB of note-off (core release_report: 5.2)"
+  },
+  {
+   "check": "piano_upright: tail fits C8 (end dBFS)",
+   "value": -200.0,
+   "ok": true,
+   "limit": "< -70 dBFS",
+   "info": "t60 1.2"
+  },
+  {
+   "check": "piano_upright: no re-swell after note-off C8",
+   "value": 1.92,
+   "ok": true,
+   "limit": "< 4 dB",
+   "info": "50 ms envelope within 40 dB of note-off (core release_report: 37.5)"
+  },
+  {
+   "check": "piano_upright: click score at scale note-offs, worst",
+   "value": 0.03,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "sustain F#6 off"
+  },
+  {
+   "check": "piano_upright: repeated same key, HF score at re-strikes (attacks)",
+   "value": -7.08,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "piano_upright: repeated same key does not build up",
+   "value": 0.19,
+   "ok": true,
+   "limit": "< +2 dB vs 1st strike",
+   "info": ""
+  },
+  {
+   "check": "piano_upright: find_clicks in repeated-note passage (attacks count)",
+   "value": 0,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "piano_upright: 10-note ff chord peak",
+   "value": -1.4,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": "limiter GR 8.0 dB"
+  },
+  {
+   "check": "piano_upright: 10-note ff chord true peak",
+   "value": -1.38,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "piano_upright: limiter inactive, 4-note chord vel 100",
+   "value": 0.0,
+   "ok": true,
+   "limit": "<= 1 dB GR",
+   "info": "peak -1.5 dBFS"
+  },
+  {
+   "check": "piano_upright: single note vel 127 peak, every 4th key",
+   "value": -3.58,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "piano_upright: limiter on a 4-note chord at velocity 100, 12 seeds, worst (dB)",
+   "value": 0.7,
+   "ok": true,
+   "limit": "median 0, worst <= 1 dB",
+   "info": "touched on 1 of 12 seeds"
+  },
+  {
+   "check": "piano_upright: repeated strikes differ (waveform correlation, max)",
+   "value": 0.468,
+   "ok": true,
+   "limit": "< 0.95",
+   "info": "per-strike allpass + EQ + brightness/level jitter"
+  },
+  {
+   "check": "piano_upright: repeated strikes keep the key's voice (partial balance rms, mean)",
+   "value": 0.54,
+   "ok": true,
+   "limit": "0.1..2 dB",
+   "info": "max 1.11"
+  },
+  {
+   "check": "piano_upright: pedal ring between the partials C2 (dB re all, pedal 1)",
+   "value": -25.2,
+   "ok": true,
+   "limit": "rises with pedal, >= 3 dB over pedal 0",
+   "info": "pedal 0 / 0.5 / 1: -32.3 / -29.3 / -25.2"
+  },
+  {
+   "check": "piano_upright: pedal ring between the partials C3 (dB re all, pedal 1)",
+   "value": -26.0,
+   "ok": true,
+   "limit": "rises with pedal, >= 3 dB over pedal 0",
+   "info": "pedal 0 / 0.5 / 1: -35.0 / -30.4 / -26.0"
+  },
+  {
+   "check": "piano_upright: pedal ring between the partials C4 (dB re all, pedal 1)",
+   "value": -26.6,
+   "ok": true,
+   "limit": "rises with pedal, >= 3 dB over pedal 0",
+   "info": "pedal 0 / 0.5 / 1: -36.0 / -31.2 / -26.6"
+  },
+  {
+   "check": "piano_upright: pedal ring between the partials C5 (dB re all, pedal 1)",
+   "value": -25.7,
+   "ok": true,
+   "limit": "rises with pedal, >= 3 dB over pedal 0",
+   "info": "pedal 0 / 0.5 / 1: -35.2 / -30.6 / -25.7"
+  },
+  {
+   "check": "piano_upright: pedal ring between the partials C6 (dB re all, pedal 1)",
+   "value": -22.4,
+   "ok": true,
+   "limit": "rises with pedal, >= 3 dB over pedal 0",
+   "info": "pedal 0 / 0.5 / 1: -32.8 / -27.2 / -22.4"
+  },
+  {
+   "check": "piano_upright: pedal ring adds little level (momentary max, worst key)",
+   "value": 0.14,
+   "ok": true,
+   "limit": "<= 1 dB",
+   "info": "at 1.5..2.5 s: +0.0 +0.0 +0.0 +0.0 +0.3"
+  },
+  {
+   "check": "piano_upright: the damper stops the ring with the note (0.6..1.2 s after note-off, pedal 1 vs 0)",
+   "value": 0.02,
+   "ok": true,
+   "limit": "< 6 dB",
+   "info": "T60 after note-off 1.33 s vs 1.34 s"
+  },
+  {
+   "check": "piano_upright: staccato has no ring (pedal ignored)",
+   "value": 1,
+   "ok": true,
+   "limit": "identical",
+   "info": ""
+  },
+  {
+   "check": "piano_upright: the ring does not move the pitch (C4, pedal 1 vs 0)",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|c|<=1",
+   "info": ""
+  },
+  {
+   "check": "piano_upright: same notes and seed, same samples",
+   "value": 1,
+   "ok": true,
+   "limit": "identical",
+   "info": ""
+  },
+  {
+   "check": "piano_upright: another seed, another performance",
+   "value": 1,
+   "ok": true,
+   "limit": "differs",
+   "info": ""
+  },
+  {
+   "check": "piano_upright: render 2 min dense writing (960 notes)",
+   "value": 11.9,
+   "ok": true,
+   "limit": "< 30 s",
+   "info": "peak -1.9 dBFS, limiter GR 0.0 dB"
+  },
+  {
+   "check": "piano_upright: honky 0 is the piano as it is",
+   "value": 1,
+   "ok": true,
+   "limit": "identical samples",
+   "info": ""
+  },
+  {
+   "check": "piano_upright: honky is deterministic (same seed, same sour strings)",
+   "value": 1,
+   "ok": true,
+   "limit": "identical samples",
+   "info": ""
+  },
+  {
+   "check": "piano_upright: honky_seed changes which strings are out",
+   "value": 0.1837,
+   "ok": true,
+   "limit": "differs",
+   "info": ""
+  },
+  {
+   "check": "piano_upright: honky spreads the unison strings (width of the first partial, cents, mean of 6 keys, honky 1)",
+   "value": 4.7,
+   "ok": true,
+   "limit": ">= 1 cent over honky 0",
+   "info": "honky 0 / 0.5 / 1 / 2: 2.0 / 3.1 / 4.7 / 8.8"
+  },
+  {
+   "check": "piano_upright: honky is adjustable (width at 0.5 < 1 < 2)",
+   "value": 8.78,
+   "ok": true,
+   "limit": "rising, 2 at least 1.5 x 1",
+   "info": ""
+  },
+  {
+   "check": "piano_upright: honky 1 makes the unisons beat (first partial against the same note in tune, swing dB)",
+   "value": 29.2,
+   "ok": true,
+   "limit": ">= 4 dB",
+   "info": "honky 0.5 / 1 / 2: 22.0 / 29.2 / 26.6"
+  },
+  {
+   "check": "piano_upright: honky 1, widest string per key (cents): median / max",
+   "value": 5.9,
+   "ok": null,
+   "limit": "",
+   "info": "max 10.4; 10 single-string bass keys only drift"
+  },
+  {
+   "check": "piano_upright: honky 1 keeps the level (16 keys, velocity 96, mean)",
+   "value": -0.38,
+   "ok": true,
+   "limit": "within +-2.5 dB",
+   "info": "min -2.01 max +0.83"
+  },
+  {
+   "check": "piano_upright: honky passage peak",
+   "value": -3.73,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "piano_concert: octave bands of the chord phrase (dB re sum; 125 250 500 1k 2k 4k 8k)",
+   "value": -13.4,
+   "ok": null,
+   "limit": "",
+   "info": "-17.3 -10.3 -3.5 -9.4 -13.4 -24.0 -43.1"
+  },
+  {
+   "check": "piano_kawai: octave bands of the chord phrase (dB re sum; 125 250 500 1k 2k 4k 8k)",
+   "value": -18.7,
+   "ok": null,
+   "limit": "",
+   "info": "-14.3 -10.1 -5.0 -9.7 -18.7 -33.5 -60.8"
+  },
+  {
+   "check": "piano_upright: octave bands of the chord phrase (dB re sum; 125 250 500 1k 2k 4k 8k)",
+   "value": -25.7,
+   "ok": null,
+   "limit": "",
+   "info": "-18.7 -5.9 -6.7 -14.9 -25.7 -46.7 -67.1"
+  },
+  {
+   "check": "kawai vs concert: another voice (largest octave-band difference)",
+   "value": 17.7,
+   "ok": true,
+   "limit": ">= 2 dB",
+   "info": "kawai - concert: +3.1 +0.2 -1.6 -0.3 -5.3 -9.5 -17.7"
+  },
+  {
+   "check": "upright vs grands: boxier (250 Hz..1 kHz against 2..8 kHz)",
+   "value": 22.7,
+   "ok": true,
+   "limit": ">= 3 dB over both grands",
+   "info": "concert 11.2, kawai 15.7"
+  },
+  {
+   "check": "sustain with the key held, s to -20 / -40 dB, mean of C3..G5 (the upright's is not the shorter one)",
+   "value": 5.82,
+   "ok": null,
+   "limit": "",
+   "info": "piano_concert 1.74 / 7.61; piano_kawai 1.25 / 5.86; piano_upright 1.52 / 5.82"
+  },
+  {
+   "check": "upright vs kawai: slower dampers in the bass (T60 after note-off, E1)",
+   "value": 1.9,
+   "ok": true,
+   "limit": "> kawai",
+   "info": "E1 A2 E4: piano_kawai 0.57 0.42 0.38; piano_upright 1.90 1.25 0.72"
+  },
+  {
+   "check": "total test time (s)",
+   "value": 181.9,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  }
+ ]
+}

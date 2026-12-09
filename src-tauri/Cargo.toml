@@ -1,0 +1,27 @@
+[package]
+name = "virtual-orchestra"
+version = "0.1.0"
+description = "The Virtual Orchestra's desktop shell: the visualizer in a window, the pieces' data over a range-serving protocol, the Python engine as a sidecar"
+edition = "2021"
+publish = false
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+# the replies to engine requests travel from the reader thread to the awaiting command
+tokio = { version = "1", features = ["sync", "time"] }
+
+[target.'cfg(windows)'.dependencies]
+# a job object holds the engine's whole process tree (src/engine/job.rs)
+windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_Security", "Win32_System_JobObjects", "Win32_System_Threading"] }
+
+[features]
+# A build that carries the built app (web-dist/) instead of loading the dev server: scripts/build.mjs sets it.
+custom-protocol = ["tauri/custom-protocol"]
+
+[profile.release]
+opt-level = 3

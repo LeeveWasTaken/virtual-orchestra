@@ -1,0 +1,456 @@
+{
+ "problems": [],
+ "checks": [
+  {
+   "check": "events.json is what score.py writes",
+   "pass": true,
+   "value": 3508
+  },
+  {
+   "check": "the score written twice gives the same events",
+   "pass": true,
+   "value": true
+  },
+  {
+   "check": "playability errors (every instrument's own problems())",
+   "pass": true,
+   "value": 0
+  },
+  {
+   "check": "bars",
+   "pass": true,
+   "value": 99
+  },
+  {
+   "check": "length of the music is 3 to 4 minutes",
+   "pass": true,
+   "value": 197.6568
+  },
+  {
+   "check": "the sections cover every bar once",
+   "pass": true,
+   "value": 11
+  },
+  {
+   "check": "two keys",
+   "pass": true,
+   "value": [
+    [
+     1,
+     "F major"
+    ],
+    [
+     76,
+     "G major"
+    ]
+   ]
+  },
+  {
+   "check": "one bar of 2/4 (bar 75)",
+   "pass": true,
+   "value": [
+    [
+     1,
+     4,
+     4
+    ],
+    [
+     75,
+     2,
+     4
+    ],
+    [
+     76,
+     4,
+     4
+    ]
+   ]
+  },
+  {
+   "check": "tempo map: intro, bossa, swing, last head, the end",
+   "pass": true,
+   "value": [
+    72,
+    76,
+    124,
+    126,
+    132
+   ]
+  },
+  {
+   "check": "harmony: a chord for every bar",
+   "pass": true,
+   "value": 122
+  },
+  {
+   "check": "piece.toml length_seconds is the music's length",
+   "pass": true,
+   "value": [
+    197.66,
+    197.6568
+   ]
+  },
+  {
+   "check": "tenor inside its keyed range Ab2-E5 (no altissimo)",
+   "pass": true,
+   "value": [
+    57.0,
+    76.0
+   ]
+  },
+  {
+   "check": "tenor: one note at a time",
+   "pass": true,
+   "value": 0.0
+  },
+  {
+   "check": "vibraphone on its own bars (A3 and up; F3-G#3 are the A3 bar played down)",
+   "pass": true,
+   "value": 60.0
+  },
+  {
+   "check": "bass at C1 or above (A0 and B0 are a string tuned down)",
+   "pass": true,
+   "value": 31.0
+  },
+  {
+   "check": "Rhodes under velocity 103 (where its bark sets in with a step)",
+   "pass": true,
+   "value": 94.99083277706269
+  },
+  {
+   "check": "brush taps under velocity 88 (where the kit's limiter starts on them)",
+   "pass": true,
+   "value": 59.5176315199209
+  },
+  {
+   "check": "tenor: never more than 9 s without a breath (a rest of 0.2 s or more)",
+   "pass": true,
+   "value": 8.35
+  },
+  {
+   "check": "one drummer: 0.6 s or more to change between brushes and sticks",
+   "pass": true,
+   "value": [
+    1.4,
+    1.89
+   ]
+  },
+  {
+   "check": "every guitar grip of four or more notes names its strings",
+   "pass": true,
+   "value": 0
+  },
+  {
+   "check": "every track plays in its sections and rests in the others",
+   "pass": true,
+   "value": 0
+  },
+  {
+   "check": "written arc, tenor: the heads rise (A1 < A2 < A3 < the last head)",
+   "pass": true,
+   "value": [
+    65.4,
+    69.7,
+    77.8,
+    96.6
+   ]
+  },
+  {
+   "check": "written arc, tenor: soft under the guitar in the bridge, loud in its solo, falling in the tag",
+   "pass": true,
+   "value": [
+    55.2,
+    85.6,
+    67.9
+   ]
+  },
+  {
+   "check": "written arc, accompaniment: the bridge is the soft place inside the head, the last head the loud one",
+   "pass": true,
+   "value": {
+    "C": 62.4,
+    "D": 64.7,
+    "E": 55.3,
+    "F": 67.8,
+    "J": 85.9,
+    "K": 58.7
+   }
+  },
+  {
+   "check": "orchestration: two players open the piece, the whole band of six plays the last head",
+   "pass": true,
+   "value": {
+    "A": 2,
+    "B": 4,
+    "C": 5,
+    "D": 6,
+    "E": 6,
+    "F": 6,
+    "G": 4,
+    "H": 5,
+    "I": 6,
+    "J": 6,
+    "K": 6
+   }
+  },
+  {
+   "check": "humanization present and under 12 ms on average, per track",
+   "pass": true,
+   "value": {
+    "guitar": 4.58,
+    "vibes": 5.64,
+    "bass": 3.71,
+    "brushes": 3.01,
+    "rhodes": 5.57,
+    "sax": 6.95,
+    "sticks": 3.18
+   }
+  }
+ ],
+ "events_sha256": "14a22abd91f4b7a064448419942c91e25bde5b6dad20692230dbd87c468751ad",
+ "playability": {
+  "notes": 3508,
+  "tracks": 7,
+  "problems": {}
+ },
+ "notes_per_section": {
+  "sax": {
+   "A": 0,
+   "B": 0,
+   "C": 28,
+   "D": 28,
+   "E": 5,
+   "F": 30,
+   "G": 2,
+   "H": 96,
+   "I": 16,
+   "J": 58,
+   "K": 22
+  },
+  "vibes": {
+   "A": 9,
+   "B": 0,
+   "C": 0,
+   "D": 12,
+   "E": 11,
+   "F": 30,
+   "G": 92,
+   "H": 0,
+   "I": 17,
+   "J": 58,
+   "K": 15
+  },
+  "guitar": {
+   "A": 33,
+   "B": 40,
+   "C": 80,
+   "D": 80,
+   "E": 41,
+   "F": 80,
+   "G": 128,
+   "H": 128,
+   "I": 20,
+   "J": 160,
+   "K": 57
+  },
+  "rhodes": {
+   "A": 0,
+   "B": 8,
+   "C": 47,
+   "D": 40,
+   "E": 40,
+   "F": 36,
+   "G": 0,
+   "H": 128,
+   "I": 12,
+   "J": 76,
+   "K": 49
+  },
+  "bass": {
+   "A": 0,
+   "B": 16,
+   "C": 32,
+   "D": 32,
+   "E": 24,
+   "F": 32,
+   "G": 68,
+   "H": 67,
+   "I": 5,
+   "J": 64,
+   "K": 26
+  },
+  "brushes": {
+   "A": 0,
+   "B": 52,
+   "C": 112,
+   "D": 134,
+   "E": 68,
+   "F": 187,
+   "G": 0,
+   "H": 0,
+   "I": 0,
+   "J": 0,
+   "K": 69
+  },
+  "sticks": {
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "E": 0,
+   "F": 0,
+   "G": 220,
+   "H": 230,
+   "I": 20,
+   "J": 236,
+   "K": 2
+  }
+ },
+ "written_dynamics": {
+  "sax_mean_velocity": {
+   "C": 65.4,
+   "D": 69.7,
+   "E": 55.2,
+   "F": 77.8,
+   "H": 85.6,
+   "J": 96.6,
+   "K": 67.9
+  },
+  "rhodes_and_bass_mean_velocity": {
+   "C": 62.4,
+   "D": 64.7,
+   "E": 55.3,
+   "F": 67.8,
+   "J": 85.9,
+   "K": 58.7
+  },
+  "players_per_section": {
+   "A": 2,
+   "B": 4,
+   "C": 5,
+   "D": 6,
+   "E": 6,
+   "F": 6,
+   "G": 4,
+   "H": 5,
+   "I": 6,
+   "J": 6,
+   "K": 6
+  }
+ },
+ "humanization_mean_ms": {
+  "guitar": 4.58,
+  "vibes": 5.64,
+  "bass": 3.71,
+  "brushes": 3.01,
+  "rhodes": 5.57,
+  "sax": 6.95,
+  "sticks": 3.18
+ },
+ "length_seconds": 197.6568,
+ "bars": 99,
+ "notes": 3508,
+ "sections": [
+  {
+   "letter": "A",
+   "title": "Intro",
+   "start_bar": 1,
+   "end_bar": 4,
+   "start_s": 0.0,
+   "end_s": 14.75,
+   "role": "intro"
+  },
+  {
+   "letter": "B",
+   "title": "Vamp",
+   "start_bar": 5,
+   "end_bar": 8,
+   "start_s": 15.2,
+   "end_s": 22.9419,
+   "role": "vamp"
+  },
+  {
+   "letter": "C",
+   "title": "Head A1",
+   "start_bar": 9,
+   "end_bar": 16,
+   "start_s": 22.9419,
+   "end_s": 38.4258,
+   "role": "head"
+  },
+  {
+   "letter": "D",
+   "title": "Head A2",
+   "start_bar": 17,
+   "end_bar": 24,
+   "start_s": 38.4258,
+   "end_s": 53.9097,
+   "role": "head"
+  },
+  {
+   "letter": "E",
+   "title": "Bridge",
+   "start_bar": 25,
+   "end_bar": 32,
+   "start_s": 53.9097,
+   "end_s": 69.3935,
+   "role": "bridge"
+  },
+  {
+   "letter": "F",
+   "title": "Head A3",
+   "start_bar": 33,
+   "end_bar": 40,
+   "start_s": 69.3935,
+   "end_s": 84.8175,
+   "role": "head"
+  },
+  {
+   "letter": "G",
+   "title": "Vibraphone solo",
+   "start_bar": 41,
+   "end_bar": 56,
+   "start_s": 84.8175,
+   "end_s": 113.9085,
+   "role": "solo"
+  },
+  {
+   "letter": "H",
+   "title": "Saxophone solo",
+   "start_bar": 57,
+   "end_bar": 72,
+   "start_s": 113.9085,
+   "end_s": 142.9994,
+   "role": "solo"
+  },
+  {
+   "letter": "I",
+   "title": "Break",
+   "start_bar": 73,
+   "end_bar": 75,
+   "start_s": 142.9994,
+   "end_s": 147.5448,
+   "role": "break"
+  },
+  {
+   "letter": "J",
+   "title": "Last head in G",
+   "start_bar": 76,
+   "end_bar": 91,
+   "start_s": 147.5448,
+   "end_s": 178.021,
+   "role": "climax"
+  },
+  {
+   "letter": "K",
+   "title": "Tag",
+   "start_bar": 92,
+   "end_bar": 99,
+   "start_s": 178.021,
+   "end_s": 197.6568,
+   "role": "outro"
+  }
+ ],
+ "ok": true
+}

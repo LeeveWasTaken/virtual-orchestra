@@ -1,0 +1,20 @@
+{
+  "name": "virtual-orchestra",
+  "description": "Compose, render and mix original music with the Virtual Orchestra: from one instrument to the full symphony orchestra and choir, written as Python scores and checked by measurement.",
+  "author": {
+    "name": "LeeveWasTaken"
+  },
+  "homepage": "https://github.com/LeeveWasTaken/virtual-orchestra",
+  "repository": "https://github.com/LeeveWasTaken/virtual-orchestra",
+  "license": "MIT",
+  "keywords": [
+    "music",
+    "composition",
+    "orchestra",
+    "orchestration",
+    "audio",
+    "sample-library",
+    "game-music"
+  ],
+  "skills": "./.claude/skills/"
+}

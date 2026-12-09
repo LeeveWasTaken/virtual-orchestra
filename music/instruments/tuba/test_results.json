@@ -1,0 +1,993 @@
+{
+ "name": "tuba",
+ "failures": 0,
+ "rows": [
+  {
+   "check": "pitch sustain D1",
+   "value": -2.05,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch sustain G1",
+   "value": 3.38,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch sustain C2",
+   "value": 0.77,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch sustain F2",
+   "value": -0.12,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch sustain A#2",
+   "value": 0.18,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch sustain D#3",
+   "value": 0.17,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch sustain G#3",
+   "value": -0.02,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch sustain C#4",
+   "value": 0.05,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch sustain F4",
+   "value": 0.16,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch legato D1",
+   "value": -2.05,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch legato G1",
+   "value": 3.38,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch legato C2",
+   "value": 0.77,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch legato F2",
+   "value": -0.12,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch legato A#2",
+   "value": 0.18,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch legato D#3",
+   "value": 0.17,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch legato G#3",
+   "value": -0.02,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch legato C#4",
+   "value": 0.05,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch legato F4",
+   "value": 0.16,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch marcato D1",
+   "value": 0.1,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch marcato G1",
+   "value": 3.85,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch marcato C2",
+   "value": -0.33,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch marcato F2",
+   "value": 0.59,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch marcato A#2",
+   "value": -0.03,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch marcato D#3",
+   "value": 0.08,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch marcato G#3",
+   "value": 0.05,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch marcato C#4",
+   "value": 0.05,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch marcato F4",
+   "value": 0.21,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch worst |cents|",
+   "value": 3.85,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "loudness spread sustain",
+   "value": 2.01,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min G#3 -21.6 / max D2 -19.6"
+  },
+  {
+   "check": "reference level sustain vel96",
+   "value": -19.94,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": ""
+  },
+  {
+   "check": "loudness spread legato",
+   "value": 2.01,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min G#3 -21.6 / max D2 -19.6"
+  },
+  {
+   "check": "dynamic range vel30->vel120",
+   "value": 20.23,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": ""
+  },
+  {
+   "check": "peak ff (max polyphony)",
+   "value": -5.05,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "true peak ff",
+   "value": -5.04,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "peak ff single note",
+   "value": -5.94,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "DC offset",
+   "value": 7.368262668546296e-06,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": ""
+  },
+  {
+   "check": "click at note-off sustain",
+   "value": -2.95,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "onset HF score sustain",
+   "value": -22.48,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "click at note-off legato",
+   "value": -2.95,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "onset HF score legato",
+   "value": -22.48,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "click at note-off marcato",
+   "value": -0.64,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "click at note-off staccato",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "click at legato junction t=1.0",
+   "value": -4.14,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "click at legato junction t=1.8",
+   "value": 0.3,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "release sustain: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "release sustain: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "release sustain: t60 (s)",
+   "value": 1.04,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "release legato: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "release legato: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "release legato: t60 (s)",
+   "value": 1.04,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "deterministic (same seed, same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "out-of-range note rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "pitch staccato D1 v96 (harmonic, 4 seeds)",
+   "value": 3.58,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "fundamental est. +0.7..+2.2 c"
+  },
+  {
+   "check": "pitch staccato D1 v45 (harmonic, 4 seeds)",
+   "value": 4.58,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "fundamental est. -1.4..+0.2 c"
+  },
+  {
+   "check": "pitch staccato G1 v96 (harmonic, 4 seeds)",
+   "value": -2.31,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "fundamental est. -24.1..-21.1 c"
+  },
+  {
+   "check": "pitch staccato G1 v45 (harmonic, 4 seeds)",
+   "value": -1.66,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "fundamental est. -26.4..-13.0 c"
+  },
+  {
+   "check": "pitch staccato C2 v96 (harmonic, 4 seeds)",
+   "value": -2.49,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "fundamental est. -21.5..-19.8 c"
+  },
+  {
+   "check": "pitch staccato C2 v45 (harmonic, 4 seeds)",
+   "value": -1.4,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "fundamental est. -28.6..-15.3 c"
+  },
+  {
+   "check": "pitch staccato F2 v96 (harmonic, 4 seeds)",
+   "value": -0.76,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "fundamental est. +16.3..+41.0 c"
+  },
+  {
+   "check": "pitch staccato F2 v45 (harmonic, 4 seeds)",
+   "value": -1.39,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "fundamental est. +8.4..+14.1 c"
+  },
+  {
+   "check": "pitch staccato A#2 v96 (harmonic, 4 seeds)",
+   "value": -1.41,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "fundamental est. +0.9..+9.2 c"
+  },
+  {
+   "check": "pitch staccato A#2 v45 (harmonic, 4 seeds)",
+   "value": -1.29,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "fundamental est. +1.5..+6.7 c"
+  },
+  {
+   "check": "pitch staccato D#3 v96 (harmonic, 4 seeds)",
+   "value": -1.32,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "fundamental est. -2.7..+1.0 c"
+  },
+  {
+   "check": "pitch staccato D#3 v45 (harmonic, 4 seeds)",
+   "value": -1.02,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "fundamental est. -7.3..-3.2 c"
+  },
+  {
+   "check": "pitch staccato G#3 v96 (harmonic, 4 seeds)",
+   "value": -1.67,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "fundamental est. -12.9..-8.2 c"
+  },
+  {
+   "check": "pitch staccato G#3 v45 (harmonic, 4 seeds)",
+   "value": -2.28,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "fundamental est. -11.3..+0.4 c"
+  },
+  {
+   "check": "pitch staccato C#4 v96 (harmonic, 4 seeds)",
+   "value": -1.19,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "fundamental est. -18.3..+8.7 c"
+  },
+  {
+   "check": "pitch staccato C#4 v45 (harmonic, 4 seeds)",
+   "value": -1.22,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "fundamental est. +8.3..+10.0 c"
+  },
+  {
+   "check": "pitch staccato F4 v96 (harmonic, 4 seeds)",
+   "value": -1.29,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "fundamental est. -18.7..+8.6 c"
+  },
+  {
+   "check": "pitch staccato F4 v45 (harmonic, 4 seeds)",
+   "value": -1.27,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "fundamental est. +8.4..+10.0 c"
+  },
+  {
+   "check": "pitch staccato worst |cents| (harmonic)",
+   "value": 4.58,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "low pitch D1: fundamental + period",
+   "value": 2.75,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "fund -2.1 (h1 -10 dB) period -2.7 | info: harm(2-4) -0.4 harmsum(1-8) -1.0"
+  },
+  {
+   "check": "low pitch E1: fundamental + period",
+   "value": 1.85,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "fund +0.2 (h1 -10 dB) period -1.9 | info: harm(2-4) -0.5 harmsum(1-8) -1.0"
+  },
+  {
+   "check": "low pitch F1: fundamental + period",
+   "value": 2.23,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "fund +1.6 (h1 -10 dB) period -2.2 | info: harm(2-4) -0.3 harmsum(1-8) -1.0"
+  },
+  {
+   "check": "low pitch G1: fundamental + period",
+   "value": 3.38,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "fund +3.4 (h1 -9 dB) period -2.4 | info: harm(2-4) +0.3 harmsum(1-8) -0.5"
+  },
+  {
+   "check": "low pitch A1: fundamental + period",
+   "value": 1.06,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "fund +0.7 (h1 -9 dB) period -1.1 | info: harm(2-4) -0.9 harmsum(1-8) -0.7"
+  },
+  {
+   "check": "low pitch A#1: fundamental + period",
+   "value": 1.0,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "fund +0.7 (h1 -9 dB) period -1.0 | info: harm(2-4) -0.9 harmsum(1-8) -0.7"
+  },
+  {
+   "check": "low pitch C2: fundamental + period",
+   "value": 0.87,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "fund +0.8 (h1 -9 dB) period -0.9 | info: harm(2-4) -1.0 harmsum(1-8) -1.0"
+  },
+  {
+   "check": "low pitch D2: fundamental + period",
+   "value": 0.59,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "fund +0.2 (h1 -4 dB) period -0.6 | info: harm(2-4) +0.2 harmsum(1-8) +0.2"
+  },
+  {
+   "check": "pitch sustain, core YIN cross-check (worst of 9 probes)",
+   "value": 1.49,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": ""
+  },
+  {
+   "check": "D1 pedal 8 s: every 1 s window in tune (period)",
+   "value": 3.41,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "range 4.4 c; harmonic estimate range 12.7 c"
+  },
+  {
+   "check": "loudness spread staccato",
+   "value": 3.3,
+   "ok": true,
+   "limit": "<= 6 dB",
+   "info": "min F2 -24.0 / max G#3 -20.7 / median -21.4"
+  },
+  {
+   "check": "loudness spread marcato",
+   "value": 1.96,
+   "ok": true,
+   "limit": "<= 6 dB",
+   "info": "min G#1 -20.0 / max F4 -18.0 / median -18.9"
+  },
+  {
+   "check": "peak vel127 any articulation/pitch",
+   "value": -3.3,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": "staccato F4"
+  },
+  {
+   "check": "timbre D1: centroid rises with velocity",
+   "value": 2.11,
+   "ok": true,
+   "limit": "monotone, ratio >= 1.4",
+   "info": "centroid 114/156/189/241 Hz; 300-1500 Hz share -16.5/-9.9/-7.4/-4.8 dB; LUFS -35.0/-26.9/-20.1/-15.3"
+  },
+  {
+   "check": "timbre D1: 300-1500 Hz share rises pp->ff",
+   "value": 11.69,
+   "ok": true,
+   "limit": ">= 4 dB",
+   "info": ""
+  },
+  {
+   "check": "timbre A#1: centroid rises with velocity",
+   "value": 2.4,
+   "ok": true,
+   "limit": "monotone, ratio >= 1.4",
+   "info": "centroid 186/190/350/446 Hz; 300-1500 Hz share -11.5/-11.6/-3.6/-2.2 dB; LUFS -36.2/-27.4/-19.8/-15.3"
+  },
+  {
+   "check": "timbre A#1: 300-1500 Hz share rises pp->ff",
+   "value": 9.3,
+   "ok": true,
+   "limit": ">= 4 dB",
+   "info": ""
+  },
+  {
+   "check": "timbre D2: centroid rises with velocity",
+   "value": 2.55,
+   "ok": true,
+   "limit": "monotone, ratio >= 1.4",
+   "info": "centroid 161/227/302/412 Hz; 300-1500 Hz share -14.5/-9.2/-4.8/-2.9 dB; LUFS -36.2/-27.4/-19.7/-15.4"
+  },
+  {
+   "check": "timbre D2: 300-1500 Hz share rises pp->ff",
+   "value": 11.62,
+   "ok": true,
+   "limit": ">= 4 dB",
+   "info": ""
+  },
+  {
+   "check": "timbre A#2: centroid rises with velocity",
+   "value": 2.71,
+   "ok": true,
+   "limit": "monotone, ratio >= 1.4",
+   "info": "centroid 174/237/371/471 Hz; 300-1500 Hz share -12.4/-6.2/-3.1/-1.7 dB; LUFS -36.2/-27.4/-19.7/-15.2"
+  },
+  {
+   "check": "timbre A#2: 300-1500 Hz share rises pp->ff",
+   "value": 10.72,
+   "ok": true,
+   "limit": ">= 4 dB",
+   "info": ""
+  },
+  {
+   "check": "timbre F3: centroid rises with velocity",
+   "value": 4.81,
+   "ok": true,
+   "limit": "monotone, ratio >= 1.4",
+   "info": "centroid 177/252/495/850 Hz; 300-1500 Hz share -19.3/-5.0/-3.3/-1.7 dB; LUFS -36.2/-27.4/-20.8/-15.3"
+  },
+  {
+   "check": "timbre F3: 300-1500 Hz share rises pp->ff",
+   "value": 17.59,
+   "ok": true,
+   "limit": ">= 4 dB",
+   "info": ""
+  },
+  {
+   "check": "timbre A#3: centroid rises with velocity",
+   "value": 1.38,
+   "ok": true,
+   "limit": "monotone, ratio >= 1.25",
+   "info": "centroid 239/247/311/330 Hz; 300-1500 Hz share -16.1/-12.8/-5.5/-4.7 dB; LUFS -36.2/-27.4/-21.7/-15.2"
+  },
+  {
+   "check": "timbre A#3: 300-1500 Hz share rises pp->ff",
+   "value": 11.35,
+   "ok": true,
+   "limit": ">= 4 dB",
+   "info": ""
+  },
+  {
+   "check": "timbre D4: centroid rises with velocity",
+   "value": 1.3,
+   "ok": true,
+   "limit": "monotone, ratio >= 1.25",
+   "info": "centroid 310/337/364/404 Hz; 300-1500 Hz share -12.1/-8.4/-6.8/-5.7 dB; LUFS -36.2/-27.4/-20.2/-15.2"
+  },
+  {
+   "check": "timbre D4: 300-1500 Hz share rises pp->ff",
+   "value": 6.38,
+   "ok": true,
+   "limit": ">= 4 dB",
+   "info": ""
+  },
+  {
+   "check": "crescendo F1 pp->ff: no level jumps",
+   "value": 2.67,
+   "ok": true,
+   "limit": "<= 3.49 dB",
+   "info": "constant-velocity steadiness 2.39 dB; range 20.2 dB, centroid 135 -> 271 Hz"
+  },
+  {
+   "check": "crescendo F2 pp->ff: no level jumps",
+   "value": 1.2,
+   "ok": true,
+   "limit": "<= 1.93 dB",
+   "info": "constant-velocity steadiness 0.83 dB; range 23.8 dB, centroid 185 -> 361 Hz"
+  },
+  {
+   "check": "crescendo F3 pp->ff: no level jumps",
+   "value": 1.03,
+   "ok": true,
+   "limit": "<= 2.22 dB",
+   "info": "constant-velocity steadiness 1.12 dB; range 17.8 dB, centroid 180 -> 671 Hz"
+  },
+  {
+   "check": "bands D1 v64: 30-80 / 80-150 / 150-400 / 400-1500 Hz (dB share)",
+   "value": "-6.4 / -3.3 / -6.1 / -12.3",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "bands D1 v110: 30-80 / 80-150 / 150-400 / 400-1500 Hz (dB share)",
+   "value": "-9.1 / -4.7 / -3.8 / -9.2",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "bands A1 v64: 30-80 / 80-150 / 150-400 / 400-1500 Hz (dB share)",
+   "value": "-10.7 / -5.5 / -2.3 / -14.3",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "bands A1 v110: 30-80 / 80-150 / 150-400 / 400-1500 Hz (dB share)",
+   "value": "-12.2 / -11.9 / -3.5 / -3.7",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "bands D2 v64: 30-80 / 80-150 / 150-400 / 400-1500 Hz (dB share)",
+   "value": "-5.5 / -16.4 / -2.4 / -9.4",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "bands D2 v110: 30-80 / 80-150 / 150-400 / 400-1500 Hz (dB share)",
+   "value": "-9.8 / -11.9 / -3.3 / -4.5",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "bands A2 v64: 30-80 / 80-150 / 150-400 / 400-1500 Hz (dB share)",
+   "value": "-36.0 / -5.9 / -1.5 / -13.6",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "bands A2 v110: 30-80 / 80-150 / 150-400 / 400-1500 Hz (dB share)",
+   "value": "-42.2 / -11.6 / -2.3 / -4.7",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "bands D3 v64: 30-80 / 80-150 / 150-400 / 400-1500 Hz (dB share)",
+   "value": "-36.8 / -1.2 / -13.8 / -7.1",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "bands D3 v110: 30-80 / 80-150 / 150-400 / 400-1500 Hz (dB share)",
+   "value": "-44.8 / -6.5 / -13.5 / -1.4",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "click legato junctions (8 intervals, worst)",
+   "value": 1.68,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "D2->F2"
+  },
+  {
+   "check": "12 s D1: loop seams, level dip",
+   "value": 3.02,
+   "ok": true,
+   "limit": "<= 6 dB under median",
+   "info": ""
+  },
+  {
+   "check": "12 s A#1: loop seams, level dip",
+   "value": 2.91,
+   "ok": true,
+   "limit": "<= 6 dB under median",
+   "info": ""
+  },
+  {
+   "check": "12 s D#2: loop seams, level dip",
+   "value": 1.94,
+   "ok": true,
+   "limit": "<= 6 dB under median",
+   "info": ""
+  },
+  {
+   "check": "12 s A#2: loop seams, level dip",
+   "value": 2.12,
+   "ok": true,
+   "limit": "<= 6 dB under median",
+   "info": ""
+  },
+  {
+   "check": "12 s D3: loop seams, level dip",
+   "value": 2.04,
+   "ok": true,
+   "limit": "<= 6 dB under median",
+   "info": ""
+  },
+  {
+   "check": "12 s F3: loop seams, level dip",
+   "value": 2.44,
+   "ok": true,
+   "limit": "<= 6 dB under median",
+   "info": ""
+  },
+  {
+   "check": "12 s A#3: loop seams, level dip",
+   "value": 1.34,
+   "ok": true,
+   "limit": "<= 6 dB under median",
+   "info": ""
+  },
+  {
+   "check": "12 s D4: loop seams, level dip",
+   "value": 2.03,
+   "ok": true,
+   "limit": "<= 6 dB under median",
+   "info": ""
+  },
+  {
+   "check": "12 s notes: isolated clicks (find_clicks)",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": ""
+  },
+  {
+   "check": "marcato attack crossfade: no click",
+   "value": 0.11,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "repeated D2 quarters: no clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": ""
+  },
+  {
+   "check": "repeated notes differ (waveform correlation)",
+   "value": 0.156,
+   "ok": true,
+   "limit": "< 0.9",
+   "info": ""
+  },
+  {
+   "check": "release F1: shape like the recorded endings",
+   "value": 0.27,
+   "ok": true,
+   "limit": "-20 dB at 0.35 s, -40 dB at 0.78 s (+-40%)",
+   "info": "-40 dB at 0.55 s"
+  },
+  {
+   "check": "release F2: shape like the recorded endings",
+   "value": 0.31,
+   "ok": true,
+   "limit": "-20 dB at 0.35 s, -40 dB at 0.78 s (+-40%)",
+   "info": "-40 dB at 0.64 s"
+  },
+  {
+   "check": "release A#3: shape like the recorded endings",
+   "value": 0.35,
+   "ok": true,
+   "limit": "-20 dB at 0.35 s, -40 dB at 0.78 s (+-40%)",
+   "info": "-40 dB at 0.68 s"
+  },
+  {
+   "check": "fundamental level continuous D1..F2 (max step between semitones)",
+   "value": 4.83,
+   "ok": true,
+   "limit": "<= 6 dB",
+   "info": "h1 rel. strongest: D1 -10 F1 -10 G#1 -9 B1 -9 D2 -4 F2 -1"
+  },
+  {
+   "check": "release staccato: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "release staccato: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "release marcato: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "release marcato: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "staccato 16th shorter than 8th",
+   "value": 0.203,
+   "ok": true,
+   "limit": "< 8th - 50 ms",
+   "info": "8th 0.318 s"
+  },
+  {
+   "check": "legato F2->Bb2: second note in tune",
+   "value": 1.47,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": ""
+  },
+  {
+   "check": "30 ms overlap accepted (humanised line)",
+   "value": true,
+   "ok": true,
+   "limit": "no problems",
+   "info": ""
+  },
+  {
+   "check": "500 ms overlap (two notes) rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "exciter: non-harmonic (aliased) energy, drive 1",
+   "value": -87.7,
+   "ok": true,
+   "limit": "< -80 dB and within 1 dB of the clean sine",
+   "info": "clean sine (analysis floor) -87.7 dB"
+  },
+  {
+   "check": "render 120 s dense line (cold instrument)",
+   "value": 5.21,
+   "ok": true,
+   "limit": "< 30 s",
+   "info": "384 notes"
+  },
+  {
+   "check": "dense line: peak",
+   "value": -3.45,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "dense line: safety guard never needed",
+   "value": 0,
+   "ok": true,
+   "limit": "0 notes",
+   "info": ""
+  },
+  {
+   "check": "total test time (s)",
+   "value": 23.7,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  }
+ ]
+}

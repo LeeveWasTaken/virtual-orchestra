@@ -1,0 +1,1645 @@
+{
+ "name": "solo_strings",
+ "failures": 0,
+ "rows": [
+  {
+   "check": "cello_solo: calibration.json was built by this conditioning code",
+   "value": "6b0cb42039ef",
+   "ok": true,
+   "limit": "solo_strings_calib.py",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: level tables present (sus, stroke, pizz)",
+   "value": [
+    "pizz",
+    "stroke",
+    "sus"
+   ],
+   "ok": true,
+   "limit": "solo_strings_levelcal.py",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: loudness spread sustain",
+   "value": 0.17,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min D#3 -20.3 / max A4 -20.1"
+  },
+  {
+   "check": "cello_solo: reference level sustain vel96",
+   "value": -20.22,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: loudness spread legato",
+   "value": 0.17,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min D#3 -20.3 / max A4 -20.1"
+  },
+  {
+   "check": "cello_solo: loudness spread tremolo",
+   "value": 0.85,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min A4 -21.0 / max F#5 -20.2"
+  },
+  {
+   "check": "cello_solo: dynamic range vel30->vel120",
+   "value": 19.6,
+   "ok": true,
+   "limit": ">= 15.0 dB",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: peak ff (max polyphony)",
+   "value": -5.38,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: true peak ff",
+   "value": -5.37,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: peak ff single note",
+   "value": -10.77,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: DC offset",
+   "value": 2.7221123510587673e-06,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: click at note-off sustain",
+   "value": 0.07,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: onset HF score sustain",
+   "value": -27.82,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "cello_solo: click at note-off legato",
+   "value": 0.07,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: onset HF score legato",
+   "value": -27.82,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "cello_solo: click at note-off tremolo",
+   "value": 0.07,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: onset HF score tremolo",
+   "value": -31.68,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "cello_solo: click at note-off staccato",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: click at note-off pizzicato",
+   "value": 0.69,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: click at legato junction t=1.0",
+   "value": -1.77,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: click at legato junction t=1.8",
+   "value": -6.03,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: release sustain: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: release sustain: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: release sustain: t60 (s)",
+   "value": 0.56,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: release legato: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: release legato: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: release legato: t60 (s)",
+   "value": 0.56,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: release tremolo: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: release tremolo: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: release tremolo: t60 (s)",
+   "value": 0.56,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: deterministic (same seed, same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: out-of-range note rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: pitch sustain: worst |cents| over 49 semitones",
+   "value": 1.46,
+   "ok": true,
+   "limit": "<= 5",
+   "info": "at G5; mean |c| 1.19, mean -1.19"
+  },
+  {
+   "check": "cello_solo: level sustain vel 96 at every semitone: worst distance from -20.0 LUFS",
+   "value": 0.97,
+   "ok": true,
+   "limit": "<= 1 dB",
+   "info": "at B2; spread 1.27 dB, median -19.77"
+  },
+  {
+   "check": "cello_solo: pitch staccato: worst |cents| over 49 semitones",
+   "value": 3.39,
+   "ok": true,
+   "limit": "<= 5",
+   "info": "at G#3; mean |c| 1.30, mean -1.21"
+  },
+  {
+   "check": "cello_solo: level staccato vel 96 at every semitone: worst distance from -21.5 LUFS",
+   "value": 0.36,
+   "ok": true,
+   "limit": "<= 1 dB",
+   "info": "at B4; spread 0.01 dB, median -21.14"
+  },
+  {
+   "check": "cello_solo: pitch pizzicato: worst |cents| over 39 semitones",
+   "value": 2.59,
+   "ok": true,
+   "limit": "<= 5",
+   "info": "at G#4; mean |c| 1.12, mean -1.12"
+  },
+  {
+   "check": "cello_solo: level pizzicato vel 96 at every semitone: worst distance from -23.0 LUFS",
+   "value": 0.37,
+   "ok": true,
+   "limit": "<= 1 dB",
+   "info": "at G#4; spread 0.01 dB, median -22.64"
+  },
+  {
+   "check": "cello_solo: pitch tremolo: worst |cents| over 49 semitones",
+   "value": 1.53,
+   "ok": true,
+   "limit": "<= 5",
+   "info": "at B5; mean |c| 0.61, mean -0.55"
+  },
+  {
+   "check": "cello_solo: level tremolo vel 96 at every semitone: spread",
+   "value": 1.73,
+   "ok": true,
+   "limit": "<= 4 dB",
+   "info": "median -20.04 LUFS"
+  },
+  {
+   "check": "cello_solo: every take the engine chose has its level row",
+   "value": 0,
+   "ok": true,
+   "limit": "0 missing",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: pitch at vel 40, 70, 124 (sustain, staccato) and after a slur: worst |cents|",
+   "value": 3.49,
+   "ok": true,
+   "limit": "<= 5",
+   "info": "C2 staccato vel 124"
+  },
+  {
+   "check": "cello_solo: velocity steps sustain: smallest loudness step over 13 velocities at every semitone",
+   "value": 0.99,
+   "ok": true,
+   "limit": "> 0 dB (never down)",
+   "info": "G3 vel 120->127"
+  },
+  {
+   "check": "cello_solo: dynamic range sustain vel 30 -> 120 at every semitone: smallest",
+   "value": 18.86,
+   "ok": true,
+   "limit": ">= 15 dB",
+   "info": "largest 20.7 dB; vel 127 reads -16.4..-15.3 LUFS"
+  },
+  {
+   "check": "cello_solo: velocity steps staccato: smallest loudness step over 13 velocities at every semitone",
+   "value": 1.01,
+   "ok": true,
+   "limit": "> 0 dB (never down)",
+   "info": "E3 vel 120->127"
+  },
+  {
+   "check": "cello_solo: dynamic range staccato vel 30 -> 120 at every semitone: smallest",
+   "value": 19.48,
+   "ok": true,
+   "limit": ">= 15 dB",
+   "info": "largest 19.5 dB; vel 127 reads -16.9..-16.9 LUFS"
+  },
+  {
+   "check": "cello_solo: velocity steps pizzicato: smallest loudness step over 13 velocities at every semitone",
+   "value": 0.5,
+   "ok": true,
+   "limit": "> 0 dB (never down)",
+   "info": "D#4 vel 120->127"
+  },
+  {
+   "check": "cello_solo: dynamic range pizzicato vel 30 -> 120 at every semitone: smallest",
+   "value": 17.72,
+   "ok": true,
+   "limit": ">= 15 dB",
+   "info": "largest 18.0 dB; vel 127 reads -20.7..-20.7 LUFS"
+  },
+  {
+   "check": "cello_solo: colour: largest step of the harmonics' centroid between velocities 4 apart (sustain)",
+   "value": 1.384,
+   "ok": true,
+   "limit": "<= x1.40",
+   "info": "F3 vel 96->100; median x1.010, 95 % of steps under x1.077"
+  },
+  {
+   "check": "cello_solo: colour: centroid at vel 120 / vel 40, smallest over the range",
+   "value": 1.23,
+   "ok": true,
+   "limit": "> 1 (louder is brighter)",
+   "info": "median x1.67"
+  },
+  {
+   "check": "cello_solo: colour from semitone to semitone (vel 84): step of the harmonics' centroid, median / 90 % / largest",
+   "value": "x1.11 / x1.27 / x2.43",
+   "ok": null,
+   "limit": "",
+   "info": "largest at A#3->B3"
+  },
+  {
+   "check": "cello_solo: staccato: time to within 3 dB of the peak, median (ms)",
+   "value": 41.2,
+   "ok": true,
+   "limit": "<= 60 ms",
+   "info": "slowest 60 ms"
+  },
+  {
+   "check": "cello_solo: pizzicato: time to within 3 dB of the peak, median (ms)",
+   "value": 7.5,
+   "ok": true,
+   "limit": "<= 60 ms",
+   "info": "slowest 28 ms"
+  },
+  {
+   "check": "cello_solo: run of short strokes (0.14 s every 0.16 s) at p / f / ff (vel 50 / 100 / 127), LUFS",
+   "value": "-30.2 / -18.5 / -14.6",
+   "ok": null,
+   "limit": "",
+   "info": "minus a held note of that velocity: +1.1 / +1.1 / +1.1 dB"
+  },
+  {
+   "check": "cello_solo: run of short strokes at ff reaches the ff mark (-17 LUFS), lowest of three registers",
+   "value": -15.16,
+   "ok": true,
+   "limit": ">= -17 LUFS",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: run of short strokes: f above p, ff above f",
+   "value": 3.95,
+   "ok": true,
+   "limit": "f - p > 6, ff - f > 2 dB",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: staccato: a 0.2 s stroke sounds longer than a 0.08 s one (time within 10 dB of the peak)",
+   "value": 0.122,
+   "ok": true,
+   "limit": "> 0.05 s",
+   "info": "0.120 s and 0.242 s"
+  },
+  {
+   "check": "cello_solo: vibrato off (params.vib 0): pitch movement of a held note, std",
+   "value": 0.09,
+   "ok": true,
+   "limit": "< 1.5 cents",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: vibrato on a long note: depth (cents, sine amplitude) / the measured target",
+   "value": 0.94,
+   "ok": true,
+   "limit": "0.7 .. 1.4",
+   "info": "11.9 cents at 5.03 Hz, target 12.6"
+  },
+  {
+   "check": "cello_solo: vibrato rate",
+   "value": 5.03,
+   "ok": true,
+   "limit": "4.6 .. 6.0 Hz",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: vibrato grows: depth in the first 0.4 s / after 1.2 s",
+   "value": 0.38,
+   "ok": true,
+   "limit": "< 0.8",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: vibrato on a short note (0.25 s): pitch range / twice the long note's depth",
+   "value": 0.03,
+   "ok": true,
+   "limit": "< 0.35 (little)",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: params.vib 1.5 deepens it",
+   "value": 1.5,
+   "ok": true,
+   "limit": "1.3 .. 1.7",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: vibrato is smaller at pp (vel 30) than at f (vel 90)",
+   "value": 0.67,
+   "ok": true,
+   "limit": "< 0.9",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: vibrato moves the harmonics' levels: swing per harmonic (dB, median of h2..h10), three notes",
+   "value": 1.46,
+   "ok": true,
+   "limit": "1.2 .. 3.5 dB (TinySOL's players: 1.2 .. 3.2)",
+   "info": "1.6 1.1 1.7; without vibrato 0.4"
+  },
+  {
+   "check": "cello_solo: clicks at junctions: steps",
+   "value": -2.27,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: clicks at junctions: leaps",
+   "value": -2.42,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: clicks at junctions: repeated",
+   "value": -1.72,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: clicks at junctions: portamento",
+   "value": -3.07,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: clicks at junctions: fast 16ths",
+   "value": 0.2,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: clicks at junctions: double stops",
+   "value": -2.36,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: clicks at junctions: tremolo",
+   "value": -17.87,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: clicks at junctions: detached",
+   "value": 0.28,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: worst junction click score",
+   "value": 0.28,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: a swell through every recorded dynamic: isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "7 takes in turn: p mp mf f mf mp p"
+  },
+  {
+   "check": "cello_solo: the same swell without vibrato: largest fall of the 100 ms loudness while it rises",
+   "value": 0.58,
+   "ok": true,
+   "limit": "< 1.5 dB",
+   "info": "with vibrato the level swings with the pitch, as measured on the players (section 6)"
+  },
+  {
+   "check": "cello_solo: legato: mean level dip at junctions - inside notes",
+   "value": 0.51,
+   "ok": true,
+   "limit": "< 1.5 dB",
+   "info": "junction 1.1, inside 0.6 dB"
+  },
+  {
+   "check": "cello_solo: legato: mean level bump at junctions - inside notes",
+   "value": -0.32,
+   "ok": true,
+   "limit": "< 1.5 dB",
+   "info": "junction 0.5, inside 0.8 dB"
+  },
+  {
+   "check": "cello_solo: legato: worst dip at a junction",
+   "value": 2.67,
+   "ok": true,
+   "limit": "< 5 dB (no gap)",
+   "info": "inside notes worst 2.0 dB"
+  },
+  {
+   "check": "cello_solo: legato: new pitch reached 80 ms after the note start (worst, incl. vibrato)",
+   "value": 1.31,
+   "ok": true,
+   "limit": "< 15 cents",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: 20 s sustain F2: short-term loudness range",
+   "value": 0.49,
+   "ok": true,
+   "limit": "<= 2 dB",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: 20 s sustain F2: clicks at the seams",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: 20 s sustain F2: pitch of the extended part",
+   "value": 0.31,
+   "ok": true,
+   "limit": "|c| <= 5",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: 20 s sustain G4: short-term loudness range",
+   "value": 0.32,
+   "ok": true,
+   "limit": "<= 2 dB",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: 20 s sustain G4: clicks at the seams",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: 20 s sustain G4: pitch of the extended part",
+   "value": 0.22,
+   "ok": true,
+   "limit": "|c| <= 5",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: release staccato (lowest note, vel 127): tail reaches silence",
+   "value": -240.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: release staccato: no re-swell (50 ms envelope)",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: release pizzicato (lowest note, vel 127): tail reaches silence",
+   "value": -240.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: release pizzicato: no re-swell (50 ms envelope)",
+   "value": 0.23,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: peak of a double stop at vel 127, sustain",
+   "value": -5.99,
+   "ok": true,
+   "limit": "< -1 dBFS, TP < -0.5",
+   "info": "TP -6.0"
+  },
+  {
+   "check": "cello_solo: peak of one note at vel 127, sustain",
+   "value": -8.63,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: peak of a double stop at vel 127, tremolo",
+   "value": -5.71,
+   "ok": true,
+   "limit": "< -1 dBFS, TP < -0.5",
+   "info": "TP -5.7"
+  },
+  {
+   "check": "cello_solo: peak of one note at vel 127, tremolo",
+   "value": -8.1,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: peak of a double stop at vel 127, staccato",
+   "value": -5.09,
+   "ok": true,
+   "limit": "< -1 dBFS, TP < -0.5",
+   "info": "TP -5.1"
+  },
+  {
+   "check": "cello_solo: peak of one note at vel 127, staccato",
+   "value": -6.72,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: peak of a double stop at vel 127, pizzicato",
+   "value": -3.6,
+   "ok": true,
+   "limit": "< -1 dBFS, TP < -0.5",
+   "info": "TP -3.6"
+  },
+  {
+   "check": "cello_solo: peak of one note at vel 127, pizzicato",
+   "value": -6.0,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: repeated sustain notes: no take twice in a row, at every semitone; fewest different takes",
+   "value": 2,
+   "ok": true,
+   "limit": ">= 2",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: repeated staccato notes: no take twice in a row, at every semitone; fewest different takes",
+   "value": 3,
+   "ok": true,
+   "limit": ">= 2",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: repeated pizzicato notes: no take twice in a row, at every semitone; fewest different takes",
+   "value": 4,
+   "ok": true,
+   "limit": ">= 2",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: tremolo: stroke rate (peak of the envelope spectrum)",
+   "value": 12.5,
+   "ok": true,
+   "limit": "12.5 +- 1.5 /s",
+   "info": "envelope swings 7.8 dB (5..95 %)"
+  },
+  {
+   "check": "cello_solo: tremolo against a held note of the same velocity, three registers",
+   "value": -0.34,
+   "ok": true,
+   "limit": "within 3 dB",
+   "info": "-0.3 -0.4 -0.3"
+  },
+  {
+   "check": "cello_solo: reject sustain B1",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: reject sustain C#6",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: reject pizzicato D#5",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: reject staccato C#6",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: reject a three-note chord (two strings at once at most)",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: reject an articulation it does not have (marcato)",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: render one minute of dense writing (s)",
+   "value": 1.1,
+   "ok": true,
+   "limit": "< 30 s",
+   "info": "272 notes, peak -9.6 dBFS"
+  },
+  {
+   "check": "cello_solo: dense writing: isolated HF spikes found (bow changes and plucks included)",
+   "value": 0,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: deterministic (fresh instances, same seed)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: another seed gives another performance",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: both channels alike (mono sources, centred)",
+   "value": 0.0,
+   "ok": true,
+   "limit": "identical",
+   "info": ""
+  },
+  {
+   "check": "cello_solo: test run time (s)",
+   "value": 74.3,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: calibration.json was built by this conditioning code",
+   "value": "6b0cb42039ef",
+   "ok": true,
+   "limit": "solo_strings_calib.py",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: level tables present (sus, stroke, pizz)",
+   "value": [
+    "pizz",
+    "stroke",
+    "sus"
+   ],
+   "ok": true,
+   "limit": "solo_strings_levelcal.py",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: loudness spread sustain",
+   "value": 0.1,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min A3 -20.3 / max C5 -20.2"
+  },
+  {
+   "check": "viola_solo: reference level sustain vel96",
+   "value": -20.24,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: loudness spread legato",
+   "value": 0.1,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min A3 -20.3 / max C5 -20.2"
+  },
+  {
+   "check": "viola_solo: loudness spread tremolo",
+   "value": 1.35,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min A6 -21.5 / max D#3 -20.1"
+  },
+  {
+   "check": "viola_solo: dynamic range vel30->vel120",
+   "value": 19.54,
+   "ok": true,
+   "limit": ">= 15.0 dB",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: peak ff (max polyphony)",
+   "value": -7.46,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: true peak ff",
+   "value": -7.45,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: peak ff single note",
+   "value": -12.83,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: DC offset",
+   "value": 1.4797990453315785e-07,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: click at note-off sustain",
+   "value": 0.54,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: onset HF score sustain",
+   "value": -50.14,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "viola_solo: click at note-off legato",
+   "value": 0.54,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: onset HF score legato",
+   "value": -50.14,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "viola_solo: click at note-off tremolo",
+   "value": 0.37,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: onset HF score tremolo",
+   "value": -26.0,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "viola_solo: click at note-off staccato",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: click at note-off pizzicato",
+   "value": -5.87,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: click at legato junction t=1.0",
+   "value": -2.23,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: click at legato junction t=1.8",
+   "value": -0.61,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: release sustain: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: release sustain: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: release sustain: t60 (s)",
+   "value": 0.77,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: release legato: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: release legato: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: release legato: t60 (s)",
+   "value": 0.77,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: release tremolo: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: release tremolo: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: release tremolo: t60 (s)",
+   "value": 0.77,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: deterministic (same seed, same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: out-of-range note rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: pitch sustain: worst |cents| over 46 semitones",
+   "value": 1.58,
+   "ok": true,
+   "limit": "<= 5",
+   "info": "at A6; mean |c| 1.08, mean -1.08"
+  },
+  {
+   "check": "viola_solo: level sustain vel 96 at every semitone: worst distance from -20.0 LUFS",
+   "value": 0.5,
+   "ok": true,
+   "limit": "<= 1 dB",
+   "info": "at C#6; spread 0.65 dB, median -19.76"
+  },
+  {
+   "check": "viola_solo: pitch staccato: worst |cents| over 46 semitones",
+   "value": 2.8,
+   "ok": true,
+   "limit": "<= 5",
+   "info": "at G#6; mean |c| 1.15, mean -1.12"
+  },
+  {
+   "check": "viola_solo: level staccato vel 96 at every semitone: worst distance from -21.5 LUFS",
+   "value": 0.36,
+   "ok": true,
+   "limit": "<= 1 dB",
+   "info": "at F5; spread 0.05 dB, median -21.15"
+  },
+  {
+   "check": "viola_solo: pitch pizzicato: worst |cents| over 39 semitones",
+   "value": 2.05,
+   "ok": true,
+   "limit": "<= 5",
+   "info": "at B5; mean |c| 1.11, mean -1.11"
+  },
+  {
+   "check": "viola_solo: level pizzicato vel 96 at every semitone: worst distance from -23.0 LUFS",
+   "value": 0.36,
+   "ok": true,
+   "limit": "<= 1 dB",
+   "info": "at D4; spread 0.01 dB, median -22.64"
+  },
+  {
+   "check": "viola_solo: pitch tremolo: worst |cents| over 46 semitones",
+   "value": 1.86,
+   "ok": true,
+   "limit": "<= 5",
+   "info": "at G6; mean |c| 0.85, mean -0.85"
+  },
+  {
+   "check": "viola_solo: level tremolo vel 96 at every semitone: spread",
+   "value": 2.2,
+   "ok": true,
+   "limit": "<= 4 dB",
+   "info": "median -20.18 LUFS"
+  },
+  {
+   "check": "viola_solo: every take the engine chose has its level row",
+   "value": 0,
+   "ok": true,
+   "limit": "0 missing",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: pitch at vel 40, 70, 124 (sustain, staccato) and after a slur: worst |cents|",
+   "value": 1.47,
+   "ok": true,
+   "limit": "<= 5",
+   "info": "A6 vel 70"
+  },
+  {
+   "check": "viola_solo: velocity steps sustain: smallest loudness step over 13 velocities at every semitone",
+   "value": 1.0,
+   "ok": true,
+   "limit": "> 0 dB (never down)",
+   "info": "F5 vel 120->127"
+  },
+  {
+   "check": "viola_solo: dynamic range sustain vel 30 -> 120 at every semitone: smallest",
+   "value": 19.31,
+   "ok": true,
+   "limit": ">= 15 dB",
+   "info": "largest 20.4 dB; vel 127 reads -15.8..-15.1 LUFS"
+  },
+  {
+   "check": "viola_solo: velocity steps staccato: smallest loudness step over 13 velocities at every semitone",
+   "value": 1.01,
+   "ok": true,
+   "limit": "> 0 dB (never down)",
+   "info": "A6 vel 120->127"
+  },
+  {
+   "check": "viola_solo: dynamic range staccato vel 30 -> 120 at every semitone: smallest",
+   "value": 19.48,
+   "ok": true,
+   "limit": ">= 15 dB",
+   "info": "largest 19.5 dB; vel 127 reads -16.9..-16.9 LUFS"
+  },
+  {
+   "check": "viola_solo: velocity steps pizzicato: smallest loudness step over 13 velocities at every semitone",
+   "value": 0.5,
+   "ok": true,
+   "limit": "> 0 dB (never down)",
+   "info": "D#5 vel 120->127"
+  },
+  {
+   "check": "viola_solo: dynamic range pizzicato vel 30 -> 120 at every semitone: smallest",
+   "value": 17.75,
+   "ok": true,
+   "limit": ">= 15 dB",
+   "info": "largest 18.0 dB; vel 127 reads -20.7..-20.7 LUFS"
+  },
+  {
+   "check": "viola_solo: colour: largest step of the harmonics' centroid between velocities 4 apart (sustain)",
+   "value": 1.165,
+   "ok": true,
+   "limit": "<= x1.40",
+   "info": "A3 vel 48->52; median x1.011, 95 % of steps under x1.057"
+  },
+  {
+   "check": "viola_solo: colour: centroid at vel 120 / vel 40, smallest over the range",
+   "value": 1.01,
+   "ok": true,
+   "limit": "> 1 (louder is brighter)",
+   "info": "median x1.35"
+  },
+  {
+   "check": "viola_solo: colour from semitone to semitone (vel 84): step of the harmonics' centroid, median / 90 % / largest",
+   "value": "x1.20 / x1.67 / x2.22",
+   "ok": null,
+   "limit": "",
+   "info": "largest at F#4->G4"
+  },
+  {
+   "check": "viola_solo: staccato: time to within 3 dB of the peak, median (ms)",
+   "value": 40.0,
+   "ok": true,
+   "limit": "<= 60 ms",
+   "info": "slowest 72 ms"
+  },
+  {
+   "check": "viola_solo: pizzicato: time to within 3 dB of the peak, median (ms)",
+   "value": 5.0,
+   "ok": true,
+   "limit": "<= 60 ms",
+   "info": "slowest 12 ms"
+  },
+  {
+   "check": "viola_solo: run of short strokes (0.14 s every 0.16 s) at p / f / ff (vel 50 / 100 / 127), LUFS",
+   "value": "-31.2 / -19.2 / -15.3",
+   "ok": null,
+   "limit": "",
+   "info": "minus a held note of that velocity: +0.1 / +0.4 / +0.4 dB"
+  },
+  {
+   "check": "viola_solo: run of short strokes at ff reaches the ff mark (-17 LUFS), lowest of three registers",
+   "value": -15.46,
+   "ok": true,
+   "limit": ">= -17 LUFS",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: run of short strokes: f above p, ff above f",
+   "value": 3.94,
+   "ok": true,
+   "limit": "f - p > 6, ff - f > 2 dB",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: staccato: a 0.2 s stroke sounds longer than a 0.08 s one (time within 10 dB of the peak)",
+   "value": 0.122,
+   "ok": true,
+   "limit": "> 0.05 s",
+   "info": "0.117 s and 0.240 s"
+  },
+  {
+   "check": "viola_solo: vibrato off (params.vib 0): pitch movement of a held note, std",
+   "value": 0.37,
+   "ok": true,
+   "limit": "< 1.5 cents",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: vibrato on a long note: depth (cents, sine amplitude) / the measured target",
+   "value": 0.94,
+   "ok": true,
+   "limit": "0.7 .. 1.4",
+   "info": "9.6 cents at 5.22 Hz, target 10.1"
+  },
+  {
+   "check": "viola_solo: vibrato rate",
+   "value": 5.22,
+   "ok": true,
+   "limit": "4.6 .. 6.0 Hz",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: vibrato grows: depth in the first 0.4 s / after 1.2 s",
+   "value": 0.42,
+   "ok": true,
+   "limit": "< 0.8",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: vibrato on a short note (0.25 s): pitch range / twice the long note's depth",
+   "value": 0.03,
+   "ok": true,
+   "limit": "< 0.35 (little)",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: params.vib 1.5 deepens it",
+   "value": 1.49,
+   "ok": true,
+   "limit": "1.3 .. 1.7",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: vibrato is smaller at pp (vel 30) than at f (vel 90)",
+   "value": 0.58,
+   "ok": true,
+   "limit": "< 0.9",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: vibrato moves the harmonics' levels: swing per harmonic (dB, median of h2..h10), three notes",
+   "value": 1.75,
+   "ok": true,
+   "limit": "1.2 .. 3.5 dB (TinySOL's players: 1.2 .. 3.2)",
+   "info": "1.1 1.8 2.4; without vibrato 0.3"
+  },
+  {
+   "check": "viola_solo: clicks at junctions: steps",
+   "value": -2.49,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: clicks at junctions: leaps",
+   "value": -0.16,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: clicks at junctions: repeated",
+   "value": -0.93,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: clicks at junctions: portamento",
+   "value": -1.16,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: clicks at junctions: fast 16ths",
+   "value": -1.19,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: clicks at junctions: double stops",
+   "value": -0.97,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: clicks at junctions: tremolo",
+   "value": -16.78,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: clicks at junctions: detached",
+   "value": -0.09,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: worst junction click score",
+   "value": 0.0,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: a swell through every recorded dynamic: isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "5 takes in turn: pp mf ff mf pp"
+  },
+  {
+   "check": "viola_solo: the same swell without vibrato: largest fall of the 100 ms loudness while it rises",
+   "value": 0.32,
+   "ok": true,
+   "limit": "< 1.5 dB",
+   "info": "with vibrato the level swings with the pitch, as measured on the players (section 6)"
+  },
+  {
+   "check": "viola_solo: legato: mean level dip at junctions - inside notes",
+   "value": 0.27,
+   "ok": true,
+   "limit": "< 1.5 dB",
+   "info": "junction 0.9, inside 0.6 dB"
+  },
+  {
+   "check": "viola_solo: legato: mean level bump at junctions - inside notes",
+   "value": 0.05,
+   "ok": true,
+   "limit": "< 1.5 dB",
+   "info": "junction 0.7, inside 0.6 dB"
+  },
+  {
+   "check": "viola_solo: legato: worst dip at a junction",
+   "value": 3.12,
+   "ok": true,
+   "limit": "< 5 dB (no gap)",
+   "info": "inside notes worst 1.6 dB"
+  },
+  {
+   "check": "viola_solo: legato: new pitch reached 80 ms after the note start (worst, incl. vibrato)",
+   "value": 1.47,
+   "ok": true,
+   "limit": "< 15 cents",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: 20 s sustain F3: short-term loudness range",
+   "value": 0.24,
+   "ok": true,
+   "limit": "<= 2 dB",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: 20 s sustain F3: clicks at the seams",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: 20 s sustain F3: pitch of the extended part",
+   "value": 0.31,
+   "ok": true,
+   "limit": "|c| <= 5",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: 20 s sustain F5: short-term loudness range",
+   "value": 0.24,
+   "ok": true,
+   "limit": "<= 2 dB",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: 20 s sustain F5: clicks at the seams",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: 20 s sustain F5: pitch of the extended part",
+   "value": 0.3,
+   "ok": true,
+   "limit": "|c| <= 5",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: release staccato (lowest note, vel 127): tail reaches silence",
+   "value": -240.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: release staccato: no re-swell (50 ms envelope)",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: release pizzicato (lowest note, vel 127): tail reaches silence",
+   "value": -240.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: release pizzicato: no re-swell (50 ms envelope)",
+   "value": 0.64,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: peak of a double stop at vel 127, sustain",
+   "value": -7.73,
+   "ok": true,
+   "limit": "< -1 dBFS, TP < -0.5",
+   "info": "TP -7.7"
+  },
+  {
+   "check": "viola_solo: peak of one note at vel 127, sustain",
+   "value": -10.01,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: peak of a double stop at vel 127, tremolo",
+   "value": -6.98,
+   "ok": true,
+   "limit": "< -1 dBFS, TP < -0.5",
+   "info": "TP -7.0"
+  },
+  {
+   "check": "viola_solo: peak of one note at vel 127, tremolo",
+   "value": -8.33,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: peak of a double stop at vel 127, staccato",
+   "value": -7.18,
+   "ok": true,
+   "limit": "< -1 dBFS, TP < -0.5",
+   "info": "TP -7.2"
+  },
+  {
+   "check": "viola_solo: peak of one note at vel 127, staccato",
+   "value": -8.89,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: peak of a double stop at vel 127, pizzicato",
+   "value": -2.88,
+   "ok": true,
+   "limit": "< -1 dBFS, TP < -0.5",
+   "info": "TP -2.9"
+  },
+  {
+   "check": "viola_solo: peak of one note at vel 127, pizzicato",
+   "value": -3.57,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: repeated sustain notes: no take twice in a row, at every semitone; fewest different takes",
+   "value": 2,
+   "ok": true,
+   "limit": ">= 2",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: repeated staccato notes: no take twice in a row, at every semitone; fewest different takes",
+   "value": 2,
+   "ok": true,
+   "limit": ">= 2",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: repeated pizzicato notes: no take twice in a row, at every semitone; fewest different takes",
+   "value": 4,
+   "ok": true,
+   "limit": ">= 2",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: tremolo: stroke rate (peak of the envelope spectrum)",
+   "value": 12.48,
+   "ok": true,
+   "limit": "12.5 +- 1.5 /s",
+   "info": "envelope swings 7.8 dB (5..95 %)"
+  },
+  {
+   "check": "viola_solo: tremolo against a held note of the same velocity, three registers",
+   "value": -0.41,
+   "ok": true,
+   "limit": "within 3 dB",
+   "info": "-0.2 -0.4 -0.6"
+  },
+  {
+   "check": "viola_solo: reject sustain B2",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: reject sustain A#6",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: reject pizzicato D#6",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: reject staccato A#6",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: reject a three-note chord (two strings at once at most)",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: reject an articulation it does not have (marcato)",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: params.string 'G' plays D4 on the G string",
+   "value": "va_sus_62_mf_3c",
+   "ok": true,
+   "limit": "a 3c take",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: D4 without a string named: stopped on the G string, not the open D",
+   "value": "va_sus_62_mf_3c",
+   "ok": true,
+   "limit": "a 3c take",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: reject D4 on the A string",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: render one minute of dense writing (s)",
+   "value": 1.0,
+   "ok": true,
+   "limit": "< 30 s",
+   "info": "272 notes, peak -6.8 dBFS"
+  },
+  {
+   "check": "viola_solo: dense writing: isolated HF spikes found (bow changes and plucks included)",
+   "value": 0,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: deterministic (fresh instances, same seed)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: another seed gives another performance",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: both channels alike (mono sources, centred)",
+   "value": 0.0,
+   "ok": true,
+   "limit": "identical",
+   "info": ""
+  },
+  {
+   "check": "viola_solo: test run time (s)",
+   "value": 71.7,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  }
+ ]
+}

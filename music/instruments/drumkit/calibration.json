@@ -1,0 +1,4854 @@
+{
+ "note": "measured by test_drumkit.py: the level of every key (velocity 96 target; offsets are what the recordings say about a stroke relative to the kit's snare), the headroom limiting, the stereo lean, the velocity-to-loudness tables (momentary-max LUFS, mean of 3 seeds) and the prepared strokes",
+ "reference_lufs": -21.0,
+ "ceiling_dbfs": -3.3,
+ "prep_fingerprint": "601b20eed9d9",
+ "keys": {
+  "drumkit": {
+   "35": {
+    "name": "kick, undamped (long boom)",
+    "stroke": "kick_open",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 24,
+    "recorded_span_db": 14.4,
+    "level_v96_lufs": -23.0,
+    "offset_db": -2.0,
+    "drum": true,
+    "trim_db": -2.0,
+    "natural_offset_db": -3.75,
+    "crest_loudest_take_db": 18.1,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.8,
+     "v127": 2.7
+    },
+    "right_minus_left_db": 0.0
+   },
+   "36": {
+    "name": "kick",
+    "stroke": "kick",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 56,
+    "recorded_span_db": 22.3,
+    "level_v96_lufs": -23.5,
+    "offset_db": -2.5,
+    "drum": true,
+    "trim_db": -2.5,
+    "natural_offset_db": -2.0,
+    "crest_loudest_take_db": 18.5,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.5,
+     "v127": 2.8
+    },
+    "right_minus_left_db": 0.0
+   },
+   "37": {
+    "name": "sidestick (stick laid on the head, rim struck)",
+    "stroke": "sidestick",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 16,
+    "recorded_span_db": 22.7,
+    "level_v96_lufs": -33.21,
+    "offset_db": -12.21,
+    "drum": false,
+    "trim_db": 0.0,
+    "natural_offset_db": -12.21,
+    "crest_loudest_take_db": 14.8,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": -0.15
+   },
+   "38": {
+    "name": "snare, centre",
+    "stroke": "snare",
+    "articulations": [
+     "hit",
+     "roll"
+    ],
+    "takes": 40,
+    "recorded_span_db": 23.2,
+    "level_v96_lufs": -21.0,
+    "offset_db": 0.0,
+    "drum": true,
+    "trim_db": 0.0,
+    "natural_offset_db": 0.0,
+    "crest_loudest_take_db": 15.7,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 1.4
+    },
+    "right_minus_left_db": -0.11
+   },
+   "39": {
+    "name": "snare, off-centre near the edge (thinner, more ring)",
+    "stroke": "snare_edge",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 28,
+    "recorded_span_db": 32.8,
+    "level_v96_lufs": -28.96,
+    "offset_db": -7.96,
+    "drum": false,
+    "trim_db": 0.0,
+    "natural_offset_db": -7.96,
+    "crest_loudest_take_db": 15.8,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": -0.22
+   },
+   "40": {
+    "name": "snare rimshot",
+    "stroke": "rimshot",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 24,
+    "recorded_span_db": 16.7,
+    "level_v96_lufs": -26.7,
+    "offset_db": -5.7,
+    "drum": false,
+    "trim_db": 0.0,
+    "natural_offset_db": -5.7,
+    "crest_loudest_take_db": 19.3,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": 0.06
+   },
+   "41": {
+    "name": "floor tom 22 in (lowest)",
+    "stroke": "tom22",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 28,
+    "recorded_span_db": 16.6,
+    "level_v96_lufs": -24.0,
+    "offset_db": -3.0,
+    "drum": true,
+    "trim_db": -3.0,
+    "natural_offset_db": -2.5,
+    "crest_loudest_take_db": 19.3,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.8,
+     "v127": 2.4
+    },
+    "right_minus_left_db": -12.76
+   },
+   "42": {
+    "name": "hi-hat closed tight",
+    "stroke": "hat_tight",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 32,
+    "recorded_span_db": 18.1,
+    "level_v96_lufs": -32.3,
+    "offset_db": -11.3,
+    "drum": false,
+    "trim_db": 0.0,
+    "natural_offset_db": -11.3,
+    "crest_loudest_take_db": 19.4,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": 1.02
+   },
+   "43": {
+    "name": "floor tom 18 in",
+    "stroke": "tom18",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 32,
+    "recorded_span_db": 19.9,
+    "level_v96_lufs": -22.0,
+    "offset_db": -1.0,
+    "drum": true,
+    "trim_db": -1.0,
+    "natural_offset_db": 0.25,
+    "crest_loudest_take_db": 17.3,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.8,
+     "v127": 2.5
+    },
+    "right_minus_left_db": -9.18
+   },
+   "44": {
+    "name": "hi-hat pedal (chik)",
+    "stroke": "hat_pedal",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 20,
+    "recorded_span_db": 11.3,
+    "level_v96_lufs": -27.89,
+    "offset_db": -6.89,
+    "drum": false,
+    "trim_db": 0.0,
+    "natural_offset_db": -6.89,
+    "crest_loudest_take_db": 15.8,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": 1.54
+   },
+   "45": {
+    "name": "rack tom 15 in",
+    "stroke": "tom15",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 28,
+    "recorded_span_db": 16.7,
+    "level_v96_lufs": -21.0,
+    "offset_db": 0.0,
+    "drum": true,
+    "trim_db": 0.0,
+    "natural_offset_db": -1.31,
+    "crest_loudest_take_db": 15.9,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.6,
+     "v127": 2.1
+    },
+    "right_minus_left_db": -8.61
+   },
+   "46": {
+    "name": "hi-hat open",
+    "stroke": "hat_open",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 24,
+    "recorded_span_db": 16.9,
+    "level_v96_lufs": -28.11,
+    "offset_db": -7.11,
+    "drum": false,
+    "trim_db": 0.0,
+    "natural_offset_db": -7.11,
+    "crest_loudest_take_db": 18.7,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": 2.31
+   },
+   "47": {
+    "name": "rack tom 15 in (the same drum as 45)",
+    "stroke": "tom15",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 28,
+    "recorded_span_db": 16.7,
+    "level_v96_lufs": -21.0,
+    "offset_db": 0.0,
+    "drum": true,
+    "trim_db": 0.0,
+    "natural_offset_db": -1.31,
+    "crest_loudest_take_db": 15.9,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.6,
+     "v127": 2.1
+    },
+    "right_minus_left_db": -8.61
+   },
+   "48": {
+    "name": "rack tom 14 in",
+    "stroke": "tom14",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 24,
+    "recorded_span_db": 15.8,
+    "level_v96_lufs": -21.0,
+    "offset_db": 0.0,
+    "drum": true,
+    "trim_db": 0.0,
+    "natural_offset_db": -3.29,
+    "crest_loudest_take_db": 15.3,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.8
+    },
+    "right_minus_left_db": -2.08
+   },
+   "49": {
+    "name": "crash 17 in",
+    "stroke": "crash",
+    "articulations": [
+     "hit",
+     "choke"
+    ],
+    "takes": 20,
+    "recorded_span_db": 13.5,
+    "level_v96_lufs": -31.46,
+    "offset_db": -10.46,
+    "drum": false,
+    "trim_db": 0.0,
+    "natural_offset_db": -10.46,
+    "crest_loudest_take_db": 16.7,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": 1.08
+   },
+   "50": {
+    "name": "rack tom 14 in (the same drum as 48)",
+    "stroke": "tom14",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 24,
+    "recorded_span_db": 15.8,
+    "level_v96_lufs": -21.0,
+    "offset_db": 0.0,
+    "drum": true,
+    "trim_db": 0.0,
+    "natural_offset_db": -3.29,
+    "crest_loudest_take_db": 15.3,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.8
+    },
+    "right_minus_left_db": -2.08
+   },
+   "51": {
+    "name": "ride 22 in, bow",
+    "stroke": "ride",
+    "articulations": [
+     "hit",
+     "choke"
+    ],
+    "takes": 30,
+    "recorded_span_db": 22.5,
+    "level_v96_lufs": -33.63,
+    "offset_db": -12.63,
+    "drum": false,
+    "trim_db": 0.0,
+    "natural_offset_db": -12.63,
+    "crest_loudest_take_db": 22.2,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": -1.45
+   },
+   "52": {
+    "name": "china 18 in",
+    "stroke": "china",
+    "articulations": [
+     "hit",
+     "choke"
+    ],
+    "takes": 20,
+    "recorded_span_db": 15.1,
+    "level_v96_lufs": -28.86,
+    "offset_db": -7.86,
+    "drum": false,
+    "trim_db": 0.0,
+    "natural_offset_db": -7.86,
+    "crest_loudest_take_db": 12.0,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": -2.44
+   },
+   "53": {
+    "name": "ride bell",
+    "stroke": "ride_bell",
+    "articulations": [
+     "hit",
+     "choke"
+    ],
+    "takes": 16,
+    "recorded_span_db": 12.9,
+    "level_v96_lufs": -35.75,
+    "offset_db": -14.75,
+    "drum": false,
+    "trim_db": 0.0,
+    "natural_offset_db": -14.75,
+    "crest_loudest_take_db": 20.7,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": -1.83
+   },
+   "55": {
+    "name": "splash (the crash tuned up a fifth: smaller, shorter; the kit has no splash cymbal)",
+    "stroke": "splash",
+    "articulations": [
+     "hit",
+     "choke"
+    ],
+    "takes": 20,
+    "recorded_span_db": 13.5,
+    "level_v96_lufs": -32.53,
+    "offset_db": -11.53,
+    "drum": false,
+    "trim_db": 0.0,
+    "natural_offset_db": -11.53,
+    "crest_loudest_take_db": 17.1,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": 0.9
+   },
+   "57": {
+    "name": "second crash 17 in, with rivets (sizzle)",
+    "stroke": "sizzle_crash",
+    "articulations": [
+     "hit",
+     "choke"
+    ],
+    "takes": 24,
+    "recorded_span_db": 14.5,
+    "level_v96_lufs": -30.49,
+    "offset_db": -9.49,
+    "drum": false,
+    "trim_db": 0.0,
+    "natural_offset_db": -9.49,
+    "crest_loudest_take_db": 9.0,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": 1.4
+   },
+   "59": {
+    "name": "ride crashed on its edge (a big dark crash)",
+    "stroke": "ride_edge",
+    "articulations": [
+     "hit",
+     "choke"
+    ],
+    "takes": 16,
+    "recorded_span_db": 17.3,
+    "level_v96_lufs": -34.05,
+    "offset_db": -13.05,
+    "drum": false,
+    "trim_db": 0.0,
+    "natural_offset_db": -13.05,
+    "crest_loudest_take_db": 11.5,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": -6.03
+   },
+   "60": {
+    "name": "hi-hat closed (a little looser than 42)",
+    "stroke": "hat_closed",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 24,
+    "recorded_span_db": 18.1,
+    "level_v96_lufs": -31.28,
+    "offset_db": -10.28,
+    "drum": false,
+    "trim_db": 0.0,
+    "natural_offset_db": -10.28,
+    "crest_loudest_take_db": 20.7,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": 1.77
+   },
+   "61": {
+    "name": "hi-hat loosely closed (sizzling)",
+    "stroke": "hat_loose",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 24,
+    "recorded_span_db": 15.6,
+    "level_v96_lufs": -29.76,
+    "offset_db": -8.76,
+    "drum": false,
+    "trim_db": 0.0,
+    "natural_offset_db": -8.76,
+    "crest_loudest_take_db": 18.9,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": 2.15
+   },
+   "62": {
+    "name": "hi-hat quarter open",
+    "stroke": "hat_quarter",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 16,
+    "recorded_span_db": 13.1,
+    "level_v96_lufs": -28.1,
+    "offset_db": -7.1,
+    "drum": false,
+    "trim_db": 0.0,
+    "natural_offset_db": -7.1,
+    "crest_loudest_take_db": 15.6,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": 1.59
+   },
+   "63": {
+    "name": "hi-hat half open",
+    "stroke": "hat_half",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 16,
+    "recorded_span_db": 15.5,
+    "level_v96_lufs": -26.01,
+    "offset_db": -5.01,
+    "drum": false,
+    "trim_db": 0.0,
+    "natural_offset_db": -5.01,
+    "crest_loudest_take_db": 18.2,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": 1.8
+   },
+   "64": {
+    "name": "hi-hat foot splash (pedal closed and let go)",
+    "stroke": "hat_splash",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 16,
+    "recorded_span_db": 15.6,
+    "level_v96_lufs": -27.46,
+    "offset_db": -6.46,
+    "drum": false,
+    "trim_db": 0.0,
+    "natural_offset_db": -6.46,
+    "crest_loudest_take_db": 11.1,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": 1.7
+   },
+   "65": {
+    "name": "second ride 19 in, with rivets (sizzle), bow",
+    "stroke": "sizzle_ride",
+    "articulations": [
+     "hit",
+     "choke"
+    ],
+    "takes": 30,
+    "recorded_span_db": 15.8,
+    "level_v96_lufs": -33.69,
+    "offset_db": -12.69,
+    "drum": false,
+    "trim_db": 0.0,
+    "natural_offset_db": -12.69,
+    "crest_loudest_take_db": 15.0,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": -6.77
+   },
+   "66": {
+    "name": "cymbal stack (short, trashy accent)",
+    "stroke": "stack",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 24,
+    "recorded_span_db": 14.9,
+    "level_v96_lufs": -29.03,
+    "offset_db": -8.03,
+    "drum": false,
+    "trim_db": 0.0,
+    "natural_offset_db": -8.03,
+    "crest_loudest_take_db": 11.2,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": -2.15
+   }
+  },
+  "drumkit_brushes": {
+   "35": {
+    "name": "kick, undamped (long boom)",
+    "stroke": "kick_open",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 24,
+    "recorded_span_db": 14.4,
+    "level_v96_lufs": -23.0,
+    "offset_db": -2.0,
+    "drum": true,
+    "trim_db": -1.0,
+    "natural_offset_db": 4.01,
+    "crest_loudest_take_db": 18.1,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.8,
+     "v127": 2.7
+    },
+    "right_minus_left_db": 0.0
+   },
+   "36": {
+    "name": "kick",
+    "stroke": "kick",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 56,
+    "recorded_span_db": 22.3,
+    "level_v96_lufs": -23.5,
+    "offset_db": -2.5,
+    "drum": true,
+    "trim_db": -1.5,
+    "natural_offset_db": 5.76,
+    "crest_loudest_take_db": 18.5,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.5,
+     "v127": 2.8
+    },
+    "right_minus_left_db": 0.0
+   },
+   "37": {
+    "name": "sidestick (stick laid on the head, rim struck)",
+    "stroke": "sidestick",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 16,
+    "recorded_span_db": 22.7,
+    "level_v96_lufs": -26.45,
+    "offset_db": -5.45,
+    "drum": false,
+    "trim_db": 0.0,
+    "natural_offset_db": -4.45,
+    "crest_loudest_take_db": 14.8,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": -0.15
+   },
+   "38": {
+    "name": "snare, brush tap",
+    "stroke": "b_snare",
+    "articulations": [
+     "hit",
+     "roll",
+     "swish"
+    ],
+    "takes": 32,
+    "recorded_span_db": 27.6,
+    "level_v96_lufs": -22.0,
+    "offset_db": -1.0,
+    "drum": true,
+    "trim_db": 0.0,
+    "natural_offset_db": 0.0,
+    "crest_loudest_take_db": 16.5,
+    "limiting_db": {
+     "v96": 0.6,
+     "v112": 2.5,
+     "v127": 4.1
+    },
+    "right_minus_left_db": 0.13
+   },
+   "39": {
+    "name": "snare, brush dig (pressed into the head, stays down)",
+    "stroke": "b_dig",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 20,
+    "recorded_span_db": 27.9,
+    "level_v96_lufs": -33.78,
+    "offset_db": -12.78,
+    "drum": false,
+    "trim_db": 0.0,
+    "natural_offset_db": -11.78,
+    "crest_loudest_take_db": 15.1,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": 0.27
+   },
+   "41": {
+    "name": "floor tom 22 in (lowest), brush",
+    "stroke": "b_tom22",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 20,
+    "recorded_span_db": 20.3,
+    "level_v96_lufs": -22.0,
+    "offset_db": -1.0,
+    "drum": true,
+    "trim_db": 0.0,
+    "natural_offset_db": 2.03,
+    "crest_loudest_take_db": 17.2,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 1.2,
+     "v127": 2.9
+    },
+    "right_minus_left_db": -14.02
+   },
+   "42": {
+    "name": "hi-hat closed tight, brush",
+    "stroke": "b_hat_tight",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 20,
+    "recorded_span_db": 20.1,
+    "level_v96_lufs": -22.98,
+    "offset_db": -1.98,
+    "drum": false,
+    "trim_db": 0.0,
+    "natural_offset_db": -0.98,
+    "crest_loudest_take_db": 15.4,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": 1.29
+   },
+   "43": {
+    "name": "floor tom 18 in, brush",
+    "stroke": "b_tom18",
+    "articulations": [
+     "hit",
+     "swish"
+    ],
+    "takes": 20,
+    "recorded_span_db": 23.2,
+    "level_v96_lufs": -22.0,
+    "offset_db": -1.0,
+    "drum": true,
+    "trim_db": 0.0,
+    "natural_offset_db": 0.36,
+    "crest_loudest_take_db": 17.2,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.2,
+     "v127": 1.1
+    },
+    "right_minus_left_db": -9.78
+   },
+   "44": {
+    "name": "hi-hat pedal (chik)",
+    "stroke": "hat_pedal",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 20,
+    "recorded_span_db": 11.3,
+    "level_v96_lufs": -21.13,
+    "offset_db": -0.13,
+    "drum": false,
+    "trim_db": 0.0,
+    "natural_offset_db": 0.87,
+    "crest_loudest_take_db": 15.8,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.8,
+     "v127": 2.5
+    },
+    "right_minus_left_db": 1.51
+   },
+   "45": {
+    "name": "rack tom 15 in, brush",
+    "stroke": "b_tom15",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 20,
+    "recorded_span_db": 22.1,
+    "level_v96_lufs": -22.0,
+    "offset_db": -1.0,
+    "drum": true,
+    "trim_db": 0.0,
+    "natural_offset_db": -4.11,
+    "crest_loudest_take_db": 17.4,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.2,
+     "v127": 1.2
+    },
+    "right_minus_left_db": -8.05
+   },
+   "46": {
+    "name": "hi-hat open, brush",
+    "stroke": "b_hat_open",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 16,
+    "recorded_span_db": 13.3,
+    "level_v96_lufs": -28.51,
+    "offset_db": -7.51,
+    "drum": false,
+    "trim_db": 0.0,
+    "natural_offset_db": -6.51,
+    "crest_loudest_take_db": 12.2,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": 2.11
+   },
+   "47": {
+    "name": "rack tom 15 in, brush (the same drum as 45)",
+    "stroke": "b_tom15",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 20,
+    "recorded_span_db": 22.1,
+    "level_v96_lufs": -22.0,
+    "offset_db": -1.0,
+    "drum": true,
+    "trim_db": 0.0,
+    "natural_offset_db": -4.11,
+    "crest_loudest_take_db": 17.4,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.2,
+     "v127": 1.2
+    },
+    "right_minus_left_db": -8.05
+   },
+   "48": {
+    "name": "rack tom 14 in, brush",
+    "stroke": "b_tom14",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 20,
+    "recorded_span_db": 22.6,
+    "level_v96_lufs": -22.0,
+    "offset_db": -1.0,
+    "drum": true,
+    "trim_db": 0.0,
+    "natural_offset_db": -2.51,
+    "crest_loudest_take_db": 14.7,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": -0.67
+   },
+   "49": {
+    "name": "crash 17 in, brush on the bow (soft)",
+    "stroke": "b_crash",
+    "articulations": [
+     "hit",
+     "choke"
+    ],
+    "takes": 16,
+    "recorded_span_db": 9.6,
+    "level_v96_lufs": -41.12,
+    "offset_db": -20.12,
+    "drum": false,
+    "trim_db": 0.0,
+    "natural_offset_db": -19.12,
+    "crest_loudest_take_db": 10.8,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": 2.48
+   },
+   "50": {
+    "name": "rack tom 14 in, brush (the same drum as 48)",
+    "stroke": "b_tom14",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 20,
+    "recorded_span_db": 22.6,
+    "level_v96_lufs": -22.0,
+    "offset_db": -1.0,
+    "drum": true,
+    "trim_db": 0.0,
+    "natural_offset_db": -2.51,
+    "crest_loudest_take_db": 14.7,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": -0.67
+   },
+   "51": {
+    "name": "ride 22 in, brush",
+    "stroke": "b_ride",
+    "articulations": [
+     "hit",
+     "choke"
+    ],
+    "takes": 16,
+    "recorded_span_db": 13.8,
+    "level_v96_lufs": -36.1,
+    "offset_db": -15.1,
+    "drum": false,
+    "trim_db": 0.0,
+    "natural_offset_db": -14.1,
+    "crest_loudest_take_db": 13.1,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": -2.56
+   },
+   "52": {
+    "name": "china 18 in, brush",
+    "stroke": "b_china",
+    "articulations": [
+     "hit",
+     "choke"
+    ],
+    "takes": 16,
+    "recorded_span_db": 17.9,
+    "level_v96_lufs": -32.68,
+    "offset_db": -11.68,
+    "drum": false,
+    "trim_db": 0.0,
+    "natural_offset_db": -10.68,
+    "crest_loudest_take_db": 9.5,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": -2.24
+   },
+   "57": {
+    "name": "second crash 17 in with rivets, brush",
+    "stroke": "b_sizzle_crash",
+    "articulations": [
+     "hit",
+     "choke"
+    ],
+    "takes": 16,
+    "recorded_span_db": 19.1,
+    "level_v96_lufs": -32.66,
+    "offset_db": -11.66,
+    "drum": false,
+    "trim_db": 0.0,
+    "natural_offset_db": -10.66,
+    "crest_loudest_take_db": 9.7,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": -0.04
+   },
+   "60": {
+    "name": "hi-hat closed, brush (a little looser than 42)",
+    "stroke": "b_hat_closed",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 20,
+    "recorded_span_db": 21.7,
+    "level_v96_lufs": -22.21,
+    "offset_db": -1.21,
+    "drum": false,
+    "trim_db": 0.0,
+    "natural_offset_db": -0.21,
+    "crest_loudest_take_db": 9.5,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": 0.74
+   },
+   "61": {
+    "name": "hi-hat loosely closed, brush",
+    "stroke": "b_hat_loose",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 20,
+    "recorded_span_db": 26.5,
+    "level_v96_lufs": -18.97,
+    "offset_db": 2.03,
+    "drum": false,
+    "trim_db": 0.0,
+    "natural_offset_db": 3.03,
+    "crest_loudest_take_db": 9.9,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": 1.21
+   },
+   "62": {
+    "name": "hi-hat quarter open, brush",
+    "stroke": "b_hat_quarter",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 16,
+    "recorded_span_db": 14.1,
+    "level_v96_lufs": -19.25,
+    "offset_db": 1.75,
+    "drum": false,
+    "trim_db": 0.0,
+    "natural_offset_db": 2.75,
+    "crest_loudest_take_db": 9.5,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": 2.26
+   },
+   "63": {
+    "name": "hi-hat half open, brush",
+    "stroke": "b_hat_half",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 16,
+    "recorded_span_db": 8.0,
+    "level_v96_lufs": -19.34,
+    "offset_db": 1.66,
+    "drum": false,
+    "trim_db": 0.0,
+    "natural_offset_db": 2.66,
+    "crest_loudest_take_db": 9.7,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": 3.74
+   },
+   "64": {
+    "name": "hi-hat foot splash (pedal closed and let go)",
+    "stroke": "hat_splash",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 16,
+    "recorded_span_db": 15.6,
+    "level_v96_lufs": -20.7,
+    "offset_db": 0.3,
+    "drum": false,
+    "trim_db": 0.0,
+    "natural_offset_db": 1.3,
+    "crest_loudest_take_db": 11.1,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": 1.7
+   },
+   "65": {
+    "name": "second ride 19 in with rivets, brush",
+    "stroke": "b_sizzle_ride",
+    "articulations": [
+     "hit",
+     "choke"
+    ],
+    "takes": 16,
+    "recorded_span_db": 12.1,
+    "level_v96_lufs": -32.81,
+    "offset_db": -11.81,
+    "drum": false,
+    "trim_db": 0.0,
+    "natural_offset_db": -10.81,
+    "crest_loudest_take_db": 16.8,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": -8.36
+   }
+  },
+  "drumkit_jazz": {
+   "35": {
+    "name": "kick with the snare's wires off (the same drum without their answer)",
+    "stroke": "j_kick_off",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 16,
+    "recorded_dynamics": 4,
+    "recorded_span_db": 29.7,
+    "level_v96_lufs": -21.75,
+    "offset_db": -0.75,
+    "drum": true,
+    "natural_offset_db": -0.65,
+    "crest_loudest_take_db": 13.2,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": 0.18
+   },
+   "36": {
+    "name": "kick, open (a jazz kick rings; the snare's wires answer it, as in the room)",
+    "stroke": "j_kick",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 16,
+    "recorded_dynamics": 4,
+    "recorded_span_db": 30.1,
+    "level_v96_lufs": -21.75,
+    "offset_db": -0.75,
+    "drum": true,
+    "natural_offset_db": -1.88,
+    "crest_loudest_take_db": 13.2,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": 0.18
+   },
+   "37": {
+    "name": "cross-stick (stick laid on the head, rim struck)",
+    "stroke": "j_cross",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 16,
+    "recorded_dynamics": 16,
+    "recorded_span_db": 33.9,
+    "level_v96_lufs": -33.06,
+    "offset_db": -12.06,
+    "drum": false,
+    "natural_offset_db": -11.31,
+    "crest_loudest_take_db": 22.8,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": 1.64
+   },
+   "38": {
+    "name": "snare, centre",
+    "stroke": "j_snare",
+    "articulations": [
+     "hit",
+     "roll"
+    ],
+    "takes": 36,
+    "recorded_dynamics": 36,
+    "recorded_span_db": 33.7,
+    "level_v96_lufs": -21.75,
+    "offset_db": -0.75,
+    "drum": true,
+    "natural_offset_db": 0.0,
+    "crest_loudest_take_db": 17.0,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.5,
+     "v127": 2.5
+    },
+    "right_minus_left_db": 0.48
+   },
+   "39": {
+    "name": "snare, off-centre (thinner, more ring)",
+    "stroke": "j_snare_off",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 36,
+    "recorded_dynamics": 36,
+    "recorded_span_db": 44.0,
+    "level_v96_lufs": -22.69,
+    "offset_db": -1.69,
+    "drum": false,
+    "natural_offset_db": -0.94,
+    "crest_loudest_take_db": 14.9,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": 0.37
+   },
+   "40": {
+    "name": "snare rimshot",
+    "stroke": "j_rimshot",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 12,
+    "recorded_dynamics": 12,
+    "recorded_span_db": 22.0,
+    "level_v96_lufs": -24.54,
+    "offset_db": -3.54,
+    "drum": false,
+    "natural_offset_db": -2.79,
+    "crest_loudest_take_db": 18.1,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.1
+    },
+    "right_minus_left_db": 1.07
+   },
+   "41": {
+    "name": "floor tom",
+    "stroke": "j_tom_lo",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 16,
+    "recorded_dynamics": 16,
+    "recorded_span_db": 29.0,
+    "level_v96_lufs": -21.75,
+    "offset_db": -0.75,
+    "drum": true,
+    "natural_offset_db": -4.17,
+    "crest_loudest_take_db": 13.8,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.3
+    },
+    "right_minus_left_db": -1.09
+   },
+   "42": {
+    "name": "hi-hat closed",
+    "stroke": "j_hat_closed",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 16,
+    "recorded_dynamics": 4,
+    "recorded_span_db": 30.8,
+    "level_v96_lufs": -33.71,
+    "offset_db": -12.71,
+    "drum": false,
+    "natural_offset_db": -11.96,
+    "crest_loudest_take_db": 20.6,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": 1.76
+   },
+   "43": {
+    "name": "floor tom (the same drum as 41)",
+    "stroke": "j_tom_lo",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 16,
+    "recorded_dynamics": 16,
+    "recorded_span_db": 29.0,
+    "level_v96_lufs": -21.75,
+    "offset_db": -0.75,
+    "drum": true,
+    "natural_offset_db": -4.17,
+    "crest_loudest_take_db": 13.8,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.3
+    },
+    "right_minus_left_db": -1.09
+   },
+   "44": {
+    "name": "hi-hat pedal (chick)",
+    "stroke": "j_hat_pedal",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 12,
+    "recorded_dynamics": 3,
+    "recorded_span_db": 12.5,
+    "level_v96_lufs": -43.34,
+    "offset_db": -22.34,
+    "drum": false,
+    "natural_offset_db": -21.59,
+    "crest_loudest_take_db": 16.8,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": 1.92
+   },
+   "45": {
+    "name": "rack tom (the same drum as 48)",
+    "stroke": "j_tom_hi",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 16,
+    "recorded_dynamics": 16,
+    "recorded_span_db": 27.1,
+    "level_v96_lufs": -21.75,
+    "offset_db": -0.75,
+    "drum": true,
+    "natural_offset_db": -1.13,
+    "crest_loudest_take_db": 13.4,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": 1.24
+   },
+   "46": {
+    "name": "hi-hat open",
+    "stroke": "j_hat_open",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 12,
+    "recorded_dynamics": 4,
+    "recorded_span_db": 30.0,
+    "level_v96_lufs": -27.21,
+    "offset_db": -6.21,
+    "drum": false,
+    "natural_offset_db": -5.46,
+    "crest_loudest_take_db": 15.1,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.1
+    },
+    "right_minus_left_db": 2.13
+   },
+   "47": {
+    "name": "rack tom (the same drum as 48)",
+    "stroke": "j_tom_hi",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 16,
+    "recorded_dynamics": 16,
+    "recorded_span_db": 27.1,
+    "level_v96_lufs": -21.75,
+    "offset_db": -0.75,
+    "drum": true,
+    "natural_offset_db": -1.13,
+    "crest_loudest_take_db": 13.4,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": 1.24
+   },
+   "48": {
+    "name": "rack tom",
+    "stroke": "j_tom_hi",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 16,
+    "recorded_dynamics": 16,
+    "recorded_span_db": 27.1,
+    "level_v96_lufs": -21.75,
+    "offset_db": -0.75,
+    "drum": true,
+    "natural_offset_db": -1.13,
+    "crest_loudest_take_db": 13.4,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": 1.24
+   },
+   "49": {
+    "name": "crash",
+    "stroke": "j_crash",
+    "articulations": [
+     "hit",
+     "choke"
+    ],
+    "takes": 12,
+    "recorded_dynamics": 3,
+    "recorded_span_db": 17.5,
+    "level_v96_lufs": -26.62,
+    "offset_db": -5.62,
+    "drum": false,
+    "natural_offset_db": -4.87,
+    "crest_loudest_take_db": 7.2,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": -1.48
+   },
+   "50": {
+    "name": "rack tom (the same drum as 48)",
+    "stroke": "j_tom_hi",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 16,
+    "recorded_dynamics": 16,
+    "recorded_span_db": 27.1,
+    "level_v96_lufs": -21.75,
+    "offset_db": -0.75,
+    "drum": true,
+    "natural_offset_db": -1.13,
+    "crest_loudest_take_db": 13.4,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": 1.24
+   },
+   "51": {
+    "name": "ride, bow",
+    "stroke": "j_ride",
+    "articulations": [
+     "hit",
+     "choke"
+    ],
+    "takes": 12,
+    "recorded_dynamics": 3,
+    "recorded_span_db": 21.1,
+    "level_v96_lufs": -38.61,
+    "offset_db": -17.61,
+    "drum": false,
+    "natural_offset_db": -16.86,
+    "crest_loudest_take_db": 21.9,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": -3.02
+   },
+   "53": {
+    "name": "ride bell",
+    "stroke": "j_ride_bell",
+    "articulations": [
+     "hit",
+     "choke"
+    ],
+    "takes": 9,
+    "recorded_dynamics": 3,
+    "recorded_span_db": 20.7,
+    "level_v96_lufs": -35.65,
+    "offset_db": -14.65,
+    "drum": false,
+    "natural_offset_db": -13.9,
+    "crest_loudest_take_db": 16.4,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": -2.2
+   },
+   "55": {
+    "name": "splash (the crash tuned up a fifth: smaller, shorter; the kit has no splash cymbal)",
+    "stroke": "j_splash",
+    "articulations": [
+     "hit",
+     "choke"
+    ],
+    "takes": 12,
+    "recorded_dynamics": 3,
+    "recorded_span_db": 17.5,
+    "level_v96_lufs": -27.12,
+    "offset_db": -6.12,
+    "drum": false,
+    "natural_offset_db": -5.37,
+    "crest_loudest_take_db": 8.1,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": -1.23
+   },
+   "57": {
+    "name": "crash with a chain laid on it (sizzle; the same cymbal as 49)",
+    "stroke": "j_sizzle",
+    "articulations": [
+     "hit",
+     "choke"
+    ],
+    "takes": 12,
+    "recorded_dynamics": 3,
+    "recorded_span_db": 20.9,
+    "level_v96_lufs": -26.64,
+    "offset_db": -5.64,
+    "drum": false,
+    "natural_offset_db": -4.89,
+    "crest_loudest_take_db": 8.8,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": -1.62
+   },
+   "59": {
+    "name": "flat ride crashed on its edge (a dark crash; the same cymbal as 65)",
+    "stroke": "j_flat_crash",
+    "articulations": [
+     "hit",
+     "choke"
+    ],
+    "takes": 4,
+    "recorded_dynamics": 4,
+    "recorded_span_db": 3.4,
+    "level_v96_lufs": -28.03,
+    "offset_db": -7.03,
+    "drum": false,
+    "natural_offset_db": -6.28,
+    "crest_loudest_take_db": 11.5,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": 3.56
+   },
+   "60": {
+    "name": "hi-hat closed (the same as 42: this hat was recorded closed in one way)",
+    "stroke": "j_hat_closed",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 16,
+    "recorded_dynamics": 4,
+    "recorded_span_db": 30.8,
+    "level_v96_lufs": -33.71,
+    "offset_db": -12.71,
+    "drum": false,
+    "natural_offset_db": -11.96,
+    "crest_loudest_take_db": 20.6,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": 1.76
+   },
+   "61": {
+    "name": "hi-hat half open (the same as 62)",
+    "stroke": "j_hat_half",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 16,
+    "recorded_dynamics": 4,
+    "recorded_span_db": 20.1,
+    "level_v96_lufs": -29.04,
+    "offset_db": -8.04,
+    "drum": false,
+    "natural_offset_db": -7.29,
+    "crest_loudest_take_db": 9.5,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": 1.6
+   },
+   "62": {
+    "name": "hi-hat half open (it rings as long as drumkit's quarter open)",
+    "stroke": "j_hat_half",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 16,
+    "recorded_dynamics": 4,
+    "recorded_span_db": 20.1,
+    "level_v96_lufs": -29.04,
+    "offset_db": -8.04,
+    "drum": false,
+    "natural_offset_db": -7.29,
+    "crest_loudest_take_db": 9.5,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": 1.6
+   },
+   "63": {
+    "name": "hi-hat three-quarters open (it rings as long as drumkit's half open)",
+    "stroke": "j_hat_34",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 16,
+    "recorded_dynamics": 4,
+    "recorded_span_db": 21.3,
+    "level_v96_lufs": -26.87,
+    "offset_db": -5.87,
+    "drum": false,
+    "natural_offset_db": -5.12,
+    "crest_loudest_take_db": 10.3,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": 1.69
+   },
+   "64": {
+    "name": "hi-hat foot splash (pedal closed and let go)",
+    "stroke": "j_hat_splash",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 4,
+    "recorded_dynamics": 1,
+    "recorded_span_db": 0.4,
+    "level_v96_lufs": -45.38,
+    "offset_db": -24.38,
+    "drum": false,
+    "natural_offset_db": -23.63,
+    "crest_loudest_take_db": 11.2,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": 1.83
+   },
+   "65": {
+    "name": "flat ride (a second ride without a bell), bow",
+    "stroke": "j_flat",
+    "articulations": [
+     "hit",
+     "choke"
+    ],
+    "takes": 12,
+    "recorded_dynamics": 3,
+    "recorded_span_db": 17.1,
+    "level_v96_lufs": -37.73,
+    "offset_db": -16.73,
+    "drum": false,
+    "natural_offset_db": -15.98,
+    "crest_loudest_take_db": 22.3,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": 2.41
+   },
+   "67": {
+    "name": "snare flam (a recording: the grace note sounds before the event, the main stroke on it)",
+    "stroke": "j_flam",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 12,
+    "recorded_dynamics": 12,
+    "recorded_span_db": 33.6,
+    "level_v96_lufs": -25.82,
+    "offset_db": -4.82,
+    "drum": false,
+    "natural_offset_db": -4.07,
+    "crest_loudest_take_db": 16.2,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": 0.48
+   },
+   "68": {
+    "name": "snare buzz stroke (the stick pressed into the head: a very short roll)",
+    "stroke": "j_buzz",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 12,
+    "recorded_dynamics": 12,
+    "recorded_span_db": 35.9,
+    "level_v96_lufs": -27.05,
+    "offset_db": -6.05,
+    "drum": false,
+    "natural_offset_db": -5.3,
+    "crest_loudest_take_db": 13.9,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": 0.15
+   },
+   "69": {
+    "name": "snare, hand-muted (the other hand lies on the head: a dead stroke)",
+    "stroke": "j_muted",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 16,
+    "recorded_dynamics": 16,
+    "recorded_span_db": 39.9,
+    "level_v96_lufs": -28.73,
+    "offset_db": -7.73,
+    "drum": false,
+    "natural_offset_db": -6.98,
+    "crest_loudest_take_db": 19.8,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": 0.89
+   },
+   "70": {
+    "name": "snare, half-muted",
+    "stroke": "j_half",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 16,
+    "recorded_dynamics": 16,
+    "recorded_span_db": 41.5,
+    "level_v96_lufs": -25.55,
+    "offset_db": -4.55,
+    "drum": false,
+    "natural_offset_db": -3.8,
+    "crest_loudest_take_db": 15.8,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": 0.65
+   },
+   "71": {
+    "name": "stick shot (one stick strikes the other, which rests on the head)",
+    "stroke": "j_stickshot",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 8,
+    "recorded_dynamics": 8,
+    "recorded_span_db": 27.2,
+    "level_v96_lufs": -30.86,
+    "offset_db": -9.86,
+    "drum": false,
+    "natural_offset_db": -9.11,
+    "crest_loudest_take_db": 21.2,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": 1.35
+   },
+   "72": {
+    "name": "stick shot in the cross-stick position",
+    "stroke": "j_stickshot2",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 16,
+    "recorded_dynamics": 16,
+    "recorded_span_db": 50.7,
+    "level_v96_lufs": -36.28,
+    "offset_db": -15.28,
+    "drum": false,
+    "natural_offset_db": -14.53,
+    "crest_loudest_take_db": 19.5,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": 1.31
+   },
+   "73": {
+    "name": "snare with the wires off, centre",
+    "stroke": "j_wo",
+    "articulations": [
+     "hit",
+     "roll"
+    ],
+    "takes": 12,
+    "recorded_dynamics": 12,
+    "recorded_span_db": 22.3,
+    "level_v96_lufs": -21.37,
+    "offset_db": -0.37,
+    "drum": false,
+    "natural_offset_db": 0.38,
+    "crest_loudest_take_db": 14.4,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": -0.04
+   },
+   "74": {
+    "name": "snare with the wires off, off-centre",
+    "stroke": "j_wo_off",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 12,
+    "recorded_dynamics": 12,
+    "recorded_span_db": 25.9,
+    "level_v96_lufs": -23.72,
+    "offset_db": -2.72,
+    "drum": false,
+    "natural_offset_db": -1.97,
+    "crest_loudest_take_db": 14.2,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": 0.11
+   },
+   "75": {
+    "name": "rack tom, off-centre",
+    "stroke": "j_tom_hi_off",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 16,
+    "recorded_dynamics": 16,
+    "recorded_span_db": 24.1,
+    "level_v96_lufs": -29.31,
+    "offset_db": -8.31,
+    "drum": false,
+    "natural_offset_db": -7.56,
+    "crest_loudest_take_db": 12.5,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": 1.3
+   },
+   "76": {
+    "name": "floor tom, off-centre",
+    "stroke": "j_tom_lo_off",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 12,
+    "recorded_dynamics": 12,
+    "recorded_span_db": 35.9,
+    "level_v96_lufs": -29.97,
+    "offset_db": -8.97,
+    "drum": false,
+    "natural_offset_db": -8.22,
+    "crest_loudest_take_db": 13.7,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": -0.68
+   },
+   "77": {
+    "name": "floor tom rimshot",
+    "stroke": "j_tom_lo_rim",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 10,
+    "recorded_dynamics": 10,
+    "recorded_span_db": 19.7,
+    "level_v96_lufs": -29.05,
+    "offset_db": -8.05,
+    "drum": false,
+    "natural_offset_db": -7.3,
+    "crest_loudest_take_db": 19.9,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": -1.14
+   },
+   "78": {
+    "name": "floor tom rim click (stick laid on the head, rim struck)",
+    "stroke": "j_tom_lo_cross",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 10,
+    "recorded_dynamics": 10,
+    "recorded_span_db": 29.0,
+    "level_v96_lufs": -40.46,
+    "offset_db": -19.46,
+    "drum": false,
+    "natural_offset_db": -18.71,
+    "crest_loudest_take_db": 21.2,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": -0.42
+   },
+   "79": {
+    "name": "floor tom, hand-muted",
+    "stroke": "j_tom_lo_muted",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 16,
+    "recorded_dynamics": 16,
+    "recorded_span_db": 34.0,
+    "level_v96_lufs": -31.33,
+    "offset_db": -10.33,
+    "drum": false,
+    "natural_offset_db": -9.58,
+    "crest_loudest_take_db": 16.5,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": -0.76
+   },
+   "80": {
+    "name": "floor tom, half-muted",
+    "stroke": "j_tom_lo_half",
+    "articulations": [
+     "hit"
+    ],
+    "takes": 16,
+    "recorded_dynamics": 16,
+    "recorded_span_db": 32.8,
+    "level_v96_lufs": -27.77,
+    "offset_db": -6.77,
+    "drum": false,
+    "natural_offset_db": -6.02,
+    "crest_loudest_take_db": 14.5,
+    "limiting_db": {
+     "v96": 0.0,
+     "v112": 0.0,
+     "v127": 0.0
+    },
+    "right_minus_left_db": -0.86
+   }
+  }
+ },
+ "velocity_lufs": {
+  "drumkit": {
+   "35": {
+    "name": "kick, undamped (long boom)",
+    "target_v96": -23.0,
+    "lufs": {
+     "8": -57.67,
+     "16": -48.04,
+     "32": -38.41,
+     "48": -32.77,
+     "64": -28.78,
+     "80": -25.67,
+     "96": -23.14,
+     "108": -21.92,
+     "120": -20.82,
+     "127": -20.22
+    }
+   },
+   "36": {
+    "name": "kick",
+    "target_v96": -23.5,
+    "lufs": {
+     "8": -58.17,
+     "16": -48.54,
+     "32": -38.91,
+     "48": -33.27,
+     "64": -29.28,
+     "80": -26.17,
+     "96": -23.64,
+     "108": -22.41,
+     "120": -21.32,
+     "127": -20.74
+    }
+   },
+   "37": {
+    "name": "sidestick (stick laid on the head, rim struck)",
+    "target_v96": -33.21,
+    "lufs": {
+     "8": -67.89,
+     "16": -58.25,
+     "32": -48.62,
+     "48": -42.99,
+     "64": -38.99,
+     "80": -35.89,
+     "96": -33.35,
+     "108": -32.13,
+     "120": -31.03,
+     "127": -30.44
+    }
+   },
+   "44": {
+    "name": "hi-hat pedal (chik)",
+    "target_v96": -27.89,
+    "lufs": {
+     "8": -62.57,
+     "16": -52.94,
+     "32": -43.3,
+     "48": -37.67,
+     "64": -33.67,
+     "80": -30.57,
+     "96": -28.04,
+     "108": -26.81,
+     "120": -25.71,
+     "127": -25.12
+    }
+   },
+   "64": {
+    "name": "hi-hat foot splash (pedal closed and let go)",
+    "target_v96": -27.46,
+    "lufs": {
+     "8": -62.13,
+     "16": -52.5,
+     "32": -42.86,
+     "48": -37.23,
+     "64": -33.23,
+     "80": -30.13,
+     "96": -27.6,
+     "108": -26.37,
+     "120": -25.27,
+     "127": -24.68
+    }
+   },
+   "38": {
+    "name": "snare, centre",
+    "target_v96": -21.0,
+    "lufs": {
+     "8": -55.68,
+     "16": -46.04,
+     "32": -36.41,
+     "48": -30.77,
+     "64": -26.78,
+     "80": -23.68,
+     "96": -21.14,
+     "108": -19.91,
+     "120": -18.82,
+     "127": -18.22
+    }
+   },
+   "39": {
+    "name": "snare, off-centre near the edge (thinner, more ring)",
+    "target_v96": -28.96,
+    "lufs": {
+     "8": -63.64,
+     "16": -54.01,
+     "32": -44.37,
+     "48": -38.74,
+     "64": -34.74,
+     "80": -31.64,
+     "96": -29.11,
+     "108": -27.88,
+     "120": -26.78,
+     "127": -26.19
+    }
+   },
+   "40": {
+    "name": "snare rimshot",
+    "target_v96": -26.7,
+    "lufs": {
+     "8": -61.38,
+     "16": -51.75,
+     "32": -42.11,
+     "48": -36.48,
+     "64": -32.48,
+     "80": -29.38,
+     "96": -26.84,
+     "108": -25.62,
+     "120": -24.52,
+     "127": -23.93
+    }
+   },
+   "41": {
+    "name": "floor tom 22 in (lowest)",
+    "target_v96": -24.0,
+    "lufs": {
+     "8": -58.68,
+     "16": -49.04,
+     "32": -39.41,
+     "48": -33.77,
+     "64": -29.78,
+     "80": -26.67,
+     "96": -24.14,
+     "108": -22.91,
+     "120": -21.82,
+     "127": -21.22
+    }
+   },
+   "42": {
+    "name": "hi-hat closed tight",
+    "target_v96": -32.3,
+    "lufs": {
+     "8": -66.97,
+     "16": -57.34,
+     "32": -47.71,
+     "48": -42.07,
+     "64": -38.07,
+     "80": -34.97,
+     "96": -32.44,
+     "108": -31.21,
+     "120": -30.11,
+     "127": -29.52
+    }
+   },
+   "43": {
+    "name": "floor tom 18 in",
+    "target_v96": -22.0,
+    "lufs": {
+     "8": -56.68,
+     "16": -47.04,
+     "32": -37.41,
+     "48": -31.77,
+     "64": -27.78,
+     "80": -24.68,
+     "96": -22.14,
+     "108": -20.91,
+     "120": -19.82,
+     "127": -19.22
+    }
+   },
+   "45": {
+    "name": "rack tom 15 in",
+    "target_v96": -21.0,
+    "lufs": {
+     "8": -55.68,
+     "16": -46.04,
+     "32": -36.41,
+     "48": -30.77,
+     "64": -26.78,
+     "80": -23.67,
+     "96": -21.14,
+     "108": -19.91,
+     "120": -18.82,
+     "127": -18.22
+    }
+   },
+   "46": {
+    "name": "hi-hat open",
+    "target_v96": -28.11,
+    "lufs": {
+     "8": -62.78,
+     "16": -53.15,
+     "32": -43.52,
+     "48": -37.88,
+     "64": -33.89,
+     "80": -30.79,
+     "96": -28.25,
+     "108": -27.02,
+     "120": -25.93,
+     "127": -25.34
+    }
+   },
+   "47": {
+    "name": "rack tom 15 in (the same drum as 45)",
+    "target_v96": -21.0,
+    "lufs": {
+     "8": -55.68,
+     "16": -46.04,
+     "32": -36.41,
+     "48": -30.77,
+     "64": -26.78,
+     "80": -23.67,
+     "96": -21.14,
+     "108": -19.91,
+     "120": -18.82,
+     "127": -18.22
+    }
+   },
+   "48": {
+    "name": "rack tom 14 in",
+    "target_v96": -21.0,
+    "lufs": {
+     "8": -55.67,
+     "16": -46.04,
+     "32": -36.41,
+     "48": -30.77,
+     "64": -26.78,
+     "80": -23.68,
+     "96": -21.14,
+     "108": -19.91,
+     "120": -18.82,
+     "127": -18.22
+    }
+   },
+   "49": {
+    "name": "crash 17 in",
+    "target_v96": -31.46,
+    "lufs": {
+     "8": -66.13,
+     "16": -56.5,
+     "32": -46.87,
+     "48": -41.23,
+     "64": -37.23,
+     "80": -34.13,
+     "96": -31.6,
+     "108": -30.37,
+     "120": -29.27,
+     "127": -28.68
+    }
+   },
+   "50": {
+    "name": "rack tom 14 in (the same drum as 48)",
+    "target_v96": -21.0,
+    "lufs": {
+     "8": -55.67,
+     "16": -46.04,
+     "32": -36.41,
+     "48": -30.77,
+     "64": -26.78,
+     "80": -23.68,
+     "96": -21.14,
+     "108": -19.91,
+     "120": -18.82,
+     "127": -18.22
+    }
+   },
+   "51": {
+    "name": "ride 22 in, bow",
+    "target_v96": -33.63,
+    "lufs": {
+     "8": -68.31,
+     "16": -58.67,
+     "32": -49.04,
+     "48": -43.41,
+     "64": -39.41,
+     "80": -36.31,
+     "96": -33.77,
+     "108": -32.55,
+     "120": -31.45,
+     "127": -30.86
+    }
+   },
+   "52": {
+    "name": "china 18 in",
+    "target_v96": -28.86,
+    "lufs": {
+     "8": -63.53,
+     "16": -53.9,
+     "32": -44.26,
+     "48": -38.63,
+     "64": -34.63,
+     "80": -31.53,
+     "96": -28.99,
+     "108": -27.77,
+     "120": -26.67,
+     "127": -26.08
+    }
+   },
+   "53": {
+    "name": "ride bell",
+    "target_v96": -35.75,
+    "lufs": {
+     "8": -70.43,
+     "16": -60.79,
+     "32": -51.16,
+     "48": -45.52,
+     "64": -41.53,
+     "80": -38.43,
+     "96": -35.89,
+     "108": -34.66,
+     "120": -33.57,
+     "127": -32.97
+    }
+   },
+   "55": {
+    "name": "splash (the crash tuned up a fifth: smaller, shorter; the kit has no splash cymbal)",
+    "target_v96": -32.53,
+    "lufs": {
+     "8": -67.21,
+     "16": -57.57,
+     "32": -47.94,
+     "48": -42.31,
+     "64": -38.31,
+     "80": -35.21,
+     "96": -32.67,
+     "108": -31.45,
+     "120": -30.35,
+     "127": -29.76
+    }
+   },
+   "57": {
+    "name": "second crash 17 in, with rivets (sizzle)",
+    "target_v96": -30.49,
+    "lufs": {
+     "8": -65.16,
+     "16": -55.53,
+     "32": -45.9,
+     "48": -40.26,
+     "64": -36.26,
+     "80": -33.16,
+     "96": -30.62,
+     "108": -29.4,
+     "120": -28.3,
+     "127": -27.71
+    }
+   },
+   "59": {
+    "name": "ride crashed on its edge (a big dark crash)",
+    "target_v96": -34.05,
+    "lufs": {
+     "8": -68.72,
+     "16": -59.09,
+     "32": -49.46,
+     "48": -43.82,
+     "64": -39.82,
+     "80": -36.72,
+     "96": -34.19,
+     "108": -32.96,
+     "120": -31.86,
+     "127": -31.27
+    }
+   },
+   "60": {
+    "name": "hi-hat closed (a little looser than 42)",
+    "target_v96": -31.28,
+    "lufs": {
+     "8": -65.96,
+     "16": -56.33,
+     "32": -46.69,
+     "48": -41.06,
+     "64": -37.06,
+     "80": -33.96,
+     "96": -31.43,
+     "108": -30.2,
+     "120": -29.1,
+     "127": -28.51
+    }
+   },
+   "61": {
+    "name": "hi-hat loosely closed (sizzling)",
+    "target_v96": -29.76,
+    "lufs": {
+     "8": -64.44,
+     "16": -54.8,
+     "32": -45.17,
+     "48": -39.54,
+     "64": -35.54,
+     "80": -32.44,
+     "96": -29.9,
+     "108": -28.68,
+     "120": -27.58,
+     "127": -26.99
+    }
+   },
+   "62": {
+    "name": "hi-hat quarter open",
+    "target_v96": -28.1,
+    "lufs": {
+     "8": -62.77,
+     "16": -53.14,
+     "32": -43.51,
+     "48": -37.87,
+     "64": -33.87,
+     "80": -30.77,
+     "96": -28.24,
+     "108": -27.01,
+     "120": -25.91,
+     "127": -25.32
+    }
+   },
+   "63": {
+    "name": "hi-hat half open",
+    "target_v96": -26.01,
+    "lufs": {
+     "8": -60.68,
+     "16": -51.05,
+     "32": -41.42,
+     "48": -35.78,
+     "64": -31.78,
+     "80": -28.68,
+     "96": -26.15,
+     "108": -24.92,
+     "120": -23.82,
+     "127": -23.23
+    }
+   },
+   "65": {
+    "name": "second ride 19 in, with rivets (sizzle), bow",
+    "target_v96": -33.69,
+    "lufs": {
+     "8": -68.37,
+     "16": -58.74,
+     "32": -49.1,
+     "48": -43.47,
+     "64": -39.47,
+     "80": -36.37,
+     "96": -33.83,
+     "108": -32.61,
+     "120": -31.51,
+     "127": -30.92
+    }
+   },
+   "66": {
+    "name": "cymbal stack (short, trashy accent)",
+    "target_v96": -29.03,
+    "lufs": {
+     "8": -63.7,
+     "16": -54.07,
+     "32": -44.44,
+     "48": -38.8,
+     "64": -34.8,
+     "80": -31.7,
+     "96": -29.17,
+     "108": -27.94,
+     "120": -26.84,
+     "127": -26.25
+    }
+   }
+  },
+  "drumkit_brushes": {
+   "37": {
+    "name": "sidestick (stick laid on the head, rim struck)",
+    "target_v96": -26.45,
+    "lufs": {
+     "8": -61.13,
+     "16": -51.49,
+     "32": -41.86,
+     "48": -36.23,
+     "64": -32.23,
+     "80": -29.13,
+     "96": -26.59,
+     "108": -25.36,
+     "120": -24.27,
+     "127": -23.68
+    }
+   },
+   "44": {
+    "name": "hi-hat pedal (chik)",
+    "target_v96": -21.13,
+    "lufs": {
+     "8": -55.81,
+     "16": -46.18,
+     "32": -36.54,
+     "48": -30.91,
+     "64": -26.91,
+     "80": -23.81,
+     "96": -21.28,
+     "108": -20.05,
+     "120": -18.95,
+     "127": -18.36
+    }
+   },
+   "64": {
+    "name": "hi-hat foot splash (pedal closed and let go)",
+    "target_v96": -20.7,
+    "lufs": {
+     "8": -55.37,
+     "16": -45.74,
+     "32": -36.1,
+     "48": -30.47,
+     "64": -26.47,
+     "80": -23.37,
+     "96": -20.83,
+     "108": -19.61,
+     "120": -18.51,
+     "127": -17.92
+    }
+   },
+   "38": {
+    "name": "snare, brush tap",
+    "target_v96": -22.0,
+    "lufs": {
+     "8": -56.68,
+     "16": -47.04,
+     "32": -37.41,
+     "48": -31.77,
+     "64": -27.78,
+     "80": -24.68,
+     "96": -22.14,
+     "108": -20.92,
+     "120": -19.82,
+     "127": -19.23
+    }
+   },
+   "39": {
+    "name": "snare, brush dig (pressed into the head, stays down)",
+    "target_v96": -33.78,
+    "lufs": {
+     "8": -68.45,
+     "16": -58.82,
+     "32": -49.19,
+     "48": -43.55,
+     "64": -39.55,
+     "80": -36.45,
+     "96": -33.92,
+     "108": -32.69,
+     "120": -31.59,
+     "127": -31.0
+    }
+   },
+   "41": {
+    "name": "floor tom 22 in (lowest), brush",
+    "target_v96": -22.0,
+    "lufs": {
+     "8": -56.68,
+     "16": -47.04,
+     "32": -37.41,
+     "48": -31.77,
+     "64": -27.78,
+     "80": -24.68,
+     "96": -22.14,
+     "108": -20.92,
+     "120": -19.82,
+     "127": -19.22
+    }
+   },
+   "42": {
+    "name": "hi-hat closed tight, brush",
+    "target_v96": -22.98,
+    "lufs": {
+     "8": -57.65,
+     "16": -48.02,
+     "32": -38.39,
+     "48": -32.75,
+     "64": -28.75,
+     "80": -25.65,
+     "96": -23.12,
+     "108": -21.89,
+     "120": -20.79,
+     "127": -20.2
+    }
+   },
+   "43": {
+    "name": "floor tom 18 in, brush",
+    "target_v96": -22.0,
+    "lufs": {
+     "8": -56.68,
+     "16": -47.04,
+     "32": -37.41,
+     "48": -31.77,
+     "64": -27.78,
+     "80": -24.68,
+     "96": -22.14,
+     "108": -20.91,
+     "120": -19.82,
+     "127": -19.22
+    }
+   },
+   "45": {
+    "name": "rack tom 15 in, brush",
+    "target_v96": -22.0,
+    "lufs": {
+     "8": -56.68,
+     "16": -47.04,
+     "32": -37.41,
+     "48": -31.77,
+     "64": -27.78,
+     "80": -24.68,
+     "96": -22.14,
+     "108": -20.91,
+     "120": -19.82,
+     "127": -19.22
+    }
+   },
+   "46": {
+    "name": "hi-hat open, brush",
+    "target_v96": -28.51,
+    "lufs": {
+     "8": -63.19,
+     "16": -53.55,
+     "32": -43.92,
+     "48": -38.29,
+     "64": -34.29,
+     "80": -31.19,
+     "96": -28.65,
+     "108": -27.43,
+     "120": -26.33,
+     "127": -25.74
+    }
+   },
+   "47": {
+    "name": "rack tom 15 in, brush (the same drum as 45)",
+    "target_v96": -22.0,
+    "lufs": {
+     "8": -56.68,
+     "16": -47.04,
+     "32": -37.41,
+     "48": -31.77,
+     "64": -27.78,
+     "80": -24.68,
+     "96": -22.14,
+     "108": -20.91,
+     "120": -19.82,
+     "127": -19.22
+    }
+   },
+   "48": {
+    "name": "rack tom 14 in, brush",
+    "target_v96": -22.0,
+    "lufs": {
+     "8": -56.68,
+     "16": -47.04,
+     "32": -37.41,
+     "48": -31.77,
+     "64": -27.78,
+     "80": -24.67,
+     "96": -22.14,
+     "108": -20.91,
+     "120": -19.81,
+     "127": -19.22
+    }
+   },
+   "49": {
+    "name": "crash 17 in, brush on the bow (soft)",
+    "target_v96": -41.12,
+    "lufs": {
+     "8": -75.79,
+     "16": -66.16,
+     "32": -56.52,
+     "48": -50.89,
+     "64": -46.89,
+     "80": -43.79,
+     "96": -41.26,
+     "108": -40.03,
+     "120": -38.93,
+     "127": -38.34
+    }
+   },
+   "50": {
+    "name": "rack tom 14 in, brush (the same drum as 48)",
+    "target_v96": -22.0,
+    "lufs": {
+     "8": -56.68,
+     "16": -47.04,
+     "32": -37.41,
+     "48": -31.77,
+     "64": -27.78,
+     "80": -24.67,
+     "96": -22.14,
+     "108": -20.91,
+     "120": -19.81,
+     "127": -19.22
+    }
+   },
+   "51": {
+    "name": "ride 22 in, brush",
+    "target_v96": -36.1,
+    "lufs": {
+     "8": -70.77,
+     "16": -61.14,
+     "32": -51.5,
+     "48": -45.87,
+     "64": -41.87,
+     "80": -38.77,
+     "96": -36.24,
+     "108": -35.01,
+     "120": -33.91,
+     "127": -33.32
+    }
+   },
+   "52": {
+    "name": "china 18 in, brush",
+    "target_v96": -32.68,
+    "lufs": {
+     "8": -67.35,
+     "16": -57.72,
+     "32": -48.08,
+     "48": -42.45,
+     "64": -38.45,
+     "80": -35.35,
+     "96": -32.82,
+     "108": -31.59,
+     "120": -30.49,
+     "127": -29.9
+    }
+   },
+   "57": {
+    "name": "second crash 17 in with rivets, brush",
+    "target_v96": -32.66,
+    "lufs": {
+     "8": -67.33,
+     "16": -57.7,
+     "32": -48.06,
+     "48": -42.43,
+     "64": -38.43,
+     "80": -35.33,
+     "96": -32.79,
+     "108": -31.57,
+     "120": -30.47,
+     "127": -29.88
+    }
+   },
+   "60": {
+    "name": "hi-hat closed, brush (a little looser than 42)",
+    "target_v96": -22.21,
+    "lufs": {
+     "8": -56.88,
+     "16": -47.25,
+     "32": -37.62,
+     "48": -31.98,
+     "64": -27.99,
+     "80": -24.88,
+     "96": -22.35,
+     "108": -21.12,
+     "120": -20.02,
+     "127": -19.43
+    }
+   },
+   "61": {
+    "name": "hi-hat loosely closed, brush",
+    "target_v96": -18.97,
+    "lufs": {
+     "8": -53.64,
+     "16": -44.01,
+     "32": -34.37,
+     "48": -28.74,
+     "64": -24.74,
+     "80": -21.64,
+     "96": -19.11,
+     "108": -17.88,
+     "120": -16.78,
+     "127": -16.19
+    }
+   },
+   "62": {
+    "name": "hi-hat quarter open, brush",
+    "target_v96": -19.25,
+    "lufs": {
+     "8": -53.92,
+     "16": -44.29,
+     "32": -34.66,
+     "48": -29.02,
+     "64": -25.02,
+     "80": -21.92,
+     "96": -19.39,
+     "108": -18.16,
+     "120": -17.06,
+     "127": -16.47
+    }
+   },
+   "63": {
+    "name": "hi-hat half open, brush",
+    "target_v96": -19.34,
+    "lufs": {
+     "8": -54.01,
+     "16": -44.38,
+     "32": -34.75,
+     "48": -29.11,
+     "64": -25.12,
+     "80": -22.01,
+     "96": -19.48,
+     "108": -18.25,
+     "120": -17.15,
+     "127": -16.56
+    }
+   },
+   "65": {
+    "name": "second ride 19 in with rivets, brush",
+    "target_v96": -32.81,
+    "lufs": {
+     "8": -67.49,
+     "16": -57.86,
+     "32": -48.22,
+     "48": -42.59,
+     "64": -38.59,
+     "80": -35.49,
+     "96": -32.96,
+     "108": -31.73,
+     "120": -30.63,
+     "127": -30.04
+    }
+   },
+   "38 swish": {
+    "name": "snare, brush tap: sweep 1.5 s",
+    "lufs": {
+     "30": -48.75,
+     "50": -41.78,
+     "70": -37.81,
+     "90": -33.72,
+     "110": -31.58,
+     "127": -29.78
+    }
+   },
+   "43 swish": {
+    "name": "floor tom 18 in, brush: sweep 1.5 s",
+    "lufs": {
+     "30": -38.69,
+     "50": -30.54,
+     "70": -26.52,
+     "90": -23.47,
+     "110": -20.27,
+     "127": -19.52
+    }
+   }
+  },
+  "drumkit_jazz": {
+   "35": {
+    "name": "kick with the snare's wires off (the same drum without their answer)",
+    "target_v96": -21.75,
+    "lufs": {
+     "8": -56.43,
+     "16": -46.79,
+     "32": -37.16,
+     "48": -31.52,
+     "64": -27.53,
+     "80": -24.43,
+     "96": -21.89,
+     "108": -20.66,
+     "120": -19.57,
+     "127": -18.97
+    }
+   },
+   "36": {
+    "name": "kick, open (a jazz kick rings; the snare's wires answer it, as in the room)",
+    "target_v96": -21.75,
+    "lufs": {
+     "8": -56.43,
+     "16": -46.79,
+     "32": -37.16,
+     "48": -31.52,
+     "64": -27.53,
+     "80": -24.43,
+     "96": -21.89,
+     "108": -20.66,
+     "120": -19.57,
+     "127": -18.97
+    }
+   },
+   "37": {
+    "name": "cross-stick (stick laid on the head, rim struck)",
+    "target_v96": -33.06,
+    "lufs": {
+     "8": -67.74,
+     "16": -58.11,
+     "32": -48.47,
+     "48": -42.84,
+     "64": -38.84,
+     "80": -35.74,
+     "96": -33.2,
+     "108": -31.98,
+     "120": -30.88,
+     "127": -30.29
+    }
+   },
+   "38": {
+    "name": "snare, centre",
+    "target_v96": -21.75,
+    "lufs": {
+     "8": -56.43,
+     "16": -46.79,
+     "32": -37.16,
+     "48": -31.52,
+     "64": -27.53,
+     "80": -24.43,
+     "96": -21.89,
+     "108": -20.67,
+     "120": -19.57,
+     "127": -18.97
+    }
+   },
+   "39": {
+    "name": "snare, off-centre (thinner, more ring)",
+    "target_v96": -22.69,
+    "lufs": {
+     "8": -57.37,
+     "16": -47.73,
+     "32": -38.1,
+     "48": -32.47,
+     "64": -28.47,
+     "80": -25.37,
+     "96": -22.83,
+     "108": -21.6,
+     "120": -20.51,
+     "127": -19.92
+    }
+   },
+   "40": {
+    "name": "snare rimshot",
+    "target_v96": -24.54,
+    "lufs": {
+     "8": -59.21,
+     "16": -49.58,
+     "32": -39.95,
+     "48": -34.31,
+     "64": -30.32,
+     "80": -27.22,
+     "96": -24.68,
+     "108": -23.45,
+     "120": -22.36,
+     "127": -21.76
+    }
+   },
+   "41": {
+    "name": "floor tom",
+    "target_v96": -21.75,
+    "lufs": {
+     "8": -56.42,
+     "16": -46.79,
+     "32": -37.16,
+     "48": -31.52,
+     "64": -27.53,
+     "80": -24.43,
+     "96": -21.89,
+     "108": -20.66,
+     "120": -19.57,
+     "127": -18.97
+    }
+   },
+   "42": {
+    "name": "hi-hat closed",
+    "target_v96": -33.71,
+    "lufs": {
+     "8": -68.38,
+     "16": -58.75,
+     "32": -49.12,
+     "48": -43.48,
+     "64": -39.49,
+     "80": -36.38,
+     "96": -33.85,
+     "108": -32.62,
+     "120": -31.52,
+     "127": -30.93
+    }
+   },
+   "44": {
+    "name": "hi-hat pedal (chick)",
+    "target_v96": -43.34,
+    "lufs": {
+     "8": -78.02,
+     "16": -68.38,
+     "32": -58.75,
+     "48": -53.11,
+     "64": -49.12,
+     "80": -46.01,
+     "96": -43.48,
+     "108": -42.25,
+     "120": -41.16,
+     "127": -40.56
+    }
+   },
+   "46": {
+    "name": "hi-hat open",
+    "target_v96": -27.21,
+    "lufs": {
+     "8": -61.89,
+     "16": -52.25,
+     "32": -42.62,
+     "48": -36.98,
+     "64": -32.99,
+     "80": -29.88,
+     "96": -27.35,
+     "108": -26.12,
+     "120": -25.03,
+     "127": -24.43
+    }
+   },
+   "48": {
+    "name": "rack tom",
+    "target_v96": -21.75,
+    "lufs": {
+     "8": -56.43,
+     "16": -46.79,
+     "32": -37.16,
+     "48": -31.52,
+     "64": -27.53,
+     "80": -24.43,
+     "96": -21.89,
+     "108": -20.66,
+     "120": -19.57,
+     "127": -18.98
+    }
+   },
+   "49": {
+    "name": "crash",
+    "target_v96": -26.62,
+    "lufs": {
+     "8": -61.29,
+     "16": -51.66,
+     "32": -42.03,
+     "48": -36.39,
+     "64": -32.39,
+     "80": -29.3,
+     "96": -26.76,
+     "108": -25.53,
+     "120": -24.44,
+     "127": -23.85
+    }
+   },
+   "51": {
+    "name": "ride, bow",
+    "target_v96": -38.61,
+    "lufs": {
+     "8": -73.28,
+     "16": -63.65,
+     "32": -54.02,
+     "48": -48.38,
+     "64": -44.39,
+     "80": -41.28,
+     "96": -38.75,
+     "108": -37.52,
+     "120": -36.43,
+     "127": -35.83
+    }
+   },
+   "53": {
+    "name": "ride bell",
+    "target_v96": -35.65,
+    "lufs": {
+     "8": -70.32,
+     "16": -60.69,
+     "32": -51.06,
+     "48": -45.42,
+     "64": -41.42,
+     "80": -38.32,
+     "96": -35.79,
+     "108": -34.56,
+     "120": -33.46,
+     "127": -32.87
+    }
+   },
+   "55": {
+    "name": "splash (the crash tuned up a fifth: smaller, shorter; the kit has no splash cymbal)",
+    "target_v96": -27.12,
+    "lufs": {
+     "8": -61.79,
+     "16": -52.16,
+     "32": -42.52,
+     "48": -36.89,
+     "64": -32.89,
+     "80": -29.79,
+     "96": -27.25,
+     "108": -26.03,
+     "120": -24.93,
+     "127": -24.34
+    }
+   },
+   "57": {
+    "name": "crash with a chain laid on it (sizzle; the same cymbal as 49)",
+    "target_v96": -26.64,
+    "lufs": {
+     "8": -61.31,
+     "16": -51.68,
+     "32": -42.04,
+     "48": -36.4,
+     "64": -32.4,
+     "80": -29.31,
+     "96": -26.78,
+     "108": -25.55,
+     "120": -24.45,
+     "127": -23.86
+    }
+   },
+   "59": {
+    "name": "flat ride crashed on its edge (a dark crash; the same cymbal as 65)",
+    "target_v96": -28.03,
+    "lufs": {
+     "8": -62.7,
+     "16": -53.07,
+     "32": -43.44,
+     "48": -37.8,
+     "64": -33.8,
+     "80": -30.7,
+     "96": -28.17,
+     "108": -26.94,
+     "120": -25.84,
+     "127": -25.25
+    }
+   },
+   "62": {
+    "name": "hi-hat half open (it rings as long as drumkit's quarter open)",
+    "target_v96": -29.04,
+    "lufs": {
+     "8": -63.71,
+     "16": -54.08,
+     "32": -44.45,
+     "48": -38.81,
+     "64": -34.82,
+     "80": -31.71,
+     "96": -29.18,
+     "108": -27.95,
+     "120": -26.85,
+     "127": -26.26
+    }
+   },
+   "63": {
+    "name": "hi-hat three-quarters open (it rings as long as drumkit's half open)",
+    "target_v96": -26.87,
+    "lufs": {
+     "8": -61.54,
+     "16": -51.9,
+     "32": -42.27,
+     "48": -36.63,
+     "64": -32.64,
+     "80": -29.54,
+     "96": -27.0,
+     "108": -25.78,
+     "120": -24.68,
+     "127": -24.09
+    }
+   },
+   "64": {
+    "name": "hi-hat foot splash (pedal closed and let go)",
+    "target_v96": -45.38,
+    "lufs": {
+     "8": -80.05,
+     "16": -70.42,
+     "32": -60.79,
+     "48": -55.15,
+     "64": -51.16,
+     "80": -48.05,
+     "96": -45.52,
+     "108": -44.29,
+     "120": -43.2,
+     "127": -42.61
+    }
+   },
+   "65": {
+    "name": "flat ride (a second ride without a bell), bow",
+    "target_v96": -37.73,
+    "lufs": {
+     "8": -72.4,
+     "16": -62.77,
+     "32": -53.14,
+     "48": -47.5,
+     "64": -43.5,
+     "80": -40.4,
+     "96": -37.87,
+     "108": -36.64,
+     "120": -35.54,
+     "127": -34.95
+    }
+   },
+   "67": {
+    "name": "snare flam (a recording: the grace note sounds before the event, the main stroke on it)",
+    "target_v96": -25.82,
+    "lufs": {
+     "8": -60.81,
+     "16": -50.88,
+     "32": -41.88,
+     "48": -35.7,
+     "64": -31.82,
+     "80": -28.77,
+     "96": -26.09,
+     "108": -25.0,
+     "120": -23.9,
+     "127": -23.28
+    }
+   },
+   "68": {
+    "name": "snare buzz stroke (the stick pressed into the head: a very short roll)",
+    "target_v96": -27.05,
+    "lufs": {
+     "8": -61.73,
+     "16": -52.1,
+     "32": -42.46,
+     "48": -36.83,
+     "64": -32.83,
+     "80": -29.73,
+     "96": -27.19,
+     "108": -25.97,
+     "120": -24.87,
+     "127": -24.28
+    }
+   },
+   "69": {
+    "name": "snare, hand-muted (the other hand lies on the head: a dead stroke)",
+    "target_v96": -28.73,
+    "lufs": {
+     "8": -63.41,
+     "16": -53.77,
+     "32": -44.14,
+     "48": -38.51,
+     "64": -34.51,
+     "80": -31.41,
+     "96": -28.87,
+     "108": -27.65,
+     "120": -26.55,
+     "127": -25.96
+    }
+   },
+   "70": {
+    "name": "snare, half-muted",
+    "target_v96": -25.55,
+    "lufs": {
+     "8": -60.23,
+     "16": -50.59,
+     "32": -40.96,
+     "48": -35.32,
+     "64": -31.33,
+     "80": -28.23,
+     "96": -25.69,
+     "108": -24.46,
+     "120": -23.37,
+     "127": -22.77
+    }
+   },
+   "71": {
+    "name": "stick shot (one stick strikes the other, which rests on the head)",
+    "target_v96": -30.86,
+    "lufs": {
+     "8": -65.54,
+     "16": -55.9,
+     "32": -46.27,
+     "48": -40.64,
+     "64": -36.64,
+     "80": -33.54,
+     "96": -31.0,
+     "108": -29.78,
+     "120": -28.68,
+     "127": -28.09
+    }
+   },
+   "72": {
+    "name": "stick shot in the cross-stick position",
+    "target_v96": -36.28,
+    "lufs": {
+     "8": -70.96,
+     "16": -61.32,
+     "32": -51.69,
+     "48": -46.06,
+     "64": -42.06,
+     "80": -38.96,
+     "96": -36.42,
+     "108": -35.2,
+     "120": -34.1,
+     "127": -33.51
+    }
+   },
+   "73": {
+    "name": "snare with the wires off, centre",
+    "target_v96": -21.37,
+    "lufs": {
+     "8": -56.05,
+     "16": -46.41,
+     "32": -36.78,
+     "48": -31.15,
+     "64": -27.15,
+     "80": -24.05,
+     "96": -21.51,
+     "108": -20.29,
+     "120": -19.19,
+     "127": -18.6
+    }
+   },
+   "74": {
+    "name": "snare with the wires off, off-centre",
+    "target_v96": -23.72,
+    "lufs": {
+     "8": -58.39,
+     "16": -48.76,
+     "32": -39.13,
+     "48": -33.49,
+     "64": -29.5,
+     "80": -26.4,
+     "96": -23.86,
+     "108": -22.63,
+     "120": -21.53,
+     "127": -20.94
+    }
+   },
+   "75": {
+    "name": "rack tom, off-centre",
+    "target_v96": -29.31,
+    "lufs": {
+     "8": -63.99,
+     "16": -54.35,
+     "32": -44.72,
+     "48": -39.08,
+     "64": -35.09,
+     "80": -31.99,
+     "96": -29.45,
+     "108": -28.22,
+     "120": -27.13,
+     "127": -26.54
+    }
+   },
+   "76": {
+    "name": "floor tom, off-centre",
+    "target_v96": -29.97,
+    "lufs": {
+     "8": -64.64,
+     "16": -55.0,
+     "32": -45.37,
+     "48": -39.74,
+     "64": -35.74,
+     "80": -32.64,
+     "96": -30.11,
+     "108": -28.88,
+     "120": -27.78,
+     "127": -27.19
+    }
+   },
+   "77": {
+    "name": "floor tom rimshot",
+    "target_v96": -29.05,
+    "lufs": {
+     "8": -63.73,
+     "16": -54.09,
+     "32": -44.46,
+     "48": -38.83,
+     "64": -34.83,
+     "80": -31.73,
+     "96": -29.19,
+     "108": -27.97,
+     "120": -26.87,
+     "127": -26.28
+    }
+   },
+   "78": {
+    "name": "floor tom rim click (stick laid on the head, rim struck)",
+    "target_v96": -40.46,
+    "lufs": {
+     "8": -75.14,
+     "16": -65.5,
+     "32": -55.87,
+     "48": -50.24,
+     "64": -46.24,
+     "80": -43.14,
+     "96": -40.6,
+     "108": -39.38,
+     "120": -38.28,
+     "127": -37.69
+    }
+   },
+   "79": {
+    "name": "floor tom, hand-muted",
+    "target_v96": -31.33,
+    "lufs": {
+     "8": -66.0,
+     "16": -56.37,
+     "32": -46.74,
+     "48": -41.1,
+     "64": -37.1,
+     "80": -34.0,
+     "96": -31.47,
+     "108": -30.24,
+     "120": -29.14,
+     "127": -28.55
+    }
+   },
+   "80": {
+    "name": "floor tom, half-muted",
+    "target_v96": -27.77,
+    "lufs": {
+     "8": -62.44,
+     "16": -52.81,
+     "32": -43.18,
+     "48": -37.54,
+     "64": -33.54,
+     "80": -30.44,
+     "96": -27.91,
+     "108": -26.68,
+     "120": -25.58,
+     "127": -24.99
+    }
+   },
+   "38 roll": {
+    "name": "snare, centre: roll, steady level (median momentary loudness)",
+    "lufs": {
+     "24": -46.06,
+     "48": -37.06,
+     "72": -31.19,
+     "96": -27.35,
+     "120": -24.86,
+     "127": -24.27
+    }
+   },
+   "73 roll": {
+    "name": "snare with the wires off, centre: roll, steady level (median momentary loudness)",
+    "lufs": {
+     "24": -45.05,
+     "48": -35.57,
+     "72": -30.38,
+     "96": -26.28,
+     "120": -23.78,
+     "127": -23.19
+    }
+   }
+  }
+ },
+ "grooves": {
+  "drumkit: rock beat": {
+   "events": 63,
+   "seconds": 18.44,
+   "lufs_m_max": -17.59,
+   "peak_dbfs": -2.31,
+   "bus_limiter_db": 0.0,
+   "bus_limiter_share": 0.0
+  },
+  "drumkit: swing on the ride": {
+   "events": 56,
+   "seconds": 14.91,
+   "lufs_m_max": -23.26,
+   "peak_dbfs": -6.44,
+   "bus_limiter_db": 0.0,
+   "bus_limiter_share": 0.0
+  },
+  "drumkit: tom fill": {
+   "events": 18,
+   "seconds": 10.4,
+   "lufs_m_max": -14.8,
+   "peak_dbfs": -1.91,
+   "bus_limiter_db": 0.0,
+   "bus_limiter_share": 0.0
+  },
+  "drumkit: crescendo roll": {
+   "events": 4,
+   "seconds": 12.1,
+   "lufs_m_max": -17.58,
+   "peak_dbfs": -1.8,
+   "bus_limiter_db": -1.83,
+   "bus_limiter_share": 0.03538
+  },
+  "drumkit_brushes: brush swing": {
+   "events": 65,
+   "seconds": 16.1,
+   "lufs_m_max": -21.7,
+   "peak_dbfs": -3.95,
+   "bus_limiter_db": 0.0,
+   "bus_limiter_share": 0.0
+  },
+  "drumkit_brushes: rock beat with brushes": {
+   "events": 63,
+   "seconds": 18.44,
+   "lufs_m_max": -16.86,
+   "peak_dbfs": -1.8,
+   "bus_limiter_db": -1.48,
+   "bus_limiter_share": 0.15021
+  },
+  "drumkit_jazz: swing with ride, hi-hat foot and comping snare": {
+   "events": 62,
+   "seconds": 15.37,
+   "lufs_m_max": -19.38,
+   "peak_dbfs": -4.08,
+   "bus_limiter_db": 0.0,
+   "bus_limiter_share": 0.0
+  },
+  "drumkit_jazz: bossa with cross-stick": {
+   "events": 60,
+   "seconds": 15.72,
+   "lufs_m_max": -25.5,
+   "peak_dbfs": -7.82,
+   "bus_limiter_db": 0.0,
+   "bus_limiter_share": 0.0
+  },
+  "drumkit_jazz: triplet fill round the toms": {
+   "events": 14,
+   "seconds": 10.22,
+   "lufs_m_max": -16.59,
+   "peak_dbfs": -5.78,
+   "bus_limiter_db": 0.0,
+   "bus_limiter_share": 0.0
+  },
+  "drumkit_jazz: press rolls": {
+   "events": 7,
+   "seconds": 10.83,
+   "lufs_m_max": -17.96,
+   "peak_dbfs": -1.83,
+   "bus_limiter_db": 0.0,
+   "bus_limiter_share": 0.0
+  },
+  "drumkit_jazz: crescendo roll": {
+   "events": 4,
+   "seconds": 14.1,
+   "lufs_m_max": -17.16,
+   "peak_dbfs": -1.8,
+   "bus_limiter_db": -0.86,
+   "bus_limiter_share": 0.02618
+  }
+ },
+ "strokes": {
+  "kick": {
+   "layers": 14,
+   "takes": 56,
+   "seconds": 54.6,
+   "lufs_by_layer": [
+    -42.5,
+    -40.1,
+    -38.0,
+    -36.7,
+    -34.5,
+    -32.5,
+    -30.4,
+    -29.0,
+    -27.5,
+    -26.5,
+    -24.2,
+    -23.2,
+    -22.4,
+    -20.8
+   ],
+   "lufs_softest_loudest_take": [
+    -42.9,
+    -20.6
+   ],
+   "peak_loudest_dbfs": -2.1
+  },
+  "kick_open": {
+   "layers": 6,
+   "takes": 24,
+   "seconds": 80.3,
+   "lufs_by_layer": [
+    -35.2,
+    -32.3,
+    -29.0,
+    -26.5,
+    -24.6,
+    -22.6
+   ],
+   "lufs_softest_loudest_take": [
+    -36.6,
+    -22.2
+   ],
+   "peak_loudest_dbfs": -4.1
+  },
+  "sidestick": {
+   "layers": 4,
+   "takes": 16,
+   "seconds": 20.5,
+   "lufs_by_layer": [
+    -50.8,
+    -37.5,
+    -32.7,
+    -31.0
+   ],
+   "lufs_softest_loudest_take": [
+    -52.1,
+    -29.5
+   ],
+   "peak_loudest_dbfs": -13.9
+  },
+  "snare": {
+   "layers": 10,
+   "takes": 40,
+   "seconds": 41.8,
+   "lufs_by_layer": [
+    -40.7,
+    -34.4,
+    -32.5,
+    -32.5,
+    -28.3,
+    -24.4,
+    -24.1,
+    -21.9,
+    -20.1,
+    -18.8
+   ],
+   "lufs_softest_loudest_take": [
+    -41.5,
+    -18.3
+   ],
+   "peak_loudest_dbfs": -2.6
+  },
+  "snare_edge": {
+   "layers": 7,
+   "takes": 28,
+   "seconds": 39.8,
+   "lufs_by_layer": [
+    -57.8,
+    -50.5,
+    -43.6,
+    -36.6,
+    -34.4,
+    -30.9,
+    -26.8
+   ],
+   "lufs_softest_loudest_take": [
+    -58.7,
+    -25.9
+   ],
+   "peak_loudest_dbfs": -10.2
+  },
+  "rimshot": {
+   "layers": 6,
+   "takes": 24,
+   "seconds": 24.8,
+   "lufs_by_layer": [
+    -39.1,
+    -34.0,
+    -29.3,
+    -28.3,
+    -26.6,
+    -25.1
+   ],
+   "lufs_softest_loudest_take": [
+    -40.7,
+    -24.0
+   ],
+   "peak_loudest_dbfs": -4.5
+  },
+  "tom14": {
+   "layers": 6,
+   "takes": 24,
+   "seconds": 45.3,
+   "lufs_by_layer": [
+    -36.9,
+    -31.3,
+    -29.6,
+    -27.6,
+    -24.2,
+    -22.1
+   ],
+   "lufs_softest_loudest_take": [
+    -37.6,
+    -21.8
+   ],
+   "peak_loudest_dbfs": -6.5
+  },
+  "tom15": {
+   "layers": 7,
+   "takes": 28,
+   "seconds": 45.3,
+   "lufs_by_layer": [
+    -35.0,
+    -29.3,
+    -28.2,
+    -25.9,
+    -23.6,
+    -22.1,
+    -20.1
+   ],
+   "lufs_softest_loudest_take": [
+    -36.4,
+    -19.7
+   ],
+   "peak_loudest_dbfs": -3.1
+  },
+  "tom18": {
+   "layers": 8,
+   "takes": 32,
+   "seconds": 54.3,
+   "lufs_by_layer": [
+    -37.2,
+    -34.3,
+    -30.7,
+    -27.8,
+    -25.3,
+    -22.3,
+    -20.3,
+    -18.6
+   ],
+   "lufs_softest_loudest_take": [
+    -38.2,
+    -18.3
+   ],
+   "peak_loudest_dbfs": -0.9
+  },
+  "tom22": {
+   "layers": 7,
+   "takes": 28,
+   "seconds": 75.9,
+   "lufs_by_layer": [
+    -37.0,
+    -32.8,
+    -30.2,
+    -27.5,
+    -25.4,
+    -24.0,
+    -21.3
+   ],
+   "lufs_softest_loudest_take": [
+    -37.4,
+    -20.8
+   ],
+   "peak_loudest_dbfs": -1.5
+  },
+  "hat_tight": {
+   "layers": 8,
+   "takes": 32,
+   "seconds": 34.0,
+   "lufs_by_layer": [
+    -46.9,
+    -46.8,
+    -42.7,
+    -41.6,
+    -37.0,
+    -35.4,
+    -31.2,
+    -30.5
+   ],
+   "lufs_softest_loudest_take": [
+    -47.8,
+    -29.8
+   ],
+   "peak_loudest_dbfs": -7.2
+  },
+  "hat_closed": {
+   "layers": 6,
+   "takes": 24,
+   "seconds": 28.4,
+   "lufs_by_layer": [
+    -45.8,
+    -37.6,
+    -39.4,
+    -33.5,
+    -31.3,
+    -29.4
+   ],
+   "lufs_softest_loudest_take": [
+    -46.7,
+    -28.6
+   ],
+   "peak_loudest_dbfs": -6.1
+  },
+  "hat_loose": {
+   "layers": 6,
+   "takes": 24,
+   "seconds": 41.3,
+   "lufs_by_layer": [
+    -40.6,
+    -37.3,
+    -29.8,
+    -29.5,
+    -28.7,
+    -28.5
+   ],
+   "lufs_softest_loudest_take": [
+    -42.0,
+    -26.4
+   ],
+   "peak_loudest_dbfs": -6.7
+  },
+  "hat_quarter": {
+   "layers": 4,
+   "takes": 16,
+   "seconds": 31.7,
+   "lufs_by_layer": [
+    -37.2,
+    -29.7,
+    -27.9,
+    -25.9
+   ],
+   "lufs_softest_loudest_take": [
+    -38.5,
+    -25.5
+   ],
+   "peak_loudest_dbfs": -6.3
+  },
+  "hat_half": {
+   "layers": 4,
+   "takes": 16,
+   "seconds": 55.9,
+   "lufs_by_layer": [
+    -36.3,
+    -32.2,
+    -26.2,
+    -24.2
+   ],
+   "lufs_softest_loudest_take": [
+    -38.6,
+    -23.0
+   ],
+   "peak_loudest_dbfs": -4.8
+  },
+  "hat_open": {
+   "layers": 6,
+   "takes": 24,
+   "seconds": 144.0,
+   "lufs_by_layer": [
+    -39.8,
+    -36.0,
+    -33.5,
+    -30.5,
+    -29.1,
+    -25.9
+   ],
+   "lufs_softest_loudest_take": [
+    -41.6,
+    -24.7
+   ],
+   "peak_loudest_dbfs": -6.0
+  },
+  "hat_pedal": {
+   "layers": 5,
+   "takes": 20,
+   "seconds": 26.6,
+   "lufs_by_layer": [
+    -36.2,
+    -33.2,
+    -29.7,
+    -28.3,
+    -25.7
+   ],
+   "lufs_softest_loudest_take": [
+    -36.6,
+    -25.3
+   ],
+   "peak_loudest_dbfs": -8.4
+  },
+  "hat_splash": {
+   "layers": 4,
+   "takes": 16,
+   "seconds": 72.0,
+   "lufs_by_layer": [
+    -39.3,
+    -32.9,
+    -29.8,
+    -25.3
+   ],
+   "lufs_softest_loudest_take": [
+    -40.7,
+    -25.1
+   ],
+   "peak_loudest_dbfs": -13.4
+  },
+  "crash": {
+   "layers": 5,
+   "takes": 20,
+   "seconds": 160.0,
+   "lufs_by_layer": [
+    -40.7,
+    -38.6,
+    -34.1,
+    -31.2,
+    -29.4
+   ],
+   "lufs_softest_loudest_take": [
+    -42.1,
+    -28.5
+   ],
+   "peak_loudest_dbfs": -10.2
+  },
+  "splash": {
+   "layers": 5,
+   "takes": 20,
+   "seconds": 90.0,
+   "lufs_by_layer": [
+    -41.8,
+    -39.7,
+    -35.2,
+    -32.2,
+    -30.5
+   ],
+   "lufs_softest_loudest_take": [
+    -43.1,
+    -29.7
+   ],
+   "peak_loudest_dbfs": -11.0
+  },
+  "china": {
+   "layers": 5,
+   "takes": 20,
+   "seconds": 130.0,
+   "lufs_by_layer": [
+    -40.0,
+    -37.1,
+    -32.8,
+    -28.6,
+    -26.9
+   ],
+   "lufs_softest_loudest_take": [
+    -40.6,
+    -25.5
+   ],
+   "peak_loudest_dbfs": -13.6
+  },
+  "ride": {
+   "layers": 10,
+   "takes": 30,
+   "seconds": 210.0,
+   "lufs_by_layer": [
+    -51.1,
+    -46.6,
+    -43.8,
+    -40.2,
+    -40.0,
+    -38.9,
+    -34.7,
+    -33.4,
+    -33.2,
+    -31.3
+   ],
+   "lufs_softest_loudest_take": [
+    -53.1,
+    -30.6
+   ],
+   "peak_loudest_dbfs": -8.0
+  },
+  "ride_bell": {
+   "layers": 4,
+   "takes": 16,
+   "seconds": 96.0,
+   "lufs_by_layer": [
+    -45.3,
+    -39.3,
+    -35.3,
+    -33.9
+   ],
+   "lufs_softest_loudest_take": [
+    -45.8,
+    -32.9
+   ],
+   "peak_loudest_dbfs": -11.2
+  },
+  "ride_edge": {
+   "layers": 4,
+   "takes": 16,
+   "seconds": 128.0,
+   "lufs_by_layer": [
+    -47.0,
+    -41.6,
+    -36.8,
+    -31.9
+   ],
+   "lufs_softest_loudest_take": [
+    -48.8,
+    -31.5
+   ],
+   "peak_loudest_dbfs": -20.0
+  },
+  "sizzle_crash": {
+   "layers": 6,
+   "takes": 24,
+   "seconds": 168.0,
+   "lufs_by_layer": [
+    -40.2,
+    -38.5,
+    -34.2,
+    -31.5,
+    -29.8,
+    -28.4
+   ],
+   "lufs_softest_loudest_take": [
+    -41.3,
+    -26.8
+   ],
+   "peak_loudest_dbfs": -17.8
+  },
+  "sizzle_ride": {
+   "layers": 10,
+   "takes": 30,
+   "seconds": 210.0,
+   "lufs_by_layer": [
+    -45.3,
+    -44.7,
+    -45.5,
+    -42.4,
+    -41.1,
+    -36.8,
+    -37.3,
+    -33.3,
+    -34.0,
+    -31.4
+   ],
+   "lufs_softest_loudest_take": [
+    -46.5,
+    -30.8
+   ],
+   "peak_loudest_dbfs": -11.1
+  },
+  "stack": {
+   "layers": 6,
+   "takes": 24,
+   "seconds": 42.4,
+   "lufs_by_layer": [
+    -40.6,
+    -37.3,
+    -31.6,
+    -30.3,
+    -27.8,
+    -26.8
+   ],
+   "lufs_softest_loudest_take": [
+    -41.5,
+    -26.7
+   ],
+   "peak_loudest_dbfs": -15.5
+  },
+  "b_snare": {
+   "layers": 8,
+   "takes": 32,
+   "seconds": 41.6,
+   "lufs_by_layer": [
+    -52.7,
+    -48.8,
+    -46.5,
+    -42.3,
+    -38.0,
+    -35.6,
+    -32.4,
+    -26.6
+   ],
+   "lufs_softest_loudest_take": [
+    -53.5,
+    -25.9
+   ],
+   "peak_loudest_dbfs": -7.3
+  },
+  "b_dig": {
+   "layers": 5,
+   "takes": 20,
+   "seconds": 29.0,
+   "lufs_by_layer": [
+    -64.2,
+    -55.2,
+    -50.5,
+    -42.1,
+    -38.3
+   ],
+   "lufs_softest_loudest_take": [
+    -65.0,
+    -37.1
+   ],
+   "peak_loudest_dbfs": -22.0
+  },
+  "b_tom14": {
+   "layers": 5,
+   "takes": 20,
+   "seconds": 34.9,
+   "lufs_by_layer": [
+    -50.1,
+    -43.4,
+    -40.5,
+    -33.0,
+    -29.1
+   ],
+   "lufs_softest_loudest_take": [
+    -51.3,
+    -28.7
+   ],
+   "peak_loudest_dbfs": -13.9
+  },
+  "b_tom15": {
+   "layers": 5,
+   "takes": 20,
+   "seconds": 35.0,
+   "lufs_by_layer": [
+    -51.2,
+    -45.9,
+    -40.1,
+    -34.3,
+    -30.7
+   ],
+   "lufs_softest_loudest_take": [
+    -52.1,
+    -30.0
+   ],
+   "peak_loudest_dbfs": -12.6
+  },
+  "b_tom18": {
+   "layers": 5,
+   "takes": 20,
+   "seconds": 38.4,
+   "lufs_by_layer": [
+    -48.2,
+    -43.9,
+    -37.9,
+    -31.1,
+    -26.2
+   ],
+   "lufs_softest_loudest_take": [
+    -48.9,
+    -25.7
+   ],
+   "peak_loudest_dbfs": -8.6
+  },
+  "b_tom22": {
+   "layers": 5,
+   "takes": 20,
+   "seconds": 39.2,
+   "lufs_by_layer": [
+    -44.0,
+    -38.3,
+    -30.5,
+    -28.7,
+    -24.5
+   ],
+   "lufs_softest_loudest_take": [
+    -44.7,
+    -24.4
+   ],
+   "peak_loudest_dbfs": -6.7
+  },
+  "b_hat_tight": {
+   "layers": 5,
+   "takes": 20,
+   "seconds": 23.5,
+   "lufs_by_layer": [
+    -44.2,
+    -40.2,
+    -36.2,
+    -32.5,
+    -27.5
+   ],
+   "lufs_softest_loudest_take": [
+    -45.9,
+    -25.8
+   ],
+   "peak_loudest_dbfs": -10.4
+  },
+  "b_hat_closed": {
+   "layers": 5,
+   "takes": 20,
+   "seconds": 29.1,
+   "lufs_by_layer": [
+    -46.5,
+    -43.6,
+    -38.0,
+    -33.7,
+    -26.8
+   ],
+   "lufs_softest_loudest_take": [
+    -47.3,
+    -25.6
+   ],
+   "peak_loudest_dbfs": -14.2
+  },
+  "b_hat_loose": {
+   "layers": 5,
+   "takes": 20,
+   "seconds": 32.1,
+   "lufs_by_layer": [
+    -48.6,
+    -36.7,
+    -33.8,
+    -29.1,
+    -23.5
+   ],
+   "lufs_softest_loudest_take": [
+    -49.1,
+    -22.6
+   ],
+   "peak_loudest_dbfs": -12.7
+  },
+  "b_hat_quarter": {
+   "layers": 4,
+   "takes": 16,
+   "seconds": 31.0,
+   "lufs_by_layer": [
+    -36.8,
+    -32.1,
+    -29.3,
+    -23.8
+   ],
+   "lufs_softest_loudest_take": [
+    -37.6,
+    -23.4
+   ],
+   "peak_loudest_dbfs": -13.9
+  },
+  "b_hat_half": {
+   "layers": 4,
+   "takes": 16,
+   "seconds": 71.7,
+   "lufs_by_layer": [
+    -29.0,
+    -27.2,
+    -24.6,
+    -25.7
+   ],
+   "lufs_softest_loudest_take": [
+    -31.4,
+    -23.5
+   ],
+   "peak_loudest_dbfs": -13.3
+  },
+  "b_hat_open": {
+   "layers": 4,
+   "takes": 16,
+   "seconds": 96.0,
+   "lufs_by_layer": [
+    -42.9,
+    -39.9,
+    -39.1,
+    -33.1
+   ],
+   "lufs_softest_loudest_take": [
+    -44.9,
+    -31.6
+   ],
+   "peak_loudest_dbfs": -19.4
+  },
+  "b_crash": {
+   "layers": 4,
+   "takes": 16,
+   "seconds": 88.0,
+   "lufs_by_layer": [
+    -52.0,
+    -50.1,
+    -47.0,
+    -45.7
+   ],
+   "lufs_softest_loudest_take": [
+    -55.0,
+    -45.4
+   ],
+   "peak_loudest_dbfs": -29.4
+  },
+  "b_china": {
+   "layers": 4,
+   "takes": 16,
+   "seconds": 88.0,
+   "lufs_by_layer": [
+    -52.9,
+    -47.2,
+    -41.9,
+    -37.2
+   ],
+   "lufs_softest_loudest_take": [
+    -54.4,
+    -36.5
+   ],
+   "peak_loudest_dbfs": -26.6
+  },
+  "b_ride": {
+   "layers": 4,
+   "takes": 16,
+   "seconds": 88.0,
+   "lufs_by_layer": [
+    -52.6,
+    -49.0,
+    -44.6,
+    -40.7
+   ],
+   "lufs_softest_loudest_take": [
+    -53.7,
+    -39.8
+   ],
+   "peak_loudest_dbfs": -26.7
+  },
+  "b_sizzle_crash": {
+   "layers": 4,
+   "takes": 16,
+   "seconds": 88.0,
+   "lufs_by_layer": [
+    -53.4,
+    -45.9,
+    -39.5,
+    -37.2
+   ],
+   "lufs_softest_loudest_take": [
+    -55.1,
+    -36.0
+   ],
+   "peak_loudest_dbfs": -26.3
+  },
+  "b_sizzle_ride": {
+   "layers": 4,
+   "takes": 16,
+   "seconds": 88.0,
+   "lufs_by_layer": [
+    -48.4,
+    -44.0,
+    -39.8,
+    -37.4
+   ],
+   "lufs_softest_loudest_take": [
+    -48.9,
+    -36.8
+   ],
+   "peak_loudest_dbfs": -19.9
+  },
+  "b_stir_snare": {
+   "layers": 4,
+   "takes": 16,
+   "seconds": 148.0,
+   "lufs_by_layer": [
+    -50.4,
+    -45.4,
+    -42.4,
+    -37.2
+   ],
+   "lufs_softest_loudest_take": [
+    -50.8,
+    -35.3
+   ],
+   "peak_loudest_dbfs": -19.9
+  },
+  "b_flutter_snare": {
+   "layers": 1,
+   "takes": 4,
+   "seconds": 24.2,
+   "lufs_by_layer": [
+    -33.9
+   ],
+   "lufs_softest_loudest_take": [
+    -34.6,
+    -33.0
+   ],
+   "peak_loudest_dbfs": -20.9
+  },
+  "b_stir_tom18": {
+   "layers": 4,
+   "takes": 16,
+   "seconds": 148.0,
+   "lufs_by_layer": [
+    -46.7,
+    -40.5,
+    -35.7,
+    -25.8
+   ],
+   "lufs_softest_loudest_take": [
+    -47.1,
+    -25.4
+   ],
+   "peak_loudest_dbfs": -6.9
+  }
+ },
+ "drumkit_jazz": {
+  "prep_fingerprint": "008893e5f5b2",
+  "kit_level_db": -0.75,
+  "microphones_db": {
+   "overheads": 0.0,
+   "room": -9.0,
+   "close": -6.0
+  },
+  "close_inverted": true,
+  "room_highpass_hz_cymbals": 150.0,
+  "worst_cancellation_db": -4.5,
+  "worst_cancellation_at": "j_snare_vl18 at 500 Hz",
+  "close_microphone_polarity": {
+   "snare": {
+    "bands_hz": [
+     200,
+     250
+    ],
+    "inverted_db": 2.45,
+    "as_recorded_db": -4.81
+   },
+   "kick": {
+    "bands_hz": [
+     80,
+     100,
+     125
+    ],
+    "inverted_db": 1.13,
+    "as_recorded_db": -1.56
+   }
+  },
+  "rolls": {
+   "38": {
+    "recorded_lufs": [
+     -43.97,
+     -35.41,
+     -30.69,
+     -25.27,
+     -23.11
+    ],
+    "recorded_wander_db": [
+     4.0,
+     4.3,
+     2.7,
+     2.6,
+     4.7
+    ],
+    "loops_s": [
+     [
+      1.3,
+      11.43
+     ],
+     [
+      1.67,
+      13.87
+     ],
+     [
+      0.75,
+      12.66
+     ],
+     [
+      1.74,
+      12.16
+     ],
+     [
+      3.14,
+      8.37
+     ]
+    ],
+    "pulse_hz_v56_v124": [
+     17.4,
+     8.6
+    ],
+    "crescendo_rise_db": 17.3,
+    "crescendo_dip_db": 0.34
+   },
+   "73": {
+    "recorded_lufs": [
+     -37.74,
+     -33.95,
+     -30.41,
+     -27.1,
+     -21.98
+    ],
+    "recorded_wander_db": [
+     3.5,
+     3.8,
+     4.7,
+     4.4,
+     2.8
+    ],
+    "loops_s": [
+     [
+      1.65,
+      8.76
+     ],
+     [
+      1.22,
+      10.4
+     ],
+     [
+      1.08,
+      10.82
+     ],
+     [
+      1.81,
+      8.22
+     ],
+     [
+      0.61,
+      8.46
+     ]
+    ],
+    "pulse_hz_v56_v124": [
+     17.9,
+     8.2
+    ],
+    "crescendo_rise_db": 16.6,
+    "crescendo_dip_db": 0.8
+   }
+  }
+ },
+ "jazz_strokes": {
+  "j_kick": {
+   "layers": 4,
+   "takes": 16,
+   "seconds": 25.9,
+   "lufs_softest_loudest_take": [
+    -49.3,
+    -19.3
+   ],
+   "peak_loudest_dbfs": -6.0
+  },
+  "j_kick_off": {
+   "layers": 4,
+   "takes": 16,
+   "seconds": 26.4,
+   "lufs_softest_loudest_take": [
+    -47.8,
+    -18.1
+   ],
+   "peak_loudest_dbfs": -4.9
+  },
+  "j_snare": {
+   "layers": 36,
+   "takes": 36,
+   "seconds": 22.5,
+   "lufs_softest_loudest_take": [
+    -50.7,
+    -17.0
+   ],
+   "peak_loudest_dbfs": -0.0
+  },
+  "j_snare_off": {
+   "layers": 36,
+   "takes": 36,
+   "seconds": 26.6,
+   "lufs_softest_loudest_take": [
+    -60.6,
+    -16.5
+   ],
+   "peak_loudest_dbfs": -1.7
+  },
+  "j_rimshot": {
+   "layers": 12,
+   "takes": 12,
+   "seconds": 15.1,
+   "lufs_softest_loudest_take": [
+    -40.9,
+    -19.0
+   ],
+   "peak_loudest_dbfs": -0.9
+  },
+  "j_cross": {
+   "layers": 16,
+   "takes": 16,
+   "seconds": 5.4,
+   "lufs_softest_loudest_take": [
+    -62.3,
+    -28.4
+   ],
+   "peak_loudest_dbfs": -5.6
+  },
+  "j_flam": {
+   "layers": 12,
+   "takes": 12,
+   "seconds": 8.7,
+   "lufs_softest_loudest_take": [
+    -52.7,
+    -19.2
+   ],
+   "peak_loudest_dbfs": -3.0
+  },
+  "j_buzz": {
+   "layers": 12,
+   "takes": 12,
+   "seconds": 10.2,
+   "lufs_softest_loudest_take": [
+    -55.4,
+    -19.5
+   ],
+   "peak_loudest_dbfs": -5.6
+  },
+  "j_muted": {
+   "layers": 16,
+   "takes": 16,
+   "seconds": 7.7,
+   "lufs_softest_loudest_take": [
+    -63.5,
+    -23.6
+   ],
+   "peak_loudest_dbfs": -3.8
+  },
+  "j_half": {
+   "layers": 16,
+   "takes": 16,
+   "seconds": 7.9,
+   "lufs_softest_loudest_take": [
+    -61.7,
+    -20.2
+   ],
+   "peak_loudest_dbfs": -4.4
+  },
+  "j_stickshot": {
+   "layers": 8,
+   "takes": 8,
+   "seconds": 4.5,
+   "lufs_softest_loudest_take": [
+    -52.0,
+    -24.8
+   ],
+   "peak_loudest_dbfs": -3.6
+  },
+  "j_stickshot2": {
+   "layers": 16,
+   "takes": 16,
+   "seconds": 4.5,
+   "lufs_softest_loudest_take": [
+    -81.0,
+    -30.3
+   ],
+   "peak_loudest_dbfs": -8.6
+  },
+  "j_roll": {
+   "layers": 5,
+   "takes": 5,
+   "seconds": 63.4,
+   "lufs_softest_loudest_take": [
+    -44.0,
+    -23.1
+   ],
+   "peak_loudest_dbfs": -7.1
+  },
+  "j_wo": {
+   "layers": 12,
+   "takes": 12,
+   "seconds": 10.0,
+   "lufs_softest_loudest_take": [
+    -38.6,
+    -16.3
+   ],
+   "peak_loudest_dbfs": -1.8
+  },
+  "j_wo_off": {
+   "layers": 12,
+   "takes": 12,
+   "seconds": 11.5,
+   "lufs_softest_loudest_take": [
+    -43.7,
+    -17.8
+   ],
+   "peak_loudest_dbfs": -3.6
+  },
+  "j_wo_roll": {
+   "layers": 5,
+   "takes": 5,
+   "seconds": 54.7,
+   "lufs_softest_loudest_take": [
+    -37.7,
+    -22.0
+   ],
+   "peak_loudest_dbfs": -7.2
+  },
+  "j_tom_hi": {
+   "layers": 16,
+   "takes": 16,
+   "seconds": 18.4,
+   "lufs_softest_loudest_take": [
+    -45.0,
+    -18.0
+   ],
+   "peak_loudest_dbfs": -4.5
+  },
+  "j_tom_hi_off": {
+   "layers": 16,
+   "takes": 16,
+   "seconds": 21.3,
+   "lufs_softest_loudest_take": [
+    -47.7,
+    -23.6
+   ],
+   "peak_loudest_dbfs": -11.1
+  },
+  "j_tom_lo": {
+   "layers": 16,
+   "takes": 16,
+   "seconds": 33.8,
+   "lufs_softest_loudest_take": [
+    -49.9,
+    -20.8
+   ],
+   "peak_loudest_dbfs": -5.0
+  },
+  "j_tom_lo_off": {
+   "layers": 12,
+   "takes": 12,
+   "seconds": 26.9,
+   "lufs_softest_loudest_take": [
+    -59.0,
+    -23.0
+   ],
+   "peak_loudest_dbfs": -9.3
+  },
+  "j_tom_lo_rim": {
+   "layers": 10,
+   "takes": 10,
+   "seconds": 17.8,
+   "lufs_softest_loudest_take": [
+    -43.7,
+    -24.0
+   ],
+   "peak_loudest_dbfs": -4.1
+  },
+  "j_tom_lo_cross": {
+   "layers": 10,
+   "takes": 10,
+   "seconds": 3.7,
+   "lufs_softest_loudest_take": [
+    -61.4,
+    -32.4
+   ],
+   "peak_loudest_dbfs": -11.2
+  },
+  "j_tom_lo_muted": {
+   "layers": 16,
+   "takes": 16,
+   "seconds": 8.0,
+   "lufs_softest_loudest_take": [
+    -59.9,
+    -25.9
+   ],
+   "peak_loudest_dbfs": -8.9
+  },
+  "j_tom_lo_half": {
+   "layers": 16,
+   "takes": 16,
+   "seconds": 16.2,
+   "lufs_softest_loudest_take": [
+    -55.2,
+    -22.4
+   ],
+   "peak_loudest_dbfs": -7.8
+  },
+  "j_hat_closed": {
+   "layers": 4,
+   "takes": 16,
+   "seconds": 6.3,
+   "lufs_softest_loudest_take": [
+    -60.3,
+    -29.4
+   ],
+   "peak_loudest_dbfs": -5.4
+  },
+  "j_hat_half": {
+   "layers": 4,
+   "takes": 16,
+   "seconds": 17.8,
+   "lufs_softest_loudest_take": [
+    -44.7,
+    -24.7
+   ],
+   "peak_loudest_dbfs": -15.1
+  },
+  "j_hat_34": {
+   "layers": 4,
+   "takes": 16,
+   "seconds": 74.9,
+   "lufs_softest_loudest_take": [
+    -42.8,
+    -21.5
+   ],
+   "peak_loudest_dbfs": -11.2
+  },
+  "j_hat_open": {
+   "layers": 4,
+   "takes": 12,
+   "seconds": 66.2,
+   "lufs_softest_loudest_take": [
+    -48.9,
+    -18.9
+   ],
+   "peak_loudest_dbfs": -0.9
+  },
+  "j_hat_pedal": {
+   "layers": 3,
+   "takes": 12,
+   "seconds": 8.4,
+   "lufs_softest_loudest_take": [
+    -51.7,
+    -39.2
+   ],
+   "peak_loudest_dbfs": -20.5
+  },
+  "j_hat_splash": {
+   "layers": 1,
+   "takes": 4,
+   "seconds": 9.4,
+   "lufs_softest_loudest_take": [
+    -41.4,
+    -41.1
+   ],
+   "peak_loudest_dbfs": -29.8
+  },
+  "j_ride": {
+   "layers": 3,
+   "takes": 12,
+   "seconds": 53.1,
+   "lufs_softest_loudest_take": [
+    -54.7,
+    -33.6
+   ],
+   "peak_loudest_dbfs": -10.9
+  },
+  "j_ride_bell": {
+   "layers": 3,
+   "takes": 9,
+   "seconds": 30.8,
+   "lufs_softest_loudest_take": [
+    -50.0,
+    -29.3
+   ],
+   "peak_loudest_dbfs": -12.9
+  },
+  "j_crash": {
+   "layers": 3,
+   "takes": 12,
+   "seconds": 92.8,
+   "lufs_softest_loudest_take": [
+    -38.4,
+    -20.9
+   ],
+   "peak_loudest_dbfs": -13.8
+  },
+  "j_splash": {
+   "layers": 3,
+   "takes": 12,
+   "seconds": 54.0,
+   "lufs_softest_loudest_take": [
+    -39.1,
+    -21.6
+   ],
+   "peak_loudest_dbfs": -13.5
+  },
+  "j_sizzle": {
+   "layers": 3,
+   "takes": 12,
+   "seconds": 75.2,
+   "lufs_softest_loudest_take": [
+    -42.0,
+    -21.1
+   ],
+   "peak_loudest_dbfs": -12.3
+  },
+  "j_flat": {
+   "layers": 3,
+   "takes": 12,
+   "seconds": 78.6,
+   "lufs_softest_loudest_take": [
+    -50.1,
+    -33.1
+   ],
+   "peak_loudest_dbfs": -7.6
+  },
+  "j_flat_crash": {
+   "layers": 4,
+   "takes": 4,
+   "seconds": 32.0,
+   "lufs_softest_loudest_take": [
+    -25.9,
+    -22.6
+   ],
+   "peak_loudest_dbfs": -8.3
+  }
+ }
+}

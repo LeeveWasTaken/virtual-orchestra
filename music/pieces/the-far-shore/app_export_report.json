@@ -1,0 +1,1531 @@
+{
+ "pass": true,
+ "ffmpeg": "ffmpeg version 8.0.1-full_build-www.gyan.dev Copyright (c) 2000-2025 the FFmpeg developers",
+ "codec": "Opus 96 kbps VBR (libopus, bit-exact)",
+ "sample_rate": 48000,
+ "data_dir": "app/public/data/the-far-shore",
+ "data_bytes": 64648522,
+ "ogg_bytes": 63686175,
+ "ogg_dir": "music/out/the-far-shore/app_export/ogg",
+ "stream_bytes": 63748795,
+ "piece_v2_json_bytes": 899727,
+ "tracks": 23,
+ "seat_separation_sweeps": 11,
+ "articulations": [
+  "aah",
+  "harmonic",
+  "hit",
+  "legato",
+  "marcato",
+  "ooh",
+  "pizzicato",
+  "roll",
+  "staccato",
+  "sustain",
+  "swell",
+  "tremolo"
+ ],
+ "expr_curves": 141,
+ "units": {
+  "main": {
+   "frames": 19856266,
+   "seconds": 413.672,
+   "music_seconds": 397.108,
+   "notes": 4123,
+   "bars": 134,
+   "sections": 8,
+   "keys": 6,
+   "chords": 149,
+   "motifs": [
+    {
+     "label": "Statement 1",
+     "name": "The theme",
+     "bar": 9,
+     "tracks": [
+      "solo_cello"
+     ],
+     "start": 35.886,
+     "end": 66.247,
+     "notes": 29
+    },
+    {
+     "label": "Statement 2",
+     "name": "The theme",
+     "bar": 17,
+     "tracks": [
+      "violins1"
+     ],
+     "start": 66.367,
+     "end": 124.654,
+     "notes": 59
+    },
+    {
+     "label": "Statement 3",
+     "name": "The theme",
+     "bar": 41,
+     "tracks": [
+      "flutes",
+      "clarinets"
+     ],
+     "start": 134.757,
+     "end": 144.725,
+     "notes": 64
+    },
+    {
+     "label": "Statement 4",
+     "name": "The theme",
+     "bar": 49,
+     "tracks": [
+      "violins1",
+      "violins2",
+      "oboes",
+      "flutes",
+      "clarinets"
+     ],
+     "start": 144.757,
+     "end": 154.727,
+     "notes": 154
+    },
+    {
+     "label": "Statement 5",
+     "name": "The theme",
+     "bar": 57,
+     "tracks": [
+      "trumpets",
+      "horns"
+     ],
+     "start": 154.751,
+     "end": 159.569,
+     "notes": 26
+    },
+    {
+     "label": "Statement 6",
+     "name": "The theme",
+     "bar": 65,
+     "tracks": [
+      "trombones",
+      "horns"
+     ],
+     "start": 164.185,
+     "end": 173.033,
+     "notes": 28
+    },
+    {
+     "label": "Statement 7",
+     "name": "The theme",
+     "bar": 95,
+     "tracks": [
+      "solo_violin"
+     ],
+     "start": 212.284,
+     "end": 229.524,
+     "notes": 13
+    },
+    {
+     "label": "Statement 8",
+     "name": "The theme",
+     "bar": 99,
+     "tracks": [
+      "solo_cello"
+     ],
+     "start": 231.485,
+     "end": 250.545,
+     "notes": 13
+    },
+    {
+     "label": "Statement 9",
+     "name": "The theme",
+     "bar": 107,
+     "tracks": [
+      "violins1",
+      "violins2",
+      "trumpets",
+      "horns"
+     ],
+     "start": 269.451,
+     "end": 334.64,
+     "notes": 209
+    },
+    {
+     "label": "Statement 10",
+     "name": "The theme",
+     "bar": 129,
+     "tracks": [
+      "solo_cello"
+     ],
+     "start": 363.338,
+     "end": 383.091,
+     "notes": 13
+    }
+   ],
+   "master_lufs": -16.517,
+   "mixer_written_shares_sum_residual_db": -117.718,
+   "shares_sum_residual_db": -117.718,
+   "decoded_sum_residual_db": -22.473,
+   "tracks_own_errors_sum_db": -22.473,
+   "decoded_sum_spectrum_rms_db": 0.179,
+   "decoded_sum_spectrum_p95_db": 0.631,
+   "decoded_sum_level_db": -0.002,
+   "decoded_sum_lag_samples": -0.015,
+   "tracks": {
+    "bass_drum": {
+     "stem": "percussion",
+     "lufs": -25.695,
+     "peak_dbfs": -6.43,
+     "ogg_bytes": 851061,
+     "stream_bytes": 860275,
+     "packets": 20684,
+     "silent_blocks": 3472,
+     "decoded_samples": 19856266,
+     "lag_samples": -2.501,
+     "snr_db": 23.03,
+     "spectrum_rms_db": 0.16,
+     "spectrum_p95_db": 0.675,
+     "level_db": -0.009,
+     "active_share_above_-90dB": 0.151,
+     "sha256": "02ef3cb71e52e6db"
+    },
+    "basses": {
+     "stem": "strings",
+     "lufs": -29.345,
+     "peak_dbfs": -10.41,
+     "ogg_bytes": 4711206,
+     "stream_bytes": 4716457,
+     "packets": 20684,
+     "silent_blocks": 168,
+     "decoded_samples": 19856266,
+     "lag_samples": -0.387,
+     "snr_db": 26.263,
+     "spectrum_rms_db": 0.127,
+     "spectrum_p95_db": 0.622,
+     "level_db": -0.007,
+     "active_share_above_-90dB": 0.951,
+     "sha256": "6e205ffed5b682cd"
+    },
+    "bassoons": {
+     "stem": "woodwinds",
+     "lufs": -28.844,
+     "peak_dbfs": -16.145,
+     "ogg_bytes": 2835158,
+     "stream_bytes": 2835808,
+     "packets": 20684,
+     "silent_blocks": 2241,
+     "decoded_samples": 19856266,
+     "lag_samples": -0.063,
+     "snr_db": 28.243,
+     "spectrum_rms_db": 0.156,
+     "spectrum_p95_db": 0.548,
+     "level_db": 0.001,
+     "active_share_above_-90dB": 0.45,
+     "sha256": "3ce85808273aa785"
+    },
+    "bells": {
+     "stem": "colour",
+     "lufs": -33.197,
+     "peak_dbfs": -17.795,
+     "ogg_bytes": 549282,
+     "stream_bytes": 557456,
+     "packets": 20684,
+     "silent_blocks": 3862,
+     "decoded_samples": 19856266,
+     "lag_samples": -0.026,
+     "snr_db": 24.863,
+     "spectrum_rms_db": 0.152,
+     "spectrum_p95_db": 0.589,
+     "level_db": 0.0,
+     "active_share_above_-90dB": 0.063,
+     "sha256": "7b3fcac9dea36566"
+    },
+    "celesta": {
+     "stem": "colour",
+     "lufs": -34.525,
+     "peak_dbfs": -24.093,
+     "ogg_bytes": 986590,
+     "stream_bytes": 993864,
+     "packets": 20684,
+     "silent_blocks": 3648,
+     "decoded_samples": 19856266,
+     "lag_samples": -0.009,
+     "snr_db": 39.985,
+     "spectrum_rms_db": 0.044,
+     "spectrum_p95_db": 0.284,
+     "level_db": 0.003,
+     "active_share_above_-90dB": 0.092,
+     "sha256": "504cab93ac749417"
+    },
+    "cellos": {
+     "stem": "strings",
+     "lufs": -28.96,
+     "peak_dbfs": -9.301,
+     "ogg_bytes": 5155721,
+     "stream_bytes": 5153199,
+     "packets": 20684,
+     "silent_blocks": 173,
+     "decoded_samples": 19856266,
+     "lag_samples": -0.071,
+     "snr_db": 24.286,
+     "spectrum_rms_db": 0.192,
+     "spectrum_p95_db": 0.673,
+     "level_db": -0.002,
+     "active_share_above_-90dB": 0.95,
+     "sha256": "3accdd5a916e313e"
+    },
+    "choir": {
+     "stem": "choir",
+     "lufs": -27.063,
+     "peak_dbfs": -11.703,
+     "ogg_bytes": 2054062,
+     "stream_bytes": 2058995,
+     "packets": 20684,
+     "silent_blocks": 2647,
+     "decoded_samples": 19856266,
+     "lag_samples": -0.024,
+     "snr_db": 20.481,
+     "spectrum_rms_db": 0.254,
+     "spectrum_p95_db": 0.733,
+     "level_db": 0.001,
+     "active_share_above_-90dB": 0.353,
+     "sha256": "e1ee7f862ae4b9c6"
+    },
+    "clarinets": {
+     "stem": "woodwinds",
+     "lufs": -27.723,
+     "peak_dbfs": -13.683,
+     "ogg_bytes": 3632546,
+     "stream_bytes": 3631440,
+     "packets": 20684,
+     "silent_blocks": 2039,
+     "decoded_samples": 19856266,
+     "lag_samples": -0.026,
+     "snr_db": 29.988,
+     "spectrum_rms_db": 0.102,
+     "spectrum_p95_db": 0.69,
+     "level_db": 0.0,
+     "active_share_above_-90dB": 0.495,
+     "sha256": "cfcfc7161b68d242"
+    },
+    "cymbals": {
+     "stem": "percussion",
+     "lufs": -24.25,
+     "peak_dbfs": -8.77,
+     "ogg_bytes": 1604615,
+     "stream_bytes": 1613117,
+     "packets": 20684,
+     "silent_blocks": 2914,
+     "decoded_samples": 19856266,
+     "lag_samples": 0.001,
+     "snr_db": 8.678,
+     "spectrum_rms_db": 0.405,
+     "spectrum_p95_db": 0.866,
+     "level_db": 0.017,
+     "active_share_above_-90dB": 0.283,
+     "sha256": "47b8bf5a1605dba6"
+    },
+    "flutes": {
+     "stem": "woodwinds",
+     "lufs": -29.405,
+     "peak_dbfs": -15.9,
+     "ogg_bytes": 3373688,
+     "stream_bytes": 3373318,
+     "packets": 20684,
+     "silent_blocks": 2180,
+     "decoded_samples": 19856266,
+     "lag_samples": -0.017,
+     "snr_db": 32.718,
+     "spectrum_rms_db": 0.075,
+     "spectrum_p95_db": 0.647,
+     "level_db": 0.001,
+     "active_share_above_-90dB": 0.461,
+     "sha256": "c5c21f007b715c26"
+    },
+    "glockenspiel": {
+     "stem": "colour",
+     "lufs": -30.177,
+     "peak_dbfs": -10.939,
+     "ogg_bytes": 667107,
+     "stream_bytes": 674972,
+     "packets": 20684,
+     "silent_blocks": 3808,
+     "decoded_samples": 19856266,
+     "lag_samples": 0.0,
+     "snr_db": 24.067,
+     "spectrum_rms_db": 0.15,
+     "spectrum_p95_db": 0.726,
+     "level_db": 0.006,
+     "active_share_above_-90dB": 0.073,
+     "sha256": "0ba70affaf68070c"
+    },
+    "harp": {
+     "stem": "colour",
+     "lufs": -31.965,
+     "peak_dbfs": -10.471,
+     "ogg_bytes": 4689030,
+     "stream_bytes": 4686903,
+     "packets": 20684,
+     "silent_blocks": 802,
+     "decoded_samples": 19856266,
+     "lag_samples": -0.097,
+     "snr_db": 25.604,
+     "spectrum_rms_db": 0.165,
+     "spectrum_p95_db": 0.567,
+     "level_db": 0.006,
+     "active_share_above_-90dB": 0.786,
+     "sha256": "102f723d9b0fe15d"
+    },
+    "horns": {
+     "stem": "brass",
+     "lufs": -24.293,
+     "peak_dbfs": -5.093,
+     "ogg_bytes": 3793037,
+     "stream_bytes": 3791007,
+     "packets": 20684,
+     "silent_blocks": 1758,
+     "decoded_samples": 19856266,
+     "lag_samples": -0.058,
+     "snr_db": 29.156,
+     "spectrum_rms_db": 0.119,
+     "spectrum_p95_db": 0.581,
+     "level_db": 0.003,
+     "active_share_above_-90dB": 0.566,
+     "sha256": "919e4e7bd85d3f6d"
+    },
+    "oboes": {
+     "stem": "woodwinds",
+     "lufs": -27.44,
+     "peak_dbfs": -16.486,
+     "ogg_bytes": 3060660,
+     "stream_bytes": 3061224,
+     "packets": 20684,
+     "silent_blocks": 2395,
+     "decoded_samples": 19856266,
+     "lag_samples": -0.01,
+     "snr_db": 28.805,
+     "spectrum_rms_db": 0.129,
+     "spectrum_p95_db": 0.799,
+     "level_db": 0.001,
+     "active_share_above_-90dB": 0.411,
+     "sha256": "4ff9fe8b51b73c20"
+    },
+    "solo_cello": {
+     "stem": "soloists",
+     "lufs": -28.92,
+     "peak_dbfs": -17.15,
+     "ogg_bytes": 1365805,
+     "stream_bytes": 1371095,
+     "packets": 20684,
+     "silent_blocks": 3304,
+     "decoded_samples": 19856266,
+     "lag_samples": -0.015,
+     "snr_db": 26.619,
+     "spectrum_rms_db": 0.181,
+     "spectrum_p95_db": 0.71,
+     "level_db": -0.003,
+     "active_share_above_-90dB": 0.194,
+     "sha256": "b737a4b6a2ca2a0c"
+    },
+    "solo_violin": {
+     "stem": "soloists",
+     "lufs": -32.007,
+     "peak_dbfs": -20.088,
+     "ogg_bytes": 1349720,
+     "stream_bytes": 1355167,
+     "packets": 20684,
+     "silent_blocks": 3358,
+     "decoded_samples": 19856266,
+     "lag_samples": -0.004,
+     "snr_db": 27.941,
+     "spectrum_rms_db": 0.135,
+     "spectrum_p95_db": 0.776,
+     "level_db": 0.001,
+     "active_share_above_-90dB": 0.184,
+     "sha256": "09caf450982d6d13"
+    },
+    "timpani": {
+     "stem": "percussion",
+     "lufs": -24.011,
+     "peak_dbfs": -5.469,
+     "ogg_bytes": 2029175,
+     "stream_bytes": 2037321,
+     "packets": 20684,
+     "silent_blocks": 2424,
+     "decoded_samples": 19856266,
+     "lag_samples": -0.18,
+     "snr_db": 22.182,
+     "spectrum_rms_db": 0.227,
+     "spectrum_p95_db": 0.775,
+     "level_db": 0.004,
+     "active_share_above_-90dB": 0.39,
+     "sha256": "7fa8ba2e8c102900"
+    },
+    "trombones": {
+     "stem": "brass",
+     "lufs": -24.601,
+     "peak_dbfs": -6.013,
+     "ogg_bytes": 1870664,
+     "stream_bytes": 1876576,
+     "packets": 20684,
+     "silent_blocks": 2787,
+     "decoded_samples": 19856266,
+     "lag_samples": -0.029,
+     "snr_db": 23.042,
+     "spectrum_rms_db": 0.227,
+     "spectrum_p95_db": 0.694,
+     "level_db": -0.005,
+     "active_share_above_-90dB": 0.321,
+     "sha256": "1453791f48222b44"
+    },
+    "trumpets": {
+     "stem": "brass",
+     "lufs": -23.016,
+     "peak_dbfs": -7.385,
+     "ogg_bytes": 2419067,
+     "stream_bytes": 2421749,
+     "packets": 20684,
+     "silent_blocks": 2820,
+     "decoded_samples": 19856266,
+     "lag_samples": -0.004,
+     "snr_db": 22.406,
+     "spectrum_rms_db": 0.211,
+     "spectrum_p95_db": 0.695,
+     "level_db": -0.004,
+     "active_share_above_-90dB": 0.31,
+     "sha256": "6cddafb1b42f2c5f"
+    },
+    "tuba": {
+     "stem": "brass",
+     "lufs": -28.187,
+     "peak_dbfs": -6.561,
+     "ogg_bytes": 1658824,
+     "stream_bytes": 1666937,
+     "packets": 20684,
+     "silent_blocks": 2789,
+     "decoded_samples": 19856266,
+     "lag_samples": -0.148,
+     "snr_db": 25.275,
+     "spectrum_rms_db": 0.167,
+     "spectrum_p95_db": 0.631,
+     "level_db": -0.008,
+     "active_share_above_-90dB": 0.32,
+     "sha256": "03fb4ba1b91e461d"
+    },
+    "violas": {
+     "stem": "strings",
+     "lufs": -29.393,
+     "peak_dbfs": -11.082,
+     "ogg_bytes": 5318074,
+     "stream_bytes": 5312990,
+     "packets": 20684,
+     "silent_blocks": 304,
+     "decoded_samples": 19856266,
+     "lag_samples": -0.014,
+     "snr_db": 22.011,
+     "spectrum_rms_db": 0.218,
+     "spectrum_p95_db": 0.734,
+     "level_db": 0.001,
+     "active_share_above_-90dB": 0.92,
+     "sha256": "8a513a29df37a5cf"
+    },
+    "violins1": {
+     "stem": "strings",
+     "lufs": -24.018,
+     "peak_dbfs": -9.984,
+     "ogg_bytes": 5069498,
+     "stream_bytes": 5062661,
+     "packets": 20684,
+     "silent_blocks": 872,
+     "decoded_samples": 19856266,
+     "lag_samples": -0.006,
+     "snr_db": 20.971,
+     "spectrum_rms_db": 0.196,
+     "spectrum_p95_db": 0.787,
+     "level_db": -0.003,
+     "active_share_above_-90dB": 0.78,
+     "sha256": "37b639254213e7c4"
+    },
+    "violins2": {
+     "stem": "strings",
+     "lufs": -24.265,
+     "peak_dbfs": -8.958,
+     "ogg_bytes": 4641585,
+     "stream_bytes": 4636264,
+     "packets": 20684,
+     "silent_blocks": 1102,
+     "decoded_samples": 19856266,
+     "lag_samples": -0.009,
+     "snr_db": 21.265,
+     "spectrum_rms_db": 0.206,
+     "spectrum_p95_db": 0.772,
+     "level_db": -0.003,
+     "active_share_above_-90dB": 0.724,
+     "sha256": "06c6195d3fb0d161"
+    }
+   }
+  }
+ },
+ "checks": [
+  {
+   "check": "every track with notes is mixed in the unit it plays in",
+   "pass": true,
+   "value": [
+    "bass_drum",
+    "basses",
+    "bassoons",
+    "bells",
+    "celesta",
+    "cellos",
+    "choir",
+    "clarinets",
+    "cymbals",
+    "flutes",
+    "glockenspiel",
+    "harp",
+    "horns",
+    "oboes",
+    "solo_cello",
+    "solo_violin",
+    "timpani",
+    "trombones",
+    "trumpets",
+    "tuba",
+    "violas",
+    "violins1",
+    "violins2"
+   ],
+   "target": [
+    "bass_drum",
+    "basses",
+    "bassoons",
+    "bells",
+    "celesta",
+    "cellos",
+    "choir",
+    "clarinets",
+    "cymbals",
+    "flutes",
+    "glockenspiel",
+    "harp",
+    "horns",
+    "oboes",
+    "solo_cello",
+    "solo_violin",
+    "timpani",
+    "trombones",
+    "trumpets",
+    "tuba",
+    "violas",
+    "violins1",
+    "violins2"
+   ]
+  },
+  {
+   "check": "a track has the same seat (pan, send, width) and stem in every unit",
+   "pass": true,
+   "value": true,
+   "target": true
+  },
+  {
+   "check": "main: master length = the unit's frames",
+   "pass": true,
+   "value": 19856266,
+   "target": 19856266
+  },
+  {
+   "check": "main/bass_drum: packet stream = the unit (20684 x 960 samples after a 312 pre-skip)",
+   "pass": true,
+   "value": [
+    19856578,
+    312
+   ],
+   "target": 19856266
+  },
+  {
+   "check": "main/bass_drum: decoded length = the unit",
+   "pass": true,
+   "value": 19856266,
+   "target": 19856266
+  },
+  {
+   "check": "main/bass_drum: decoded audio aligned with the share",
+   "pass": true,
+   "value": -2.501,
+   "target": "|lag| < 24 samples (0.5 ms)"
+  },
+  {
+   "check": "main/bass_drum: decoded level and spectrum = the share's (band energies per 20 ms, weighted rms)",
+   "pass": true,
+   "value": 0.16,
+   "target": "< 1.0 dB"
+  },
+  {
+   "check": "main/basses: packet stream = the unit (20684 x 960 samples after a 312 pre-skip)",
+   "pass": true,
+   "value": [
+    19856578,
+    312
+   ],
+   "target": 19856266
+  },
+  {
+   "check": "main/basses: decoded length = the unit",
+   "pass": true,
+   "value": 19856266,
+   "target": 19856266
+  },
+  {
+   "check": "main/basses: decoded audio aligned with the share",
+   "pass": true,
+   "value": -0.387,
+   "target": "|lag| < 24 samples (0.5 ms)"
+  },
+  {
+   "check": "main/basses: decoded level and spectrum = the share's (band energies per 20 ms, weighted rms)",
+   "pass": true,
+   "value": 0.127,
+   "target": "< 1.0 dB"
+  },
+  {
+   "check": "main/bassoons: packet stream = the unit (20684 x 960 samples after a 312 pre-skip)",
+   "pass": true,
+   "value": [
+    19856578,
+    312
+   ],
+   "target": 19856266
+  },
+  {
+   "check": "main/bassoons: decoded length = the unit",
+   "pass": true,
+   "value": 19856266,
+   "target": 19856266
+  },
+  {
+   "check": "main/bassoons: decoded audio aligned with the share",
+   "pass": true,
+   "value": -0.063,
+   "target": "|lag| < 24 samples (0.5 ms)"
+  },
+  {
+   "check": "main/bassoons: decoded level and spectrum = the share's (band energies per 20 ms, weighted rms)",
+   "pass": true,
+   "value": 0.156,
+   "target": "< 1.0 dB"
+  },
+  {
+   "check": "main/bells: packet stream = the unit (20684 x 960 samples after a 312 pre-skip)",
+   "pass": true,
+   "value": [
+    19856578,
+    312
+   ],
+   "target": 19856266
+  },
+  {
+   "check": "main/bells: decoded length = the unit",
+   "pass": true,
+   "value": 19856266,
+   "target": 19856266
+  },
+  {
+   "check": "main/bells: decoded audio aligned with the share",
+   "pass": true,
+   "value": -0.026,
+   "target": "|lag| < 24 samples (0.5 ms)"
+  },
+  {
+   "check": "main/bells: decoded level and spectrum = the share's (band energies per 20 ms, weighted rms)",
+   "pass": true,
+   "value": 0.152,
+   "target": "< 1.0 dB"
+  },
+  {
+   "check": "main/celesta: packet stream = the unit (20684 x 960 samples after a 312 pre-skip)",
+   "pass": true,
+   "value": [
+    19856578,
+    312
+   ],
+   "target": 19856266
+  },
+  {
+   "check": "main/celesta: decoded length = the unit",
+   "pass": true,
+   "value": 19856266,
+   "target": 19856266
+  },
+  {
+   "check": "main/celesta: decoded audio aligned with the share",
+   "pass": true,
+   "value": -0.009,
+   "target": "|lag| < 24 samples (0.5 ms)"
+  },
+  {
+   "check": "main/celesta: decoded level and spectrum = the share's (band energies per 20 ms, weighted rms)",
+   "pass": true,
+   "value": 0.044,
+   "target": "< 1.0 dB"
+  },
+  {
+   "check": "main/cellos: packet stream = the unit (20684 x 960 samples after a 312 pre-skip)",
+   "pass": true,
+   "value": [
+    19856578,
+    312
+   ],
+   "target": 19856266
+  },
+  {
+   "check": "main/cellos: decoded length = the unit",
+   "pass": true,
+   "value": 19856266,
+   "target": 19856266
+  },
+  {
+   "check": "main/cellos: decoded audio aligned with the share",
+   "pass": true,
+   "value": -0.071,
+   "target": "|lag| < 24 samples (0.5 ms)"
+  },
+  {
+   "check": "main/cellos: decoded level and spectrum = the share's (band energies per 20 ms, weighted rms)",
+   "pass": true,
+   "value": 0.192,
+   "target": "< 1.0 dB"
+  },
+  {
+   "check": "main/choir: packet stream = the unit (20684 x 960 samples after a 312 pre-skip)",
+   "pass": true,
+   "value": [
+    19856578,
+    312
+   ],
+   "target": 19856266
+  },
+  {
+   "check": "main/choir: decoded length = the unit",
+   "pass": true,
+   "value": 19856266,
+   "target": 19856266
+  },
+  {
+   "check": "main/choir: decoded audio aligned with the share",
+   "pass": true,
+   "value": -0.024,
+   "target": "|lag| < 24 samples (0.5 ms)"
+  },
+  {
+   "check": "main/choir: decoded level and spectrum = the share's (band energies per 20 ms, weighted rms)",
+   "pass": true,
+   "value": 0.254,
+   "target": "< 1.0 dB"
+  },
+  {
+   "check": "main/clarinets: packet stream = the unit (20684 x 960 samples after a 312 pre-skip)",
+   "pass": true,
+   "value": [
+    19856578,
+    312
+   ],
+   "target": 19856266
+  },
+  {
+   "check": "main/clarinets: decoded length = the unit",
+   "pass": true,
+   "value": 19856266,
+   "target": 19856266
+  },
+  {
+   "check": "main/clarinets: decoded audio aligned with the share",
+   "pass": true,
+   "value": -0.026,
+   "target": "|lag| < 24 samples (0.5 ms)"
+  },
+  {
+   "check": "main/clarinets: decoded level and spectrum = the share's (band energies per 20 ms, weighted rms)",
+   "pass": true,
+   "value": 0.102,
+   "target": "< 1.0 dB"
+  },
+  {
+   "check": "main/cymbals: packet stream = the unit (20684 x 960 samples after a 312 pre-skip)",
+   "pass": true,
+   "value": [
+    19856578,
+    312
+   ],
+   "target": 19856266
+  },
+  {
+   "check": "main/cymbals: decoded length = the unit",
+   "pass": true,
+   "value": 19856266,
+   "target": 19856266
+  },
+  {
+   "check": "main/cymbals: decoded audio aligned with the share",
+   "pass": true,
+   "value": 0.001,
+   "target": "|lag| < 24 samples (0.5 ms)"
+  },
+  {
+   "check": "main/cymbals: decoded level and spectrum = the share's (band energies per 20 ms, weighted rms)",
+   "pass": true,
+   "value": 0.405,
+   "target": "< 1.0 dB"
+  },
+  {
+   "check": "main/flutes: packet stream = the unit (20684 x 960 samples after a 312 pre-skip)",
+   "pass": true,
+   "value": [
+    19856578,
+    312
+   ],
+   "target": 19856266
+  },
+  {
+   "check": "main/flutes: decoded length = the unit",
+   "pass": true,
+   "value": 19856266,
+   "target": 19856266
+  },
+  {
+   "check": "main/flutes: decoded audio aligned with the share",
+   "pass": true,
+   "value": -0.017,
+   "target": "|lag| < 24 samples (0.5 ms)"
+  },
+  {
+   "check": "main/flutes: decoded level and spectrum = the share's (band energies per 20 ms, weighted rms)",
+   "pass": true,
+   "value": 0.075,
+   "target": "< 1.0 dB"
+  },
+  {
+   "check": "main/glockenspiel: packet stream = the unit (20684 x 960 samples after a 312 pre-skip)",
+   "pass": true,
+   "value": [
+    19856578,
+    312
+   ],
+   "target": 19856266
+  },
+  {
+   "check": "main/glockenspiel: decoded length = the unit",
+   "pass": true,
+   "value": 19856266,
+   "target": 19856266
+  },
+  {
+   "check": "main/glockenspiel: decoded audio aligned with the share",
+   "pass": true,
+   "value": 0.0,
+   "target": "|lag| < 24 samples (0.5 ms)"
+  },
+  {
+   "check": "main/glockenspiel: decoded level and spectrum = the share's (band energies per 20 ms, weighted rms)",
+   "pass": true,
+   "value": 0.15,
+   "target": "< 1.0 dB"
+  },
+  {
+   "check": "main/harp: packet stream = the unit (20684 x 960 samples after a 312 pre-skip)",
+   "pass": true,
+   "value": [
+    19856578,
+    312
+   ],
+   "target": 19856266
+  },
+  {
+   "check": "main/harp: decoded length = the unit",
+   "pass": true,
+   "value": 19856266,
+   "target": 19856266
+  },
+  {
+   "check": "main/harp: decoded audio aligned with the share",
+   "pass": true,
+   "value": -0.097,
+   "target": "|lag| < 24 samples (0.5 ms)"
+  },
+  {
+   "check": "main/harp: decoded level and spectrum = the share's (band energies per 20 ms, weighted rms)",
+   "pass": true,
+   "value": 0.165,
+   "target": "< 1.0 dB"
+  },
+  {
+   "check": "main/horns: packet stream = the unit (20684 x 960 samples after a 312 pre-skip)",
+   "pass": true,
+   "value": [
+    19856578,
+    312
+   ],
+   "target": 19856266
+  },
+  {
+   "check": "main/horns: decoded length = the unit",
+   "pass": true,
+   "value": 19856266,
+   "target": 19856266
+  },
+  {
+   "check": "main/horns: decoded audio aligned with the share",
+   "pass": true,
+   "value": -0.058,
+   "target": "|lag| < 24 samples (0.5 ms)"
+  },
+  {
+   "check": "main/horns: decoded level and spectrum = the share's (band energies per 20 ms, weighted rms)",
+   "pass": true,
+   "value": 0.119,
+   "target": "< 1.0 dB"
+  },
+  {
+   "check": "main/oboes: packet stream = the unit (20684 x 960 samples after a 312 pre-skip)",
+   "pass": true,
+   "value": [
+    19856578,
+    312
+   ],
+   "target": 19856266
+  },
+  {
+   "check": "main/oboes: decoded length = the unit",
+   "pass": true,
+   "value": 19856266,
+   "target": 19856266
+  },
+  {
+   "check": "main/oboes: decoded audio aligned with the share",
+   "pass": true,
+   "value": -0.01,
+   "target": "|lag| < 24 samples (0.5 ms)"
+  },
+  {
+   "check": "main/oboes: decoded level and spectrum = the share's (band energies per 20 ms, weighted rms)",
+   "pass": true,
+   "value": 0.129,
+   "target": "< 1.0 dB"
+  },
+  {
+   "check": "main/solo_cello: packet stream = the unit (20684 x 960 samples after a 312 pre-skip)",
+   "pass": true,
+   "value": [
+    19856578,
+    312
+   ],
+   "target": 19856266
+  },
+  {
+   "check": "main/solo_cello: decoded length = the unit",
+   "pass": true,
+   "value": 19856266,
+   "target": 19856266
+  },
+  {
+   "check": "main/solo_cello: decoded audio aligned with the share",
+   "pass": true,
+   "value": -0.015,
+   "target": "|lag| < 24 samples (0.5 ms)"
+  },
+  {
+   "check": "main/solo_cello: decoded level and spectrum = the share's (band energies per 20 ms, weighted rms)",
+   "pass": true,
+   "value": 0.181,
+   "target": "< 1.0 dB"
+  },
+  {
+   "check": "main/solo_violin: packet stream = the unit (20684 x 960 samples after a 312 pre-skip)",
+   "pass": true,
+   "value": [
+    19856578,
+    312
+   ],
+   "target": 19856266
+  },
+  {
+   "check": "main/solo_violin: decoded length = the unit",
+   "pass": true,
+   "value": 19856266,
+   "target": 19856266
+  },
+  {
+   "check": "main/solo_violin: decoded audio aligned with the share",
+   "pass": true,
+   "value": -0.004,
+   "target": "|lag| < 24 samples (0.5 ms)"
+  },
+  {
+   "check": "main/solo_violin: decoded level and spectrum = the share's (band energies per 20 ms, weighted rms)",
+   "pass": true,
+   "value": 0.135,
+   "target": "< 1.0 dB"
+  },
+  {
+   "check": "main/timpani: packet stream = the unit (20684 x 960 samples after a 312 pre-skip)",
+   "pass": true,
+   "value": [
+    19856578,
+    312
+   ],
+   "target": 19856266
+  },
+  {
+   "check": "main/timpani: decoded length = the unit",
+   "pass": true,
+   "value": 19856266,
+   "target": 19856266
+  },
+  {
+   "check": "main/timpani: decoded audio aligned with the share",
+   "pass": true,
+   "value": -0.18,
+   "target": "|lag| < 24 samples (0.5 ms)"
+  },
+  {
+   "check": "main/timpani: decoded level and spectrum = the share's (band energies per 20 ms, weighted rms)",
+   "pass": true,
+   "value": 0.227,
+   "target": "< 1.0 dB"
+  },
+  {
+   "check": "main/trombones: packet stream = the unit (20684 x 960 samples after a 312 pre-skip)",
+   "pass": true,
+   "value": [
+    19856578,
+    312
+   ],
+   "target": 19856266
+  },
+  {
+   "check": "main/trombones: decoded length = the unit",
+   "pass": true,
+   "value": 19856266,
+   "target": 19856266
+  },
+  {
+   "check": "main/trombones: decoded audio aligned with the share",
+   "pass": true,
+   "value": -0.029,
+   "target": "|lag| < 24 samples (0.5 ms)"
+  },
+  {
+   "check": "main/trombones: decoded level and spectrum = the share's (band energies per 20 ms, weighted rms)",
+   "pass": true,
+   "value": 0.227,
+   "target": "< 1.0 dB"
+  },
+  {
+   "check": "main/trumpets: packet stream = the unit (20684 x 960 samples after a 312 pre-skip)",
+   "pass": true,
+   "value": [
+    19856578,
+    312
+   ],
+   "target": 19856266
+  },
+  {
+   "check": "main/trumpets: decoded length = the unit",
+   "pass": true,
+   "value": 19856266,
+   "target": 19856266
+  },
+  {
+   "check": "main/trumpets: decoded audio aligned with the share",
+   "pass": true,
+   "value": -0.004,
+   "target": "|lag| < 24 samples (0.5 ms)"
+  },
+  {
+   "check": "main/trumpets: decoded level and spectrum = the share's (band energies per 20 ms, weighted rms)",
+   "pass": true,
+   "value": 0.211,
+   "target": "< 1.0 dB"
+  },
+  {
+   "check": "main/tuba: packet stream = the unit (20684 x 960 samples after a 312 pre-skip)",
+   "pass": true,
+   "value": [
+    19856578,
+    312
+   ],
+   "target": 19856266
+  },
+  {
+   "check": "main/tuba: decoded length = the unit",
+   "pass": true,
+   "value": 19856266,
+   "target": 19856266
+  },
+  {
+   "check": "main/tuba: decoded audio aligned with the share",
+   "pass": true,
+   "value": -0.148,
+   "target": "|lag| < 24 samples (0.5 ms)"
+  },
+  {
+   "check": "main/tuba: decoded level and spectrum = the share's (band energies per 20 ms, weighted rms)",
+   "pass": true,
+   "value": 0.167,
+   "target": "< 1.0 dB"
+  },
+  {
+   "check": "main/violas: packet stream = the unit (20684 x 960 samples after a 312 pre-skip)",
+   "pass": true,
+   "value": [
+    19856578,
+    312
+   ],
+   "target": 19856266
+  },
+  {
+   "check": "main/violas: decoded length = the unit",
+   "pass": true,
+   "value": 19856266,
+   "target": 19856266
+  },
+  {
+   "check": "main/violas: decoded audio aligned with the share",
+   "pass": true,
+   "value": -0.014,
+   "target": "|lag| < 24 samples (0.5 ms)"
+  },
+  {
+   "check": "main/violas: decoded level and spectrum = the share's (band energies per 20 ms, weighted rms)",
+   "pass": true,
+   "value": 0.218,
+   "target": "< 1.0 dB"
+  },
+  {
+   "check": "main/violins1: packet stream = the unit (20684 x 960 samples after a 312 pre-skip)",
+   "pass": true,
+   "value": [
+    19856578,
+    312
+   ],
+   "target": 19856266
+  },
+  {
+   "check": "main/violins1: decoded length = the unit",
+   "pass": true,
+   "value": 19856266,
+   "target": 19856266
+  },
+  {
+   "check": "main/violins1: decoded audio aligned with the share",
+   "pass": true,
+   "value": -0.006,
+   "target": "|lag| < 24 samples (0.5 ms)"
+  },
+  {
+   "check": "main/violins1: decoded level and spectrum = the share's (band energies per 20 ms, weighted rms)",
+   "pass": true,
+   "value": 0.196,
+   "target": "< 1.0 dB"
+  },
+  {
+   "check": "main/violins2: packet stream = the unit (20684 x 960 samples after a 312 pre-skip)",
+   "pass": true,
+   "value": [
+    19856578,
+    312
+   ],
+   "target": 19856266
+  },
+  {
+   "check": "main/violins2: decoded length = the unit",
+   "pass": true,
+   "value": 19856266,
+   "target": 19856266
+  },
+  {
+   "check": "main/violins2: decoded audio aligned with the share",
+   "pass": true,
+   "value": -0.009,
+   "target": "|lag| < 24 samples (0.5 ms)"
+  },
+  {
+   "check": "main/violins2: decoded level and spectrum = the share's (band energies per 20 ms, weighted rms)",
+   "pass": true,
+   "value": 0.206,
+   "target": "< 1.0 dB"
+  },
+  {
+   "check": "main: the shares as written (24-bit) sum to the master (residual re master RMS)",
+   "pass": true,
+   "value": -117.718,
+   "target": "< -100 dB"
+  },
+  {
+   "check": "main: decoded tracks sum to the master (level and spectrum: band energies per 20 ms, weighted rms)",
+   "pass": true,
+   "value": 0.179,
+   "target": "< 0.5 dB"
+  },
+  {
+   "check": "main: decoded sum has the master's level",
+   "pass": true,
+   "value": -0.002,
+   "target": "|difference| < 0.1 dB"
+  },
+  {
+   "check": "main: decoded sum aligned with the master",
+   "pass": true,
+   "value": -0.015,
+   "target": "|lag| < 0.5 samples"
+  },
+  {
+   "check": "main: every event exported as a note",
+   "pass": true,
+   "value": 4123,
+   "target": 4123
+  },
+  {
+   "check": "main: every note starts and ends inside the unit",
+   "pass": true,
+   "value": 400.636,
+   "target": "<= 413.672 s"
+  },
+  {
+   "check": "main: bar and beat tables = the score's own (meta.timeline)",
+   "pass": true,
+   "value": 134,
+   "target": 134
+  },
+  {
+   "check": "main: bars rise and the music ends inside the unit",
+   "pass": true,
+   "value": [
+    134,
+    397.108
+   ],
+   "target": "rising, end <= 413.672 s"
+  },
+  {
+   "check": "main: chords in order, none longer than to the next, all inside the music",
+   "pass": true,
+   "value": [
+    0.0,
+    397.108
+   ],
+   "target": "rising, 0 to 397.108 s"
+  },
+  {
+   "check": "main: every chord starts on its bar and beat of the unit's tables",
+   "pass": true,
+   "value": 149,
+   "target": "all"
+  },
+  {
+   "check": "main: chord times = the score's own (meta.harmony start_s, end_s)",
+   "pass": true,
+   "value": 0.0,
+   "target": "< 0.0002 s"
+  },
+  {
+   "check": "main: every declared motif statement has notes",
+   "pass": true,
+   "value": 10,
+   "target": 10
+  },
+  {
+   "check": "main: motif statements inside the unit, their notes on their tracks",
+   "pass": true,
+   "value": [
+    [
+     9,
+     35.886,
+     66.247,
+     29
+    ],
+    [
+     17,
+     66.367,
+     124.654,
+     59
+    ],
+    [
+     41,
+     134.757,
+     144.725,
+     64
+    ],
+    [
+     49,
+     144.757,
+     154.727,
+     154
+    ],
+    [
+     57,
+     154.751,
+     159.569,
+     26
+    ],
+    [
+     65,
+     164.185,
+     173.033,
+     28
+    ],
+    [
+     95,
+     212.284,
+     229.524,
+     13
+    ],
+    [
+     99,
+     231.485,
+     250.545,
+     13
+    ]
+   ],
+   "target": "all"
+  },
+  {
+   "check": "main/bass_drum: envelope frames = the unit",
+   "pass": true,
+   "value": 20683,
+   "target": 20683
+  },
+  {
+   "check": "main/basses: envelope frames = the unit",
+   "pass": true,
+   "value": 20683,
+   "target": 20683
+  },
+  {
+   "check": "main/bassoons: envelope frames = the unit",
+   "pass": true,
+   "value": 20683,
+   "target": 20683
+  },
+  {
+   "check": "main/bells: envelope frames = the unit",
+   "pass": true,
+   "value": 20683,
+   "target": 20683
+  },
+  {
+   "check": "main/celesta: envelope frames = the unit",
+   "pass": true,
+   "value": 20683,
+   "target": 20683
+  },
+  {
+   "check": "main/cellos: envelope frames = the unit",
+   "pass": true,
+   "value": 20683,
+   "target": 20683
+  },
+  {
+   "check": "main/choir: envelope frames = the unit",
+   "pass": true,
+   "value": 20683,
+   "target": 20683
+  },
+  {
+   "check": "main/clarinets: envelope frames = the unit",
+   "pass": true,
+   "value": 20683,
+   "target": 20683
+  },
+  {
+   "check": "main/cymbals: envelope frames = the unit",
+   "pass": true,
+   "value": 20683,
+   "target": 20683
+  },
+  {
+   "check": "main/flutes: envelope frames = the unit",
+   "pass": true,
+   "value": 20683,
+   "target": 20683
+  },
+  {
+   "check": "main/glockenspiel: envelope frames = the unit",
+   "pass": true,
+   "value": 20683,
+   "target": 20683
+  },
+  {
+   "check": "main/harp: envelope frames = the unit",
+   "pass": true,
+   "value": 20683,
+   "target": 20683
+  },
+  {
+   "check": "main/horns: envelope frames = the unit",
+   "pass": true,
+   "value": 20683,
+   "target": 20683
+  },
+  {
+   "check": "main/oboes: envelope frames = the unit",
+   "pass": true,
+   "value": 20683,
+   "target": 20683
+  },
+  {
+   "check": "main/solo_cello: envelope frames = the unit",
+   "pass": true,
+   "value": 20683,
+   "target": 20683
+  },
+  {
+   "check": "main/solo_violin: envelope frames = the unit",
+   "pass": true,
+   "value": 20683,
+   "target": 20683
+  },
+  {
+   "check": "main/timpani: envelope frames = the unit",
+   "pass": true,
+   "value": 20683,
+   "target": 20683
+  },
+  {
+   "check": "main/trombones: envelope frames = the unit",
+   "pass": true,
+   "value": 20683,
+   "target": 20683
+  },
+  {
+   "check": "main/trumpets: envelope frames = the unit",
+   "pass": true,
+   "value": 20683,
+   "target": 20683
+  },
+  {
+   "check": "main/tuba: envelope frames = the unit",
+   "pass": true,
+   "value": 20683,
+   "target": 20683
+  },
+  {
+   "check": "main/violas: envelope frames = the unit",
+   "pass": true,
+   "value": 20683,
+   "target": 20683
+  },
+  {
+   "check": "main/violins1: envelope frames = the unit",
+   "pass": true,
+   "value": 20683,
+   "target": 20683
+  },
+  {
+   "check": "main/violins2: envelope frames = the unit",
+   "pass": true,
+   "value": 20683,
+   "target": 20683
+  },
+  {
+   "check": "piece.v2.json valid against docs/formats/piece-v2.schema.json",
+   "pass": true,
+   "value": "valid",
+   "target": "valid"
+  }
+ ]
+}

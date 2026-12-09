@@ -1,0 +1,379 @@
+{
+ "instrument": "hand_drums",
+ "tag": "v1",
+ "seconds": 97.7,
+ "dry": {
+  "lufs_integrated": -20.26200713471946,
+  "lufs_momentary_max": -13.831156811257946,
+  "peak_dbfs": -1.8055272102355957,
+  "true_peak_dbtp": -1.7999998752576727,
+  "dc": [
+   2.8353726226400135e-07,
+   -3.698559130637876e-06
+  ],
+  "bands_db": {
+   "sub": -27.71033210306784,
+   "low": -1.3281583992008144,
+   "low_mid": -6.386123650771021,
+   "mid": -15.320254212275957,
+   "high": -26.051862878537367
+  },
+  "centroid_hz": 250.99932486403506,
+  "clicks": [
+   [
+    5.752,
+    15.115368058410304
+   ],
+   [
+    5.888,
+    16.244432928189948
+   ],
+   [
+    6.353,
+    16.540799824290488
+   ],
+   [
+    8.017,
+    16.671469071766793
+   ],
+   [
+    9.651,
+    15.497961098906696
+   ],
+   [
+    11.301,
+    15.403720833356111
+   ],
+   [
+    11.443,
+    15.131872265231523
+   ],
+   [
+    11.586,
+    15.755629819061479
+   ],
+   [
+    11.872,
+    15.576597459752886
+   ],
+   [
+    18.2,
+    16.18132102197833
+   ],
+   [
+    19.367,
+    19.816675940855383
+   ],
+   [
+    19.598,
+    15.421972185083115
+   ],
+   [
+    19.752,
+    19.672313314294847
+   ],
+   [
+    19.828,
+    17.718161936171086
+   ],
+   [
+    19.98,
+    17.501754377680975
+   ],
+   [
+    20.061,
+    16.08788331201883
+   ],
+   [
+    20.218,
+    15.834149920298737
+   ],
+   [
+    20.447,
+    16.25256042466259
+   ],
+   [
+    20.52,
+    16.20690940079791
+   ],
+   [
+    20.594,
+    19.630181321123047
+   ]
+  ]
+ },
+ "wet_trim_db": -0.29134813979001883,
+ "marks": [
+  [
+   0.3,
+   "57 bongo high, muted"
+  ],
+  [
+   2.2,
+   "59 bongo low, muted"
+  ],
+  [
+   4.1,
+   "60 bongo high, open"
+  ],
+  [
+   9.649999999999999,
+   "61 bongo low, open"
+  ],
+  [
+   15.200000000000001,
+   "62 conga high"
+  ],
+  [
+   17.1,
+   "63 conga high"
+  ],
+  [
+   22.650000000000002,
+   "64 conga low"
+  ],
+  [
+   28.200000000000003,
+   "65 conga low"
+  ],
+  [
+   30.100000000000005,
+   "66 conga middle, open tone"
+  ],
+  [
+   35.650000000000006,
+   "67 conga middle, bass tone"
+  ],
+  [
+   37.55,
+   "68 darbuka dum"
+  ],
+  [
+   39.44999999999999,
+   "69 darbuka tek"
+  ],
+  [
+   44.99999999999998,
+   "70 darbuka ka"
+  ],
+  [
+   46.89999999999997,
+   "71 frame drum large, open"
+  ],
+  [
+   52.44999999999996,
+   "72 frame drum large, muted"
+  ],
+  [
+   54.34999999999995,
+   "73 frame drum small, open"
+  ],
+  [
+   59.89999999999994,
+   "74 frame drum small, muted"
+  ],
+  [
+   61.79999999999993,
+   "75 cajon bass"
+  ],
+  [
+   63.699999999999925,
+   "76 cajon slap"
+  ],
+  [
+   66.19999999999992,
+   "groove 100 BPM"
+  ]
+ ],
+ "events": {
+  "every_key_alone": 65,
+  "groove": 222
+ },
+ "bus_limiter_gain_reduction_db": -2.86,
+ "levels": {
+  "57": {
+   "name": "bongo high, muted",
+   "hit_level_db": -3.93,
+   "roll_level_db": null,
+   "distinct_takes_per_layer": [
+    2,
+    2,
+    2
+   ]
+  },
+  "59": {
+   "name": "bongo low, muted",
+   "hit_level_db": -1.21,
+   "roll_level_db": null,
+   "distinct_takes_per_layer": [
+    2,
+    2,
+    2
+   ]
+  },
+  "60": {
+   "name": "bongo high, open",
+   "hit_level_db": -1.09,
+   "roll_level_db": null,
+   "distinct_takes_per_layer": [
+    2,
+    2,
+    2
+   ]
+  },
+  "61": {
+   "name": "bongo low, open",
+   "hit_level_db": -0.93,
+   "roll_level_db": null,
+   "distinct_takes_per_layer": [
+    2,
+    2,
+    2
+   ]
+  },
+  "62": {
+   "name": "conga high (quinto), bass tone (palm, muted)",
+   "hit_level_db": -1.08,
+   "roll_level_db": null,
+   "distinct_takes_per_layer": [
+    2,
+    2
+   ]
+  },
+  "63": {
+   "name": "conga high (quinto), open tone",
+   "hit_level_db": 0.0,
+   "roll_level_db": null,
+   "distinct_takes_per_layer": [
+    2,
+    2,
+    2
+   ]
+  },
+  "64": {
+   "name": "conga low (tumba), open tone",
+   "hit_level_db": 0.0,
+   "roll_level_db": null,
+   "distinct_takes_per_layer": [
+    1,
+    2,
+    2,
+    2
+   ]
+  },
+  "65": {
+   "name": "conga low (tumba), bass tone (palm, muted)",
+   "hit_level_db": 0.0,
+   "roll_level_db": null,
+   "distinct_takes_per_layer": [
+    2,
+    2,
+    2
+   ]
+  },
+  "66": {
+   "name": "conga middle, open tone",
+   "hit_level_db": 0.0,
+   "roll_level_db": null,
+   "distinct_takes_per_layer": [
+    2,
+    2,
+    2
+   ]
+  },
+  "67": {
+   "name": "conga middle, bass tone (palm, muted)",
+   "hit_level_db": 0.0,
+   "roll_level_db": null,
+   "distinct_takes_per_layer": [
+    2,
+    2
+   ]
+  },
+  "68": {
+   "name": "darbuka dum (bass, centre)",
+   "hit_level_db": 0.0,
+   "roll_level_db": null,
+   "distinct_takes_per_layer": [
+    2,
+    2
+   ]
+  },
+  "69": {
+   "name": "darbuka tek (rim, bright)",
+   "hit_level_db": -4.16,
+   "roll_level_db": null,
+   "distinct_takes_per_layer": [
+    1,
+    2
+   ]
+  },
+  "70": {
+   "name": "darbuka ka (lighter rim stroke)",
+   "hit_level_db": -3.14,
+   "roll_level_db": null,
+   "distinct_takes_per_layer": [
+    2,
+    2
+   ]
+  },
+  "71": {
+   "name": "frame drum large, open",
+   "hit_level_db": 0.0,
+   "roll_level_db": null,
+   "distinct_takes_per_layer": [
+    2,
+    2
+   ]
+  },
+  "72": {
+   "name": "frame drum large, muted",
+   "hit_level_db": -3.36,
+   "roll_level_db": null,
+   "distinct_takes_per_layer": [
+    2,
+    2
+   ]
+  },
+  "73": {
+   "name": "frame drum small, open",
+   "hit_level_db": -0.19,
+   "roll_level_db": null,
+   "distinct_takes_per_layer": [
+    2,
+    2
+   ]
+  },
+  "74": {
+   "name": "frame drum small, muted",
+   "hit_level_db": -2.11,
+   "roll_level_db": null,
+   "distinct_takes_per_layer": [
+    2,
+    2
+   ]
+  },
+  "75": {
+   "name": "cajon bass",
+   "hit_level_db": -1.18,
+   "roll_level_db": null,
+   "distinct_takes_per_layer": [
+    2,
+    2,
+    2,
+    2,
+    3
+   ]
+  },
+  "76": {
+   "name": "cajon slap",
+   "hit_level_db": -3.69,
+   "roll_level_db": null,
+   "distinct_takes_per_layer": [
+    2,
+    2,
+    2
+   ]
+  }
+ }
+}

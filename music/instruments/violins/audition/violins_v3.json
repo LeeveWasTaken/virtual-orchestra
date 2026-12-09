@@ -1,0 +1,75 @@
+{
+ "instrument": "violins",
+ "tag": "v3",
+ "seconds": 116.3,
+ "dry": {
+  "lufs_integrated": -22.09194399667491,
+  "lufs_momentary_max": -15.177153429796501,
+  "peak_dbfs": -6.980477333068848,
+  "true_peak_dbtp": -6.960429831208398,
+  "dc": [
+   1.4645536055409738e-07,
+   -1.5144945517017544e-07
+  ],
+  "bands_db": {
+   "sub": -71.29193806184296,
+   "low": -44.554347707935435,
+   "low_mid": -4.484228245608886,
+   "mid": -2.1319193684704776,
+   "high": -14.978940038788807
+  },
+  "centroid_hz": 1426.2374849789746,
+  "clicks": []
+ },
+ "wet_trim_db": 0.0,
+ "marks": [
+  [
+   0.3,
+   "scale"
+  ],
+  [
+   6.4875,
+   "staccato"
+  ],
+  [
+   12.9875,
+   "chord"
+  ],
+  [
+   17.9875,
+   "crescendo"
+  ],
+  [
+   25.4875,
+   "leitmotif"
+  ],
+  [
+   34.9875,
+   "tremolo intro"
+  ],
+  [
+   46.9875,
+   "spiccato build"
+  ],
+  [
+   55.9875,
+   "pizzicato"
+  ],
+  [
+   62.05,
+   "marcato"
+  ],
+  [
+   67.3,
+   "leitmotif octaves"
+  ],
+  [
+   76.3,
+   "counter-melody"
+  ],
+  [
+   90.3,
+   "24 s hold"
+  ]
+ ]
+}

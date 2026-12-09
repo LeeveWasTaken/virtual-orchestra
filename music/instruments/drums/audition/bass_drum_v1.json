@@ -1,0 +1,82 @@
+{
+ "instrument": "bass_drum",
+ "tag": "v1",
+ "seconds": 46.139916666666664,
+ "dry": {
+  "lufs_integrated": -22.46351249527301,
+  "lufs_momentary_max": -15.07197377700001,
+  "peak_dbfs": -1.8000000715255737,
+  "true_peak_dbtp": -1.7944727148254,
+  "dc": [
+   5.2807156718720295e-08,
+   -6.729923820909246e-07
+  ],
+  "bands_db": {
+   "sub": -2.4454581776443582,
+   "low": -3.7245009883824043,
+   "low_mid": -22.718521768183795,
+   "mid": -36.961519075337094,
+   "high": -68.98018648699667
+  },
+  "centroid_hz": 75.31668724909456,
+  "clicks": [
+   [
+    1.555,
+    15.999736044277915
+   ],
+   [
+    7.905,
+    15.304129358525993
+   ],
+   [
+    9.155,
+    16.40617216306105
+   ],
+   [
+    13.945,
+    15.948880183797664
+   ],
+   [
+    14.585,
+    15.160169863881974
+   ],
+   [
+    26.394,
+    15.191107947761843
+   ],
+   [
+    32.645,
+    15.05345478857403
+   ]
+  ]
+ },
+ "wet_trim_db": 0.0,
+ "marks": [
+  [
+   0.3,
+   "35 concert bass drum (gra"
+  ],
+  [
+   11.7,
+   "35 velocity ramp"
+  ],
+  [
+   17.64,
+   "groove 96 BPM"
+  ]
+ ],
+ "bus_limiter_gain_reduction_db": -5.900792639495876,
+ "calibration": {
+  "hit_trim_db": {
+   "35": -0.064
+  },
+  "roll_trim_db": {
+   "35": -0.393
+  },
+  "level_db": {
+   "35": 0.0
+  }
+ },
+ "clicks_outside_strokes": [],
+ "note": "clicks_outside_strokes added after the v1 render (same metric as make_audition from v2 on); bus_limiter_gain_reduction_db in v1 was mis-reported (limiter edge bug, fixed in v2)"
+}

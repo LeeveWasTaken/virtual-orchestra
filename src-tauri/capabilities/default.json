@@ -1,0 +1,6 @@
+{
+  "identifier": "default",
+  "description": "The main window listens to the engine's events (engine:progress, engine:state, engine:log).",
+  "windows": ["main"],
+  "permissions": ["core:event:default"]
+}

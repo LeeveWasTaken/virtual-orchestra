@@ -1,0 +1,161 @@
+volta	clar	0	9/4
+volta	cello	0	9/4
+meta	unfolded	1
+voice	v1	one		0		-1:6:-1/2:58
+global	0	tempo	1/4	60	Andante
+ev	0	v1	e1	key-change-event	-1:1:0:50	1:0,2:0,3:0,4:0,5:0,6:-0.50000000,0:0
+global	0	time-signature-event	3	4
+note	0	v1	n2	1:1:0:74	1:0:0:72	4	1/4	mini.ly:14:4	
+ev	0	v1	e3	absolute-dynamic-event	p
+ev	0	v1	e4	slur-event	-1
+voice	v2	two		0		0:0:0:60
+ev	0	v2	e5	key-change-event	-1:0:0:48	0:0,1:0,2:-0.50000000,3:0,4:0,5:-0.50000000,6:-0.50000000
+global	0	time-signature-event	3	4
+note	0	v2	n6	-1:0:0:48	-1:0:0:48	4	1/4	mini.ly:30:4	
+ev	0	v2	e7	absolute-dynamic-event	p
+ev	0	v2	e8	text-script-event	pizz.	1
+tick	0	1	0	3/4	3/4	1
+note	1/4	v1	n9	1:2:0:76	1:1:0:74	4	1/4	mini.ly:14:10	
+note	1/4	v2	n10	-1:1:0:50	-1:1:0:50	4	1/4	mini.ly:30:17	
+tick	1/4	1	1/4	3/4	3/4	1
+note	1/2	v1	n11	1:3:0:77	1:2:-1/2:75	4	1/4	mini.ly:14:12	
+ev	1/2	v1	e12	slur-event	1
+note	1/2	v2	n13	-1:2:-1/2:51	-1:2:-1/2:51	4	1/4	mini.ly:30:19	
+tick	1/2	1	1/2	3/4	3/4	1
+note	3/4	v1	n14	1:1:0:74	1:0:0:72	2.	3/4	mini.ly:15:5	
+note	3/4	v1	n15	1:3:0:77	1:2:-1/2:75	2.	3/4	mini.ly:15:7	
+ev	3/4	v1	e16	crescendo-event	-1		
+note	3/4	v2	n17	-1:0:0:48	-1:0:0:48	2.	3/4	mini.ly:31:4	
+ev	3/4	v2	e18	text-script-event	arco	1
+ev	3/4	v2	e19	crescendo-event	-1	text	cresc.
+tick	3/4	2	0	3/4	3/4	1
+note	3/2	v1	n20	1:2:0:76	1:1:0:74	4	1/4	mini.ly:16:5	
+note	3/2	v1	n21	1:4:0:79	1:3:0:77	4	1/4	mini.ly:16:7	
+ev	3/2	v1	e22	absolute-dynamic-event	f
+note	3/2	v2	n23	-1:1:0:50	-1:1:0:50	4	1/4	mini.ly:32:4	
+ev	3/2	v2	e24	absolute-dynamic-event	f
+ev	3/2	v2	e25	crescendo-event	1		
+tick	3/2	3	0	3/4	3/4	1
+rest	7/4	v1	e26	4	1/4	rest
+rest	7/4	v2	e27	4	1/4	rest
+tick	7/4	3	1/4	3/4	3/4	1
+rest	2	v1	e28	4	1/4	rest
+rest	2	v2	e29	4	1/4	rest
+tick	2	3	1/2	3/4	3/4	1
+note	9/4	v1	n30	1:1:0:74	1:0:0:72	4	1/4	mini.ly:14:4	
+ev	9/4	v1	e31	absolute-dynamic-event	p
+ev	9/4	v1	e32	slur-event	-1
+note	9/4	v2	n33	-1:0:0:48	-1:0:0:48	4	1/4	mini.ly:30:4	
+ev	9/4	v2	e34	absolute-dynamic-event	p
+ev	9/4	v2	e35	text-script-event	pizz.	1
+tick	9/4	4	0	3/4	3/4	1
+note	5/2	v1	n36	1:2:0:76	1:1:0:74	4	1/4	mini.ly:14:10	
+note	5/2	v2	n37	-1:1:0:50	-1:1:0:50	4	1/4	mini.ly:30:17	
+tick	5/2	4	1/4	3/4	3/4	1
+note	11/4	v1	n38	1:3:0:77	1:2:-1/2:75	4	1/4	mini.ly:14:12	
+ev	11/4	v1	e39	slur-event	1
+note	11/4	v2	n40	-1:2:-1/2:51	-1:2:-1/2:51	4	1/4	mini.ly:30:19	
+tick	11/4	4	1/2	3/4	3/4	1
+note	3	v1	n41	1:1:0:74	1:0:0:72	2.	3/4	mini.ly:15:5	
+note	3	v1	n42	1:3:0:77	1:2:-1/2:75	2.	3/4	mini.ly:15:7	
+ev	3	v1	e43	crescendo-event	-1		
+note	3	v2	n44	-1:0:0:48	-1:0:0:48	2.	3/4	mini.ly:31:4	
+ev	3	v2	e45	text-script-event	arco	1
+ev	3	v2	e46	crescendo-event	-1	text	cresc.
+tick	3	5	0	3/4	3/4	1
+note	15/4	v1	n47	1:2:0:76	1:1:0:74	4	1/4	mini.ly:16:5	
+note	15/4	v1	n48	1:4:0:79	1:3:0:77	4	1/4	mini.ly:16:7	
+ev	15/4	v1	e49	absolute-dynamic-event	f
+note	15/4	v2	n50	-1:1:0:50	-1:1:0:50	4	1/4	mini.ly:32:4	
+ev	15/4	v2	e51	absolute-dynamic-event	f
+ev	15/4	v2	e52	crescendo-event	1		
+tick	15/4	6	0	3/4	3/4	1
+rest	4	v1	e53	4	1/4	rest
+rest	4	v2	e54	4	1/4	rest
+tick	4	6	1/4	3/4	3/4	1
+rest	17/4	v1	e55	4	1/4	rest
+rest	17/4	v2	e56	4	1/4	rest
+tick	17/4	6	1/2	3/4	3/4	1
+voice	v3	one	1	9/2		-1:6:-1/2:58
+voice	v4	one	2	9/2		-1:6:-1/2:58
+note	9/2	v3	n57	1:5:0:81	1:4:0:79	4	1/4	mini.ly:18:7	
+ev	9/2	v3	e58	absolute-dynamic-event	sf
+note	9/2	v4	n59	1:3:0:77	1:2:-1/2:75	4	1/4	mini.ly:18:24	
+note	9/2	v2	n60	-2:4:0:43	-2:4:0:43	4	1/4	mini.ly:34:3	
+note	9/2	v2	n61	-1:1:0:50	-1:1:0:50	4	1/4	mini.ly:34:6	
+note	9/2	v2	n62	-1:6:0:59	-1:6:0:59	4	1/4	mini.ly:34:9	
+note	9/2	v2	n63	0:4:0:67	0:4:0:67	4	1/4	mini.ly:34:12	
+ev	9/2	v2	e64	absolute-dynamic-event	ff
+tick	9/2	7	0	3/4	3/4	1
+note	19/4	v3	n65	1:4:0:79	1:3:0:77	4	1/4	mini.ly:18:13	
+note	19/4	v4	n66	1:2:0:76	1:1:0:74	4	1/4	mini.ly:18:27	
+rest	19/4	v2	e67	4	1/4	rest
+tick	19/4	7	1/4	3/4	3/4	1
+note	5	v3	n68	1:3:0:77	1:2:-1/2:75	4	1/4	mini.ly:18:15	
+note	5	v4	n69	1:1:0:74	1:0:0:72	4	1/4	mini.ly:18:29	
+rest	5	v2	e70	4	1/4	rest
+tick	5	7	1/2	3/4	3/4	1
+note	21/4	v1	n71	1:1:0:74	1:0:0:72	2.	3/4	mini.ly:19:2	
+ev	21/4	v1	e72	articulation-event	trill	0
+ev	21/4	v1	e73	articulation-event	fermata	0
+note	21/4	v2	n74	-1:0:0:48	-1:0:0:48	2.	3/4	mini.ly:35:2	
+ev	21/4	v2	e75	articulation-event	fermata	0
+tick	21/4	8	0	3/4	3/4	1
+ev	6|-1/16	v1	e76	slur-event	-1
+note	6|-1/16	v1	n77	1:2:0:76	1:1:0:74	16	1/16	mini.ly:20:18	
+tick	6|-1/16	9	0|-1/16	3/4	3/4	1
+ev	6	v1	e78	slur-event	1
+note	6	v1	n79	1:1:0:74	1:0:0:72	4	1/4	mini.ly:20:24	
+ev	6	v1	e80	articulation-event	staccato	0
+note	6	v2	n81	-1:0:0:48	-1:0:0:48	8	1/8	mini.ly:36:2	
+ev	6	v2	e82	absolute-dynamic-event	p
+ev	6	v2	e83	crescendo-event	-1		
+tick	6	9	0	3/4	3/4	1
+note	49/8	v2	n84	-1:1:0:50	-1:1:0:50	8	1/8	mini.ly:36:9	
+tick	49/8	9	1/8	3/4	3/4	1
+note	25/4	v1	n85	1:1:0:74	1:0:0:72	4	1/4	mini.ly:20:29	
+ev	25/4	v1	e86	articulation-event	accent	0
+note	25/4	v2	n87	-1:2:-1/2:51	-1:2:-1/2:51	8	1/8	mini.ly:36:11	
+tick	25/4	9	1/4	3/4	3/4	1
+note	51/8	v2	n88	-1:3:0:53	-1:3:0:53	8	1/8	mini.ly:36:15	
+tick	51/8	9	3/8	3/4	3/4	1
+note	13/2	v1	n89	1:1:0:74	1:0:0:72	4	1/4	mini.ly:20:33	
+ev	13/2	v1	e90	articulation-event	tenuto	0
+note	13/2	v2	n91	-1:4:0:55	-1:4:0:55	8	1/8	mini.ly:36:17	
+tick	13/2	9	1/2	3/4	3/4	1
+note	53/8	v2	n92	-1:5:-1/2:56	-1:5:-1/2:56	8	1/8	mini.ly:36:19	
+tick	53/8	9	5/8	3/4	3/4	1
+note	27/4	v1	n93	1:1:0:74	1:0:0:72	2.	3/4	mini.ly:21:2	
+ev	27/4	v1	e94	tremolo-event	8
+note	27/4	v2	n95	-1:6:0:59	-1:6:0:59	4	1/4	mini.ly:37:2	
+ev	27/4	v2	e96	absolute-dynamic-event	f
+ev	27/4	v2	e97	text-script-event	rit.	1
+tick	27/4	10	0	3/4	3/4	1
+note	7	v2	n98	0:0:0:60	0:0:0:60	4	1/4	mini.ly:37:14	
+tick	7	10	1/4	3/4	3/4	1
+note	29/4	v2	n99	0:1:0:62	0:1:0:62	4	1/4	mini.ly:37:16	
+tick	29/4	10	1/2	3/4	3/4	1
+note	15/2	v1	n100	1:1:0:74	1:0:0:72	4	1/4	mini.ly:22:2	
+ev	15/2	v1	e101	absolute-dynamic-event	fp
+ev	15/2	v1	e102	tie-event
+note	15/2	v2	n103	0:0:0:60	0:0:0:60	2.	3/4	mini.ly:38:2	
+ev	15/2	v2	e104	tremolo-event	32
+ev	15/2	v2	e105	text-script-event	a tempo	1
+tick	15/2	11	0	3/4	3/4	1
+note	31/4	v1	n106	1:1:0:74	1:0:0:72	2	1/2	mini.ly:22:10	
+tick	31/4	11	1/4	3/4	3/4	1
+note	33/4	v1	n107	1:1:0:74	1:0:0:72	2.	3/4	mini.ly:23:2	
+ev	33/4	v1	e108	absolute-dynamic-event	pp
+note	33/4	v2	n109	0:0:0:60	0:0:0:60	2.	3/4	mini.ly:39:2	
+ev	33/4	v2	e110	absolute-dynamic-event	pp
+tick	33/4	12	0	3/4	3/4	1
+tick	9	13	0	3/4	3/4	1
+grob	Slur	e4	0	1/2	n2	n11	1	
+grob	Hairpin	e16	3/4	3/2	n14,n15		1	
+grob	DynamicTextSpanner	e19	3/4	3/2	n17		1	cresc.
+grob	Slur	e32	9/4	11/4	n30	n38	1	
+grob	Hairpin	e43	3	15/4	n41,n42		1	
+grob	DynamicTextSpanner	e46	3	15/4	n44		1	cresc.
+grob	Slur	e76	6|-1/16	6	n77	n79	1	
+grob	Hairpin	e83	6	27/4			1	
+grob	Tie	e102	15/2	31/4	n100	n106	1	

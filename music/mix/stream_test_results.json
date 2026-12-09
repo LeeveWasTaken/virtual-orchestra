@@ -1,0 +1,528 @@
+{
+ "pass": true,
+ "results": {
+  "kernels": {
+   "signal_seconds": 7.0,
+   "compressor_gr_max_db": 0.116204,
+   "limiter_gr_max_db": 7.880096,
+   "limiter_max_abs_diff_db": 0.0,
+   "hall_ola_residual_db": -303.194641,
+   "mono_lows_residual_db": -255.826004,
+   "mono_lows_fir_half_length": 2422
+  },
+  "verify": {
+   "short_term_max_diff_db": 0.0,
+   "momentary_max_diff_db": 0.0,
+   "clicks": 3
+  },
+  "chunks": {
+   "tracks": [
+    "violins1",
+    "cellos",
+    "trombones",
+    "choir",
+    "piano",
+    "organ_pedal",
+    "sub",
+    "coins",
+    "taiko"
+   ],
+   "game": {
+    "4113": {
+     "master_residual_db": -271.171605,
+     "worst_share_residual_db_re_master": -275.105099
+    },
+    "262144": {
+     "master_residual_db": -270.9599,
+     "worst_share_residual_db_re_master": -274.900123
+    },
+    "dynamics": {
+     "normalisation_db": -0.575669,
+     "glue_gr_max_db": 0.25619,
+     "limiter_gr_max_db": 2.50424,
+     "iterations": 3
+    }
+   },
+   "classical": {
+    "4113": {
+     "master_residual_db": -270.184407,
+     "worst_share_residual_db_re_master": -273.987217
+    },
+    "262144": {
+     "master_residual_db": -269.654177,
+     "worst_share_residual_db_re_master": -273.756699
+    }
+   }
+  },
+  "reference": {
+   "game": {
+    "master_residual_db": -251.967288,
+    "worst_share_residual_db_re_master": -254.51755,
+    "worst_share": "organ_pedal",
+    "shares_sum_residual_db": -400.0,
+    "reference_shares_sum_minus_master_db": -273.872018,
+    "written_shares_sum_residual_db": -123.349074,
+    "master_lufs": -14.005091,
+    "master_true_peak_dbtp": -1.35,
+    "threshold_max_diff_lu": 0.0,
+    "normalisation_db": -0.575669,
+    "normalisation_diff_db": 0.0,
+    "iterations": 3,
+    "glue_gr_max_db": 0.25619,
+    "limiter_gr_max_db": 2.50424,
+    "limiter_time_share_pct": {
+     "gr>0.1dB": 16.194257,
+     "gr>0.5dB": 5.591399,
+     "gr>1.5dB": 0.801369,
+     "gr>3dB": 0.0
+    },
+    "p4_vs_p2_master_residual_db": -273.804179,
+    "checks_pass": true,
+    "failed_checks": []
+   },
+   "classical": {
+    "master_residual_db": -269.912269,
+    "worst_share_residual_db_re_master": -273.802091,
+    "worst_share": "organ_pedal",
+    "shares_sum_residual_db": -400.0,
+    "reference_shares_sum_minus_master_db": -272.787037,
+    "written_shares_sum_residual_db": -122.050357,
+    "master_lufs": -15.395018,
+    "master_true_peak_dbtp": -1.0,
+    "gain_db": -2.902369,
+    "gain_diff_db": 0.0,
+    "checks_pass": true,
+    "failed_checks": []
+   }
+  },
+  "units": {
+   "classical": {
+    "gain_db": -2.902369,
+    "true_peak_dbtp": -1.0,
+    "units_lufs": {
+     "one": -15.395018,
+     "two": -24.590774
+    }
+   },
+   "game": {
+    "work_lufs": -14.0077,
+    "work_true_peak_dbtp": -1.35,
+    "normalisation_db": 2.356048,
+    "units_lufs": {
+     "one": -12.222055,
+     "two": -19.691063
+    }
+   }
+  },
+  "files": {
+   "game": {
+    "files": 16,
+    "written_shares_sum_residual_db": -123.349074,
+    "end_level_dbfs": -200.0,
+    "master_lufs": -14.0051,
+    "master_true_peak_dbtp": -1.35
+   },
+   "classical": {
+    "files": 16,
+    "written_shares_sum_residual_db": -122.050357,
+    "end_level_dbfs": -200.0,
+    "master_lufs": -15.395,
+    "master_true_peak_dbtp": -1.0
+   }
+  }
+ },
+ "checks": [
+  {
+   "check": "sosfilt with carried zi == sosfilt (chunks 997, 4113, 2^18, whole)",
+   "pass": true,
+   "value": true,
+   "target": "bit-identical",
+   "group": "kernels"
+  },
+  {
+   "check": "comp_kernel_state == mix_dsp._comp_kernel (chunks 1, 7, 4113, 2^18, whole)",
+   "pass": true,
+   "value": true,
+   "target": "bit-identical",
+   "group": "kernels"
+  },
+  {
+   "check": "StreamCompressor == compressor_gain_db(periodic=False)",
+   "pass": true,
+   "value": "GR max 0.12 dB",
+   "target": "bit-identical, and it compresses",
+   "group": "kernels"
+  },
+  {
+   "check": "release_db_state == mix_dsp._release_db (chunks 1, 7, 4113, whole)",
+   "pass": true,
+   "value": true,
+   "target": "bit-identical",
+   "group": "kernels"
+  },
+  {
+   "check": "TruePeakStream envelope == true_peak_envelope(periodic=False), peak == true_peak_db",
+   "pass": true,
+   "value": "6.530 dBTP",
+   "target": "bit-identical (chunks 97, 4113, 2^18, whole)",
+   "group": "kernels"
+  },
+  {
+   "check": "StreamLimiter: chunk 4113 == 2^18 == whole",
+   "pass": true,
+   "value": true,
+   "target": "bit-identical",
+   "group": "kernels"
+  },
+  {
+   "check": "StreamLimiter vs limiter_gain_db(periodic=False)",
+   "pass": true,
+   "value": "max |diff| 6.22e-15 dB, GR max 7.88 dB",
+   "target": "< 1e-9 dB (direct FIR vs oaconvolve for the smoothing), and it limits",
+   "group": "kernels"
+  },
+  {
+   "check": "LoudnessMeter == pyloudnorm integrated loudness (chunks 997, 4113, 2^18, whole)",
+   "pass": true,
+   "value": "-8.443631 LUFS",
+   "target": "bit-identical",
+   "group": "kernels"
+  },
+  {
+   "check": "pooled gating: a unit pooled with itself keeps its loudness; a unit 30 dB down is gated out of the work",
+   "pass": true,
+   "value": "1.8e-15 LU; pooled -8.444 vs -8.444 LUFS",
+   "target": "< 1e-9 LU; within 0.5 LU",
+   "group": "kernels"
+  },
+  {
+   "check": "overlap-add hall convolution vs convolve_linear",
+   "pass": true,
+   "value": "-303.2 dB",
+   "target": "< -250 dB (FFT rounding)",
+   "group": "kernels"
+  },
+  {
+   "check": "mono lows: two-sided FIR (D = 2422 samples) vs zero_phase_side_highpass(periodic=False)",
+   "pass": true,
+   "value": "-255.8 dB",
+   "target": "< -250 dB",
+   "group": "kernels"
+  },
+  {
+   "check": "section weight: chunked == whole; == mix.section_weight away from the ends; no wrap at the ends",
+   "pass": true,
+   "value": "max |diff| 4.3e-15",
+   "target": "bit-identical; < 1e-12; 1 at its own end",
+   "group": "kernels"
+  },
+  {
+   "check": "Ride == mix.ride_gain (chunk 4113)",
+   "pass": true,
+   "value": true,
+   "target": "bit-identical",
+   "group": "kernels"
+  },
+  {
+   "check": "SignalStats: integrated loudness == pyloudnorm, true peak == true_peak_db, sample peak",
+   "pass": true,
+   "value": true,
+   "target": "bit-identical",
+   "group": "verify"
+  },
+  {
+   "check": "KBlocks: short-term (3 s / 0.5 s) and momentary (0.4 s / 0.1 s) curves vs loudness_curve",
+   "pass": true,
+   "value": "max |diff| 9.6e-14 / 1.8e-12 dB",
+   "target": "< 1e-6 dB",
+   "group": "verify"
+  },
+  {
+   "check": "KBlocks: loudness per section vs the K-weighted power of the section's samples",
+   "pass": true,
+   "value": "0.0e+00 dB",
+   "target": "< 1e-9 dB",
+   "group": "verify"
+  },
+  {
+   "check": "ClickScan == find_clicks (3 planted clicks + what the material has)",
+   "pass": true,
+   "value": "3 hits",
+   "target": "the same list (chunks 997, 4113, 2^18, whole)",
+   "group": "verify"
+  },
+  {
+   "check": "classify_clicks == the loop mixer's clicks_periodic(periodic=False): attacks at note onsets vs isolated clicks",
+   "pass": true,
+   "value": "2 attacks, 1 isolated",
+   "target": "equal; 2 attacks",
+   "group": "verify"
+  },
+  {
+   "check": "Welch == scipy.signal.welch; band balance; darkness",
+   "pass": true,
+   "value": true,
+   "target": "relative 1e-9",
+   "group": "verify"
+  },
+  {
+   "check": "Spectrogram (one frame per column) == scipy.signal.spectrogram magnitude",
+   "pass": true,
+   "value": true,
+   "target": "< 0.001 dB (float32 columns)",
+   "group": "verify"
+  },
+  {
+   "check": "Spectrogram of 40 minutes stays bounded",
+   "pass": true,
+   "value": "2961 columns, 24 MB",
+   "target": "<= 3000 columns, < 30 MB",
+   "group": "verify"
+  },
+  {
+   "check": "limiter_worst (block minima over the gain file) == the loop mixer's list",
+   "pass": true,
+   "value": "6 entries",
+   "target": "equal",
+   "group": "verify"
+  },
+  {
+   "check": "quantise: the values returned are the values read back from the FLAC; over-range samples are clipped and counted",
+   "pass": true,
+   "value": "max error 0.50 LSB, 3 clipped",
+   "target": "exact; <= 0.5 LSB; 3 clipped",
+   "group": "verify"
+  },
+  {
+   "check": "game: chunk 4113 vs whole buffer (master, every share re master)",
+   "pass": true,
+   "value": "master -271.2 dB, worst share -275.1 dB",
+   "target": "< -140 dB",
+   "group": "chunks"
+  },
+  {
+   "check": "game: chunk 262144 vs whole buffer (master, every share re master)",
+   "pass": true,
+   "value": "master -271.0 dB, worst share -274.9 dB",
+   "target": "< -140 dB",
+   "group": "chunks"
+  },
+  {
+   "check": "game: the test material makes the stem compressors, the glue and the limiter work",
+   "pass": true,
+   "value": "limiter GR max 2.50 dB, glue 0.26 dB",
+   "target": "> 0.5 dB limiter, > 0.05 dB glue, > 0.2 dB a stem",
+   "group": "chunks"
+  },
+  {
+   "check": "game: 1 worker thread == the default thread pool's first run (chunk 2^18, master and every share)",
+   "pass": true,
+   "value": true,
+   "target": "bit-identical",
+   "group": "chunks"
+  },
+  {
+   "check": "game: a second run == the default thread pool's first run (chunk 2^18, master and every share)",
+   "pass": true,
+   "value": true,
+   "target": "bit-identical",
+   "group": "chunks"
+  },
+  {
+   "check": "game: shares added in the fixed order == stems == master (the tapped float64 arrays)",
+   "pass": true,
+   "value": true,
+   "target": "bit-identical",
+   "group": "chunks"
+  },
+  {
+   "check": "classical: chunk 4113 vs whole buffer (master, every share re master)",
+   "pass": true,
+   "value": "master -270.2 dB, worst share -274.0 dB",
+   "target": "< -140 dB",
+   "group": "chunks"
+  },
+  {
+   "check": "classical: chunk 262144 vs whole buffer (master, every share re master)",
+   "pass": true,
+   "value": "master -269.7 dB, worst share -273.8 dB",
+   "target": "< -140 dB",
+   "group": "chunks"
+  },
+  {
+   "check": "classical: 1 worker thread == the default thread pool's first run (chunk 2^18, master and every share)",
+   "pass": true,
+   "value": true,
+   "target": "bit-identical",
+   "group": "chunks"
+  },
+  {
+   "check": "classical: a second run == the default thread pool's first run (chunk 2^18, master and every share)",
+   "pass": true,
+   "value": true,
+   "target": "bit-identical",
+   "group": "chunks"
+  },
+  {
+   "check": "classical: shares added in the fixed order == stems == master (the tapped float64 arrays)",
+   "pass": true,
+   "value": true,
+   "target": "bit-identical",
+   "group": "chunks"
+  },
+  {
+   "check": "synthetic game: master vs the whole-buffer reference",
+   "pass": true,
+   "value": "-252.0 dB",
+   "target": "< -120 dB re master",
+   "group": "reference"
+  },
+  {
+   "check": "synthetic game: every share vs the reference's share",
+   "pass": true,
+   "value": "worst -254.5 dB (organ_pedal)",
+   "target": "< -120 dB re master",
+   "group": "reference"
+  },
+  {
+   "check": "synthetic game: shares sum to their stems and to the master",
+   "pass": true,
+   "value": "-400 dB (the reference's own shares: -273.9 dB)",
+   "target": "exactly 0 (-400)",
+   "group": "reference"
+  },
+  {
+   "check": "synthetic game: compressor thresholds, normalisation, iterations, limiter == reference",
+   "pass": true,
+   "value": "threshold diff 4.6e-14 LU, gain diff 1.1e-13 dB, iterations 3/3, limiter GR max 2.504 dB",
+   "target": "< 1e-9, same iterations, same worst list",
+   "group": "reference"
+  },
+  {
+   "check": "synthetic game: production master = P2 master x gain curve",
+   "pass": true,
+   "value": "-273.8 dB",
+   "target": "< -200 dB",
+   "group": "reference"
+  },
+  {
+   "check": "synthetic classical: master vs the whole-buffer reference",
+   "pass": true,
+   "value": "-269.9 dB",
+   "target": "< -120 dB re master",
+   "group": "reference"
+  },
+  {
+   "check": "synthetic classical: every share vs the reference's share",
+   "pass": true,
+   "value": "worst -273.8 dB (organ_pedal)",
+   "target": "< -120 dB re master",
+   "group": "reference"
+  },
+  {
+   "check": "synthetic classical: shares sum to their stems and to the master",
+   "pass": true,
+   "value": "-400 dB (the reference's own shares: -272.8 dB)",
+   "target": "exactly 0 (-400)",
+   "group": "reference"
+  },
+  {
+   "check": "synthetic classical: the one gain == reference",
+   "pass": true,
+   "value": "-2.902369 dB (diff 1.8e-15)",
+   "target": "< 1e-9 dB",
+   "group": "reference"
+  },
+  {
+   "check": "classical: one gain for the work; the loudest unit's true peak at the ceiling; both units moved by that gain",
+   "pass": true,
+   "value": "gain -2.902 dB, true peak -1.000 dBTP, units -15.40 / -24.59 LUFS",
+   "target": "-1.0 +-0.02 dBTP; moved by the gain +-0.01 dB; unit two stays > 8 dB quieter",
+   "group": "units"
+  },
+  {
+   "check": "classical with target_lufs: the gain is bound by loudness when that is the lower one",
+   "pass": true,
+   "value": "-30.000 LUFS",
+   "target": "-30 +-0.1 LUFS",
+   "group": "units"
+  },
+  {
+   "check": "game: one normalisation and one set of thresholds for the work; loudness on target; true peak under the ceiling",
+   "pass": true,
+   "value": "work -14.01 LUFS, -1.35 dBTP, units -12.22 / -19.69 LUFS, normalisation +2.36 dB",
+   "target": "target +-0.1 LUFS; <= ceiling; unit two stays > 5 dB quieter",
+   "group": "units"
+  },
+  {
+   "check": "game: the stem compressors' thresholds are the work's (each stem's blocks of both units through one gate, whole-buffer)",
+   "pass": true,
+   "value": "max |diff| 5.0e-14 LU; up to 2.00 LU from unit one's own",
+   "target": "< 1e-9 LU, and not unit one's own",
+   "group": "units"
+  },
+  {
+   "check": "game: master, stems and shares are 24-bit FLAC of the unit's length holding the produced audio, rounded to 24 bits",
+   "pass": true,
+   "value": true,
+   "target": "exact",
+   "group": "files"
+  },
+  {
+   "check": "game: dump.json: per track file, stem, seat, loudness, peak; the files' sum residual; frames",
+   "pass": true,
+   "value": "written shares - written master -123.3 dB (reported -123.3), float64 -400",
+   "target": "report == re-measured files; < -100 dB; float64 exactly 0",
+   "group": "files"
+  },
+  {
+   "check": "game: report.json: every check passes; no isolated click; the cut render is flagged; pictures written",
+   "pass": true,
+   "value": "21/21 checks, 0 isolated clicks",
+   "target": "all pass",
+   "group": "files"
+  },
+  {
+   "check": "game: a second run with 1 thread writes byte-identical FLAC files",
+   "pass": true,
+   "value": "16 files",
+   "target": "identical bytes",
+   "group": "files"
+  },
+  {
+   "check": "classical: master, stems and shares are 24-bit FLAC of the unit's length holding the produced audio, rounded to 24 bits",
+   "pass": true,
+   "value": true,
+   "target": "exact",
+   "group": "files"
+  },
+  {
+   "check": "classical: dump.json: per track file, stem, seat, loudness, peak; the files' sum residual; frames",
+   "pass": true,
+   "value": "written shares - written master -122.1 dB (reported -122.1), float64 -400",
+   "target": "report == re-measured files; < -100 dB; float64 exactly 0",
+   "group": "files"
+  },
+  {
+   "check": "classical: report.json: every check passes; no isolated click; the cut render is flagged; pictures written",
+   "pass": true,
+   "value": "20/20 checks, 0 isolated clicks",
+   "target": "all pass",
+   "group": "files"
+  },
+  {
+   "check": "classical: a second run with 1 thread writes byte-identical FLAC files",
+   "pass": true,
+   "value": "16 files",
+   "target": "identical bytes",
+   "group": "files"
+  },
+  {
+   "check": "piece folder with mixer = \"stream\" (two render steps = two units): files per unit, the report and pictures in the piece folder",
+   "pass": true,
+   "value": "exit 0, units ['i', 'ii']",
+   "target": "exit 0, units i and ii",
+   "group": "files"
+  }
+ ]
+}

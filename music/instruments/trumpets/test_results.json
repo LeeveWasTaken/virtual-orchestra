@@ -1,0 +1,3590 @@
+{
+ "name": "trumpets",
+ "failures": 0,
+ "rows": [
+  {
+   "check": "pitch sustain F#3",
+   "value": 0.15,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch sustain B3",
+   "value": 0.76,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch sustain E4",
+   "value": -0.2,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch sustain A4",
+   "value": 0.5,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch sustain D5",
+   "value": -0.34,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch sustain G5",
+   "value": 0.31,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch sustain C6",
+   "value": 1.8,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch sustain D6",
+   "value": 1.75,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch legato F#3",
+   "value": 0.15,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch legato B3",
+   "value": 0.76,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch legato E4",
+   "value": -0.2,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch legato A4",
+   "value": 0.5,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch legato D5",
+   "value": -0.34,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch legato G5",
+   "value": 0.31,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch legato C6",
+   "value": 1.8,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch legato D6",
+   "value": 1.75,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch marcato F#3",
+   "value": 0.22,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch marcato B3",
+   "value": 0.72,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch marcato E4",
+   "value": -0.17,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch marcato A4",
+   "value": 0.53,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch marcato D5",
+   "value": -0.33,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch marcato G5",
+   "value": 0.34,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch marcato C6",
+   "value": 1.76,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch marcato D6",
+   "value": 1.72,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch staccato F#3",
+   "value": 2.29,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch staccato B3",
+   "value": -1.22,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch staccato E4",
+   "value": -0.38,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch staccato A4",
+   "value": 0.89,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch staccato D5",
+   "value": 1.46,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch staccato G5",
+   "value": 2.76,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch staccato C6",
+   "value": 0.04,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch staccato D6",
+   "value": 0.48,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch worst |cents|",
+   "value": 2.76,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "loudness spread sustain",
+   "value": 1.17,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min F#4 -20.5 / max A4 -19.3"
+  },
+  {
+   "check": "reference level sustain vel96",
+   "value": -19.86,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": ""
+  },
+  {
+   "check": "loudness spread legato",
+   "value": 1.17,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min F#4 -20.5 / max A4 -19.3"
+  },
+  {
+   "check": "dynamic range vel30->vel120",
+   "value": 24.05,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": ""
+  },
+  {
+   "check": "peak ff (max polyphony)",
+   "value": -6.82,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "true peak ff",
+   "value": -6.79,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "peak ff single note",
+   "value": -7.72,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "DC offset",
+   "value": 9.766381201505674e-06,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": ""
+  },
+  {
+   "check": "click at note-off sustain",
+   "value": -2.72,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "onset HF score sustain",
+   "value": -60.39,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "click at note-off legato",
+   "value": -2.72,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "onset HF score legato",
+   "value": -60.39,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "click at note-off marcato",
+   "value": -2.72,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "click at note-off staccato",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "click at legato junction t=1.0",
+   "value": -1.86,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "click at legato junction t=1.8",
+   "value": -3.42,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "release sustain: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "release sustain: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "release sustain: t60 (s)",
+   "value": 0.34,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "release legato: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "release legato: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "release legato: t60 (s)",
+   "value": 0.34,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "deterministic (same seed, same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "out-of-range note rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "pitch staccato F#3 (energy-weighted frames)",
+   "value": 2.7,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": ""
+  },
+  {
+   "check": "pitch staccato B3 (energy-weighted frames)",
+   "value": -0.77,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": ""
+  },
+  {
+   "check": "pitch staccato E4 (energy-weighted frames)",
+   "value": -0.19,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": ""
+  },
+  {
+   "check": "pitch staccato A4 (energy-weighted frames)",
+   "value": -0.11,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": ""
+  },
+  {
+   "check": "pitch staccato D5 (energy-weighted frames)",
+   "value": 0.18,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": ""
+  },
+  {
+   "check": "pitch staccato G5 (energy-weighted frames)",
+   "value": 0.05,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": ""
+  },
+  {
+   "check": "pitch staccato C6 (energy-weighted frames)",
+   "value": -0.94,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": ""
+  },
+  {
+   "check": "pitch staccato D6 (energy-weighted frames)",
+   "value": -0.22,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": ""
+  },
+  {
+   "check": "pitch staccato worst |cents|",
+   "value": 2.7,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "loudness spread staccato (100 ms max)",
+   "value": 3.39,
+   "ok": true,
+   "limit": "<= 6 dB",
+   "info": "min C4 / max C5"
+  },
+  {
+   "check": "staccato vs sustain attack (100 ms max, A4)",
+   "value": -0.2,
+   "ok": true,
+   "limit": "+-3 dB",
+   "info": ""
+  },
+  {
+   "check": "centroid A3 v30/64/96/120 (Hz)",
+   "value": "510 / 631 / 1180 / 1442",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "centroid E4 v30/64/96/120 (Hz)",
+   "value": "470 / 778 / 1399 / 2067",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "centroid A4 v30/64/96/120 (Hz)",
+   "value": "569 / 840 / 1587 / 2502",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "centroid D5 v30/64/96/120 (Hz)",
+   "value": "746 / 888 / 1507 / 2503",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "centroid A5 v30/64/96/120 (Hz)",
+   "value": "998 / 1194 / 1649 / 2459",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "centroid rises with every dynamic step",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "centroid rise v30->v120 (octaves, mean)",
+   "value": 1.76,
+   "ok": true,
+   "limit": ">= 1.0 oct",
+   "info": "min 1.30 oct; level rise 22.6 dB"
+  },
+  {
+   "check": "centroid rise v30->v120 (octaves, min)",
+   "value": 1.3,
+   "ok": true,
+   "limit": ">= 0.5 oct",
+   "info": ""
+  },
+  {
+   "check": "brass band 1.5-5 kHz share at v120 (mean)",
+   "value": -2.15,
+   "ok": true,
+   "limit": ">= -6 dB",
+   "info": "real ff staccato: -1..-4 dB"
+  },
+  {
+   "check": "brass band 1.5-5 kHz share at v30 (mean)",
+   "value": -15.91,
+   "ok": true,
+   "limit": "<= -12 dB (veiled)",
+   "info": ""
+  },
+  {
+   "check": "fizz 5-12 kHz share at v120 (max)",
+   "value": -11.81,
+   "ok": true,
+   "limit": "<= -10 dB",
+   "info": ""
+  },
+  {
+   "check": "timbre continuity v64: max centroid jump between semitones",
+   "value": 0.33,
+   "ok": true,
+   "limit": "<= 0.4 oct",
+   "info": "at F#3; mean 0.088 oct"
+  },
+  {
+   "check": "timbre continuity v110: max centroid jump between semitones",
+   "value": 0.25,
+   "ok": true,
+   "limit": "<= 0.4 oct",
+   "info": "at D#5; mean 0.098 oct"
+  },
+  {
+   "check": "crescendo (expr) centroid end/start",
+   "value": 2.36,
+   "ok": true,
+   "limit": ">= 1.8",
+   "info": "920 -> 2170 Hz"
+  },
+  {
+   "check": "steepening of a clean D6 tone: no aliasing (inharm/harm)",
+   "value": -85.7,
+   "ok": true,
+   "limit": "<= -60 dB",
+   "info": "products of a band-limited square stay below Nyquist"
+  },
+  {
+   "check": "steepening products: no grit (inharm/harm vs source, max)",
+   "value": -1.5,
+   "ok": true,
+   "limit": "<= +1.5 dB",
+   "info": "per band 0.3-8 kHz, real recordings F#3..D6: -1.8 -1.5 -2.1 -8.8 -3.4"
+  },
+  {
+   "check": "onset (-20 dB) latency, every zone and layer: max",
+   "value": 11.0,
+   "ok": true,
+   "limit": "<= 18 ms",
+   "info": "median 6 ms"
+  },
+  {
+   "check": "onset latency spread (p90 - p10)",
+   "value": 8.0,
+   "ok": true,
+   "limit": "<= 10 ms",
+   "info": ""
+  },
+  {
+   "check": "sustain v110 attack rise -20 -> -3 dB (max over the range)",
+   "value": 39.0,
+   "ok": true,
+   "limit": "<= 60 ms",
+   "info": "median 24 ms (the takes bloom up to 258 ms without the firming)"
+  },
+  {
+   "check": "params.vibrato=1: rate and depth",
+   "value": 4.98,
+   "ok": true,
+   "limit": "4.5..6 Hz, 8..20 cents",
+   "info": "depth +-14.1 cents"
+  },
+  {
+   "check": "repeated 16ths: onset jitter (max - min)",
+   "value": 7.0,
+   "ok": true,
+   "limit": "<= 8 ms",
+   "info": "latencies [10, 7, 12, 7, 9, 7, 13, 6] ms"
+  },
+  {
+   "check": "repeated 16ths: consecutive attacks differ (max xcorr)",
+   "value": 0.747,
+   "ok": true,
+   "limit": "< 0.97",
+   "info": "round robin + players + jitter: no machine gun"
+  },
+  {
+   "check": "repeated 16ths: attack level variation (std)",
+   "value": 1.24,
+   "ok": true,
+   "limit": "0.15..2 dB",
+   "info": ""
+  },
+  {
+   "check": "staccato 16th is shorter than staccato quarter",
+   "value": -203.0,
+   "ok": true,
+   "limit": "< -3 dB after 0.2 s",
+   "info": ""
+  },
+  {
+   "check": "a3 comb filtering D4: max |sum - power sum| (1/6 oct)",
+   "value": 1.2,
+   "ok": true,
+   "limit": "<= 3 dB",
+   "info": "rms 0.46 dB"
+  },
+  {
+   "check": "a3 D4: player 1/2 waveform correlation",
+   "value": 0.04,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "a3 comb filtering A4: max |sum - power sum| (1/6 oct)",
+   "value": 1.04,
+   "ok": true,
+   "limit": "<= 3 dB",
+   "info": "rms 0.47 dB"
+  },
+  {
+   "check": "a3 A4: player 1/2 waveform correlation",
+   "value": 0.037,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "a3 comb filtering D5: max |sum - power sum| (1/6 oct)",
+   "value": 0.46,
+   "ok": true,
+   "limit": "<= 3 dB",
+   "info": "rms 0.23 dB"
+  },
+  {
+   "check": "a3 D5: player 1/2 waveform correlation",
+   "value": 0.003,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "a3 intonation E4 v50: players' pitch spread (median)",
+   "value": 4.05,
+   "ok": true,
+   "limit": "<= 6 cents",
+   "info": "each take's own drift is 85 % removed; personal detune +-1.5..3 c, drift +-1.2 c"
+  },
+  {
+   "check": "a3 intonation D5 v100: players' pitch spread (median)",
+   "value": 4.77,
+   "ok": true,
+   "limit": "<= 6 cents",
+   "info": "each take's own drift is 85 % removed; personal detune +-1.5..3 c, drift +-1.2 c"
+  },
+  {
+   "check": "3-note chord vs a3 unison loudness (section power)",
+   "value": -0.54,
+   "ok": true,
+   "limit": "+-2 dB",
+   "info": ""
+  },
+  {
+   "check": "solo player vs a3 unison",
+   "value": -5.31,
+   "ok": true,
+   "limit": "-6.5..-3 dB (3 players = +4.8 dB)",
+   "info": ""
+  },
+  {
+   "check": "legato junction t=0.8: level dip (no gap)",
+   "value": 1.74,
+   "ok": true,
+   "limit": "<= 6 dB",
+   "info": ""
+  },
+  {
+   "check": "legato junction t=1.4: level dip (no gap)",
+   "value": 2.68,
+   "ok": true,
+   "limit": "<= 6 dB",
+   "info": ""
+  },
+  {
+   "check": "legato: new pitch reached within 60 ms",
+   "value": 2.3,
+   "ok": true,
+   "limit": "<= 15 cents at +60 ms",
+   "info": "+60/+100/+200 ms: -2/-1/-1 c"
+  },
+  {
+   "check": "legato junction click scores (dB)",
+   "value": "-1.4 / -4.1",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "marcato accent: attack over its own sustain",
+   "value": 5.87,
+   "ok": true,
+   "limit": ">= sustain's + 3 dB (2.3)",
+   "info": ""
+  },
+  {
+   "check": "marcato attack brighter than sustain attack",
+   "value": 1.44,
+   "ok": true,
+   "limit": ">= 1.1x",
+   "info": "1016 -> 1461 Hz"
+  },
+  {
+   "check": "release staccato: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "release staccato: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "release marcato: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "release marcato: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "4-note chord rejected (3 players)",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "F3 (53) rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "D#6 (87) rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "pizzicato rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "every articulation plays F#3 and D6",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "different seed -> different performance",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "render speed: 30 s of dense 3-part writing",
+   "value": 3.29,
+   "ok": true,
+   "limit": "< 15 s (2 min < 60 s)",
+   "info": "98 notes, peak -7.9 dBFS"
+  },
+  {
+   "check": "[trumpet_solo] pitch sustain F#3",
+   "value": -0.41,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_solo] pitch sustain B3",
+   "value": -0.41,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_solo] pitch sustain E4",
+   "value": -0.47,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_solo] pitch sustain A4",
+   "value": -0.53,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_solo] pitch sustain D5",
+   "value": -0.5,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_solo] pitch sustain G5",
+   "value": -0.79,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_solo] pitch sustain C6",
+   "value": -0.62,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_solo] pitch sustain D6",
+   "value": -0.65,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_solo] pitch legato F#3",
+   "value": -0.41,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_solo] pitch legato B3",
+   "value": -0.41,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_solo] pitch legato E4",
+   "value": -0.47,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_solo] pitch legato A4",
+   "value": -0.53,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_solo] pitch legato D5",
+   "value": -0.5,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_solo] pitch legato G5",
+   "value": -0.79,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_solo] pitch legato C6",
+   "value": -0.62,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_solo] pitch legato D6",
+   "value": -0.65,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_solo] pitch marcato F#3",
+   "value": -0.41,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_solo] pitch marcato B3",
+   "value": -0.41,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_solo] pitch marcato E4",
+   "value": -0.47,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_solo] pitch marcato A4",
+   "value": -0.53,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_solo] pitch marcato D5",
+   "value": -0.5,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_solo] pitch marcato G5",
+   "value": -0.79,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_solo] pitch marcato C6",
+   "value": -0.62,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_solo] pitch marcato D6",
+   "value": -0.65,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_solo] pitch staccato F#3",
+   "value": 0.09,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_solo] pitch staccato B3",
+   "value": 0.4,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_solo] pitch staccato E4",
+   "value": -0.11,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_solo] pitch staccato A4",
+   "value": 0.08,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_solo] pitch staccato D5",
+   "value": -0.28,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_solo] pitch staccato G5",
+   "value": -0.34,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_solo] pitch staccato C6",
+   "value": -0.04,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_solo] pitch staccato D6",
+   "value": -0.3,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_solo] pitch worst |cents|",
+   "value": 0.79,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] loudness spread sustain",
+   "value": 0.12,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min D6 -20.3 / max A5 -20.2"
+  },
+  {
+   "check": "[trumpet_solo] reference level sustain vel96",
+   "value": -20.23,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] loudness spread legato",
+   "value": 0.12,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min D6 -20.3 / max A5 -20.2"
+  },
+  {
+   "check": "[trumpet_solo] dynamic range vel30->vel120",
+   "value": 20.44,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] peak ff (max polyphony)",
+   "value": -9.96,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] true peak ff",
+   "value": -9.77,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] peak ff single note",
+   "value": -12.61,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] DC offset",
+   "value": 2.5562437853426503e-06,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] click at note-off sustain",
+   "value": -0.32,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] onset HF score sustain",
+   "value": -39.52,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "[trumpet_solo] click at note-off legato",
+   "value": -0.32,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] onset HF score legato",
+   "value": -39.52,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "[trumpet_solo] click at note-off marcato",
+   "value": -0.32,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] click at note-off staccato",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] click at legato junction t=1.0",
+   "value": -0.59,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] click at legato junction t=1.8",
+   "value": -0.64,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] release sustain: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] release sustain: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] release sustain: t60 (s)",
+   "value": 0.25,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] release legato: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] release legato: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] release legato: t60 (s)",
+   "value": 0.25,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] deterministic (same seed, same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] out-of-range note rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] pitch, every semitone at velocity 40 / 96 / 120: worst",
+   "value": 0.71,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] loudness rises with velocity at every semitone, sustain: smallest step",
+   "value": 0.57,
+   "ok": true,
+   "limit": ">= +0.3 dB",
+   "info": "C5 velocity 120 -> 127; 33 semitones x 12 velocities"
+  },
+  {
+   "check": "[trumpet_solo] velocity 96 at every semitone, sustain: lowest",
+   "value": -20.3,
+   "ok": true,
+   "limit": "within 1 dB of -20 LUFS",
+   "info": "highest -20.17, median -20.28"
+  },
+  {
+   "check": "[trumpet_solo] velocity 96 at every semitone, sustain: highest",
+   "value": -20.17,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] spread over the range at each velocity, sustain: largest",
+   "value": 0.15,
+   "ok": true,
+   "limit": "<= 3 dB",
+   "info": "at velocity 112"
+  },
+  {
+   "check": "[trumpet_solo] loudness by velocity 16/28/40/52/64/76/88/96/104/112/120/127, sustain, median over the range",
+   "value": "-42.1 / -38.3 / -34.9 / -31.7 / -28.4 / -25.4 / -22.3 / -20.3 / -19.2 / -18.2 / -17.2 / -16.6",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] loudness rises with velocity at every semitone, staccato: smallest step",
+   "value": 0.58,
+   "ok": true,
+   "limit": ">= +0.3 dB",
+   "info": "C#6 velocity 120 -> 127; 33 semitones x 12 velocities"
+  },
+  {
+   "check": "[trumpet_solo] velocity 96 at every semitone, staccato: lowest",
+   "value": -18.13,
+   "ok": true,
+   "limit": "loudest 100 ms of one note: -21.5..-15.5 (a RUN of them is levelled to -20)",
+   "info": "highest -17.59, median -17.74"
+  },
+  {
+   "check": "[trumpet_solo] velocity 96 at every semitone, staccato: highest",
+   "value": -17.59,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] spread over the range at each velocity, staccato: largest",
+   "value": 0.66,
+   "ok": true,
+   "limit": "<= 3 dB",
+   "info": "at velocity 112"
+  },
+  {
+   "check": "[trumpet_solo] loudness by velocity 16/28/40/52/64/76/88/96/104/112/120/127, staccato, median over the range",
+   "value": "-39.5 / -35.7 / -32.3 / -29.0 / -25.8 / -22.7 / -19.8 / -17.7 / -16.7 / -15.6 / -14.6 / -13.9",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] centroid A3 at velocity 30 / 64 / 96 / 120 (Hz)",
+   "value": "756 / 1056 / 1489 / 3258",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] centroid E4 at velocity 30 / 64 / 96 / 120 (Hz)",
+   "value": "800 / 1140 / 1461 / 1832",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] centroid A#4 at velocity 30 / 64 / 96 / 120 (Hz)",
+   "value": "807 / 1178 / 1675 / 2964",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] centroid E5 at velocity 30 / 64 / 96 / 120 (Hz)",
+   "value": "968 / 1194 / 1448 / 2129",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] centroid B5 at velocity 30 / 64 / 96 / 120 (Hz)",
+   "value": "1221 / 1432 / 1590 / 2461",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] centroid never falls with a dynamic step (3 % allowed: some notes are nearly a sine at every dynamic)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] centroid rise velocity 30 -> 120 (octaves, mean)",
+   "value": 1.47,
+   "ok": true,
+   "limit": ">= 0.6 oct",
+   "info": "smallest 1.01 oct"
+  },
+  {
+   "check": "[trumpet_solo] colour from one semitone to the next, velocity 64: largest centroid jump",
+   "value": 0.19,
+   "ok": true,
+   "limit": "<= 0.45 oct",
+   "info": "at C#6; mean 0.057 oct"
+  },
+  {
+   "check": "[trumpet_solo] energy above 2000 Hz from one semitone to the next, velocity 64: largest step (dB)",
+   "value": 7.9,
+   "ok": null,
+   "limit": "",
+   "info": "at B5; mean 1.6 dB"
+  },
+  {
+   "check": "[trumpet_solo] colour from one semitone to the next, velocity 112: largest centroid jump",
+   "value": 0.37,
+   "ok": true,
+   "limit": "<= 0.45 oct",
+   "info": "at A#5; mean 0.109 oct"
+  },
+  {
+   "check": "[trumpet_solo] energy above 2000 Hz from one semitone to the next, velocity 112: largest step (dB)",
+   "value": 3.6,
+   "ok": null,
+   "limit": "",
+   "info": "at E5; mean 0.8 dB"
+  },
+  {
+   "check": "[trumpet_solo] attack at velocity 110, held note: within 5 dB of the level after (ms, slowest)",
+   "value": 17.0,
+   "ok": true,
+   "limit": "<= 40 ms",
+   "info": "median 17 ms; within 2 dB: median 20, slowest 21 ms"
+  },
+  {
+   "check": "[trumpet_solo] attack at velocity 30 is softer than at 110 (median, ms)",
+   "value": 47.0,
+   "ok": true,
+   "limit": ">= the firm attack + 4 ms",
+   "info": "slowest 64 ms"
+  },
+  {
+   "check": "[trumpet_solo] attack of a staccato at velocity 100: within 5 dB after (ms, slowest)",
+   "value": 16.0,
+   "ok": true,
+   "limit": "<= 40 ms",
+   "info": "median 13 ms"
+  },
+  {
+   "check": "[trumpet_solo] onset (-20 dB) after the written start, velocity 100: latest - earliest",
+   "value": 6.0,
+   "ok": true,
+   "limit": "<= 12 ms",
+   "info": "median 5 ms"
+  },
+  {
+   "check": "[trumpet_solo] runs at D4 p (velocity 50), dB re the held note: sustain 0.10/0.14/0.20/0.28 s | staccato 0.14/0.28 s",
+   "value": "-0.8 / -0.7 / -0.6 / -0.8 | +0.2 / +0.6",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] runs at D4 f (velocity 96), dB re the held note: sustain 0.10/0.14/0.20/0.28 s | staccato 0.14/0.28 s",
+   "value": "-0.7 / -0.7 / -0.6 / -0.7 | +0.1 / +0.4",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] runs at D4 ff (velocity 120), dB re the held note: sustain 0.10/0.14/0.20/0.28 s | staccato 0.14/0.28 s",
+   "value": "-0.5 / -0.6 / -0.5 / -0.6 | +0.1 / +0.4",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] runs at A#4 p (velocity 50), dB re the held note: sustain 0.10/0.14/0.20/0.28 s | staccato 0.14/0.28 s",
+   "value": "+0.4 / -0.8 / -0.3 / -0.8 | +0.2 / +0.5",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] runs at A#4 f (velocity 96), dB re the held note: sustain 0.10/0.14/0.20/0.28 s | staccato 0.14/0.28 s",
+   "value": "+0.1 / -1.1 / -0.7 / -1.0 | +0.1 / +0.3",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] runs at A#4 ff (velocity 120), dB re the held note: sustain 0.10/0.14/0.20/0.28 s | staccato 0.14/0.28 s",
+   "value": "+0.5 / -0.5 / -0.2 / -0.5 | +0.2 / +0.5",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] runs at F#5 p (velocity 50), dB re the held note: sustain 0.10/0.14/0.20/0.28 s | staccato 0.14/0.28 s",
+   "value": "+0.1 / -0.8 / -0.5 / -0.8 | +0.2 / +0.5",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] runs at F#5 f (velocity 96), dB re the held note: sustain 0.10/0.14/0.20/0.28 s | staccato 0.14/0.28 s",
+   "value": "-0.6 / -0.8 / -0.7 / -0.8 | +0.2 / +0.4",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] runs at F#5 ff (velocity 120), dB re the held note: sustain 0.10/0.14/0.20/0.28 s | staccato 0.14/0.28 s",
+   "value": "-0.6 / -0.8 / -0.7 / -0.8 | +0.2 / +0.5",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] runs of staccato notes against the held note, p / f / ff, three registers: lowest",
+   "value": 0.1,
+   "ok": true,
+   "limit": ">= -2.5 dB",
+   "info": "highest +0.55 dB"
+  },
+  {
+   "check": "[trumpet_solo] runs of staccato notes against the held note: highest",
+   "value": 0.55,
+   "ok": true,
+   "limit": "<= +2.5 dB",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] runs of staccato sixteenths at ff reach the loud end (re the held ff note): lowest",
+   "value": 0.12,
+   "ok": true,
+   "limit": ">= -1.5 dB",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] runs of 0.14 s sustain notes at f and ff against the held note: lowest",
+   "value": -1.14,
+   "ok": true,
+   "limit": ">= -3 dB",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] slur: the new note's fundamental against the old one's at the junction (degrees, worst)",
+   "value": 6.8,
+   "ok": true,
+   "limit": "<= 20 degrees",
+   "info": "in phase: the two add; the other partials are not aligned"
+  },
+  {
+   "check": "[trumpet_solo] slur: deepest dip at a junction (20 ms level)",
+   "value": 1.79,
+   "ok": true,
+   "limit": "<= 4.5 dB",
+   "info": "a held note's 20 ms level dips 0.5 dB by itself (90th percentile)"
+  },
+  {
+   "check": "[trumpet_solo] slur: highest bump at a junction (20 ms level)",
+   "value": 1.02,
+   "ok": true,
+   "limit": "<= 4.5 dB",
+   "info": "a held note's rises 0.3 dB by itself"
+  },
+  {
+   "check": "[trumpet_solo] slur: worst click score at a junction",
+   "value": 0.77,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] slur: clicks found after the first attack",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] slur: every note's pitch between the glides (yin), worst",
+   "value": 0.84,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] slurred note against the same note tongued (momentary max, dB)",
+   "value": 0.05,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] no vibrato unless asked for: pitch movement of a held note (+- cents)",
+   "value": 0.81,
+   "ok": true,
+   "limit": "<= 3 cents",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] params.vibrato = 1: rate (Hz)",
+   "value": 5.32,
+   "ok": true,
+   "limit": "5.3 +- 0.5",
+   "info": "depth +-19.0 cents"
+  },
+  {
+   "check": "[trumpet_solo] params.vibrato = 1: depth (+- cents)",
+   "value": 19.0,
+   "ok": true,
+   "limit": "12..26",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] params.vibrato = 1: mean pitch",
+   "value": -0.29,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] params.vibrato = 0.5, vibrato_rate = 6.3: rate (Hz)",
+   "value": 6.3,
+   "ok": true,
+   "limit": "6.3 +- 0.5",
+   "info": "depth +-9.5 cents"
+  },
+  {
+   "check": "[trumpet_solo] params.vibrato = 0.5 is shallower than 1",
+   "value": 0.5,
+   "ok": true,
+   "limit": "0.3..0.75 of it",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] a 14 s note (the recording loops): loudness range over the note",
+   "value": 0.59,
+   "ok": true,
+   "limit": "<= 3 dB",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] a 14 s note: clicks found",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] a 14 s note: pitch after 8 s, worst",
+   "value": 0.42,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] crescendo pp -> ff on one note: loudness never falls back",
+   "value": 0.02,
+   "ok": true,
+   "limit": "<= 1 dB",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] crescendo: loudness span",
+   "value": 22.6,
+   "ok": true,
+   "limit": ">= 15 dB",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] crescendo: centroid end / start",
+   "value": 3.79,
+   "ok": true,
+   "limit": ">= 1.6",
+   "info": "807 -> 3055 Hz"
+  },
+  {
+   "check": "[trumpet_solo] crescendo and fp<> swell: clicks found after the attack",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] repeated sixteenths: onset jitter (latest - earliest)",
+   "value": 1.0,
+   "ok": true,
+   "limit": "<= 8 ms",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] repeated sixteenths: neighbouring attacks differ (largest cross-correlation)",
+   "value": 0.973,
+   "ok": true,
+   "limit": "< 0.99",
+   "info": "recordings of neighbouring roots take turns (1.00 = one recording twice)"
+  },
+  {
+   "check": "[trumpet_solo] repeated sixteenths: loudness from note to note (max - min)",
+   "value": 0.54,
+   "ok": true,
+   "limit": "<= 1.5 dB",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] repeated sixteenths: the level between two notes (re the note)",
+   "value": -58.7,
+   "ok": true,
+   "limit": "<= -8 dB (a gap, not a smear)",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] marcato: accent over its own body",
+   "value": 4.2,
+   "ok": true,
+   "limit": ">= the held note's + 2.5 dB (0.1)",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] marcato: attack brighter than a held note's",
+   "value": 1.25,
+   "ok": true,
+   "limit": ">= 1.03x",
+   "info": "1734 -> 2159 Hz"
+  },
+  {
+   "check": "[trumpet_solo] 2 notes at once are refused (1 player)",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] another seed, another performance",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] every articulation plays F#3 and D6",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] F3 refused",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] D#6 refused",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_solo] render speed: 30 s of dense writing (s)",
+   "value": 1.03,
+   "ok": true,
+   "limit": "< 15 s",
+   "info": "54 notes, peak -11.5 dBFS, true peak -11.4 dBTP"
+  },
+  {
+   "check": "[trumpet_solo] a recording at its own key and dynamic keeps its colour: largest band difference",
+   "value": 4.82,
+   "ok": true,
+   "limit": "<= 6 dB",
+   "info": "six bands, 24 recordings; largest gain on a strong partial 4.2 dB"
+  },
+  {
+   "check": "[trumpet_muted straight] pitch sustain G3",
+   "value": -0.16,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted straight] pitch sustain C4",
+   "value": -0.17,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted straight] pitch sustain F4",
+   "value": -0.48,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted straight] pitch sustain A#4",
+   "value": -0.54,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted straight] pitch sustain D#5",
+   "value": -0.43,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted straight] pitch sustain G#5",
+   "value": -0.43,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted straight] pitch sustain C6",
+   "value": -0.44,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted straight] pitch legato G3",
+   "value": -0.16,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted straight] pitch legato C4",
+   "value": -0.17,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted straight] pitch legato F4",
+   "value": -0.48,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted straight] pitch legato A#4",
+   "value": -0.54,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted straight] pitch legato D#5",
+   "value": -0.43,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted straight] pitch legato G#5",
+   "value": -0.43,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted straight] pitch legato C6",
+   "value": -0.44,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted straight] pitch marcato G3",
+   "value": -0.16,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted straight] pitch marcato C4",
+   "value": -0.17,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted straight] pitch marcato F4",
+   "value": -0.48,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted straight] pitch marcato A#4",
+   "value": -0.54,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted straight] pitch marcato D#5",
+   "value": -0.43,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted straight] pitch marcato G#5",
+   "value": -0.43,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted straight] pitch marcato C6",
+   "value": -0.44,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted straight] pitch staccato G3",
+   "value": 0.49,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted straight] pitch staccato C4",
+   "value": -0.32,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted straight] pitch staccato F4",
+   "value": -0.82,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted straight] pitch staccato A#4",
+   "value": -0.52,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted straight] pitch staccato D#5",
+   "value": -0.59,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted straight] pitch staccato G#5",
+   "value": -0.38,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted straight] pitch staccato C6",
+   "value": 0.36,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted straight] pitch worst |cents|",
+   "value": 0.82,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] loudness spread sustain",
+   "value": 0.7,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min G4 -20.3 / max G3 -19.6"
+  },
+  {
+   "check": "[trumpet_muted straight] reference level sustain vel96",
+   "value": -20.21,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] loudness spread legato",
+   "value": 0.7,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min G4 -20.3 / max G3 -19.6"
+  },
+  {
+   "check": "[trumpet_muted straight] dynamic range vel30->vel120",
+   "value": 20.03,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] peak ff (max polyphony)",
+   "value": -1.68,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] true peak ff",
+   "value": -1.67,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] peak ff single note",
+   "value": -9.72,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] DC offset",
+   "value": 2.6036872289893607e-06,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] click at note-off sustain",
+   "value": -0.19,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] onset HF score sustain",
+   "value": -46.87,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "[trumpet_muted straight] click at note-off legato",
+   "value": -0.19,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] onset HF score legato",
+   "value": -46.87,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "[trumpet_muted straight] click at note-off marcato",
+   "value": -0.19,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] click at note-off staccato",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] click at legato junction t=1.0",
+   "value": -1.45,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] click at legato junction t=1.8",
+   "value": -1.25,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] release sustain: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] release sustain: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] release sustain: t60 (s)",
+   "value": 0.29,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] release legato: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] release legato: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] release legato: t60 (s)",
+   "value": 0.29,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] deterministic (same seed, same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] out-of-range note rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] pitch, every semitone at velocity 40 / 96 / 120: worst",
+   "value": -1.84,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] loudness rises with velocity at every semitone, sustain: smallest step",
+   "value": 0.42,
+   "ok": true,
+   "limit": ">= +0.3 dB",
+   "info": "B3 velocity 120 -> 127; 30 semitones x 12 velocities"
+  },
+  {
+   "check": "[trumpet_muted straight] velocity 96 at every semitone, sustain: lowest",
+   "value": -20.69,
+   "ok": true,
+   "limit": "within 1 dB of -20 LUFS",
+   "info": "highest -20.15, median -20.26"
+  },
+  {
+   "check": "[trumpet_muted straight] velocity 96 at every semitone, sustain: highest",
+   "value": -20.15,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] spread over the range at each velocity, sustain: largest",
+   "value": 0.57,
+   "ok": true,
+   "limit": "<= 3 dB",
+   "info": "at velocity 127"
+  },
+  {
+   "check": "[trumpet_muted straight] loudness by velocity 16/28/40/52/64/76/88/96/104/112/120/127, sustain, median over the range",
+   "value": "-42.2 / -38.3 / -35.0 / -31.7 / -28.4 / -25.4 / -22.3 / -20.3 / -19.4 / -18.5 / -17.6 / -17.1",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] loudness rises with velocity at every semitone, staccato: smallest step",
+   "value": 0.48,
+   "ok": true,
+   "limit": ">= +0.3 dB",
+   "info": "C#4 velocity 120 -> 127; 30 semitones x 12 velocities"
+  },
+  {
+   "check": "[trumpet_muted straight] velocity 96 at every semitone, staccato: lowest",
+   "value": -17.87,
+   "ok": true,
+   "limit": "loudest 100 ms of one note: -21.5..-15.5 (a RUN of them is levelled to -20)",
+   "info": "highest -17.62, median -17.75"
+  },
+  {
+   "check": "[trumpet_muted straight] velocity 96 at every semitone, staccato: highest",
+   "value": -17.62,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] spread over the range at each velocity, staccato: largest",
+   "value": 0.78,
+   "ok": true,
+   "limit": "<= 3 dB",
+   "info": "at velocity 16"
+  },
+  {
+   "check": "[trumpet_muted straight] loudness by velocity 16/28/40/52/64/76/88/96/104/112/120/127, staccato, median over the range",
+   "value": "-39.8 / -35.8 / -32.4 / -29.2 / -25.9 / -22.9 / -19.8 / -17.8 / -16.8 / -15.9 / -15.1 / -14.6",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] centroid A3 at velocity 30 / 64 / 96 / 120 (Hz)",
+   "value": "1383 / 1985 / 2514 / 3058",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] centroid E4 at velocity 30 / 64 / 96 / 120 (Hz)",
+   "value": "969 / 1675 / 2116 / 2632",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] centroid A#4 at velocity 30 / 64 / 96 / 120 (Hz)",
+   "value": "1467 / 1777 / 2773 / 3708",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] centroid D#5 at velocity 30 / 64 / 96 / 120 (Hz)",
+   "value": "1201 / 1872 / 2742 / 3943",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] centroid A#5 at velocity 30 / 64 / 96 / 120 (Hz)",
+   "value": "1615 / 2276 / 3270 / 4078",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] centroid never falls with a dynamic step (3 % allowed: some notes are nearly a sine at every dynamic)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] centroid rise velocity 30 -> 120 (octaves, mean)",
+   "value": 1.4,
+   "ok": true,
+   "limit": ">= 0.6 oct",
+   "info": "smallest 1.14 oct"
+  },
+  {
+   "check": "[trumpet_muted straight] colour from one semitone to the next, velocity 64: largest centroid jump",
+   "value": 0.29,
+   "ok": true,
+   "limit": "<= 0.45 oct",
+   "info": "at C#4; mean 0.075 oct"
+  },
+  {
+   "check": "[trumpet_muted straight] energy above 2000 Hz from one semitone to the next, velocity 64: largest step (dB)",
+   "value": 5.3,
+   "ok": null,
+   "limit": "",
+   "info": "at G4; mean 1.5 dB"
+  },
+  {
+   "check": "[trumpet_muted straight] colour from one semitone to the next, velocity 112: largest centroid jump",
+   "value": 0.24,
+   "ok": true,
+   "limit": "<= 0.45 oct",
+   "info": "at G5; mean 0.069 oct"
+  },
+  {
+   "check": "[trumpet_muted straight] energy above 2000 Hz from one semitone to the next, velocity 112: largest step (dB)",
+   "value": 2.1,
+   "ok": null,
+   "limit": "",
+   "info": "at G4; mean 0.4 dB"
+  },
+  {
+   "check": "[trumpet_muted straight] colour against the open instrument: 0-1000 Hz share, median",
+   "value": -5.9,
+   "ok": true,
+   "limit": "-30..-3 dB",
+   "info": "range -11.0..-2.8 dB over 5 pitches x 2 dynamics"
+  },
+  {
+   "check": "[trumpet_muted straight] colour against the open instrument: 2000-8000 Hz share, median",
+   "value": 5.5,
+   "ok": true,
+   "limit": "+3..+25 dB",
+   "info": "range +2.9..+10.9 dB over 5 pitches x 2 dynamics"
+  },
+  {
+   "check": "[trumpet_muted straight] attack at velocity 110, held note: within 5 dB of the level after (ms, slowest)",
+   "value": 18.0,
+   "ok": true,
+   "limit": "<= 45 ms",
+   "info": "median 16 ms; within 2 dB: median 19, slowest 21 ms"
+  },
+  {
+   "check": "[trumpet_muted straight] attack at velocity 30 is softer than at 110 (median, ms)",
+   "value": 26.5,
+   "ok": true,
+   "limit": ">= the firm attack + 4 ms",
+   "info": "slowest 53 ms"
+  },
+  {
+   "check": "[trumpet_muted straight] attack of a staccato at velocity 100: within 5 dB after (ms, slowest)",
+   "value": 16.0,
+   "ok": true,
+   "limit": "<= 45 ms",
+   "info": "median 12 ms"
+  },
+  {
+   "check": "[trumpet_muted straight] onset (-20 dB) after the written start, velocity 100: latest - earliest",
+   "value": 3.0,
+   "ok": true,
+   "limit": "<= 12 ms",
+   "info": "median 5 ms"
+  },
+  {
+   "check": "[trumpet_muted straight] runs at D4 p (velocity 50), dB re the held note: sustain 0.10/0.14/0.20/0.28 s | staccato 0.14/0.28 s",
+   "value": "-0.2 / -0.4 / -0.5 / -0.6 | +0.2 / +0.5",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] runs at D4 f (velocity 96), dB re the held note: sustain 0.10/0.14/0.20/0.28 s | staccato 0.14/0.28 s",
+   "value": "-1.5 / -1.6 / -1.6 / -1.6 | +0.2 / +0.4",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] runs at D4 ff (velocity 120), dB re the held note: sustain 0.10/0.14/0.20/0.28 s | staccato 0.14/0.28 s",
+   "value": "-1.8 / -1.9 / -1.9 / -1.9 | +0.2 / +0.4",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] runs at A#4 p (velocity 50), dB re the held note: sustain 0.10/0.14/0.20/0.28 s | staccato 0.14/0.28 s",
+   "value": "+0.9 / -0.2 / +0.2 / -0.1 | +0.2 / +0.4",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] runs at A#4 f (velocity 96), dB re the held note: sustain 0.10/0.14/0.20/0.28 s | staccato 0.14/0.28 s",
+   "value": "-0.5 / -1.3 / -1.1 / -1.2 | +0.1 / +0.3",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] runs at A#4 ff (velocity 120), dB re the held note: sustain 0.10/0.14/0.20/0.28 s | staccato 0.14/0.28 s",
+   "value": "-1.2 / -1.6 / -1.5 / -1.5 | +0.1 / +0.4",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] runs at F5 p (velocity 50), dB re the held note: sustain 0.10/0.14/0.20/0.28 s | staccato 0.14/0.28 s",
+   "value": "-0.2 / -0.1 / -0.4 / -0.5 | +0.1 / +0.4",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] runs at F5 f (velocity 96), dB re the held note: sustain 0.10/0.14/0.20/0.28 s | staccato 0.14/0.28 s",
+   "value": "+0.6 / -0.2 / -0.2 / -0.5 | +0.1 / +0.3",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] runs at F5 ff (velocity 120), dB re the held note: sustain 0.10/0.14/0.20/0.28 s | staccato 0.14/0.28 s",
+   "value": "+0.3 / -0.3 / -0.3 / -0.5 | +0.1 / +0.3",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] runs of staccato notes against the held note, p / f / ff, three registers: lowest",
+   "value": 0.07,
+   "ok": true,
+   "limit": ">= -2.5 dB",
+   "info": "highest +0.48 dB"
+  },
+  {
+   "check": "[trumpet_muted straight] runs of staccato notes against the held note: highest",
+   "value": 0.48,
+   "ok": true,
+   "limit": "<= +2.5 dB",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] runs of staccato sixteenths at ff reach the loud end (re the held ff note): lowest",
+   "value": 0.09,
+   "ok": true,
+   "limit": ">= -1.5 dB",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] runs of 0.14 s sustain notes at f and ff against the held note: lowest",
+   "value": -1.87,
+   "ok": true,
+   "limit": ">= -3 dB",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] slur: the new note's fundamental against the old one's at the junction (degrees, worst)",
+   "value": 6.8,
+   "ok": true,
+   "limit": "<= 20 degrees",
+   "info": "in phase: the two add; the other partials are not aligned"
+  },
+  {
+   "check": "[trumpet_muted straight] slur: deepest dip at a junction (20 ms level)",
+   "value": 1.86,
+   "ok": true,
+   "limit": "<= 4.5 dB",
+   "info": "a held note's 20 ms level dips 0.7 dB by itself (90th percentile)"
+  },
+  {
+   "check": "[trumpet_muted straight] slur: highest bump at a junction (20 ms level)",
+   "value": 3.31,
+   "ok": true,
+   "limit": "<= 4.5 dB",
+   "info": "a held note's rises 1.0 dB by itself"
+  },
+  {
+   "check": "[trumpet_muted straight] slur: worst click score at a junction",
+   "value": -0.94,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] slur: clicks found after the first attack",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] slur: every note's pitch between the glides (yin), worst",
+   "value": 0.92,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] slurred note against the same note tongued (momentary max, dB)",
+   "value": 0.03,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] no vibrato unless asked for: pitch movement of a held note (+- cents)",
+   "value": 0.93,
+   "ok": true,
+   "limit": "<= 3 cents",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] params.vibrato = 1: rate (Hz)",
+   "value": 5.32,
+   "ok": true,
+   "limit": "5.3 +- 0.5",
+   "info": "depth +-19.0 cents"
+  },
+  {
+   "check": "[trumpet_muted straight] params.vibrato = 1: depth (+- cents)",
+   "value": 19.0,
+   "ok": true,
+   "limit": "12..26",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] params.vibrato = 1: mean pitch",
+   "value": -0.36,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] params.vibrato = 0.5, vibrato_rate = 6.3: rate (Hz)",
+   "value": 6.3,
+   "ok": true,
+   "limit": "6.3 +- 0.5",
+   "info": "depth +-9.9 cents"
+  },
+  {
+   "check": "[trumpet_muted straight] params.vibrato = 0.5 is shallower than 1",
+   "value": 0.52,
+   "ok": true,
+   "limit": "0.3..0.75 of it",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] a 14 s note (the recording loops): loudness range over the note",
+   "value": 1.14,
+   "ok": true,
+   "limit": "<= 3 dB",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] a 14 s note: clicks found",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] a 14 s note: pitch after 8 s, worst",
+   "value": 0.33,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] crescendo pp -> ff on one note: loudness never falls back",
+   "value": 0.16,
+   "ok": true,
+   "limit": "<= 1 dB",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] crescendo: loudness span",
+   "value": 21.7,
+   "ok": true,
+   "limit": ">= 15 dB",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] crescendo: centroid end / start",
+   "value": 2.63,
+   "ok": true,
+   "limit": ">= 1.6",
+   "info": "1479 -> 3888 Hz"
+  },
+  {
+   "check": "[trumpet_muted straight] crescendo and fp<> swell: clicks found after the attack",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] repeated sixteenths: onset jitter (latest - earliest)",
+   "value": 3.0,
+   "ok": true,
+   "limit": "<= 8 ms",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] repeated sixteenths: neighbouring attacks differ (largest cross-correlation)",
+   "value": 0.509,
+   "ok": true,
+   "limit": "< 0.97",
+   "info": "recordings of neighbouring roots take turns (1.00 = one recording twice)"
+  },
+  {
+   "check": "[trumpet_muted straight] repeated sixteenths: loudness from note to note (max - min)",
+   "value": 0.48,
+   "ok": true,
+   "limit": "<= 1.5 dB",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] repeated sixteenths: the level between two notes (re the note)",
+   "value": -57.4,
+   "ok": true,
+   "limit": "<= -8 dB (a gap, not a smear)",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] marcato: accent over its own body",
+   "value": 3.93,
+   "ok": true,
+   "limit": ">= the held note's + 2.5 dB (0.2)",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] marcato: attack brighter than a held note's",
+   "value": 1.17,
+   "ok": true,
+   "limit": ">= 1.03x",
+   "info": "2594 -> 3031 Hz"
+  },
+  {
+   "check": "[trumpet_muted straight] 4 notes at once are refused (3 players)",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] a chord of 3 against one note (each note has its own player)",
+   "value": 4.73,
+   "ok": true,
+   "limit": "+4.8 +- 2.5 dB",
+   "info": "every player is calibrated alone"
+  },
+  {
+   "check": "[trumpet_muted straight] chord: L/R correlation",
+   "value": 0.659,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] two players on one pitch against one (dB)",
+   "value": 3.11,
+   "ok": null,
+   "limit": "",
+   "info": "two different persons: no fixed comb"
+  },
+  {
+   "check": "[trumpet_muted straight] another seed, another performance",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] every articulation plays G3 and C6",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] F#3 refused",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] C#6 refused",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted straight] render speed: 30 s of dense writing (s)",
+   "value": 1.5,
+   "ok": true,
+   "limit": "< 15 s",
+   "info": "130 notes, peak -3.7 dBFS, true peak -3.7 dBTP"
+  },
+  {
+   "check": "[trumpet_muted straight] a recording at its own key and dynamic keeps its colour: largest band difference",
+   "value": 2.65,
+   "ok": true,
+   "limit": "<= 4 dB",
+   "info": "six bands, 16 recordings; largest gain on a strong partial 2.1 dB"
+  },
+  {
+   "check": "[trumpet_muted harmon] pitch sustain G3",
+   "value": -1.08,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted harmon] pitch sustain C4",
+   "value": -0.23,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted harmon] pitch sustain F4",
+   "value": -0.56,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted harmon] pitch sustain A#4",
+   "value": -0.43,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted harmon] pitch sustain D#5",
+   "value": -0.44,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted harmon] pitch sustain G#5",
+   "value": -0.7,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted harmon] pitch sustain C6",
+   "value": -0.63,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted harmon] pitch legato G3",
+   "value": -1.08,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted harmon] pitch legato C4",
+   "value": -0.23,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted harmon] pitch legato F4",
+   "value": -0.56,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted harmon] pitch legato A#4",
+   "value": -0.43,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted harmon] pitch legato D#5",
+   "value": -0.44,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted harmon] pitch legato G#5",
+   "value": -0.7,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted harmon] pitch legato C6",
+   "value": -0.63,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted harmon] pitch marcato G3",
+   "value": -1.07,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted harmon] pitch marcato C4",
+   "value": -0.23,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted harmon] pitch marcato F4",
+   "value": -0.56,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted harmon] pitch marcato A#4",
+   "value": -0.42,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted harmon] pitch marcato D#5",
+   "value": -0.44,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted harmon] pitch marcato G#5",
+   "value": -0.7,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted harmon] pitch marcato C6",
+   "value": -0.63,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted harmon] pitch staccato G3",
+   "value": -0.54,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted harmon] pitch staccato C4",
+   "value": -0.33,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted harmon] pitch staccato F4",
+   "value": 0.09,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted harmon] pitch staccato A#4",
+   "value": 0.12,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted harmon] pitch staccato D#5",
+   "value": 0.82,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted harmon] pitch staccato G#5",
+   "value": 0.75,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted harmon] pitch staccato C6",
+   "value": -0.74,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "[trumpet_muted harmon] pitch worst |cents|",
+   "value": 1.08,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] loudness spread sustain",
+   "value": 0.12,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min E5 -20.3 / max C#4 -20.1"
+  },
+  {
+   "check": "[trumpet_muted harmon] reference level sustain vel96",
+   "value": -20.22,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] loudness spread legato",
+   "value": 0.12,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min E5 -20.3 / max C#4 -20.1"
+  },
+  {
+   "check": "[trumpet_muted harmon] dynamic range vel30->vel120",
+   "value": 20.2,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] peak ff (max polyphony)",
+   "value": -4.95,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] true peak ff",
+   "value": -4.91,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] peak ff single note",
+   "value": -9.93,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] DC offset",
+   "value": 6.417252976375156e-06,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] click at note-off sustain",
+   "value": 0.2,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] onset HF score sustain",
+   "value": -42.09,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "[trumpet_muted harmon] click at note-off legato",
+   "value": 0.2,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] onset HF score legato",
+   "value": -42.09,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "[trumpet_muted harmon] click at note-off marcato",
+   "value": 0.2,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] click at note-off staccato",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] click at legato junction t=1.0",
+   "value": 0.73,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] click at legato junction t=1.8",
+   "value": -2.4,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] release sustain: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] release sustain: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] release sustain: t60 (s)",
+   "value": 0.29,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] release legato: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] release legato: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] release legato: t60 (s)",
+   "value": 0.29,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] deterministic (same seed, same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] out-of-range note rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] pitch, every semitone at velocity 40 / 96 / 120: worst",
+   "value": 0.8,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] loudness rises with velocity at every semitone, sustain: smallest step",
+   "value": 0.46,
+   "ok": true,
+   "limit": ">= +0.3 dB",
+   "info": "C#5 velocity 120 -> 127; 30 semitones x 12 velocities"
+  },
+  {
+   "check": "[trumpet_muted harmon] velocity 96 at every semitone, sustain: lowest",
+   "value": -20.49,
+   "ok": true,
+   "limit": "within 1 dB of -20 LUFS",
+   "info": "highest -20.15, median -20.23"
+  },
+  {
+   "check": "[trumpet_muted harmon] velocity 96 at every semitone, sustain: highest",
+   "value": -20.15,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] spread over the range at each velocity, sustain: largest",
+   "value": 0.53,
+   "ok": true,
+   "limit": "<= 3 dB",
+   "info": "at velocity 76"
+  },
+  {
+   "check": "[trumpet_muted harmon] loudness by velocity 16/28/40/52/64/76/88/96/104/112/120/127, sustain, median over the range",
+   "value": "-42.1 / -38.3 / -34.9 / -31.7 / -28.4 / -25.4 / -22.3 / -20.2 / -19.4 / -18.5 / -17.7 / -17.1",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] loudness rises with velocity at every semitone, staccato: smallest step",
+   "value": 0.44,
+   "ok": true,
+   "limit": ">= +0.3 dB",
+   "info": "G#5 velocity 120 -> 127; 30 semitones x 12 velocities"
+  },
+  {
+   "check": "[trumpet_muted harmon] velocity 96 at every semitone, staccato: lowest",
+   "value": -17.82,
+   "ok": true,
+   "limit": "loudest 100 ms of one note: -21.5..-15.5 (a RUN of them is levelled to -20)",
+   "info": "highest -17.41, median -17.71"
+  },
+  {
+   "check": "[trumpet_muted harmon] velocity 96 at every semitone, staccato: highest",
+   "value": -17.41,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] spread over the range at each velocity, staccato: largest",
+   "value": 1.34,
+   "ok": true,
+   "limit": "<= 3 dB",
+   "info": "at velocity 127"
+  },
+  {
+   "check": "[trumpet_muted harmon] loudness by velocity 16/28/40/52/64/76/88/96/104/112/120/127, staccato, median over the range",
+   "value": "-39.7 / -35.8 / -32.4 / -29.2 / -25.9 / -22.9 / -19.8 / -17.7 / -16.7 / -15.9 / -15.1 / -14.6",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] centroid A3 at velocity 30 / 64 / 96 / 120 (Hz)",
+   "value": "294 / 624 / 2205 / 4170",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] centroid E4 at velocity 30 / 64 / 96 / 120 (Hz)",
+   "value": "395 / 1162 / 2788 / 3992",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] centroid A#4 at velocity 30 / 64 / 96 / 120 (Hz)",
+   "value": "1063 / 2246 / 3292 / 5112",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] centroid D#5 at velocity 30 / 64 / 96 / 120 (Hz)",
+   "value": "1625 / 2455 / 3290 / 5009",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] centroid A#5 at velocity 30 / 64 / 96 / 120 (Hz)",
+   "value": "2472 / 2769 / 3837 / 4602",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] centroid never falls with a dynamic step (3 % allowed: some notes are nearly a sine at every dynamic)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] centroid rise velocity 30 -> 120 (octaves, mean)",
+   "value": 2.39,
+   "ok": true,
+   "limit": ">= 0.6 oct",
+   "info": "smallest 0.90 oct"
+  },
+  {
+   "check": "[trumpet_muted harmon] colour from one semitone to the next, velocity 64: largest centroid jump",
+   "value": 0.51,
+   "ok": true,
+   "limit": "<= 0.75 oct",
+   "info": "at G3; mean 0.153 oct"
+  },
+  {
+   "check": "[trumpet_muted harmon] energy above 2000 Hz from one semitone to the next, velocity 64: largest step (dB)",
+   "value": 3.5,
+   "ok": null,
+   "limit": "",
+   "info": "at G3; mean 1.0 dB"
+  },
+  {
+   "check": "[trumpet_muted harmon] colour from one semitone to the next, velocity 112: largest centroid jump",
+   "value": 0.34,
+   "ok": true,
+   "limit": "<= 0.75 oct",
+   "info": "at B3; mean 0.137 oct"
+  },
+  {
+   "check": "[trumpet_muted harmon] energy above 2000 Hz from one semitone to the next, velocity 112: largest step (dB)",
+   "value": 0.6,
+   "ok": null,
+   "limit": "",
+   "info": "at C#4; mean 0.2 dB"
+  },
+  {
+   "check": "[trumpet_muted harmon] colour against the open instrument: 600-1600 Hz share, median",
+   "value": -16.7,
+   "ok": true,
+   "limit": "-40..-8 dB",
+   "info": "range -22.5..-11.8 dB over 5 pitches x 2 dynamics"
+  },
+  {
+   "check": "[trumpet_muted harmon] colour against the open instrument: 2000-8000 Hz share, median",
+   "value": 5.3,
+   "ok": true,
+   "limit": "+2..+30 dB",
+   "info": "range +3.0..+14.3 dB over 5 pitches x 2 dynamics"
+  },
+  {
+   "check": "[trumpet_muted harmon] attack at velocity 110, held note: within 5 dB of the level after (ms, slowest)",
+   "value": 17.0,
+   "ok": true,
+   "limit": "<= 45 ms",
+   "info": "median 16 ms; within 2 dB: median 18, slowest 19 ms"
+  },
+  {
+   "check": "[trumpet_muted harmon] attack at velocity 30 is softer than at 110 (median, ms)",
+   "value": 26.0,
+   "ok": true,
+   "limit": ">= the firm attack + 4 ms",
+   "info": "slowest 53 ms"
+  },
+  {
+   "check": "[trumpet_muted harmon] attack of a staccato at velocity 100: within 5 dB after (ms, slowest)",
+   "value": 19.0,
+   "ok": true,
+   "limit": "<= 45 ms",
+   "info": "median 13 ms"
+  },
+  {
+   "check": "[trumpet_muted harmon] onset (-20 dB) after the written start, velocity 100: latest - earliest",
+   "value": 4.0,
+   "ok": true,
+   "limit": "<= 12 ms",
+   "info": "median 5 ms"
+  },
+  {
+   "check": "[trumpet_muted harmon] runs at D4 p (velocity 50), dB re the held note: sustain 0.10/0.14/0.20/0.28 s | staccato 0.14/0.28 s",
+   "value": "-0.4 / -1.0 / -0.6 / -0.7 | +0.1 / +0.6",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] runs at D4 f (velocity 96), dB re the held note: sustain 0.10/0.14/0.20/0.28 s | staccato 0.14/0.28 s",
+   "value": "-0.3 / -0.0 / +0.0 / -0.2 | +0.2 / +0.6",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] runs at D4 ff (velocity 120), dB re the held note: sustain 0.10/0.14/0.20/0.28 s | staccato 0.14/0.28 s",
+   "value": "-0.1 / -0.0 / +0.1 / -0.0 | +0.1 / +0.7",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] runs at A#4 p (velocity 50), dB re the held note: sustain 0.10/0.14/0.20/0.28 s | staccato 0.14/0.28 s",
+   "value": "+0.2 / -0.2 / +0.1 / -0.2 | +0.4 / +0.7",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] runs at A#4 f (velocity 96), dB re the held note: sustain 0.10/0.14/0.20/0.28 s | staccato 0.14/0.28 s",
+   "value": "+0.8 / +0.1 / +0.2 / -0.1 | +0.3 / +0.6",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] runs at A#4 ff (velocity 120), dB re the held note: sustain 0.10/0.14/0.20/0.28 s | staccato 0.14/0.28 s",
+   "value": "-0.3 / -0.8 / -0.6 / -0.8 | +0.1 / +0.3",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] runs at F5 p (velocity 50), dB re the held note: sustain 0.10/0.14/0.20/0.28 s | staccato 0.14/0.28 s",
+   "value": "+0.7 / +0.1 / +0.2 / -0.3 | +0.2 / +0.5",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] runs at F5 f (velocity 96), dB re the held note: sustain 0.10/0.14/0.20/0.28 s | staccato 0.14/0.28 s",
+   "value": "-0.2 / -0.3 / -0.0 / -0.2 | +0.2 / +0.5",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] runs at F5 ff (velocity 120), dB re the held note: sustain 0.10/0.14/0.20/0.28 s | staccato 0.14/0.28 s",
+   "value": "-0.2 / -0.2 / -0.1 / -0.2 | +0.3 / +0.6",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] runs of staccato notes against the held note, p / f / ff, three registers: lowest",
+   "value": 0.09,
+   "ok": true,
+   "limit": ">= -2.5 dB",
+   "info": "highest +0.73 dB"
+  },
+  {
+   "check": "[trumpet_muted harmon] runs of staccato notes against the held note: highest",
+   "value": 0.73,
+   "ok": true,
+   "limit": "<= +2.5 dB",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] runs of staccato sixteenths at ff reach the loud end (re the held ff note): lowest",
+   "value": 0.1,
+   "ok": true,
+   "limit": ">= -1.5 dB",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] runs of 0.14 s sustain notes at f and ff against the held note: lowest",
+   "value": -0.81,
+   "ok": true,
+   "limit": ">= -3 dB",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] slur: the new note's fundamental against the old one's at the junction (degrees, worst)",
+   "value": 3.1,
+   "ok": true,
+   "limit": "<= 20 degrees",
+   "info": "in phase: the two add; the other partials are not aligned"
+  },
+  {
+   "check": "[trumpet_muted harmon] slur: deepest dip at a junction (20 ms level)",
+   "value": 3.77,
+   "ok": true,
+   "limit": "<= 4.5 dB",
+   "info": "a held note's 20 ms level dips 1.0 dB by itself (90th percentile)"
+  },
+  {
+   "check": "[trumpet_muted harmon] slur: highest bump at a junction (20 ms level)",
+   "value": 3.2,
+   "ok": true,
+   "limit": "<= 4.5 dB",
+   "info": "a held note's rises 0.6 dB by itself"
+  },
+  {
+   "check": "[trumpet_muted harmon] slur: worst click score at a junction",
+   "value": 0.99,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] slur: clicks found after the first attack",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] slur: every note's pitch between the glides (yin), worst",
+   "value": 0.93,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] slurred note against the same note tongued (momentary max, dB)",
+   "value": 0.48,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] no vibrato unless asked for: pitch movement of a held note (+- cents)",
+   "value": 1.18,
+   "ok": true,
+   "limit": "<= 3 cents",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] params.vibrato = 1: rate (Hz)",
+   "value": 5.32,
+   "ok": true,
+   "limit": "5.3 +- 0.5",
+   "info": "depth +-19.1 cents"
+  },
+  {
+   "check": "[trumpet_muted harmon] params.vibrato = 1: depth (+- cents)",
+   "value": 19.1,
+   "ok": true,
+   "limit": "12..26",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] params.vibrato = 1: mean pitch",
+   "value": -0.34,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] params.vibrato = 0.5, vibrato_rate = 6.3: rate (Hz)",
+   "value": 6.3,
+   "ok": true,
+   "limit": "6.3 +- 0.5",
+   "info": "depth +-9.8 cents"
+  },
+  {
+   "check": "[trumpet_muted harmon] params.vibrato = 0.5 is shallower than 1",
+   "value": 0.51,
+   "ok": true,
+   "limit": "0.3..0.75 of it",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] a 14 s note (the recording loops): loudness range over the note",
+   "value": 1.01,
+   "ok": true,
+   "limit": "<= 3 dB",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] a 14 s note: clicks found",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] a 14 s note: pitch after 8 s, worst",
+   "value": 0.93,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] crescendo pp -> ff on one note: loudness never falls back",
+   "value": 0.0,
+   "ok": true,
+   "limit": "<= 1 dB",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] crescendo: loudness span",
+   "value": 22.3,
+   "ok": true,
+   "limit": ">= 15 dB",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] crescendo: centroid end / start",
+   "value": 4.88,
+   "ok": true,
+   "limit": ">= 1.6",
+   "info": "1055 -> 5148 Hz"
+  },
+  {
+   "check": "[trumpet_muted harmon] crescendo and fp<> swell: clicks found after the attack",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] repeated sixteenths: onset jitter (latest - earliest)",
+   "value": 2.0,
+   "ok": true,
+   "limit": "<= 8 ms",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] repeated sixteenths: neighbouring attacks differ (largest cross-correlation)",
+   "value": 0.594,
+   "ok": true,
+   "limit": "< 0.97",
+   "info": "recordings of neighbouring roots take turns (1.00 = one recording twice)"
+  },
+  {
+   "check": "[trumpet_muted harmon] repeated sixteenths: loudness from note to note (max - min)",
+   "value": 0.51,
+   "ok": true,
+   "limit": "<= 1.5 dB",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] repeated sixteenths: the level between two notes (re the note)",
+   "value": -58.3,
+   "ok": true,
+   "limit": "<= -8 dB (a gap, not a smear)",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] marcato: accent over its own body",
+   "value": 4.24,
+   "ok": true,
+   "limit": ">= the held note's + 2.5 dB (0.7)",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] marcato: attack brighter than a held note's",
+   "value": 1.3,
+   "ok": true,
+   "limit": ">= 1.03x",
+   "info": "3500 -> 4541 Hz"
+  },
+  {
+   "check": "[trumpet_muted harmon] 4 notes at once are refused (3 players)",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] a chord of 3 against one note (each note has its own player)",
+   "value": 5.43,
+   "ok": true,
+   "limit": "+4.8 +- 2.5 dB",
+   "info": "every player is calibrated alone"
+  },
+  {
+   "check": "[trumpet_muted harmon] chord: L/R correlation",
+   "value": 0.825,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] two players on one pitch against one (dB)",
+   "value": 3.07,
+   "ok": null,
+   "limit": "",
+   "info": "two different persons: no fixed comb"
+  },
+  {
+   "check": "[trumpet_muted harmon] another seed, another performance",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] every articulation plays G3 and C6",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] F#3 refused",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] C#6 refused",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted harmon] render speed: 30 s of dense writing (s)",
+   "value": 1.76,
+   "ok": true,
+   "limit": "< 15 s",
+   "info": "130 notes, peak -4.7 dBFS, true peak -4.5 dBTP"
+  },
+  {
+   "check": "[trumpet_muted harmon] a recording at its own key and dynamic keeps its colour: largest band difference",
+   "value": 2.17,
+   "ok": true,
+   "limit": "<= 4 dB",
+   "info": "six bands, 16 recordings; largest gain on a strong partial 2.0 dB"
+  },
+  {
+   "check": "[trumpet_muted] params.mute = 'cup' is refused (straight and harmon exist)",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted] the straight mute is the default",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted] the harmon mute is another sound",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "[trumpet_muted] the mute may change from note to note",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  }
+ ]
+}

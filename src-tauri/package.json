@@ -1,0 +1,18 @@
+{
+  "name": "virtual-orchestra-shell",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Scripts around the desktop shell (README.md). No packages: Node, cargo and the app's own node_modules.",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "cargo test",
+    "check": "node scripts/check.mjs",
+    "library": "node scripts/library.mjs",
+    "perf": "node scripts/perf.mjs",
+    "decodecheck": "node scripts/decodecheck.mjs",
+    "ranges": "node scripts/ranges.mjs"
+  },
+  "packageManager": "pnpm@11.0.8"
+}

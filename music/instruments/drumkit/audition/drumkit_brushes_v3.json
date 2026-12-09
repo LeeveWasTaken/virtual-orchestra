@@ -1,0 +1,148 @@
+{
+ "instrument": "drumkit_brushes",
+ "tag": "v3",
+ "seconds": 142.8974375,
+ "dry": {
+  "lufs_integrated": -25.576347392458647,
+  "lufs_momentary_max": -16.391457896611936,
+  "peak_dbfs": -3.1313278675079346,
+  "true_peak_dbtp": -3.0629520383733126,
+  "dc": [
+   5.7437191822563605e-06,
+   -2.0135220624391316e-06
+  ],
+  "bands_db": {
+   "sub": -8.181140085629607,
+   "low": -3.9152282926622624,
+   "low_mid": -7.010921761549729,
+   "mid": -9.964834123034148,
+   "high": -8.586941527097657
+  },
+  "centroid_hz": 1627.9374550700395,
+  "clicks": []
+ },
+ "wet_trim_db": 0.0,
+ "marks": [
+  [
+   0.3,
+   "35 kick, undamped (long"
+  ],
+  [
+   3.3,
+   "36 kick"
+  ],
+  [
+   6.300000000000001,
+   "37 sidestick (stick lai"
+  ],
+  [
+   9.300000000000002,
+   "38 snare, brush tap"
+  ],
+  [
+   12.300000000000004,
+   "39 snare, brush dig (pr"
+  ],
+  [
+   15.300000000000006,
+   "41 floor tom 22 in (low"
+  ],
+  [
+   18.300000000000004,
+   "42 hi-hat closed tight,"
+  ],
+  [
+   21.3,
+   "43 floor tom 18 in, bru"
+  ],
+  [
+   24.299999999999997,
+   "44 hi-hat pedal (chik)"
+  ],
+  [
+   27.299999999999994,
+   "45 rack tom 15 in, brus"
+  ],
+  [
+   30.29999999999999,
+   "46 hi-hat open, brush"
+  ],
+  [
+   37.199999999999996,
+   "47 rack tom 15 in, brus"
+  ],
+  [
+   40.19999999999999,
+   "48 rack tom 14 in, brus"
+  ],
+  [
+   43.19999999999998,
+   "49 crash 17 in, brush o"
+  ],
+  [
+   50.09999999999999,
+   "50 rack tom 14 in, brus"
+  ],
+  [
+   53.09999999999998,
+   "51 ride 22 in, brush"
+  ],
+  [
+   59.999999999999986,
+   "52 china 18 in, brush"
+  ],
+  [
+   66.89999999999999,
+   "57 second crash 17 in w"
+  ],
+  [
+   73.8,
+   "60 hi-hat closed, brush"
+  ],
+  [
+   76.80000000000001,
+   "61 hi-hat loosely close"
+  ],
+  [
+   79.80000000000003,
+   "62 hi-hat quarter open,"
+  ],
+  [
+   86.70000000000003,
+   "63 hi-hat half open, br"
+  ],
+  [
+   93.60000000000004,
+   "64 hi-hat foot splash ("
+  ],
+  [
+   100.50000000000004,
+   "65 second ride 19 in wi"
+  ],
+  [
+   107.40000000000005,
+   "sweeps: snare, floor tom"
+  ],
+  [
+   120.80000000000008,
+   "flutter pp to ff"
+  ],
+  [
+   126.80000000000008,
+   "brush swing 120 BPM"
+  ]
+ ],
+ "events": 145,
+ "voices": 145,
+ "bus_limiter_gain_reduction_db": 0.0,
+ "bus_limiter_share_of_samples": 0.0,
+ "clicks_outside_strokes": [],
+ "sections": {
+  "brush swing 120 BPM": {
+   "start_s": 126.8,
+   "lufs_momentary_max": -21.78,
+   "lufs_short_term_max": -24.58,
+   "peak_dbfs": -5.35
+  }
+ }
+}

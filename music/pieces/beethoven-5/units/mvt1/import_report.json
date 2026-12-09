@@ -1,0 +1,1280 @@
+{
+ "lilypond": "2.24.4",
+ "parts": [
+  {
+   "id": "flutes",
+   "staff": "one",
+   "source_names": [
+    "Flauti."
+   ],
+   "transposition": 0,
+   "octave_shift": 0,
+   "notes": 1040,
+   "notes_folded": 862,
+   "voice_contexts": 77,
+   "sounding_range": [
+    63,
+    93
+   ]
+  },
+  {
+   "id": "oboes",
+   "staff": "two",
+   "source_names": [
+    "Oboi."
+   ],
+   "transposition": 0,
+   "octave_shift": 0,
+   "notes": 1080,
+   "notes_folded": 890,
+   "voice_contexts": 55,
+   "sounding_range": [
+    65,
+    86
+   ]
+  },
+  {
+   "id": "clarinets",
+   "staff": "three",
+   "source_names": [
+    "Clarinetti in B."
+   ],
+   "transposition": -2,
+   "octave_shift": 0,
+   "notes": 1328,
+   "notes_folded": 1084,
+   "voice_contexts": 66,
+   "sounding_range": [
+    55,
+    84
+   ]
+  },
+  {
+   "id": "bassoons",
+   "staff": "four",
+   "source_names": [
+    "Fagotti."
+   ],
+   "transposition": 0,
+   "octave_shift": 0,
+   "notes": 1429,
+   "notes_folded": 1171,
+   "voice_contexts": 66,
+   "sounding_range": [
+    36,
+    69
+   ]
+  },
+  {
+   "id": "horns",
+   "staff": "five",
+   "source_names": [
+    "Corni in Es."
+   ],
+   "transposition": -9,
+   "octave_shift": 0,
+   "notes": 986,
+   "notes_folded": 784,
+   "voice_contexts": 115,
+   "sounding_range": [
+    46,
+    70
+   ]
+  },
+  {
+   "id": "trumpets",
+   "staff": "six",
+   "source_names": [
+    "Corni in Es."
+   ],
+   "transposition": 0,
+   "octave_shift": 0,
+   "notes": 570,
+   "notes_folded": 514,
+   "voice_contexts": 27,
+   "sounding_range": [
+    55,
+    79
+   ]
+  },
+  {
+   "id": "timpani",
+   "staff": "seven",
+   "source_names": [
+    "Timpani in C.G."
+   ],
+   "transposition": 0,
+   "octave_shift": 0,
+   "notes": 266,
+   "notes_folded": 243,
+   "voice_contexts": 1,
+   "sounding_range": [
+    43,
+    48
+   ]
+  },
+  {
+   "id": "violins1",
+   "staff": "eight",
+   "source_names": [
+    "Violino I."
+   ],
+   "transposition": 0,
+   "octave_shift": 0,
+   "notes": 1399,
+   "notes_folded": 1095,
+   "voice_contexts": 5,
+   "sounding_range": [
+    55,
+    89
+   ]
+  },
+  {
+   "id": "violins2",
+   "staff": "nine",
+   "source_names": [
+    "Violino II."
+   ],
+   "transposition": 0,
+   "octave_shift": 0,
+   "notes": 1368,
+   "notes_folded": 1074,
+   "voice_contexts": 1,
+   "sounding_range": [
+    55,
+    87
+   ]
+  },
+  {
+   "id": "violas",
+   "staff": "ten",
+   "source_names": [
+    "Viola."
+   ],
+   "transposition": 0,
+   "octave_shift": 0,
+   "notes": 1142,
+   "notes_folded": 902,
+   "voice_contexts": 1,
+   "sounding_range": [
+    48,
+    77
+   ]
+  },
+  {
+   "id": "cellos",
+   "staff": "eleven",
+   "source_names": [
+    "Violoncello."
+   ],
+   "transposition": 0,
+   "octave_shift": 0,
+   "notes": 880,
+   "notes_folded": 716,
+   "voice_contexts": 3,
+   "sounding_range": [
+    36,
+    69
+   ]
+  },
+  {
+   "id": "basses",
+   "staff": "twelve",
+   "source_names": [
+    "Basoo."
+   ],
+   "transposition": 0,
+   "octave_shift": -12,
+   "notes": 728,
+   "notes_folded": 576,
+   "voice_contexts": 1,
+   "sounding_range": [
+    26,
+    55
+   ]
+  }
+ ],
+ "bars": {
+  "folded": 502,
+  "unfolded": 626,
+  "repeat_bars": 124,
+  "unfolded_eq_folded_plus_repeat": true,
+  "length_qn": {
+   "folded": "1014",
+   "unfolded": "1262"
+  },
+  "cadenza_bars": [
+   392
+  ]
+ },
+ "repeat_pass_consistency": "pass 2 == pass 1 shifted, every part",
+ "lilypond_midi_unfolded": {
+  "midi": "vo_unfolded.midi",
+  "midi_unfolded_here": false,
+  "parts": {
+   "flutes": {
+    "score_notes": 909,
+    "midi_notes": 775,
+    "unison_collapsed": 134,
+    "midi_same_onset_duplicates": 0,
+    "matched": 775,
+    "grace_retimed": 0,
+    "only_score": 0,
+    "only_midi": 0,
+    "only_score_first": [],
+    "only_midi_first": [],
+    "durations": {
+     "equal": 751,
+     "staccato_halved": 24
+    },
+    "unexplained_durations_first": []
+   },
+   "oboes": {
+    "score_notes": 928,
+    "midi_notes": 794,
+    "unison_collapsed": 134,
+    "midi_same_onset_duplicates": 0,
+    "matched": 794,
+    "grace_retimed": 0,
+    "only_score": 0,
+    "only_midi": 0,
+    "only_score_first": [],
+    "only_midi_first": [],
+    "durations": {
+     "equal": 766,
+     "staccato_halved": 28
+    },
+    "unexplained_durations_first": []
+   },
+   "clarinets": {
+    "score_notes": 1149,
+    "midi_notes": 1055,
+    "unison_collapsed": 94,
+    "midi_same_onset_duplicates": 0,
+    "matched": 1055,
+    "grace_retimed": 0,
+    "only_score": 0,
+    "only_midi": 0,
+    "only_score_first": [],
+    "only_midi_first": [],
+    "durations": {
+     "equal": 1019,
+     "staccato_halved": 36
+    },
+    "unexplained_durations_first": []
+   },
+   "bassoons": {
+    "score_notes": 1193,
+    "midi_notes": 1061,
+    "unison_collapsed": 132,
+    "midi_same_onset_duplicates": 0,
+    "matched": 1061,
+    "grace_retimed": 0,
+    "only_score": 0,
+    "only_midi": 0,
+    "only_score_first": [],
+    "only_midi_first": [],
+    "durations": {
+     "equal": 1034,
+     "unison_ended_by_shorter_voice": 1,
+     "staccato_halved": 26
+    },
+    "unexplained_durations_first": []
+   },
+   "horns": {
+    "score_notes": 769,
+    "midi_notes": 601,
+    "unison_collapsed": 168,
+    "midi_same_onset_duplicates": 0,
+    "matched": 601,
+    "grace_retimed": 0,
+    "only_score": 0,
+    "only_midi": 0,
+    "only_score_first": [],
+    "only_midi_first": [],
+    "durations": {
+     "equal": 597,
+     "staccato_halved": 4
+    },
+    "unexplained_durations_first": []
+   },
+   "trumpets": {
+    "score_notes": 510,
+    "midi_notes": 485,
+    "unison_collapsed": 25,
+    "midi_same_onset_duplicates": 0,
+    "matched": 485,
+    "grace_retimed": 0,
+    "only_score": 0,
+    "only_midi": 0,
+    "only_score_first": [],
+    "only_midi_first": [],
+    "durations": {
+     "equal": 473,
+     "staccato_halved": 12
+    },
+    "unexplained_durations_first": []
+   },
+   "timpani": {
+    "score_notes": 262,
+    "midi_notes": 262,
+    "unison_collapsed": 0,
+    "midi_same_onset_duplicates": 0,
+    "matched": 262,
+    "grace_retimed": 0,
+    "only_score": 0,
+    "only_midi": 0,
+    "only_score_first": [],
+    "only_midi_first": [],
+    "durations": {
+     "equal": 255,
+     "staccato_halved": 7
+    },
+    "unexplained_durations_first": []
+   },
+   "violins1": {
+    "score_notes": 1321,
+    "midi_notes": 1321,
+    "unison_collapsed": 0,
+    "midi_same_onset_duplicates": 0,
+    "matched": 1321,
+    "grace_retimed": 0,
+    "only_score": 0,
+    "only_midi": 0,
+    "only_score_first": [],
+    "only_midi_first": [],
+    "durations": {
+     "equal": 1174,
+     "staccato_halved": 147
+    },
+    "unexplained_durations_first": []
+   },
+   "violins2": {
+    "score_notes": 1267,
+    "midi_notes": 1267,
+    "unison_collapsed": 0,
+    "midi_same_onset_duplicates": 0,
+    "matched": 1267,
+    "grace_retimed": 0,
+    "only_score": 0,
+    "only_midi": 0,
+    "only_score_first": [],
+    "only_midi_first": [],
+    "durations": {
+     "equal": 1158,
+     "staccato_halved": 109
+    },
+    "unexplained_durations_first": []
+   },
+   "violas": {
+    "score_notes": 1068,
+    "midi_notes": 1068,
+    "unison_collapsed": 0,
+    "midi_same_onset_duplicates": 0,
+    "matched": 1068,
+    "grace_retimed": 0,
+    "only_score": 0,
+    "only_midi": 0,
+    "only_score_first": [],
+    "only_midi_first": [],
+    "durations": {
+     "equal": 1009,
+     "staccato_halved": 59
+    },
+    "unexplained_durations_first": []
+   },
+   "cellos": {
+    "score_notes": 783,
+    "midi_notes": 783,
+    "unison_collapsed": 0,
+    "midi_same_onset_duplicates": 0,
+    "matched": 783,
+    "grace_retimed": 0,
+    "only_score": 0,
+    "only_midi": 0,
+    "only_score_first": [],
+    "only_midi_first": [],
+    "durations": {
+     "equal": 756,
+     "staccato_halved": 27
+    },
+    "unexplained_durations_first": []
+   },
+   "basses": {
+    "score_notes": 663,
+    "midi_notes": 663,
+    "unison_collapsed": 0,
+    "midi_same_onset_duplicates": 0,
+    "matched": 663,
+    "grace_retimed": 0,
+    "only_score": 0,
+    "only_midi": 0,
+    "only_score_first": [],
+    "only_midi_first": [],
+    "durations": {
+     "equal": 636,
+     "staccato_halved": 27
+    },
+    "unexplained_durations_first": []
+   }
+  },
+  "total": {
+   "score_notes": 10822,
+   "midi_notes": 10135,
+   "unison_collapsed": 687,
+   "midi_same_onset_duplicates": 0,
+   "matched": 10135,
+   "grace_retimed": 0,
+   "only_score": 0,
+   "only_midi": 0,
+   "durations": {
+    "equal": 9628,
+    "staccato_halved": 506,
+    "unison_ended_by_shorter_voice": 1
+   },
+   "unexplained": 0,
+   "ok": true
+  }
+ },
+ "lilypond_midi_folded": {
+  "midi": "vo_folded.midi",
+  "midi_unfolded_here": false,
+  "parts": {
+   "flutes": {
+    "score_notes": 759,
+    "midi_notes": 659,
+    "unison_collapsed": 100,
+    "midi_same_onset_duplicates": 0,
+    "matched": 659,
+    "grace_retimed": 0,
+    "only_score": 0,
+    "only_midi": 0,
+    "only_score_first": [],
+    "only_midi_first": [],
+    "durations": {
+     "equal": 635,
+     "staccato_halved": 24
+    },
+    "unexplained_durations_first": []
+   },
+   "oboes": {
+    "score_notes": 774,
+    "midi_notes": 669,
+    "unison_collapsed": 105,
+    "midi_same_onset_duplicates": 0,
+    "matched": 669,
+    "grace_retimed": 0,
+    "only_score": 0,
+    "only_midi": 0,
+    "only_score_first": [],
+    "only_midi_first": [],
+    "durations": {
+     "equal": 641,
+     "staccato_halved": 28
+    },
+    "unexplained_durations_first": []
+   },
+   "clarinets": {
+    "score_notes": 947,
+    "midi_notes": 874,
+    "unison_collapsed": 73,
+    "midi_same_onset_duplicates": 0,
+    "matched": 874,
+    "grace_retimed": 0,
+    "only_score": 0,
+    "only_midi": 0,
+    "only_score_first": [],
+    "only_midi_first": [],
+    "durations": {
+     "equal": 846,
+     "staccato_halved": 28
+    },
+    "unexplained_durations_first": []
+   },
+   "bassoons": {
+    "score_notes": 987,
+    "midi_notes": 902,
+    "unison_collapsed": 85,
+    "midi_same_onset_duplicates": 0,
+    "matched": 902,
+    "grace_retimed": 0,
+    "only_score": 0,
+    "only_midi": 0,
+    "only_score_first": [],
+    "only_midi_first": [],
+    "durations": {
+     "equal": 875,
+     "unison_ended_by_shorter_voice": 1,
+     "staccato_halved": 26
+    },
+    "unexplained_durations_first": []
+   },
+   "horns": {
+    "score_notes": 631,
+    "midi_notes": 471,
+    "unison_collapsed": 160,
+    "midi_same_onset_duplicates": 0,
+    "matched": 471,
+    "grace_retimed": 0,
+    "only_score": 0,
+    "only_midi": 0,
+    "only_score_first": [],
+    "only_midi_first": [],
+    "durations": {
+     "equal": 467,
+     "staccato_halved": 4
+    },
+    "unexplained_durations_first": []
+   },
+   "trumpets": {
+    "score_notes": 464,
+    "midi_notes": 442,
+    "unison_collapsed": 22,
+    "midi_same_onset_duplicates": 0,
+    "matched": 442,
+    "grace_retimed": 0,
+    "only_score": 0,
+    "only_midi": 0,
+    "only_score_first": [],
+    "only_midi_first": [],
+    "durations": {
+     "equal": 430,
+     "staccato_halved": 12
+    },
+    "unexplained_durations_first": []
+   },
+   "timpani": {
+    "score_notes": 239,
+    "midi_notes": 239,
+    "unison_collapsed": 0,
+    "midi_same_onset_duplicates": 0,
+    "matched": 239,
+    "grace_retimed": 0,
+    "only_score": 0,
+    "only_midi": 0,
+    "only_score_first": [],
+    "only_midi_first": [],
+    "durations": {
+     "equal": 232,
+     "staccato_halved": 7
+    },
+    "unexplained_durations_first": []
+   },
+   "violins1": {
+    "score_notes": 1033,
+    "midi_notes": 1033,
+    "unison_collapsed": 0,
+    "midi_same_onset_duplicates": 0,
+    "matched": 1033,
+    "grace_retimed": 0,
+    "only_score": 0,
+    "only_midi": 0,
+    "only_score_first": [],
+    "only_midi_first": [],
+    "durations": {
+     "equal": 926,
+     "staccato_halved": 107
+    },
+    "unexplained_durations_first": []
+   },
+   "violins2": {
+    "score_notes": 995,
+    "midi_notes": 995,
+    "unison_collapsed": 0,
+    "midi_same_onset_duplicates": 0,
+    "matched": 995,
+    "grace_retimed": 0,
+    "only_score": 0,
+    "only_midi": 0,
+    "only_score_first": [],
+    "only_midi_first": [],
+    "durations": {
+     "equal": 914,
+     "staccato_halved": 81
+    },
+    "unexplained_durations_first": []
+   },
+   "violas": {
+    "score_notes": 845,
+    "midi_notes": 845,
+    "unison_collapsed": 0,
+    "midi_same_onset_duplicates": 0,
+    "matched": 845,
+    "grace_retimed": 0,
+    "only_score": 0,
+    "only_midi": 0,
+    "only_score_first": [],
+    "only_midi_first": [],
+    "durations": {
+     "equal": 792,
+     "staccato_halved": 53
+    },
+    "unexplained_durations_first": []
+   },
+   "cellos": {
+    "score_notes": 640,
+    "midi_notes": 640,
+    "unison_collapsed": 0,
+    "midi_same_onset_duplicates": 0,
+    "matched": 640,
+    "grace_retimed": 0,
+    "only_score": 0,
+    "only_midi": 0,
+    "only_score_first": [],
+    "only_midi_first": [],
+    "durations": {
+     "equal": 613,
+     "staccato_halved": 27
+    },
+    "unexplained_durations_first": []
+   },
+   "basses": {
+    "score_notes": 526,
+    "midi_notes": 526,
+    "unison_collapsed": 0,
+    "midi_same_onset_duplicates": 0,
+    "matched": 526,
+    "grace_retimed": 0,
+    "only_score": 0,
+    "only_midi": 0,
+    "only_score_first": [],
+    "only_midi_first": [],
+    "durations": {
+     "equal": 499,
+     "staccato_halved": 27
+    },
+    "unexplained_durations_first": []
+   }
+  },
+  "total": {
+   "score_notes": 8840,
+   "midi_notes": 8295,
+   "unison_collapsed": 545,
+   "midi_same_onset_duplicates": 0,
+   "matched": 8295,
+   "grace_retimed": 0,
+   "only_score": 0,
+   "only_midi": 0,
+   "durations": {
+    "equal": 7870,
+    "staccato_halved": 424,
+    "unison_ended_by_shorter_voice": 1
+   },
+   "unexplained": 0,
+   "ok": true
+  }
+ },
+ "edition_midi_folded": {
+  "midi": "Symphony5_1.mid",
+  "midi_unfolded_here": false,
+  "parts": {
+   "flutes": {
+    "score_notes": 759,
+    "midi_notes": 659,
+    "unison_collapsed": 100,
+    "midi_same_onset_duplicates": 0,
+    "matched": 659,
+    "grace_retimed": 0,
+    "only_score": 0,
+    "only_midi": 0,
+    "only_score_first": [],
+    "only_midi_first": [],
+    "durations": {
+     "equal": 659
+    },
+    "unexplained_durations_first": []
+   },
+   "oboes": {
+    "score_notes": 774,
+    "midi_notes": 669,
+    "unison_collapsed": 105,
+    "midi_same_onset_duplicates": 0,
+    "matched": 669,
+    "grace_retimed": 0,
+    "only_score": 0,
+    "only_midi": 0,
+    "only_score_first": [],
+    "only_midi_first": [],
+    "durations": {
+     "equal": 669
+    },
+    "unexplained_durations_first": []
+   },
+   "clarinets": {
+    "score_notes": 947,
+    "midi_notes": 874,
+    "unison_collapsed": 73,
+    "midi_same_onset_duplicates": 0,
+    "matched": 874,
+    "grace_retimed": 0,
+    "only_score": 0,
+    "only_midi": 0,
+    "only_score_first": [],
+    "only_midi_first": [],
+    "durations": {
+     "equal": 874
+    },
+    "unexplained_durations_first": []
+   },
+   "bassoons": {
+    "score_notes": 987,
+    "midi_notes": 902,
+    "unison_collapsed": 85,
+    "midi_same_onset_duplicates": 0,
+    "matched": 902,
+    "grace_retimed": 0,
+    "only_score": 0,
+    "only_midi": 0,
+    "only_score_first": [],
+    "only_midi_first": [],
+    "durations": {
+     "equal": 901,
+     "unison_ended_by_shorter_voice": 1
+    },
+    "unexplained_durations_first": []
+   },
+   "horns": {
+    "score_notes": 631,
+    "midi_notes": 471,
+    "unison_collapsed": 160,
+    "midi_same_onset_duplicates": 0,
+    "matched": 471,
+    "grace_retimed": 0,
+    "only_score": 0,
+    "only_midi": 0,
+    "only_score_first": [],
+    "only_midi_first": [],
+    "durations": {
+     "equal": 471
+    },
+    "unexplained_durations_first": []
+   },
+   "trumpets": {
+    "score_notes": 464,
+    "midi_notes": 442,
+    "unison_collapsed": 22,
+    "midi_same_onset_duplicates": 0,
+    "matched": 442,
+    "grace_retimed": 0,
+    "only_score": 0,
+    "only_midi": 0,
+    "only_score_first": [],
+    "only_midi_first": [],
+    "durations": {
+     "equal": 442
+    },
+    "unexplained_durations_first": []
+   },
+   "timpani": {
+    "score_notes": 239,
+    "midi_notes": 239,
+    "unison_collapsed": 0,
+    "midi_same_onset_duplicates": 0,
+    "matched": 239,
+    "grace_retimed": 0,
+    "only_score": 0,
+    "only_midi": 0,
+    "only_score_first": [],
+    "only_midi_first": [],
+    "durations": {
+     "equal": 239
+    },
+    "unexplained_durations_first": []
+   },
+   "violins1": {
+    "score_notes": 1033,
+    "midi_notes": 1033,
+    "unison_collapsed": 0,
+    "midi_same_onset_duplicates": 0,
+    "matched": 1033,
+    "grace_retimed": 0,
+    "only_score": 0,
+    "only_midi": 0,
+    "only_score_first": [],
+    "only_midi_first": [],
+    "durations": {
+     "equal": 1033
+    },
+    "unexplained_durations_first": []
+   },
+   "violins2": {
+    "score_notes": 995,
+    "midi_notes": 995,
+    "unison_collapsed": 0,
+    "midi_same_onset_duplicates": 0,
+    "matched": 995,
+    "grace_retimed": 0,
+    "only_score": 0,
+    "only_midi": 0,
+    "only_score_first": [],
+    "only_midi_first": [],
+    "durations": {
+     "equal": 995
+    },
+    "unexplained_durations_first": []
+   },
+   "violas": {
+    "score_notes": 845,
+    "midi_notes": 845,
+    "unison_collapsed": 0,
+    "midi_same_onset_duplicates": 0,
+    "matched": 845,
+    "grace_retimed": 0,
+    "only_score": 0,
+    "only_midi": 0,
+    "only_score_first": [],
+    "only_midi_first": [],
+    "durations": {
+     "equal": 845
+    },
+    "unexplained_durations_first": []
+   },
+   "cellos": {
+    "score_notes": 640,
+    "midi_notes": 640,
+    "unison_collapsed": 0,
+    "midi_same_onset_duplicates": 0,
+    "matched": 640,
+    "grace_retimed": 0,
+    "only_score": 0,
+    "only_midi": 0,
+    "only_score_first": [],
+    "only_midi_first": [],
+    "durations": {
+     "equal": 640
+    },
+    "unexplained_durations_first": []
+   },
+   "basses": {
+    "score_notes": 526,
+    "midi_notes": 526,
+    "unison_collapsed": 0,
+    "midi_same_onset_duplicates": 0,
+    "matched": 526,
+    "grace_retimed": 0,
+    "only_score": 0,
+    "only_midi": 0,
+    "only_score_first": [],
+    "only_midi_first": [],
+    "durations": {
+     "equal": 526
+    },
+    "unexplained_durations_first": []
+   }
+  },
+  "total": {
+   "score_notes": 8840,
+   "midi_notes": 8295,
+   "unison_collapsed": 545,
+   "midi_same_onset_duplicates": 0,
+   "matched": 8295,
+   "grace_retimed": 0,
+   "only_score": 0,
+   "only_midi": 0,
+   "durations": {
+    "equal": 8294,
+    "unison_ended_by_shorter_voice": 1
+   },
+   "unexplained": 0,
+   "ok": true
+  }
+ },
+ "edition_midi": {
+  "midi": "Symphony5_1.mid",
+  "midi_unfolded_here": true,
+  "parts": {
+   "flutes": {
+    "score_notes": 909,
+    "midi_notes": 775,
+    "unison_collapsed": 134,
+    "midi_same_onset_duplicates": 0,
+    "matched": 775,
+    "grace_retimed": 0,
+    "only_score": 0,
+    "only_midi": 0,
+    "only_score_first": [],
+    "only_midi_first": [],
+    "durations": {
+     "equal": 775
+    },
+    "unexplained_durations_first": []
+   },
+   "oboes": {
+    "score_notes": 928,
+    "midi_notes": 794,
+    "unison_collapsed": 134,
+    "midi_same_onset_duplicates": 0,
+    "matched": 794,
+    "grace_retimed": 0,
+    "only_score": 0,
+    "only_midi": 0,
+    "only_score_first": [],
+    "only_midi_first": [],
+    "durations": {
+     "equal": 794
+    },
+    "unexplained_durations_first": []
+   },
+   "clarinets": {
+    "score_notes": 1149,
+    "midi_notes": 1055,
+    "unison_collapsed": 94,
+    "midi_same_onset_duplicates": 0,
+    "matched": 1055,
+    "grace_retimed": 0,
+    "only_score": 0,
+    "only_midi": 0,
+    "only_score_first": [],
+    "only_midi_first": [],
+    "durations": {
+     "equal": 1055
+    },
+    "unexplained_durations_first": []
+   },
+   "bassoons": {
+    "score_notes": 1193,
+    "midi_notes": 1061,
+    "unison_collapsed": 132,
+    "midi_same_onset_duplicates": 0,
+    "matched": 1061,
+    "grace_retimed": 0,
+    "only_score": 0,
+    "only_midi": 0,
+    "only_score_first": [],
+    "only_midi_first": [],
+    "durations": {
+     "equal": 1060,
+     "unison_ended_by_shorter_voice": 1
+    },
+    "unexplained_durations_first": []
+   },
+   "horns": {
+    "score_notes": 769,
+    "midi_notes": 601,
+    "unison_collapsed": 168,
+    "midi_same_onset_duplicates": 0,
+    "matched": 601,
+    "grace_retimed": 0,
+    "only_score": 0,
+    "only_midi": 0,
+    "only_score_first": [],
+    "only_midi_first": [],
+    "durations": {
+     "equal": 601
+    },
+    "unexplained_durations_first": []
+   },
+   "trumpets": {
+    "score_notes": 510,
+    "midi_notes": 485,
+    "unison_collapsed": 25,
+    "midi_same_onset_duplicates": 0,
+    "matched": 485,
+    "grace_retimed": 0,
+    "only_score": 0,
+    "only_midi": 0,
+    "only_score_first": [],
+    "only_midi_first": [],
+    "durations": {
+     "equal": 485
+    },
+    "unexplained_durations_first": []
+   },
+   "timpani": {
+    "score_notes": 262,
+    "midi_notes": 262,
+    "unison_collapsed": 0,
+    "midi_same_onset_duplicates": 0,
+    "matched": 262,
+    "grace_retimed": 0,
+    "only_score": 0,
+    "only_midi": 0,
+    "only_score_first": [],
+    "only_midi_first": [],
+    "durations": {
+     "equal": 262
+    },
+    "unexplained_durations_first": []
+   },
+   "violins1": {
+    "score_notes": 1321,
+    "midi_notes": 1321,
+    "unison_collapsed": 0,
+    "midi_same_onset_duplicates": 0,
+    "matched": 1321,
+    "grace_retimed": 0,
+    "only_score": 0,
+    "only_midi": 0,
+    "only_score_first": [],
+    "only_midi_first": [],
+    "durations": {
+     "equal": 1321
+    },
+    "unexplained_durations_first": []
+   },
+   "violins2": {
+    "score_notes": 1267,
+    "midi_notes": 1267,
+    "unison_collapsed": 0,
+    "midi_same_onset_duplicates": 0,
+    "matched": 1267,
+    "grace_retimed": 0,
+    "only_score": 0,
+    "only_midi": 0,
+    "only_score_first": [],
+    "only_midi_first": [],
+    "durations": {
+     "equal": 1267
+    },
+    "unexplained_durations_first": []
+   },
+   "violas": {
+    "score_notes": 1068,
+    "midi_notes": 1068,
+    "unison_collapsed": 0,
+    "midi_same_onset_duplicates": 0,
+    "matched": 1068,
+    "grace_retimed": 0,
+    "only_score": 0,
+    "only_midi": 0,
+    "only_score_first": [],
+    "only_midi_first": [],
+    "durations": {
+     "equal": 1068
+    },
+    "unexplained_durations_first": []
+   },
+   "cellos": {
+    "score_notes": 783,
+    "midi_notes": 783,
+    "unison_collapsed": 0,
+    "midi_same_onset_duplicates": 0,
+    "matched": 783,
+    "grace_retimed": 0,
+    "only_score": 0,
+    "only_midi": 0,
+    "only_score_first": [],
+    "only_midi_first": [],
+    "durations": {
+     "equal": 783
+    },
+    "unexplained_durations_first": []
+   },
+   "basses": {
+    "score_notes": 663,
+    "midi_notes": 663,
+    "unison_collapsed": 0,
+    "midi_same_onset_duplicates": 0,
+    "matched": 663,
+    "grace_retimed": 0,
+    "only_score": 0,
+    "only_midi": 0,
+    "only_score_first": [],
+    "only_midi_first": [],
+    "durations": {
+     "equal": 663
+    },
+    "unexplained_durations_first": []
+   }
+  },
+  "total": {
+   "score_notes": 10822,
+   "midi_notes": 10135,
+   "unison_collapsed": 687,
+   "midi_same_onset_duplicates": 0,
+   "matched": 10135,
+   "grace_retimed": 0,
+   "only_score": 0,
+   "only_midi": 0,
+   "durations": {
+    "equal": 10134,
+    "unison_ended_by_shorter_voice": 1
+   },
+   "unexplained": 0,
+   "ok": true
+  }
+ },
+ "summary": {
+  "lilypond_midi_unfolded": {
+   "score_notes": 10822,
+   "midi_notes": 10135,
+   "unison_collapsed": 687,
+   "midi_same_onset_duplicates": 0,
+   "matched": 10135,
+   "grace_retimed": 0,
+   "only_score": 0,
+   "only_midi": 0,
+   "durations": {
+    "equal": 9628,
+    "staccato_halved": 506,
+    "unison_ended_by_shorter_voice": 1
+   },
+   "unexplained": 0,
+   "ok": true
+  },
+  "lilypond_midi_folded": {
+   "score_notes": 8840,
+   "midi_notes": 8295,
+   "unison_collapsed": 545,
+   "midi_same_onset_duplicates": 0,
+   "matched": 8295,
+   "grace_retimed": 0,
+   "only_score": 0,
+   "only_midi": 0,
+   "durations": {
+    "equal": 7870,
+    "staccato_halved": 424,
+    "unison_ended_by_shorter_voice": 1
+   },
+   "unexplained": 0,
+   "ok": true
+  },
+  "edition_midi_folded": {
+   "score_notes": 8840,
+   "midi_notes": 8295,
+   "unison_collapsed": 545,
+   "midi_same_onset_duplicates": 0,
+   "matched": 8295,
+   "grace_retimed": 0,
+   "only_score": 0,
+   "only_midi": 0,
+   "durations": {
+    "equal": 8294,
+    "unison_ended_by_shorter_voice": 1
+   },
+   "unexplained": 0,
+   "ok": true
+  },
+  "edition_midi": {
+   "score_notes": 10822,
+   "midi_notes": 10135,
+   "unison_collapsed": 687,
+   "midi_same_onset_duplicates": 0,
+   "matched": 10135,
+   "grace_retimed": 0,
+   "only_score": 0,
+   "only_midi": 0,
+   "durations": {
+    "equal": 10134,
+    "unison_ended_by_shorter_voice": 1
+   },
+   "unexplained": 0,
+   "ok": true
+  }
+ },
+ "diagnostics": {
+  "unhandled_event_classes": [
+   {
+    "at": "870",
+    "staff": "four",
+    "class": "pes-or-flexa-event"
+   }
+  ],
+  "grob_counts": {
+   "DynamicTextSpanner": 46,
+   "Hairpin": 16,
+   "Slur": 427,
+   "Tie": 1396,
+   "TrillSpanner": 4
+  },
+  "identical_spanner_grobs_dropped": 27,
+  "duplicate_origin_ids": [],
+  "dangling_ties": [
+   {
+    "at": "1236",
+    "note": "cellos:violoncello.ly:119:65",
+    "pitch": "C2"
+   },
+   {
+    "at": "1236",
+    "note": "cellos:violoncello.ly:119:68",
+    "pitch": "G2"
+   }
+  ],
+  "notes_outside_parts": 0,
+  "structure_marks": [],
+  "repeat_per_part": [
+   {
+    "part": "flauti",
+    "start": "0",
+    "length": "62"
+   },
+   {
+    "part": "oboi",
+    "start": "0",
+    "length": "62"
+   },
+   {
+    "part": "clarinetti",
+    "start": "0",
+    "length": "62"
+   },
+   {
+    "part": "fagotti",
+    "start": "0",
+    "length": "62"
+   },
+   {
+    "part": "cornies",
+    "start": "0",
+    "length": "62"
+   },
+   {
+    "part": "trombec",
+    "start": "0",
+    "length": "62"
+   },
+   {
+    "part": "timpani",
+    "start": "0",
+    "length": "62"
+   },
+   {
+    "part": "violinoone",
+    "start": "0",
+    "length": "62"
+   },
+   {
+    "part": "violinotwo",
+    "start": "0",
+    "length": "62"
+   },
+   {
+    "part": "viola",
+    "start": "0",
+    "length": "62"
+   },
+   {
+    "part": "violoncello",
+    "start": "0",
+    "length": "62"
+   },
+   {
+    "part": "basso",
+    "start": "0",
+    "length": "62"
+   }
+  ]
+ },
+ "ok": true,
+ "source": {
+  "importer": "lilypond",
+  "lilypond": "2.24.4",
+  "piece": "beethoven-5",
+  "unit": "mvt1",
+  "files": "source/Symphony5_1-lys",
+  "main": "Symphony5_1.ly",
+  "sha256": "598e529fe585e44ca5bf99b3e7e8ac1c3d50b7cc1c1be40a64916eb14b0587b1",
+  "repeats": "unfold"
+ },
+ "convert_ly_warnings": [
+  "violoncello.ly: Not smart enough to convert staff-padding.",
+  "violoncello.ly: Staff-padding now controls the distance to the baseline, not the nearest point.2.17.29, 2.17.97, 2.18.0, 2.19.2, 2.19.7, 2.19.11, 2.19.16, 2.19.22, 2.19.24, 2.19.28, 2.19.29, 2.19.32, 2.19.39, 2.19.40, 2.19.46, 2.19.49, 2.20.0, 2.21.0, 2.21.2, 2.22.0, 2.23.1, 2.23.2, 2.23.3, 2.23.4, 2.23.5, 2.23.6, 2.23.7, 2.23.8, 2.23.9, 2.23.10, 2.23.11, 2.23.12, 2.23.13, 2.23.14, 2.24.0"
+ ],
+ "compile_warnings": [
+  "warning: compressing over-full page by 5.8 staff-spaces",
+  "warning: page 46 has been compressed",
+  "warning: compressing over-full page by 5.8 staff-spaces",
+  "warning: page 33 has been compressed"
+ ]
+}

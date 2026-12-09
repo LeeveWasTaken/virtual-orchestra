@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-06T21:47:15.570Z",
+ "build": "debug",
+ "checks": [
+  {
+   "name": "the library",
+   "ok": true,
+   "text": "the window opens on the library (\"Library · Orchestra\") with 2 pieces: beethoven-5 (classic, 2 units), the-tithe (original, 1 unit)",
+   "pieces": [
+    {
+     "id": "beethoven-5",
+     "kind": "classic",
+     "units": 2
+    },
+    {
+     "id": "the-tithe",
+     "kind": "original",
+     "units": 1
+    }
+   ]
+  },
+  {
+   "name": "the data",
+   "ok": true,
+   "text": "pieces.json and beethoven-5 come from http://pieces.localhost/ (the piece's files: http://pieces.localhost/beethoven-5/)",
+   "root": "http://pieces.localhost/",
+   "baseUrl": "http://pieces.localhost/beethoven-5/"
+  },
+  {
+   "name": "a piece plays",
+   "ok": true,
+   "text": "beethoven-5 opened from the library: 12 tracks, the clock at 1.6 s, address ?piece=beethoven-5, 0 stalls",
+   "id": "beethoven-5",
+   "unit": 0,
+   "unitTitle": "I. Allegro con brio",
+   "scene": "hall",
+   "baseUrl": "http://pieces.localhost/beethoven-5/",
+   "time": 1.5513518799929293,
+   "playing": true,
+   "inLibrary": false,
+   "address": "?piece=beethoven-5",
+   "underruns": 0,
+   "tracks": 12
+  },
+  {
+   "name": "the next movement",
+   "ok": true,
+   "text": "unit 2 (\"II. Andante con moto\") opened and plays: the clock at 1.6 s, address ?piece=beethoven-5&unit=1",
+   "id": "beethoven-5",
+   "unit": 1,
+   "unitTitle": "II. Andante con moto",
+   "scene": "hall",
+   "baseUrl": "http://pieces.localhost/beethoven-5/",
+   "time": 1.5799208371416382,
+   "playing": true,
+   "inLibrary": false,
+   "address": "?piece=beethoven-5&unit=1",
+   "underruns": 0,
+   "tracks": 12
+  }
+ ],
+ "webview": "Edg/158.0.4370.61"
+}

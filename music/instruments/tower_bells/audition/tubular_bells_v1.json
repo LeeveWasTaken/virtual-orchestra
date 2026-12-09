@@ -1,0 +1,58 @@
+{
+ "instrument": "tubular_bells",
+ "tag": "v1",
+ "seconds": 57.59,
+ "wet_db": -6.0,
+ "bed": "",
+ "dry": {
+  "lufs_integrated": -23.616707055945454,
+  "lufs_momentary_max": -15.627140492767634,
+  "peak_dbfs": -5.466899394989014,
+  "true_peak_dbtp": -5.318803769498999,
+  "dc": [
+   -2.4318302509845547e-06,
+   -3.115352589281832e-06
+  ],
+  "bands_db": {
+   "sub": -51.422566460401896,
+   "low": -33.64380157278643,
+   "low_mid": -7.85519183148673,
+   "mid": -0.7973529699929736,
+   "high": -24.656778305311235
+  },
+  "centroid_hz": 1268.7956930560226,
+  "clicks": [],
+  "limiter_gr_db": 0.0
+ },
+ "wet_trim_db": 0.0,
+ "marks": [
+  [
+   0.3,
+   "scale (damped)"
+  ],
+  [
+   6.4875,
+   "head cell D A Bb A (let ring)"
+  ],
+  [
+   11.9875,
+   "head cell as a toll"
+  ],
+  [
+   23.9875,
+   "chord Dm (let ring)"
+  ],
+  [
+   29.9875,
+   "velocity ramp D4"
+  ],
+  [
+   37.0275,
+   "leitmotif"
+  ],
+  [
+   46.0275,
+   "let ring arpeggio"
+  ]
+ ]
+}

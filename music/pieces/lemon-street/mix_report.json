@@ -1,0 +1,1905 @@
+{
+ "profile": "game",
+ "chunk": 262144,
+ "threads": 16,
+ "sample_rate": 48000,
+ "seconds": 210.1288,
+ "dynamics": {
+  "master_lin_lufs": -19.2377,
+  "glue_gr_max_db": 0.9343,
+  "glue_gr_mean_db": 0.1173,
+  "normalisation_db": 3.091,
+  "limiter_gr_max_db": 2.8375,
+  "limiter_gr_mean_db": 0.0122,
+  "limiter_time_share_pct": {
+   "gr>0.1dB": 2.3159,
+   "gr>0.5dB": 0.7157,
+   "gr>1.5dB": 0.0945,
+   "gr>3dB": 0.0
+  },
+  "iterations": 2,
+  "limiter_ceiling_dbtp": -1.35,
+  "iteration_log": [
+   {
+    "G": 3.0442,
+    "ceiling": -1.35,
+    "lufs": -16.5469,
+    "true_peak_dbtp": -1.35
+   },
+   {
+    "G": 3.091,
+    "ceiling": -1.35,
+    "lufs": -16.5023,
+    "true_peak_dbtp": -1.35
+   }
+  ],
+  "target_lufs": -16.5,
+  "ceiling_dbtp": -1.3,
+  "measured_lufs": -16.5023,
+  "measured_true_peak_dbtp": -1.35,
+  "stem_comp_threshold_lufs": {
+   "lead": -16.3359,
+   "vibes": -19.2885,
+   "chords": -22.9377,
+   "bass": -23.3616,
+   "drums": -22.6247
+  }
+ },
+ "work": {
+  "lufs_integrated": -16.5023,
+  "true_peak_dbtp": -1.35,
+  "units": {
+   "main": {
+    "lufs_integrated": -16.5023,
+    "true_peak_dbtp": -1.35,
+    "seconds": 210.1288
+   }
+  },
+  "checks": [
+   {
+    "check": "work: integrated loudness",
+    "pass": true,
+    "value": -16.5,
+    "target": "-16.5 +-0.5 LUFS"
+   }
+  ]
+ },
+ "units": {
+  "main": {
+   "unit": "main",
+   "title": "Lemon Street",
+   "frames": 10086182,
+   "seconds": 210.1288,
+   "sample_rate": 48000,
+   "render_seconds": 207.6568,
+   "master": {
+    "frames": 10086182,
+    "peak_dbfs": -1.3555,
+    "lufs_integrated": -16.5023,
+    "end_level_dbfs": -200.0,
+    "true_peak_dbtp": -1.35,
+    "short_term_max_lufs": -11.9094,
+    "momentary_max_lufs": -9.9926,
+    "activity": 0.9528,
+    "clicks": {
+     "isolated": 0,
+     "at_note_onsets": 0,
+     "isolated_list": [],
+     "onset_list": []
+    },
+    "band_balance": {
+     "sub": -12.595,
+     "low": -6.0396,
+     "low_mid": -3.2156,
+     "mid": -6.8916,
+     "high": -18.4773
+    },
+    "darkness": {
+     "centroid_hz": 720.8856,
+     "above_2k_pct": 8.2007,
+     "above_4k_pct": 1.447
+    },
+    "short_term_curve": {
+     "t": [
+      1.5,
+      2.0,
+      2.5,
+      3.0,
+      3.5,
+      4.0,
+      4.5,
+      5.0,
+      5.5,
+      6.0,
+      6.5,
+      7.0,
+      7.5,
+      8.0,
+      8.5,
+      9.0,
+      9.5,
+      10.0,
+      10.5,
+      11.0,
+      11.5,
+      12.0,
+      12.5,
+      13.0,
+      13.5,
+      14.0,
+      14.5,
+      15.0,
+      15.5,
+      16.0,
+      16.5,
+      17.0,
+      17.5,
+      18.0,
+      18.5,
+      19.0,
+      19.5,
+      20.0,
+      20.5,
+      21.0,
+      21.5,
+      22.0,
+      22.5,
+      23.0,
+      23.5,
+      24.0,
+      24.5,
+      25.0,
+      25.5,
+      26.0,
+      26.5,
+      27.0,
+      27.5,
+      28.0,
+      28.5,
+      29.0,
+      29.5,
+      30.0,
+      30.5,
+      31.0,
+      31.5,
+      32.0,
+      32.5,
+      33.0,
+      33.5,
+      34.0,
+      34.5,
+      35.0,
+      35.5,
+      36.0,
+      36.5,
+      37.0,
+      37.5,
+      38.0,
+      38.5,
+      39.0,
+      39.5,
+      40.0,
+      40.5,
+      41.0,
+      41.5,
+      42.0,
+      42.5,
+      43.0,
+      43.5,
+      44.0,
+      44.5,
+      45.0,
+      45.5,
+      46.0,
+      46.5,
+      47.0,
+      47.5,
+      48.0,
+      48.5,
+      49.0,
+      49.5,
+      50.0,
+      50.5,
+      51.0,
+      51.5,
+      52.0,
+      52.5,
+      53.0,
+      53.5,
+      54.0,
+      54.5,
+      55.0,
+      55.5,
+      56.0,
+      56.5,
+      57.0,
+      57.5,
+      58.0,
+      58.5,
+      59.0,
+      59.5,
+      60.0,
+      60.5,
+      61.0,
+      61.5,
+      62.0,
+      62.5,
+      63.0,
+      63.5,
+      64.0,
+      64.5,
+      65.0,
+      65.5,
+      66.0,
+      66.5,
+      67.0,
+      67.5,
+      68.0,
+      68.5,
+      69.0,
+      69.5,
+      70.0,
+      70.5,
+      71.0,
+      71.5,
+      72.0,
+      72.5,
+      73.0,
+      73.5,
+      74.0,
+      74.5,
+      75.0,
+      75.5,
+      76.0,
+      76.5,
+      77.0,
+      77.5,
+      78.0,
+      78.5,
+      79.0,
+      79.5,
+      80.0,
+      80.5,
+      81.0,
+      81.5,
+      82.0,
+      82.5,
+      83.0,
+      83.5,
+      84.0,
+      84.5,
+      85.0,
+      85.5,
+      86.0,
+      86.5,
+      87.0,
+      87.5,
+      88.0,
+      88.5,
+      89.0,
+      89.5,
+      90.0,
+      90.5,
+      91.0,
+      91.5,
+      92.0,
+      92.5,
+      93.0,
+      93.5,
+      94.0,
+      94.5,
+      95.0,
+      95.5,
+      96.0,
+      96.5,
+      97.0,
+      97.5,
+      98.0,
+      98.5,
+      99.0,
+      99.5,
+      100.0,
+      100.5,
+      101.0,
+      101.5,
+      102.0,
+      102.5,
+      103.0,
+      103.5,
+      104.0,
+      104.5,
+      105.0,
+      105.5,
+      106.0,
+      106.5,
+      107.0,
+      107.5,
+      108.0,
+      108.5,
+      109.0,
+      109.5,
+      110.0,
+      110.5,
+      111.0,
+      111.5,
+      112.0,
+      112.5,
+      113.0,
+      113.5,
+      114.0,
+      114.5,
+      115.0,
+      115.5,
+      116.0,
+      116.5,
+      117.0,
+      117.5,
+      118.0,
+      118.5,
+      119.0,
+      119.5,
+      120.0,
+      120.5,
+      121.0,
+      121.5,
+      122.0,
+      122.5,
+      123.0,
+      123.5,
+      124.0,
+      124.5,
+      125.0,
+      125.5,
+      126.0,
+      126.5,
+      127.0,
+      127.5,
+      128.0,
+      128.5,
+      129.0,
+      129.5,
+      130.0,
+      130.5,
+      131.0,
+      131.5,
+      132.0,
+      132.5,
+      133.0,
+      133.5,
+      134.0,
+      134.5,
+      135.0,
+      135.5,
+      136.0,
+      136.5,
+      137.0,
+      137.5,
+      138.0,
+      138.5,
+      139.0,
+      139.5,
+      140.0,
+      140.5,
+      141.0,
+      141.5,
+      142.0,
+      142.5,
+      143.0,
+      143.5,
+      144.0,
+      144.5,
+      145.0,
+      145.5,
+      146.0,
+      146.5,
+      147.0,
+      147.5,
+      148.0,
+      148.5,
+      149.0,
+      149.5,
+      150.0,
+      150.5,
+      151.0,
+      151.5,
+      152.0,
+      152.5,
+      153.0,
+      153.5,
+      154.0,
+      154.5,
+      155.0,
+      155.5,
+      156.0,
+      156.5,
+      157.0,
+      157.5,
+      158.0,
+      158.5,
+      159.0,
+      159.5,
+      160.0,
+      160.5,
+      161.0,
+      161.5,
+      162.0,
+      162.5,
+      163.0,
+      163.5,
+      164.0,
+      164.5,
+      165.0,
+      165.5,
+      166.0,
+      166.5,
+      167.0,
+      167.5,
+      168.0,
+      168.5,
+      169.0,
+      169.5,
+      170.0,
+      170.5,
+      171.0,
+      171.5,
+      172.0,
+      172.5,
+      173.0,
+      173.5,
+      174.0,
+      174.5,
+      175.0,
+      175.5,
+      176.0,
+      176.5,
+      177.0,
+      177.5,
+      178.0,
+      178.5,
+      179.0,
+      179.5,
+      180.0,
+      180.5,
+      181.0,
+      181.5,
+      182.0,
+      182.5,
+      183.0,
+      183.5,
+      184.0,
+      184.5,
+      185.0,
+      185.5,
+      186.0,
+      186.5,
+      187.0,
+      187.5,
+      188.0,
+      188.5,
+      189.0,
+      189.5,
+      190.0,
+      190.5,
+      191.0,
+      191.5,
+      192.0,
+      192.5,
+      193.0,
+      193.5,
+      194.0,
+      194.5,
+      195.0,
+      195.5,
+      196.0,
+      196.5,
+      197.0,
+      197.5,
+      198.0,
+      198.5,
+      199.0,
+      199.5,
+      200.0,
+      200.5,
+      201.0,
+      201.5,
+      202.0,
+      202.5,
+      203.0,
+      203.5,
+      204.0,
+      204.5,
+      205.0,
+      205.5,
+      206.0,
+      206.5,
+      207.0,
+      207.5,
+      208.0,
+      208.5
+     ],
+     "lufs": [
+      -25.8,
+      -25.9,
+      -26.2,
+      -25.9,
+      -26.0,
+      -25.4,
+      -25.2,
+      -25.0,
+      -24.6,
+      -24.5,
+      -24.4,
+      -24.3,
+      -24.2,
+      -24.1,
+      -24.4,
+      -24.5,
+      -24.6,
+      -24.5,
+      -24.6,
+      -24.3,
+      -24.6,
+      -25.2,
+      -25.9,
+      -27.4,
+      -28.8,
+      -30.2,
+      -29.5,
+      -27.7,
+      -26.6,
+      -25.7,
+      -24.5,
+      -24.2,
+      -24.1,
+      -23.5,
+      -23.2,
+      -23.0,
+      -23.0,
+      -23.2,
+      -22.9,
+      -23.3,
+      -23.3,
+      -23.0,
+      -22.2,
+      -21.6,
+      -20.9,
+      -20.4,
+      -20.2,
+      -19.8,
+      -19.5,
+      -19.5,
+      -19.4,
+      -19.4,
+      -19.2,
+      -19.6,
+      -20.2,
+      -20.1,
+      -20.4,
+      -20.6,
+      -20.4,
+      -20.0,
+      -19.8,
+      -19.7,
+      -19.5,
+      -19.2,
+      -19.3,
+      -19.3,
+      -19.2,
+      -19.2,
+      -19.5,
+      -19.8,
+      -20.1,
+      -20.5,
+      -20.7,
+      -20.3,
+      -20.2,
+      -20.0,
+      -19.7,
+      -19.7,
+      -19.4,
+      -19.1,
+      -19.2,
+      -18.7,
+      -18.6,
+      -18.5,
+      -18.8,
+      -19.2,
+      -19.2,
+      -19.6,
+      -19.8,
+      -19.5,
+      -19.3,
+      -19.1,
+      -18.9,
+      -18.7,
+      -18.6,
+      -18.3,
+      -18.3,
+      -18.0,
+      -18.0,
+      -18.2,
+      -18.1,
+      -18.5,
+      -18.6,
+      -19.4,
+      -19.6,
+      -20.1,
+      -20.8,
+      -21.6,
+      -22.3,
+      -22.0,
+      -21.8,
+      -22.0,
+      -21.8,
+      -21.6,
+      -21.2,
+      -21.5,
+      -21.9,
+      -21.4,
+      -21.2,
+      -21.0,
+      -20.9,
+      -20.8,
+      -20.8,
+      -21.1,
+      -21.0,
+      -21.2,
+      -20.9,
+      -20.5,
+      -20.2,
+      -19.4,
+      -19.5,
+      -18.9,
+      -19.1,
+      -19.0,
+      -18.6,
+      -18.0,
+      -17.3,
+      -17.1,
+      -17.0,
+      -17.1,
+      -16.9,
+      -17.0,
+      -17.4,
+      -17.0,
+      -16.7,
+      -16.6,
+      -17.0,
+      -17.7,
+      -17.2,
+      -17.7,
+      -17.8,
+      -17.2,
+      -16.7,
+      -16.6,
+      -17.1,
+      -17.1,
+      -17.1,
+      -17.4,
+      -17.5,
+      -17.1,
+      -16.9,
+      -16.6,
+      -16.5,
+      -16.8,
+      -17.0,
+      -17.4,
+      -17.6,
+      -18.1,
+      -18.5,
+      -18.6,
+      -18.3,
+      -18.1,
+      -18.2,
+      -18.2,
+      -18.4,
+      -18.1,
+      -18.5,
+      -18.9,
+      -19.1,
+      -19.5,
+      -18.7,
+      -18.5,
+      -18.3,
+      -18.0,
+      -17.2,
+      -16.8,
+      -17.0,
+      -17.3,
+      -17.1,
+      -16.9,
+      -17.4,
+      -17.6,
+      -17.9,
+      -18.2,
+      -18.3,
+      -18.1,
+      -18.0,
+      -17.7,
+      -17.3,
+      -16.9,
+      -16.6,
+      -16.6,
+      -16.6,
+      -16.8,
+      -16.7,
+      -17.0,
+      -17.3,
+      -17.5,
+      -17.0,
+      -16.6,
+      -16.5,
+      -16.2,
+      -15.6,
+      -15.4,
+      -15.4,
+      -15.5,
+      -15.4,
+      -15.6,
+      -15.9,
+      -16.1,
+      -16.4,
+      -16.7,
+      -16.7,
+      -16.7,
+      -16.8,
+      -16.8,
+      -16.9,
+      -16.7,
+      -16.9,
+      -16.7,
+      -16.8,
+      -17.2,
+      -17.3,
+      -17.4,
+      -17.1,
+      -17.3,
+      -17.1,
+      -17.1,
+      -17.2,
+      -17.5,
+      -17.4,
+      -16.9,
+      -16.8,
+      -16.5,
+      -16.0,
+      -15.5,
+      -15.6,
+      -15.7,
+      -15.9,
+      -15.7,
+      -15.6,
+      -15.7,
+      -15.7,
+      -15.4,
+      -14.8,
+      -14.4,
+      -14.0,
+      -14.0,
+      -14.0,
+      -13.9,
+      -13.9,
+      -14.3,
+      -13.9,
+      -13.6,
+      -13.1,
+      -13.3,
+      -13.4,
+      -13.3,
+      -13.7,
+      -13.7,
+      -13.6,
+      -13.4,
+      -13.4,
+      -13.2,
+      -12.9,
+      -12.9,
+      -12.8,
+      -13.0,
+      -13.0,
+      -13.1,
+      -13.7,
+      -13.6,
+      -13.9,
+      -13.9,
+      -13.6,
+      -13.6,
+      -13.0,
+      -12.7,
+      -12.5,
+      -12.0,
+      -12.4,
+      -11.9,
+      -12.1,
+      -12.4,
+      -12.6,
+      -13.4,
+      -13.2,
+      -13.2,
+      -13.6,
+      -13.6,
+      -13.4,
+      -12.8,
+      -12.8,
+      -13.5,
+      -13.4,
+      -13.3,
+      -13.4,
+      -13.4,
+      -13.2,
+      -12.9,
+      -13.0,
+      -12.6,
+      -12.5,
+      -12.8,
+      -12.8,
+      -12.8,
+      -12.5,
+      -13.2,
+      -13.7,
+      -14.1,
+      -15.0,
+      -14.7,
+      -14.0,
+      -13.6,
+      -13.2,
+      -13.0,
+      -13.0,
+      -12.8,
+      -13.2,
+      -13.2,
+      -12.8,
+      -12.6,
+      -12.5,
+      -13.1,
+      -13.5,
+      -13.3,
+      -13.7,
+      -13.3,
+      -12.9,
+      -12.4,
+      -12.4,
+      -12.3,
+      -12.1,
+      -12.3,
+      -12.4,
+      -12.5,
+      -12.3,
+      -12.7,
+      -13.2,
+      -13.7,
+      -14.5,
+      -15.6,
+      -16.6,
+      -17.5,
+      -17.9,
+      -18.1,
+      -18.2,
+      -18.0,
+      -17.9,
+      -17.9,
+      -18.1,
+      -18.4,
+      -18.3,
+      -18.6,
+      -19.1,
+      -19.6,
+      -20.6,
+      -20.9,
+      -21.3,
+      -21.5,
+      -21.9,
+      -22.3,
+      -22.3,
+      -22.4,
+      -22.7,
+      -23.2,
+      -23.6,
+      -24.0,
+      -24.5,
+      -25.3,
+      -26.1,
+      -25.8,
+      -25.1,
+      -24.7,
+      -24.4,
+      -24.3,
+      -24.1,
+      -24.9,
+      -26.1,
+      -27.2,
+      -28.8,
+      -30.8,
+      -33.1,
+      -35.4,
+      -39.0,
+      -43.5,
+      -47.1,
+      -49.2,
+      -51.5,
+      -54.8,
+      -64.2,
+      -97.2,
+      -115.3,
+      -127.5,
+      -140.7,
+      -200.7,
+      -200.7,
+      -200.7,
+      -200.7,
+      -200.7,
+      -200.7,
+      -200.7,
+      -200.7,
+      -200.7,
+      -200.7
+     ]
+    },
+    "file": "master.flac"
+   },
+   "sections": {
+    "A Intro": {
+     "start": 0.0,
+     "end": 14.75,
+     "role": "intro",
+     "loudness_lufs": -25.3678,
+     "short_term_mean": -25.5485,
+     "short_term_max": -24.1124,
+     "short_term_min": -30.2051
+    },
+    "B Vamp": {
+     "start": 15.2,
+     "end": 22.9419,
+     "role": "vamp",
+     "loudness_lufs": -23.6438,
+     "short_term_mean": -23.7104,
+     "short_term_max": -22.1698,
+     "short_term_min": -26.574
+    },
+    "C Head A1": {
+     "start": 22.9419,
+     "end": 38.4258,
+     "role": "head",
+     "loudness_lufs": -19.8617,
+     "short_term_mean": -19.9069,
+     "short_term_max": -19.1501,
+     "short_term_min": -21.5818
+    },
+    "D Head A2": {
+     "start": 38.4258,
+     "end": 53.9097,
+     "role": "head",
+     "loudness_lufs": -18.8647,
+     "short_term_mean": -18.9961,
+     "short_term_max": -17.999,
+     "short_term_min": -20.2392
+    },
+    "E Bridge": {
+     "start": 53.9097,
+     "end": 69.3935,
+     "role": "bridge",
+     "loudness_lufs": -20.748,
+     "short_term_mean": -20.7041,
+     "short_term_max": -17.9948,
+     "short_term_min": -22.31
+    },
+    "F Head A3": {
+     "start": 69.3935,
+     "end": 84.8175,
+     "role": "head",
+     "loudness_lufs": -17.0348,
+     "short_term_mean": -17.1119,
+     "short_term_max": -16.5337,
+     "short_term_min": -17.7513
+    },
+    "G Vibraphone solo": {
+     "start": 84.8175,
+     "end": 113.9085,
+     "role": "solo",
+     "loudness_lufs": -17.1796,
+     "short_term_mean": -17.2996,
+     "short_term_max": -15.3865,
+     "short_term_min": -19.4584
+    },
+    "H Saxophone solo": {
+     "start": 113.9085,
+     "end": 142.9994,
+     "role": "solo",
+     "loudness_lufs": -14.7757,
+     "short_term_mean": -15.0644,
+     "short_term_max": -12.8445,
+     "short_term_min": -17.492
+    },
+    "I Break": {
+     "start": 142.9994,
+     "end": 147.5448,
+     "role": "break",
+     "loudness_lufs": -12.4695,
+     "short_term_mean": -12.7691,
+     "short_term_max": -11.9094,
+     "short_term_min": -13.9363
+    },
+    "J Last head in G": {
+     "start": 147.5448,
+     "end": 178.021,
+     "role": "climax",
+     "loudness_lufs": -13.1766,
+     "short_term_mean": -13.2768,
+     "short_term_max": -12.1434,
+     "short_term_min": -17.4691
+    },
+    "K Tag": {
+     "start": 178.021,
+     "end": 210.1288,
+     "role": "outro",
+     "loudness_lufs": -23.3584,
+     "short_term_mean": -61.5525,
+     "short_term_max": -17.8621,
+     "short_term_min": -200.691
+    }
+   },
+   "stems": {
+    "lead": {
+     "frames": 10086182,
+     "peak_dbfs": -4.116,
+     "lufs_integrated": -17.8979,
+     "end_level_dbfs": -200.0,
+     "short_term_max_lufs": -14.0486,
+     "momentary_max_lufs": -11.7819,
+     "activity": 0.6439,
+     "clicks": {
+      "isolated": 0,
+      "at_note_onsets": 0,
+      "isolated_list": [],
+      "onset_list": []
+     },
+     "tracks": [
+      "sax"
+     ],
+     "bus_comp": {
+      "gr_max_db": 0.8772,
+      "gr_mean_db": 0.0484
+     },
+     "shares_sum_residual_db": -400.0,
+     "written_shares_sum_residual_db": -400.0,
+     "file": "stems/lead.flac"
+    },
+    "vibes": {
+     "frames": 10086182,
+     "peak_dbfs": -6.4272,
+     "lufs_integrated": -20.9203,
+     "end_level_dbfs": -200.0,
+     "short_term_max_lufs": -16.8043,
+     "momentary_max_lufs": -14.7972,
+     "activity": 0.5772,
+     "clicks": {
+      "isolated": 0,
+      "at_note_onsets": 10,
+      "isolated_list": [],
+      "onset_list": [
+       {
+        "t": 4.988,
+        "db": 17.5,
+        "near": [
+         "vibes:hit"
+        ]
+       },
+       {
+        "t": 5.418,
+        "db": 17.1,
+        "near": [
+         "vibes:hit"
+        ]
+       },
+       {
+        "t": 11.925,
+        "db": 17.9,
+        "near": [
+         "vibes:hit"
+        ]
+       },
+       {
+        "t": 45.198,
+        "db": 16.4,
+        "near": [
+         "vibes:sustain"
+        ]
+       },
+       {
+        "t": 53.181,
+        "db": 15.9,
+        "near": [
+         "vibes:sustain"
+        ]
+       },
+       {
+        "t": 64.077,
+        "db": 16.5,
+        "near": [
+         "vibes:hit"
+        ]
+       },
+       {
+        "t": 68.91,
+        "db": 15.8,
+        "near": [
+         "vibes:hit"
+        ]
+       },
+       {
+        "t": 185.405,
+        "db": 17.1,
+        "near": [
+         "vibes:sustain"
+        ]
+       },
+       {
+        "t": 185.643,
+        "db": 16.1,
+        "near": [
+         "vibes:hit"
+        ]
+       },
+       {
+        "t": 194.686,
+        "db": 16.9,
+        "near": [
+         "vibes:hit"
+        ]
+       }
+      ]
+     },
+     "tracks": [
+      "vibes"
+     ],
+     "bus_comp": {
+      "gr_max_db": 1.1377,
+      "gr_mean_db": 0.0458
+     },
+     "shares_sum_residual_db": -400.0,
+     "written_shares_sum_residual_db": -400.0,
+     "file": "stems/vibes.flac"
+    },
+    "chords": {
+     "frames": 10086182,
+     "peak_dbfs": -5.1995,
+     "lufs_integrated": -24.4742,
+     "end_level_dbfs": -200.0,
+     "short_term_max_lufs": -21.2652,
+     "momentary_max_lufs": -18.4263,
+     "activity": 0.9142,
+     "clicks": {
+      "isolated": 0,
+      "at_note_onsets": 0,
+      "isolated_list": [],
+      "onset_list": []
+     },
+     "tracks": [
+      "guitar",
+      "rhodes"
+     ],
+     "bus_comp": {
+      "gr_max_db": 1.8226,
+      "gr_mean_db": 0.1164
+     },
+     "shares_sum_residual_db": -400.0,
+     "written_shares_sum_residual_db": -118.6648,
+     "file": "stems/chords.flac"
+    },
+    "bass": {
+     "frames": 10086182,
+     "peak_dbfs": -6.6354,
+     "lufs_integrated": -24.7664,
+     "end_level_dbfs": -200.0,
+     "short_term_max_lufs": -22.0873,
+     "momentary_max_lufs": -19.6919,
+     "activity": 0.8661,
+     "clicks": {
+      "isolated": 0,
+      "at_note_onsets": 13,
+      "isolated_list": [],
+      "onset_list": [
+       {
+        "t": 30.686,
+        "db": 16.4,
+        "near": [
+         "bass:pizzicato"
+        ]
+       },
+       {
+        "t": 39.153,
+        "db": 15.7,
+        "near": [
+         "bass:pizzicato"
+        ]
+       },
+       {
+        "t": 49.065,
+        "db": 15.1,
+        "near": [
+         "bass:pizzicato"
+        ]
+       },
+       {
+        "t": 60.68,
+        "db": 16.0,
+        "near": [
+         "bass:pizzicato"
+        ]
+       },
+       {
+        "t": 65.28,
+        "db": 15.1,
+        "near": [
+         "bass:pizzicato"
+        ]
+       },
+       {
+        "t": 74.953,
+        "db": 15.9,
+        "near": [
+         "bass:pizzicato"
+        ]
+       },
+       {
+        "t": 80.041,
+        "db": 16.1,
+        "near": [
+         "bass:pizzicato"
+        ]
+       },
+       {
+        "t": 98.454,
+        "db": 16.4,
+        "near": [
+         "bass:pizzicato"
+        ]
+       },
+       {
+        "t": 150.162,
+        "db": 16.8,
+        "near": [
+         "bass:pizzicato"
+        ]
+       },
+       {
+        "t": 155.883,
+        "db": 15.4,
+        "near": [
+         "bass:pizzicato"
+        ]
+       },
+       {
+        "t": 170.402,
+        "db": 16.9,
+        "near": [
+         "bass:pizzicato"
+        ]
+       },
+       {
+        "t": 173.255,
+        "db": 15.3,
+        "near": [
+         "bass:pizzicato"
+        ]
+       },
+       {
+        "t": 178.021,
+        "db": 16.0,
+        "near": [
+         "bass:pizzicato"
+        ]
+       }
+      ]
+     },
+     "tracks": [
+      "bass"
+     ],
+     "bus_comp": {
+      "gr_max_db": 1.0206,
+      "gr_mean_db": 0.114
+     },
+     "shares_sum_residual_db": -400.0,
+     "written_shares_sum_residual_db": -400.0,
+     "file": "stems/bass.flac"
+    },
+    "drums": {
+     "frames": 10086182,
+     "peak_dbfs": -2.1242,
+     "lufs_integrated": -26.4585,
+     "end_level_dbfs": -200.0,
+     "short_term_max_lufs": -21.3583,
+     "momentary_max_lufs": -16.4036,
+     "activity": 0.8608,
+     "clicks": {
+      "isolated": 0,
+      "at_note_onsets": 0,
+      "isolated_list": [],
+      "onset_list": []
+     },
+     "tracks": [
+      "brushes",
+      "sticks"
+     ],
+     "bus_comp": {
+      "gr_max_db": 3.722,
+      "gr_mean_db": 0.2084
+     },
+     "shares_sum_residual_db": -400.0,
+     "written_shares_sum_residual_db": -127.0559,
+     "file": "stems/drums.flac"
+    }
+   },
+   "tracks": {
+    "sax": {
+     "file": "shares/sax.flac",
+     "stem": "lead",
+     "instrument": "tenor_sax",
+     "pan": 0.08,
+     "width": 0.3,
+     "send": -14,
+     "stage": -16,
+     "lufs_integrated": -17.8979,
+     "peak_dbfs": -4.116,
+     "settings": {
+      "gain": 2.5,
+      "pan": 0.08,
+      "width": 0.3,
+      "send": -14,
+      "stage": -16,
+      "hpf": [
+       80,
+       2
+      ],
+      "lpf": null
+     },
+     "section_strips": [],
+     "ride": null,
+     "render": {
+      "file": "sax.wav",
+      "seconds": 207.6568,
+      "end_level_dbfs": -200.0,
+      "tail_cut": false
+     }
+    },
+    "vibes": {
+     "file": "shares/vibes.flac",
+     "stem": "vibes",
+     "instrument": "vibraphone",
+     "pan": -0.28,
+     "width": 0.6,
+     "send": -13,
+     "stage": -16,
+     "lufs_integrated": -20.9203,
+     "peak_dbfs": -6.4272,
+     "settings": {
+      "gain": 0.0,
+      "pan": -0.28,
+      "width": 0.6,
+      "send": -13,
+      "stage": -16,
+      "hpf": [
+       120,
+       2
+      ],
+      "lpf": null
+     },
+     "section_strips": [],
+     "ride": null,
+     "render": {
+      "file": "vibes.wav",
+      "seconds": 207.6568,
+      "end_level_dbfs": -200.0,
+      "tail_cut": false
+     }
+    },
+    "guitar": {
+     "file": "shares/guitar.flac",
+     "stem": "chords",
+     "instrument": "guitar_classical",
+     "pan": -0.5,
+     "width": 0.3,
+     "send": -13,
+     "stage": -15,
+     "lufs_integrated": -25.4469,
+     "peak_dbfs": -5.2161,
+     "settings": {
+      "gain": -3.5,
+      "pan": -0.5,
+      "width": 0.3,
+      "send": -13,
+      "stage": -15,
+      "hpf": [
+       70,
+       2
+      ],
+      "lpf": null
+     },
+     "section_strips": [],
+     "ride": null,
+     "render": {
+      "file": "guitar.wav",
+      "seconds": 207.6568,
+      "end_level_dbfs": -200.0,
+      "tail_cut": false
+     }
+    },
+    "rhodes": {
+     "file": "shares/rhodes.flac",
+     "stem": "chords",
+     "instrument": "rhodes",
+     "pan": 0.45,
+     "width": 1.0,
+     "send": -15,
+     "stage": -18,
+     "lufs_integrated": -29.2431,
+     "peak_dbfs": -12.269,
+     "settings": {
+      "gain": -13.0,
+      "pan": 0.45,
+      "width": 1.0,
+      "send": -15,
+      "stage": -18,
+      "hpf": [
+       27,
+       2
+      ],
+      "lpf": null
+     },
+     "section_strips": [],
+     "ride": null,
+     "render": {
+      "file": "rhodes.wav",
+      "seconds": 207.6568,
+      "end_level_dbfs": -200.0,
+      "tail_cut": false
+     }
+    },
+    "bass": {
+     "file": "shares/bass.flac",
+     "stem": "bass",
+     "instrument": "bass_upright",
+     "pan": 0.0,
+     "width": 0.0,
+     "send": -20,
+     "stage": -20,
+     "lufs_integrated": -24.7664,
+     "peak_dbfs": -6.6354,
+     "settings": {
+      "gain": -2.0,
+      "pan": 0.0,
+      "width": 0.0,
+      "send": -20,
+      "stage": -20,
+      "hpf": [
+       30,
+       2
+      ],
+      "lpf": null
+     },
+     "section_strips": [],
+     "ride": null,
+     "render": {
+      "file": "bass.wav",
+      "seconds": 207.6568,
+      "end_level_dbfs": -200.0,
+      "tail_cut": false
+     }
+    },
+    "brushes": {
+     "file": "shares/brushes.flac",
+     "stem": "drums",
+     "instrument": "drumkit_brushes",
+     "pan": 0.0,
+     "width": 0.7,
+     "send": -15,
+     "stage": -16,
+     "lufs_integrated": -29.7342,
+     "peak_dbfs": -7.8934,
+     "settings": {
+      "gain": -3.0,
+      "pan": 0.0,
+      "width": 0.7,
+      "send": -15,
+      "stage": -16,
+      "hpf": [
+       30,
+       2
+      ],
+      "lpf": null
+     },
+     "section_strips": [],
+     "ride": null,
+     "render": {
+      "file": "brushes.wav",
+      "seconds": 207.6568,
+      "end_level_dbfs": -200.0,
+      "tail_cut": false
+     }
+    },
+    "sticks": {
+     "file": "shares/sticks.flac",
+     "stem": "drums",
+     "instrument": "drumkit",
+     "pan": 0.0,
+     "width": 0.7,
+     "send": -15,
+     "stage": -16,
+     "lufs_integrated": -25.0714,
+     "peak_dbfs": -2.1242,
+     "settings": {
+      "gain": 1.0,
+      "pan": 0.0,
+      "width": 0.7,
+      "send": -15,
+      "stage": -16,
+      "hpf": [
+       30,
+       2
+      ],
+      "lpf": null
+     },
+     "section_strips": [],
+     "ride": null,
+     "render": {
+      "file": "sticks.wav",
+      "seconds": 207.6568,
+      "end_level_dbfs": -200.0,
+      "tail_cut": false
+     }
+    }
+   },
+   "sums": {
+    "shares_sum_residual_db": -400.0,
+    "stems_sum_residual_db": -400.0,
+    "written_shares_sum_residual_db": -122.0987,
+    "written_stems_sum_residual_db": -122.6908,
+    "written_shares_sum_residual_peak_dbfs": -128.9314,
+    "p4_vs_p2_master_residual_db": -288.005
+   },
+   "clipped_samples": {},
+   "dynamics": {
+    "glue_gr_max_db": 0.9343,
+    "glue_gr_mean_db": 0.1173,
+    "limiter_gr_max_db": 2.8375,
+    "limiter_gr_mean_db": 0.0122,
+    "limiter_time_share_pct": {
+     "gr>0.1dB": 2.3159,
+     "gr>0.5dB": 0.7157,
+     "gr>1.5dB": 0.0945,
+     "gr>3dB": 0.0
+    },
+    "limiter_worst": [
+     {
+      "t": 155.185,
+      "gr_db": 2.84
+     },
+     {
+      "t": 162.798,
+      "gr_db": 2.53
+     },
+     {
+      "t": 176.13,
+      "gr_db": 1.78
+     },
+     {
+      "t": 144.836,
+      "gr_db": 1.64
+     },
+     {
+      "t": 147.314,
+      "gr_db": 1.57
+     },
+     {
+      "t": 166.599,
+      "gr_db": 1.39
+     }
+    ]
+   },
+   "checks": [
+    {
+     "check": "main: master true peak",
+     "pass": true,
+     "value": -1.35,
+     "target": "<= -1 dBTP"
+    },
+    {
+     "check": "main: master no sample >= 0 dBFS",
+     "pass": true,
+     "value": -1.36,
+     "target": "< 0 dBFS"
+    },
+    {
+     "check": "main: no file clipped",
+     "pass": true,
+     "value": 0,
+     "target": "0 samples"
+    },
+    {
+     "check": "main: every sample produced",
+     "pass": true,
+     "value": 10086182,
+     "target": "10086182 frames"
+    },
+    {
+     "check": "main: shares sum to their stems and to the master (float64)",
+     "pass": true,
+     "value": -400.0,
+     "target": "exactly 0 (reported as -400 dB)"
+    },
+    {
+     "check": "main: written shares and stems sum to the written master (24-bit files)",
+     "pass": true,
+     "value": [
+      -122.1,
+      -122.69
+     ],
+     "target": "< -60 dB re master"
+    },
+    {
+     "check": "main: production master = the master the dynamics were computed on x the gain curve",
+     "pass": true,
+     "value": -288.01,
+     "target": "< -200 dB"
+    },
+    {
+     "check": "main: the unit ends in silence (last 50 ms)",
+     "pass": true,
+     "value": -200.0,
+     "target": "< -80 dBFS"
+    },
+    {
+     "check": "main: master isolated clicks",
+     "pass": true,
+     "value": 0,
+     "target": "0"
+    },
+    {
+     "check": "main: stem lead: no sample >= 0 dBFS",
+     "pass": true,
+     "value": -4.12,
+     "target": "< 0 dBFS"
+    },
+    {
+     "check": "main: stem lead: isolated clicks",
+     "pass": true,
+     "value": 0,
+     "target": "0"
+    },
+    {
+     "check": "main: stem vibes: no sample >= 0 dBFS",
+     "pass": true,
+     "value": -6.43,
+     "target": "< 0 dBFS"
+    },
+    {
+     "check": "main: stem vibes: isolated clicks",
+     "pass": true,
+     "value": 0,
+     "target": "0"
+    },
+    {
+     "check": "main: stem chords: no sample >= 0 dBFS",
+     "pass": true,
+     "value": -5.2,
+     "target": "< 0 dBFS"
+    },
+    {
+     "check": "main: stem chords: isolated clicks",
+     "pass": true,
+     "value": 0,
+     "target": "0"
+    },
+    {
+     "check": "main: stem bass: no sample >= 0 dBFS",
+     "pass": true,
+     "value": -6.64,
+     "target": "< 0 dBFS"
+    },
+    {
+     "check": "main: stem bass: isolated clicks",
+     "pass": true,
+     "value": 0,
+     "target": "0"
+    },
+    {
+     "check": "main: stem drums: no sample >= 0 dBFS",
+     "pass": true,
+     "value": -2.12,
+     "target": "< 0 dBFS"
+    },
+    {
+     "check": "main: stem drums: isolated clicks",
+     "pass": true,
+     "value": 0,
+     "target": "0"
+    }
+   ],
+   "pictures": {
+    "spectrogram": "mix_spectrogram.png",
+    "loudness": "mix_loudness.png"
+   }
+  }
+ },
+ "passes": {
+  "P1 stem loudness": {
+   "wall_s": 4.2708,
+   "cpu_s": 17.5312,
+   "music_s": 210.1288,
+   "peak_rss_mb_after": 465.1641
+  },
+  "P2 compressed master": {
+   "wall_s": 1.4786,
+   "cpu_s": 5.9531,
+   "music_s": 210.1288,
+   "peak_rss_mb_after": 465.1641
+  },
+  "P3 master dynamics": {
+   "wall_s": 2.3234,
+   "cpu_s": 10.8281,
+   "music_s": 210.1288,
+   "peak_rss_mb_after": 465.1641
+  },
+  "P4 production": {
+   "wall_s": 11.0767,
+   "cpu_s": 52.6406,
+   "music_s": 210.1288,
+   "peak_rss_mb_after": 577.8516
+  }
+ },
+ "production_phases": {
+  "strips, rooms, bus EQ": {
+   "wall_s": 3.5333,
+   "cpu_s": 19.375
+  },
+  "stem compressors, post chain": {
+   "wall_s": 1.5733,
+   "cpu_s": 7.5312
+  },
+  "gain, shares, sums": {
+   "wall_s": 0.5174,
+   "cpu_s": 0.9375
+  },
+  "24-bit, measurements, FLAC": {
+   "wall_s": 3.8239,
+   "cpu_s": 20.9375
+  },
+  "sums again (float64 and written)": {
+   "wall_s": 1.3948,
+   "cpu_s": 3.625
+  }
+ },
+ "total": {
+  "wall_s": 21.8525,
+  "cpu_s": 89.5156,
+  "peak_rss_mb": 821.4219,
+  "realtime_factor": 9.6158
+ },
+ "checks": [
+  {
+   "check": "main: master true peak",
+   "pass": true,
+   "value": -1.35,
+   "target": "<= -1 dBTP"
+  },
+  {
+   "check": "main: master no sample >= 0 dBFS",
+   "pass": true,
+   "value": -1.36,
+   "target": "< 0 dBFS"
+  },
+  {
+   "check": "main: no file clipped",
+   "pass": true,
+   "value": 0,
+   "target": "0 samples"
+  },
+  {
+   "check": "main: every sample produced",
+   "pass": true,
+   "value": 10086182,
+   "target": "10086182 frames"
+  },
+  {
+   "check": "main: shares sum to their stems and to the master (float64)",
+   "pass": true,
+   "value": -400.0,
+   "target": "exactly 0 (reported as -400 dB)"
+  },
+  {
+   "check": "main: written shares and stems sum to the written master (24-bit files)",
+   "pass": true,
+   "value": [
+    -122.1,
+    -122.69
+   ],
+   "target": "< -60 dB re master"
+  },
+  {
+   "check": "main: production master = the master the dynamics were computed on x the gain curve",
+   "pass": true,
+   "value": -288.01,
+   "target": "< -200 dB"
+  },
+  {
+   "check": "main: the unit ends in silence (last 50 ms)",
+   "pass": true,
+   "value": -200.0,
+   "target": "< -80 dBFS"
+  },
+  {
+   "check": "main: master isolated clicks",
+   "pass": true,
+   "value": 0,
+   "target": "0"
+  },
+  {
+   "check": "main: stem lead: no sample >= 0 dBFS",
+   "pass": true,
+   "value": -4.12,
+   "target": "< 0 dBFS"
+  },
+  {
+   "check": "main: stem lead: isolated clicks",
+   "pass": true,
+   "value": 0,
+   "target": "0"
+  },
+  {
+   "check": "main: stem vibes: no sample >= 0 dBFS",
+   "pass": true,
+   "value": -6.43,
+   "target": "< 0 dBFS"
+  },
+  {
+   "check": "main: stem vibes: isolated clicks",
+   "pass": true,
+   "value": 0,
+   "target": "0"
+  },
+  {
+   "check": "main: stem chords: no sample >= 0 dBFS",
+   "pass": true,
+   "value": -5.2,
+   "target": "< 0 dBFS"
+  },
+  {
+   "check": "main: stem chords: isolated clicks",
+   "pass": true,
+   "value": 0,
+   "target": "0"
+  },
+  {
+   "check": "main: stem bass: no sample >= 0 dBFS",
+   "pass": true,
+   "value": -6.64,
+   "target": "< 0 dBFS"
+  },
+  {
+   "check": "main: stem bass: isolated clicks",
+   "pass": true,
+   "value": 0,
+   "target": "0"
+  },
+  {
+   "check": "main: stem drums: no sample >= 0 dBFS",
+   "pass": true,
+   "value": -2.12,
+   "target": "< 0 dBFS"
+  },
+  {
+   "check": "main: stem drums: isolated clicks",
+   "pass": true,
+   "value": 0,
+   "target": "0"
+  },
+  {
+   "check": "work: integrated loudness",
+   "pass": true,
+   "value": -16.5,
+   "target": "-16.5 +-0.5 LUFS"
+  }
+ ],
+ "pass": true,
+ "piece": "lemon-street"
+}

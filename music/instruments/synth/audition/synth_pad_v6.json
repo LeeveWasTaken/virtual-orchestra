@@ -1,0 +1,58 @@
+{
+ "instrument": "synth_pad",
+ "tag": "v6",
+ "seconds": 65.2,
+ "dry": {
+  "lufs_integrated": -16.591681218830512,
+  "lufs_momentary_max": -11.461605437504044,
+  "peak_dbfs": -2.000000238418579,
+  "true_peak_dbtp": -1.9944728653860364,
+  "dc": [
+   -1.4757533248537906e-07,
+   -1.642986080236067e-07
+  ],
+  "bands_db": {
+   "sub": -44.59786410838877,
+   "low": -2.977856513842285,
+   "low_mid": -3.659358508511083,
+   "mid": -11.835369435949787,
+   "high": -51.3945114045619
+  },
+  "centroid_hz": 325.3331954399894,
+  "clicks": []
+ },
+ "wet_trim_db": 0.0,
+ "marks": [
+  [
+   0.3,
+   "scale"
+  ],
+  [
+   6.4875,
+   "chord"
+  ],
+  [
+   11.4875,
+   "crescendo"
+  ],
+  [
+   18.9875,
+   "leitmotif"
+  ],
+  [
+   32.5,
+   "evolving chord"
+  ]
+ ],
+ "synth_extra": {
+  "limiter_gr_db": 0.30492401576785355,
+  "alias_floor_top_note_db": -140.4145762174141,
+  "find_clicks_flags": 0,
+  "find_clicks_at_note_offs": 0,
+  "worst_note_off_click_score_db": 1.941543127127931,
+  "mono_fold_down_db": 0.8891441171995069,
+  "mono_worst_band_db": 1.5011642670162946,
+  "side_mid_db": -6.585130111366466,
+  "lr_corr": 0.6425143278764059
+ }
+}

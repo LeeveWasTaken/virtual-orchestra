@@ -1,0 +1,804 @@
+{
+ "problems": [],
+ "checks": [
+  {
+   "check": "events.json is what score.py writes",
+   "pass": true,
+   "value": 4123
+  },
+  {
+   "check": "the score written twice gives the same events",
+   "pass": true,
+   "value": true
+  },
+  {
+   "check": "playability errors (every instrument's own problems())",
+   "pass": true,
+   "value": 0
+  },
+  {
+   "check": "bars",
+   "pass": true,
+   "value": 134
+  },
+  {
+   "check": "length of the music is 360 to 420 s",
+   "pass": true,
+   "value": 397.1082
+  },
+  {
+   "check": "the sections cover every bar once",
+   "pass": true,
+   "value": 8
+  },
+  {
+   "check": "harmony: a chord for every bar",
+   "pass": true,
+   "value": 149
+  },
+  {
+   "check": "piece.toml length_seconds is the music's length",
+   "pass": true,
+   "value": [
+    397.11,
+    397.1082
+   ]
+  },
+  {
+   "check": "every track plays in its sections and rests in the others",
+   "pass": true,
+   "value": 0
+  },
+  {
+   "check": "humanization present and under 12 ms on average, per track",
+   "pass": true,
+   "value": {
+    "basses": 4.42,
+    "cellos": 5.23,
+    "harp": 4.11,
+    "violins1": 5.49,
+    "violins2": 5.47,
+    "horns": 5.29,
+    "violas": 5.55,
+    "flutes": 4.6,
+    "celesta": 3.88,
+    "clarinets": 4.77,
+    "solo_cello": 4.78,
+    "bassoons": 5.22,
+    "oboes": 5.19,
+    "timpani": 3.35,
+    "trumpets": 4.98,
+    "bass_drum": 2.67,
+    "cymbals": 2.9,
+    "trombones": 4.81,
+    "tuba": 4.54,
+    "solo_violin": 6.05,
+    "choir": 6.7,
+    "glockenspiel": 2.67,
+    "bells": 6.1
+   }
+  },
+  {
+   "check": "the key plan",
+   "pass": true,
+   "value": [
+    [
+     1,
+     "D major"
+    ],
+    [
+     49,
+     "F major"
+    ],
+    [
+     57,
+     "A-flat major"
+    ],
+    [
+     61,
+     "D minor"
+    ],
+    [
+     93,
+     "B-flat major"
+    ],
+    [
+     107,
+     "D major"
+    ]
+   ]
+  },
+  {
+   "check": "4/4, 6/8 from bar 33 (Under Sail, The Storm), 4/4 from bar 93",
+   "pass": true,
+   "value": [
+    [
+     1,
+     4,
+     4
+    ],
+    [
+     33,
+     6,
+     8
+    ],
+    [
+     93,
+     4,
+     4
+    ]
+   ]
+  },
+  {
+   "check": "first violins at or below E6 (C#6 and above is one recording pitched up)",
+   "pass": true,
+   "value": 88
+  },
+  {
+   "check": "second violins at or below E6",
+   "pass": true,
+   "value": 83.0
+  },
+  {
+   "check": "solo violin inside its recorded range (to C7)",
+   "pass": true,
+   "value": 93
+  },
+  {
+   "check": "solo violin: one note at a time",
+   "pass": true,
+   "value": 0.0
+  },
+  {
+   "check": "solo cello: one note at a time",
+   "pass": true,
+   "value": 0.0
+  },
+  {
+   "check": "horns at or below D5",
+   "pass": true,
+   "value": 71.0
+  },
+  {
+   "check": "trumpets at or below B5 (D6 is a recording pitched up)",
+   "pass": true,
+   "value": 83.0
+  },
+  {
+   "check": "trombones at or below G4 (above it every note is transposed)",
+   "pass": true,
+   "value": 66
+  },
+  {
+   "check": "tuba at A1 or above (D1 to G1 rest on one unsteady take)",
+   "pass": true,
+   "value": 33.0
+  },
+  {
+   "check": "flutes at A4 or above (the low flute is weak and breathy)",
+   "pass": true,
+   "value": 69.0
+  },
+  {
+   "check": "flutes at or below B-flat 6",
+   "pass": true,
+   "value": 94.0
+  },
+  {
+   "check": "timpani: never more than four pitches inside six seconds (four drums, and time to retune)",
+   "pass": true,
+   "value": 4
+  },
+  {
+   "check": "winds, brass and choir: no note longer than 12 s",
+   "pass": true,
+   "value": {
+    "flutes": 9.8,
+    "oboes": 9.8,
+    "clarinets": 9.8,
+    "bassoons": 9.8,
+    "horns": 6.3,
+    "trumpets": 6.3,
+    "trombones": 9.8,
+    "tuba": 9.8,
+    "choir": 9.6
+   }
+  },
+  {
+   "check": "every note of the choir names its part",
+   "pass": true,
+   "value": [
+    "A",
+    "B",
+    "S",
+    "T"
+   ]
+  },
+  {
+   "check": "the call (up a fourth, a step, a fourth) sounds in every section",
+   "pass": true,
+   "value": {
+    "sections": "ABCDEFGH",
+    "statements": 84
+   }
+  },
+  {
+   "check": "the call opens the piece on the harp and closes it on the solo violin",
+   "pass": true,
+   "value": {
+    "harp": "AH",
+    "horns": "ADEGH",
+    "flutes": "ACDEG",
+    "solo_violin": "FH",
+    "celesta": "AH"
+   }
+  },
+  {
+   "check": "the theme's head: solo cello (B), violins (C), flute as a gigue (D), solo violin (F), everyone (G)",
+   "pass": true,
+   "value": {
+    "violins1": "CDG",
+    "violins2": "DG",
+    "horns": "D",
+    "flutes": "DG",
+    "clarinets": "DG",
+    "solo_cello": "B",
+    "oboes": "DG",
+    "trumpets": "D",
+    "solo_violin": "F"
+   }
+  },
+  {
+   "check": "the theme in D minor at half speed: trombones and horns in the storm",
+   "pass": true,
+   "value": {
+    "horns": "E",
+    "flutes": "E",
+    "clarinets": "E",
+    "oboes": "E",
+    "trumpets": "E",
+    "trombones": "E"
+   }
+  },
+  {
+   "check": "the second phrase: the cello in B, in the stillness and in the coda; the trumpets at the landfall",
+   "pass": true,
+   "value": {
+    "violins1": "CDG",
+    "violins2": "DG",
+    "flutes": "CDG",
+    "clarinets": "DG",
+    "solo_cello": "BFH",
+    "oboes": "DG",
+    "trumpets": "G"
+   }
+  },
+  {
+   "check": "orchestration: the landfall has the most of the orchestra, the cello's first statement and the stillness the fewest",
+   "pass": true,
+   "value": {
+    "A": 7,
+    "B": 6,
+    "C": 12,
+    "D": 15,
+    "E": 16,
+    "F": 8,
+    "G": 20,
+    "H": 11
+   }
+  },
+  {
+   "check": "written arc, strings: dawn, stillness and coda the softest, the storm and the landfall the loudest",
+   "pass": true,
+   "value": {
+    "A": -17.1,
+    "B": -13.8,
+    "C": -7.6,
+    "D": -9.4,
+    "E": -2.1,
+    "F": -16.5,
+    "G": -1.6,
+    "H": -15.8
+   }
+  },
+  {
+   "check": "written arc, brass: storm and landfall above everything before them",
+   "pass": true,
+   "value": {
+    "A": -4.5,
+    "B": null,
+    "C": -8.2,
+    "D": -5.8,
+    "E": -1.8,
+    "F": null,
+    "G": -1.9,
+    "H": -6.6
+   }
+  },
+  {
+   "check": "written arc, choir: it hums in the stillness and the coda and sings out at the landfall",
+   "pass": true,
+   "value": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null,
+    "F": -12.1,
+    "G": -2.0,
+    "H": -12.2
+   }
+  }
+ ],
+ "events_sha256": "11d86890546eddc6c272dce51b7d2728c937e123dc9d3b37e63b1824b9c9efef",
+ "playability": {
+  "notes": 4123,
+  "tracks": 23,
+  "problems": {}
+ },
+ "notes_per_section": {
+  "violins1": {
+   "A": 3,
+   "B": 11,
+   "C": 59,
+   "D": 48,
+   "E": 57,
+   "F": 0,
+   "G": 65,
+   "H": 7
+  },
+  "violins2": {
+   "A": 5,
+   "B": 0,
+   "C": 37,
+   "D": 74,
+   "E": 40,
+   "F": 0,
+   "G": 65,
+   "H": 6
+  },
+  "violas": {
+   "A": 4,
+   "B": 15,
+   "C": 19,
+   "D": 218,
+   "E": 40,
+   "F": 12,
+   "G": 58,
+   "H": 8
+  },
+  "cellos": {
+   "A": 3,
+   "B": 7,
+   "C": 21,
+   "D": 58,
+   "E": 136,
+   "F": 16,
+   "G": 44,
+   "H": 8
+  },
+  "basses": {
+   "A": 2,
+   "B": 15,
+   "C": 18,
+   "D": 41,
+   "E": 48,
+   "F": 9,
+   "G": 24,
+   "H": 5
+  },
+  "solo_violin": {
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "E": 1,
+   "F": 23,
+   "G": 0,
+   "H": 4
+  },
+  "solo_cello": {
+   "A": 3,
+   "B": 29,
+   "C": 0,
+   "D": 0,
+   "E": 0,
+   "F": 16,
+   "G": 0,
+   "H": 16
+  },
+  "flutes": {
+   "A": 4,
+   "B": 0,
+   "C": 32,
+   "D": 92,
+   "E": 95,
+   "F": 0,
+   "G": 59,
+   "H": 0
+  },
+  "oboes": {
+   "A": 0,
+   "B": 0,
+   "C": 30,
+   "D": 64,
+   "E": 95,
+   "F": 0,
+   "G": 55,
+   "H": 0
+  },
+  "clarinets": {
+   "A": 4,
+   "B": 3,
+   "C": 30,
+   "D": 92,
+   "E": 96,
+   "F": 0,
+   "G": 65,
+   "H": 0
+  },
+  "bassoons": {
+   "A": 0,
+   "B": 0,
+   "C": 10,
+   "D": 24,
+   "E": 136,
+   "F": 0,
+   "G": 45,
+   "H": 0
+  },
+  "horns": {
+   "A": 4,
+   "B": 0,
+   "C": 37,
+   "D": 72,
+   "E": 81,
+   "F": 0,
+   "G": 79,
+   "H": 4
+  },
+  "trumpets": {
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 28,
+   "E": 157,
+   "F": 0,
+   "G": 57,
+   "H": 0
+  },
+  "trombones": {
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 14,
+   "E": 69,
+   "F": 0,
+   "G": 75,
+   "H": 0
+  },
+  "tuba": {
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 10,
+   "E": 29,
+   "F": 0,
+   "G": 22,
+   "H": 0
+  },
+  "timpani": {
+   "A": 0,
+   "B": 0,
+   "C": 4,
+   "D": 13,
+   "E": 31,
+   "F": 0,
+   "G": 21,
+   "H": 1
+  },
+  "cymbals": {
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 2,
+   "E": 8,
+   "F": 0,
+   "G": 7,
+   "H": 0
+  },
+  "bass_drum": {
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 2,
+   "E": 16,
+   "F": 0,
+   "G": 4,
+   "H": 0
+  },
+  "harp": {
+   "A": 24,
+   "B": 76,
+   "C": 143,
+   "D": 77,
+   "E": 0,
+   "F": 36,
+   "G": 266,
+   "H": 49
+  },
+  "celesta": {
+   "A": 4,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "E": 0,
+   "F": 14,
+   "G": 0,
+   "H": 4
+  },
+  "glockenspiel": {
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "E": 0,
+   "F": 0,
+   "G": 17,
+   "H": 0
+  },
+  "bells": {
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "E": 0,
+   "F": 0,
+   "G": 4,
+   "H": 1
+  },
+  "choir": {
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "E": 0,
+   "F": 36,
+   "G": 84,
+   "H": 12
+  }
+ },
+ "humanization_mean_ms": {
+  "basses": 4.42,
+  "cellos": 5.23,
+  "harp": 4.11,
+  "violins1": 5.49,
+  "violins2": 5.47,
+  "horns": 5.29,
+  "violas": 5.55,
+  "flutes": 4.6,
+  "celesta": 3.88,
+  "clarinets": 4.77,
+  "solo_cello": 4.78,
+  "bassoons": 5.22,
+  "oboes": 5.19,
+  "timpani": 3.35,
+  "trumpets": 4.98,
+  "bass_drum": 2.67,
+  "cymbals": 2.9,
+  "trombones": 4.81,
+  "tuba": 4.54,
+  "solo_violin": 6.05,
+  "choir": 6.7,
+  "glockenspiel": 2.67,
+  "bells": 6.1
+ },
+ "the_call": {
+  "violins1": {
+   "statements": 8,
+   "sections": "BCDG"
+  },
+  "harp": {
+   "statements": 5,
+   "sections": "AH"
+  },
+  "violins2": {
+   "statements": 5,
+   "sections": "CDG"
+  },
+  "horns": {
+   "statements": 11,
+   "sections": "ADEGH"
+  },
+  "violas": {
+   "statements": 2,
+   "sections": "G"
+  },
+  "flutes": {
+   "statements": 13,
+   "sections": "ACDEG"
+  },
+  "celesta": {
+   "statements": 2,
+   "sections": "AH"
+  },
+  "clarinets": {
+   "statements": 10,
+   "sections": "DEG"
+  },
+  "solo_cello": {
+   "statements": 4,
+   "sections": "ABFH"
+  },
+  "oboes": {
+   "statements": 10,
+   "sections": "CDEG"
+  },
+  "trumpets": {
+   "statements": 10,
+   "sections": "DEG"
+  },
+  "trombones": {
+   "statements": 1,
+   "sections": "E"
+  },
+  "tuba": {
+   "statements": 1,
+   "sections": "E"
+  },
+  "solo_violin": {
+   "statements": 2,
+   "sections": "FH"
+  }
+ },
+ "the_theme": {
+  "head_in_major": {
+   "violins1": "CDG",
+   "violins2": "DG",
+   "horns": "D",
+   "flutes": "DG",
+   "clarinets": "DG",
+   "solo_cello": "B",
+   "oboes": "DG",
+   "trumpets": "D",
+   "solo_violin": "F"
+  },
+  "head_in_minor": {
+   "horns": "E",
+   "flutes": "E",
+   "clarinets": "E",
+   "oboes": "E",
+   "trumpets": "E",
+   "trombones": "E"
+  },
+  "second_phrase": {
+   "violins1": "CDG",
+   "violins2": "DG",
+   "flutes": "CDG",
+   "clarinets": "DG",
+   "solo_cello": "BFH",
+   "oboes": "DG",
+   "trumpets": "G"
+  }
+ },
+ "tracks_per_section": {
+  "A": 7,
+  "B": 6,
+  "C": 12,
+  "D": 15,
+  "E": 16,
+  "F": 8,
+  "G": 20,
+  "H": 11
+ },
+ "written_dynamics_db": {
+  "strings": {
+   "A": -17.1,
+   "B": -13.8,
+   "C": -7.6,
+   "D": -9.4,
+   "E": -2.1,
+   "F": -16.5,
+   "G": -1.6,
+   "H": -15.8
+  },
+  "brass": {
+   "A": -4.5,
+   "B": null,
+   "C": -8.2,
+   "D": -5.8,
+   "E": -1.8,
+   "F": null,
+   "G": -1.9,
+   "H": -6.6
+  },
+  "choir": {
+   "A": null,
+   "B": null,
+   "C": null,
+   "D": null,
+   "E": null,
+   "F": -12.1,
+   "G": -2.0,
+   "H": -12.2
+  }
+ },
+ "length_seconds": 397.1082,
+ "bars": 134,
+ "notes": 4123,
+ "sections": [
+  {
+   "letter": "A",
+   "title": "Dawn",
+   "start_bar": 1,
+   "end_bar": 8,
+   "start_s": 0.0,
+   "end_s": 35.8889,
+   "role": "intro"
+  },
+  {
+   "letter": "B",
+   "title": "First Light",
+   "start_bar": 9,
+   "end_bar": 16,
+   "start_s": 35.8889,
+   "end_s": 66.3651,
+   "role": "theme"
+  },
+  {
+   "letter": "C",
+   "title": "Setting Out",
+   "start_bar": 17,
+   "end_bar": 32,
+   "start_s": 66.3651,
+   "end_s": 124.7651,
+   "role": "theme"
+  },
+  {
+   "letter": "D",
+   "title": "Under Sail",
+   "start_bar": 33,
+   "end_bar": 64,
+   "start_s": 124.7651,
+   "end_s": 164.1877,
+   "role": "dance"
+  },
+  {
+   "letter": "E",
+   "title": "The Storm",
+   "start_bar": 65,
+   "end_bar": 92,
+   "start_s": 164.1877,
+   "end_s": 202.6796,
+   "role": "development"
+  },
+  {
+   "letter": "F",
+   "title": "Stillness",
+   "start_bar": 93,
+   "end_bar": 102,
+   "start_s": 202.6796,
+   "end_s": 250.6796,
+   "role": "interlude"
+  },
+  {
+   "letter": "G",
+   "title": "Landfall",
+   "start_bar": 103,
+   "end_bar": 126,
+   "start_s": 250.6796,
+   "end_s": 353.7418,
+   "role": "climax"
+  },
+  {
+   "letter": "H",
+   "title": "The Far Shore",
+   "start_bar": 127,
+   "end_bar": 134,
+   "start_s": 353.7418,
+   "end_s": 397.1082,
+   "role": "outro"
+  }
+ ],
+ "ok": true
+}

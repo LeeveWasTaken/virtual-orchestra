@@ -1,0 +1,4524 @@
+{
+ "name": "guitars",
+ "failures": 0,
+ "ids": {
+  "guitar_electric": {
+   "name": "guitar_electric",
+   "failures": 0,
+   "rows": [
+    {
+     "check": "calibration.json was measured with this code",
+     "value": "91a2f9212c71feef",
+     "ok": true,
+     "limit": "91a2f9212c71feef",
+     "info": "run guitars_calibrate.py after changing guitars_takes.py or guitars_iowa.py"
+    },
+    {
+     "check": "pitch sustain E2",
+     "value": -1.3,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch sustain A2",
+     "value": -0.48,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch sustain D3",
+     "value": -0.23,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch sustain G3",
+     "value": -0.61,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch sustain C4",
+     "value": -0.64,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch sustain F4",
+     "value": -0.23,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch sustain A#4",
+     "value": -0.16,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch sustain D#5",
+     "value": -0.11,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch sustain G#5",
+     "value": -0.01,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch sustain C#6",
+     "value": 0.21,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch sustain D6",
+     "value": 0.3,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch staccato E2",
+     "value": -1.14,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch staccato A2",
+     "value": -1.19,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch staccato D3",
+     "value": -0.84,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch staccato G3",
+     "value": -1.41,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch staccato C4",
+     "value": -1.01,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch staccato F4",
+     "value": -0.24,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch staccato A#4",
+     "value": -0.26,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch staccato D#5",
+     "value": -0.23,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch staccato G#5",
+     "value": -0.3,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch staccato C#6",
+     "value": -0.21,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch staccato D6",
+     "value": -0.25,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch mute E2",
+     "value": -0.75,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch mute A2",
+     "value": -0.23,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch mute D3",
+     "value": -0.17,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch mute G3",
+     "value": -0.42,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch mute C4",
+     "value": -0.09,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch mute F4",
+     "value": 0.05,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch mute A#4",
+     "value": 0.15,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch mute D#5",
+     "value": -0.27,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch mute G#5",
+     "value": 0.27,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch mute C#6",
+     "value": 0.6,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch mute D6",
+     "value": 0.1,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch worst |cents|",
+     "value": 1.41,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "loudness spread sustain",
+     "value": 0.0,
+     "ok": true,
+     "limit": "<= 3.0 dB",
+     "info": "min A#2 -20.1 / max E4 -20.1"
+    },
+    {
+     "check": "reference level sustain vel96",
+     "value": -20.11,
+     "ok": true,
+     "limit": "-20.0+-2.0 LUFS(M max)",
+     "info": ""
+    },
+    {
+     "check": "dynamic range vel30->vel120",
+     "value": 15.07,
+     "ok": true,
+     "limit": ">= 12.0 dB",
+     "info": ""
+    },
+    {
+     "check": "peak ff (max polyphony)",
+     "value": -4.74,
+     "ok": true,
+     "limit": "< -1 dBFS",
+     "info": ""
+    },
+    {
+     "check": "true peak ff",
+     "value": -4.71,
+     "ok": true,
+     "limit": "< -0.5 dBTP",
+     "info": ""
+    },
+    {
+     "check": "peak ff single note",
+     "value": -8.35,
+     "ok": true,
+     "limit": "<= -3 dBFS",
+     "info": ""
+    },
+    {
+     "check": "DC offset",
+     "value": 1.9884993145599578e-06,
+     "ok": true,
+     "limit": "< 1e-3 (-60 dBFS)",
+     "info": ""
+    },
+    {
+     "check": "click at note-off sustain",
+     "value": 0.06,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "onset HF score sustain",
+     "value": -40.87,
+     "ok": null,
+     "limit": "",
+     "info": "a natural attack scores high; a click is a spike"
+    },
+    {
+     "check": "click at note-off legato",
+     "value": 0.06,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "click at note-off staccato",
+     "value": 0.0,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "click at note-off mute",
+     "value": -0.0,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "click at legato junction t=1.0",
+     "value": -0.17,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "click at legato junction t=1.8",
+     "value": 8.26,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "release sustain: tail reaches silence",
+     "value": -200.0,
+     "ok": true,
+     "limit": "end < -70 dBFS",
+     "info": ""
+    },
+    {
+     "check": "release sustain: no re-swell",
+     "value": 0.0,
+     "ok": true,
+     "limit": "rise < 4 dB",
+     "info": ""
+    },
+    {
+     "check": "release sustain: t60 (s)",
+     "value": 0.2,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "deterministic (same seed, same samples)",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "out-of-range note rejected",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": ""
+    },
+    {
+     "check": "pitch sustain every semitone x 3 dynamics (141 notes, worst)",
+     "value": -2.69,
+     "ok": true,
+     "limit": "|c|<=5",
+     "info": "A#5 vel 36 electric/ord/b6_p_rr1"
+    },
+    {
+     "check": "pitch staccato every 2nd semitone (worst)",
+     "value": 0.63,
+     "ok": true,
+     "limit": "|c|<=5",
+     "info": "G#3"
+    },
+    {
+     "check": "pitch mute every 2nd semitone (worst)",
+     "value": -2.72,
+     "ok": true,
+     "limit": "|c|<=5",
+     "info": "F#2"
+    },
+    {
+     "check": "pitch legato every 2nd semitone (worst)",
+     "value": -3.43,
+     "ok": true,
+     "limit": "|c|<=5",
+     "info": "D5"
+    },
+    {
+     "check": "reference level vel 96, every semitone (median)",
+     "value": -20.0,
+     "ok": true,
+     "limit": "-20+-0.5 LUFS",
+     "info": ""
+    },
+    {
+     "check": "loudness vel 96, every semitone: spread",
+     "value": 0.0,
+     "ok": true,
+     "limit": "<= 1.5 dB",
+     "info": "min F#2 max C#5"
+    },
+    {
+     "check": "loudness rises with velocity: smallest step",
+     "value": 0.44,
+     "ok": true,
+     "limit": "> +0.1 dB",
+     "info": "8:-38.0 20:-35.6 32:-33.1 44:-30.6 56:-28.2 68:-25.7 80:-23.3 96:-20.0 104:-19.5 112:-19.0 120:-18.5 127:-18.0"
+    },
+    {
+     "check": "dynamic range vel 20 -> 120",
+     "value": 17.07,
+     "ok": true,
+     "limit": ">= 12 dB",
+     "info": ""
+    },
+    {
+     "check": "colour brightens with velocity (vel 20 -> 120)",
+     "value": 7.13,
+     "ok": true,
+     "limit": ">= 5.0 dB",
+     "info": "8:-15.3 20:-14.6 32:-13.7 44:-12.8 56:-12.0 68:-11.2 80:-10.4 96:-8.7 104:-8.3 112:-7.9 120:-7.5 127:-7.3"
+    },
+    {
+     "check": "colour against velocity: largest step down",
+     "value": 0.23,
+     "ok": true,
+     "limit": ">= -1.5 dB",
+     "info": ""
+    },
+    {
+     "check": "velocity 8: loudness (LUFS M max) / brightness (dB)",
+     "value": -38.02,
+     "ok": null,
+     "limit": "",
+     "info": "-15.32"
+    },
+    {
+     "check": "velocity 20: loudness (LUFS M max) / brightness (dB)",
+     "value": -35.56,
+     "ok": null,
+     "limit": "",
+     "info": "-14.63"
+    },
+    {
+     "check": "velocity 32: loudness (LUFS M max) / brightness (dB)",
+     "value": -33.1,
+     "ok": null,
+     "limit": "",
+     "info": "-13.74"
+    },
+    {
+     "check": "velocity 44: loudness (LUFS M max) / brightness (dB)",
+     "value": -30.65,
+     "ok": null,
+     "limit": "",
+     "info": "-12.82"
+    },
+    {
+     "check": "velocity 56: loudness (LUFS M max) / brightness (dB)",
+     "value": -28.19,
+     "ok": null,
+     "limit": "",
+     "info": "-12.01"
+    },
+    {
+     "check": "velocity 68: loudness (LUFS M max) / brightness (dB)",
+     "value": -25.73,
+     "ok": null,
+     "limit": "",
+     "info": "-11.23"
+    },
+    {
+     "check": "velocity 80: loudness (LUFS M max) / brightness (dB)",
+     "value": -23.28,
+     "ok": null,
+     "limit": "",
+     "info": "-10.43"
+    },
+    {
+     "check": "velocity 96: loudness (LUFS M max) / brightness (dB)",
+     "value": -20.0,
+     "ok": null,
+     "limit": "",
+     "info": "-8.69"
+    },
+    {
+     "check": "velocity 104: loudness (LUFS M max) / brightness (dB)",
+     "value": -19.5,
+     "ok": null,
+     "limit": "",
+     "info": "-8.29"
+    },
+    {
+     "check": "velocity 112: loudness (LUFS M max) / brightness (dB)",
+     "value": -18.99,
+     "ok": null,
+     "limit": "",
+     "info": "-7.89"
+    },
+    {
+     "check": "velocity 120: loudness (LUFS M max) / brightness (dB)",
+     "value": -18.49,
+     "ok": null,
+     "limit": "",
+     "info": "-7.50"
+    },
+    {
+     "check": "velocity 127: loudness (LUFS M max) / brightness (dB)",
+     "value": -18.05,
+     "ok": null,
+     "limit": "",
+     "info": "-7.26"
+    },
+    {
+     "check": "loudness across a layer border (1.2 velocity steps apart), worst",
+     "value": 0.25,
+     "ok": true,
+     "limit": "<= 0.6 dB",
+     "info": ""
+    },
+    {
+     "check": "colour across a layer border (mean over every 3rd semitone), largest",
+     "value": 0.82,
+     "ok": true,
+     "limit": "|step| <= 2 dB",
+     "info": "borders -0.2 +0.8; the recorded layers are +3.1 +2.7 dB apart"
+    },
+    {
+     "check": "peak of a single note at velocity 127, every 5th semitone",
+     "value": -5.24,
+     "ok": true,
+     "limit": "<= -3 dBFS",
+     "info": ""
+    },
+    {
+     "check": "a stopped note is gone 0.3 s after its end (A2)",
+     "value": 111.6,
+     "ok": true,
+     "limit": ">= 40 dB down",
+     "info": ""
+    },
+    {
+     "check": "params.ring: the note rings on past its end (A2)",
+     "value": 3.0,
+     "ok": true,
+     "limit": "<= 8 dB down",
+     "info": ""
+    },
+    {
+     "check": "natural decay of A2 at velocity 96: seconds to -20 dB / -40 dB",
+     "value": 3.82,
+     "ok": null,
+     "limit": "",
+     "info": "5.14"
+    },
+    {
+     "check": "a stopped note is gone 0.3 s after its end (D#4)",
+     "value": 268.2,
+     "ok": true,
+     "limit": ">= 40 dB down",
+     "info": ""
+    },
+    {
+     "check": "params.ring: the note rings on past its end (D#4)",
+     "value": 2.9,
+     "ok": true,
+     "limit": "<= 8 dB down",
+     "info": ""
+    },
+    {
+     "check": "natural decay of D#4 at velocity 96: seconds to -20 dB / -40 dB",
+     "value": 2.06,
+     "ok": null,
+     "limit": "",
+     "info": "4.9"
+    },
+    {
+     "check": "a string plucked again: the note it held ends",
+     "value": 274.4,
+     "ok": true,
+     "limit": ">= 40 dB down within 30 ms",
+     "info": "string 6"
+    },
+    {
+     "check": "a pluck on another string leaves the ringing note alone",
+     "value": 1.5,
+     "ok": true,
+     "limit": "<= 6 dB down",
+     "info": ""
+    },
+    {
+     "check": "repeated notes: no take twice in a row",
+     "value": 3,
+     "ok": true,
+     "limit": "4 strokes",
+     "info": "eb5_mf_rr1 eb5_mf_rr2 eb5_mf_rr3 eb5_mf_rr4"
+    },
+    {
+     "check": "repeated notes: waveforms differ (largest correlation of neighbours)",
+     "value": 0.301,
+     "ok": true,
+     "limit": "< 0.99",
+     "info": ""
+    },
+    {
+     "check": "repeated notes: level spread",
+     "value": 0.71,
+     "ok": true,
+     "limit": "<= 1.5 dB",
+     "info": ""
+    },
+    {
+     "check": "strum down: order of the strings",
+     "value": "6 5 4 3 2 1",
+     "ok": true,
+     "limit": "6 5 4 3 2 1",
+     "info": ""
+    },
+    {
+     "check": "strum down: time between strings (plan, ms)",
+     "value": 12.95,
+     "ok": true,
+     "limit": "12 ms +-25 % each",
+     "info": "11.0 14.9 10.9 13.7 14.2"
+    },
+    {
+     "check": "strum down: the first string is on the written time",
+     "value": 0.5,
+     "ok": true,
+     "limit": "0.5 s",
+     "info": ""
+    },
+    {
+     "check": "strum down: the audio follows the plan (each string sounds within)",
+     "value": 1.94,
+     "ok": true,
+     "limit": "0..5 ms after its time",
+     "info": "plain gaps 12.0 12.0 12.0 12.0 12.0 ms"
+    },
+    {
+     "check": "strum up: order of the strings",
+     "value": "1 2 3 4 5 6",
+     "ok": true,
+     "limit": "1 2 3 4 5 6",
+     "info": ""
+    },
+    {
+     "check": "strum up: time between strings (plan, ms)",
+     "value": 12.95,
+     "ok": true,
+     "limit": "12 ms +-25 % each",
+     "info": "11.0 14.9 10.9 13.7 14.2"
+    },
+    {
+     "check": "strum up: the first string is on the written time",
+     "value": 0.5,
+     "ok": true,
+     "limit": "0.5 s",
+     "info": ""
+    },
+    {
+     "check": "strum up: the audio follows the plan (each string sounds within)",
+     "value": 3.69,
+     "ok": true,
+     "limit": "0..5 ms after its time",
+     "info": "plain gaps 12.0 12.0 12.0 12.0 12.0 ms"
+    },
+    {
+     "check": "strum: a loud strum is quicker than a soft one (ms across six strings)",
+     "value": 40.1,
+     "ok": true,
+     "limit": "< soft",
+     "info": "soft 91.1 ms"
+    },
+    {
+     "check": "strum: seeded (same seed same samples, another seed another strum)",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "a chord without strum is plucked together (ms across the strings)",
+     "value": 2.67,
+     "ok": true,
+     "limit": "<= 4 ms",
+     "info": ""
+    },
+    {
+     "check": "limiter idle on a six-string strum at velocity 96",
+     "value": 0.0,
+     "ok": true,
+     "limit": "<= 0.5 dB",
+     "info": "peak -8.1 dBFS, -16.5 LUFS"
+    },
+    {
+     "check": "six-string strum at velocity 127: true peak",
+     "value": -6.78,
+     "ok": true,
+     "limit": "< -0.5 dBTP",
+     "info": "limiter 0.0 dB"
+    },
+    {
+     "check": "legato: hammer-on and pull-off stay on the string of the note before",
+     "value": "3 3 3",
+     "ok": true,
+     "limit": "one string, slurred",
+     "info": ""
+    },
+    {
+     "check": "legato: a hammer-on has less pluck noise than a pluck (HF in the first 12 ms)",
+     "value": -14.5,
+     "ok": true,
+     "limit": "<= -3 dB",
+     "info": "hammer -34.3 dB, pluck -19.8 dB; take electric/hammer/b4_rr1"
+    },
+    {
+     "check": "legato: a hammer-on is softer than a pluck at the same velocity",
+     "value": -2.05,
+     "ok": true,
+     "limit": "-5..-0.5 dB",
+     "info": ""
+    },
+    {
+     "check": "legato beyond a hand's reach on the string is plucked",
+     "value": -1,
+     "ok": true,
+     "limit": "-1 (no slur)",
+     "info": ""
+    },
+    {
+     "check": "staccato B2: 30 dB down after (s)",
+     "value": 0.21,
+     "ok": true,
+     "limit": "0.08..0.45 s",
+     "info": ""
+    },
+    {
+     "check": "mute B2: 30 dB down after (s)",
+     "value": 0.19,
+     "ok": true,
+     "limit": "0.05..0.5 s, before sustain",
+     "info": "sustain None"
+    },
+    {
+     "check": "mute B2: darker than the open note",
+     "value": -3.58,
+     "ok": true,
+     "limit": "<= -2 dB",
+     "info": ""
+    },
+    {
+     "check": "staccato D#4: 30 dB down after (s)",
+     "value": 0.19,
+     "ok": true,
+     "limit": "0.08..0.45 s",
+     "info": ""
+    },
+    {
+     "check": "mute D#4: 30 dB down after (s)",
+     "value": 0.11,
+     "ok": true,
+     "limit": "0.05..0.5 s, before sustain",
+     "info": "sustain None"
+    },
+    {
+     "check": "mute D#4: darker than the open note",
+     "value": -3.32,
+     "ok": true,
+     "limit": "<= -2 dB",
+     "info": ""
+    },
+    {
+     "check": "staccato G5: 30 dB down after (s)",
+     "value": 0.18,
+     "ok": true,
+     "limit": "0.08..0.45 s",
+     "info": ""
+    },
+    {
+     "check": "mute G5: 30 dB down after (s)",
+     "value": 0.08,
+     "ok": true,
+     "limit": "0.05..0.5 s, before sustain",
+     "info": "sustain None"
+    },
+    {
+     "check": "mute G5: darker than the open note",
+     "value": -2.83,
+     "ok": true,
+     "limit": "<= -2 dB",
+     "info": ""
+    },
+    {
+     "check": "hiss above 5 kHz under a soft note (velocity 24, 1-2 s in), worst",
+     "value": -80.6,
+     "ok": true,
+     "limit": "<= -78 dBFS",
+     "info": "F#4 electric/ord/gb5_p_rr1"
+    },
+    {
+     "check": "rejected: below the range",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": "guitar_electric: pitch 39 outside sustain range 40..86 at t=0.00"
+    },
+    {
+     "check": "rejected: above the range",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": "guitar_electric: pitch 87 outside sustain range 40..86 at t=0.00"
+    },
+    {
+     "check": "rejected: seven notes at once",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": "guitar_electric: 7 simultaneous notes at t=0.00 (max 6)"
+    },
+    {
+     "check": "rejected: two notes that only the low E string has, together",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": "guitar_electric: E2 at t=0.00: chord (40, 42) needs one string twice"
+    },
+    {
+     "check": "rejected: a note on a string that still holds another",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": "guitar_electric: G2 at t=0.50: needs string 6, which still holds pitch 41 until t=2.00"
+    },
+    {
+     "check": "rejected: a chord that needs a stretch of 8 frets",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": "guitar_electric: F2 at t=0.00: chord needs a stretch of 8 frets (max 5)"
+    },
+    {
+     "check": "rejected: params.string that cannot play the pitch",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": "guitar_electric: E2 at t=0.00: pitch 40 is not on string 1"
+    },
+    {
+     "check": "rejected: params.strum that is no direction",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": "guitar_electric: params.strum 'sideways' is neither 'down' nor 'up' at t=0.00"
+    },
+    {
+     "check": "playable: an open E major chord over six strings",
+     "value": true,
+     "ok": true,
+     "limit": "renders",
+     "info": ""
+    },
+    {
+     "check": "playable: a barre chord (F major, first fret)",
+     "value": true,
+     "ok": true,
+     "limit": "renders",
+     "info": ""
+    },
+    {
+     "check": "playable: a melody over a ringing bass note",
+     "value": true,
+     "ok": true,
+     "limit": "renders",
+     "info": ""
+    },
+    {
+     "check": "playable: the same note twice in a row, the first still held",
+     "value": true,
+     "ok": true,
+     "limit": "renders",
+     "info": ""
+    },
+    {
+     "check": "problems() names the string conflict",
+     "value": 1,
+     "ok": true,
+     "limit": "1 message",
+     "info": "guitar_electric: G2 at t=0.50: needs string 6, which still holds pitch 41 until t=2.00"
+    },
+    {
+     "check": "phrase: clicks away from plucks and stops",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": "[]"
+    },
+    {
+     "check": "phrase: the render ends silent",
+     "value": -240.0,
+     "ok": true,
+     "limit": "< -70 dBFS",
+     "info": "52 notes, limiter 0.00 dB"
+    },
+    {
+     "check": "phrase: click score at every note stop (worst)",
+     "value": -0.47,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "deterministic (the phrase, same seed, same samples)",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "another seed, another performance",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "render speed: phrase seconds per second of audio (takes loaded)",
+     "value": 0.007,
+     "ok": null,
+     "limit": "",
+     "info": "52 notes in 0.08 s"
+    }
+   ]
+  },
+  "guitar_acoustic": {
+   "name": "guitar_acoustic",
+   "failures": 0,
+   "rows": [
+    {
+     "check": "calibration.json was measured with this code",
+     "value": "91a2f9212c71feef",
+     "ok": true,
+     "limit": "91a2f9212c71feef",
+     "info": "run guitars_calibrate.py after changing guitars_takes.py or guitars_iowa.py"
+    },
+    {
+     "check": "pitch sustain E2",
+     "value": -0.73,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch sustain A2",
+     "value": -1.31,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch sustain D3",
+     "value": -0.2,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch sustain G3",
+     "value": -0.03,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch sustain C4",
+     "value": -0.07,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch sustain F4",
+     "value": -0.39,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch sustain A#4",
+     "value": -0.29,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch sustain D#5",
+     "value": -0.27,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch sustain G#5",
+     "value": 0.08,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch sustain C6",
+     "value": -0.02,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch staccato E2",
+     "value": 0.37,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch staccato A2",
+     "value": -0.96,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch staccato D3",
+     "value": -0.45,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch staccato G3",
+     "value": -0.93,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch staccato C4",
+     "value": 0.36,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch staccato F4",
+     "value": -0.03,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch staccato A#4",
+     "value": -0.64,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch staccato D#5",
+     "value": 0.04,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch staccato G#5",
+     "value": -0.19,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch staccato C6",
+     "value": -0.1,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch mute E2",
+     "value": 0.21,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch mute A2",
+     "value": -1.16,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch mute D3",
+     "value": 0.05,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch mute G3",
+     "value": -0.38,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch mute C4",
+     "value": -0.04,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch mute F4",
+     "value": -0.05,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch mute A#4",
+     "value": -0.05,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch mute D#5",
+     "value": 0.11,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch mute G#5",
+     "value": 0.12,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch mute C6",
+     "value": 0.17,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch worst |cents|",
+     "value": 1.31,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "loudness spread sustain",
+     "value": 0.0,
+     "ok": true,
+     "limit": "<= 3.0 dB",
+     "info": "min G4 -20.1 / max C#5 -20.1"
+    },
+    {
+     "check": "reference level sustain vel96",
+     "value": -20.11,
+     "ok": true,
+     "limit": "-20.0+-2.0 LUFS(M max)",
+     "info": ""
+    },
+    {
+     "check": "dynamic range vel30->vel120",
+     "value": 15.07,
+     "ok": true,
+     "limit": ">= 12.0 dB",
+     "info": ""
+    },
+    {
+     "check": "peak ff (max polyphony)",
+     "value": -1.5,
+     "ok": true,
+     "limit": "< -1 dBFS",
+     "info": ""
+    },
+    {
+     "check": "true peak ff",
+     "value": -1.49,
+     "ok": true,
+     "limit": "< -0.5 dBTP",
+     "info": ""
+    },
+    {
+     "check": "peak ff single note",
+     "value": -4.01,
+     "ok": true,
+     "limit": "<= -3 dBFS",
+     "info": ""
+    },
+    {
+     "check": "DC offset",
+     "value": 1.531040542322005e-05,
+     "ok": true,
+     "limit": "< 1e-3 (-60 dBFS)",
+     "info": ""
+    },
+    {
+     "check": "click at note-off sustain",
+     "value": -0.19,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "onset HF score sustain",
+     "value": -4.91,
+     "ok": null,
+     "limit": "",
+     "info": "a natural attack scores high; a click is a spike"
+    },
+    {
+     "check": "click at note-off legato",
+     "value": -0.19,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "click at note-off staccato",
+     "value": 0.0,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "click at note-off mute",
+     "value": -0.0,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "click at note-off dead",
+     "value": 0.0,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "click at legato junction t=1.0",
+     "value": -19.48,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "click at legato junction t=1.8",
+     "value": -25.58,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "release sustain: tail reaches silence",
+     "value": -200.0,
+     "ok": true,
+     "limit": "end < -70 dBFS",
+     "info": ""
+    },
+    {
+     "check": "release sustain: no re-swell",
+     "value": 0.0,
+     "ok": true,
+     "limit": "rise < 4 dB",
+     "info": ""
+    },
+    {
+     "check": "release sustain: t60 (s)",
+     "value": 0.2,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "deterministic (same seed, same samples)",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "out-of-range note rejected",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": ""
+    },
+    {
+     "check": "pitch sustain every semitone x 3 dynamics (135 notes, worst)",
+     "value": 2.36,
+     "ok": true,
+     "limit": "|c|<=5",
+     "info": "G#2 vel 118 acoustic/ord/a2_vl4_rr3"
+    },
+    {
+     "check": "pitch staccato every 2nd semitone (worst)",
+     "value": -0.91,
+     "ok": true,
+     "limit": "|c|<=5",
+     "info": "C5"
+    },
+    {
+     "check": "pitch mute every 2nd semitone (worst)",
+     "value": -2.07,
+     "ok": true,
+     "limit": "|c|<=5",
+     "info": "E2"
+    },
+    {
+     "check": "pitch legato every 2nd semitone (worst)",
+     "value": 2.01,
+     "ok": true,
+     "limit": "|c|<=5",
+     "info": "G#2"
+    },
+    {
+     "check": "reference level vel 96, every semitone (median)",
+     "value": -20.0,
+     "ok": true,
+     "limit": "-20+-0.5 LUFS",
+     "info": ""
+    },
+    {
+     "check": "loudness vel 96, every semitone: spread",
+     "value": 0.0,
+     "ok": true,
+     "limit": "<= 1.5 dB",
+     "info": "min G3 max D5"
+    },
+    {
+     "check": "loudness rises with velocity: smallest step",
+     "value": 0.37,
+     "ok": true,
+     "limit": "> +0.1 dB",
+     "info": "8:-38.0 20:-35.6 32:-33.1 44:-30.6 56:-28.2 68:-25.7 80:-23.3 96:-20.0 104:-19.5 112:-19.1 120:-18.6 127:-18.2"
+    },
+    {
+     "check": "dynamic range vel 20 -> 120",
+     "value": 16.94,
+     "ok": true,
+     "limit": ">= 12 dB",
+     "info": ""
+    },
+    {
+     "check": "colour brightens with velocity (vel 20 -> 120)",
+     "value": 7.97,
+     "ok": true,
+     "limit": ">= 5.0 dB",
+     "info": "8:-13.0 20:-11.7 32:-10.3 44:-7.3 56:-6.3 68:-5.6 80:-4.9 96:-4.3 104:-4.3 112:-4.0 120:-3.7 127:-3.5"
+    },
+    {
+     "check": "colour against velocity: largest step down",
+     "value": 0.04,
+     "ok": true,
+     "limit": ">= -1.5 dB",
+     "info": ""
+    },
+    {
+     "check": "velocity 8: loudness (LUFS M max) / brightness (dB)",
+     "value": -38.02,
+     "ok": null,
+     "limit": "",
+     "info": "-13.03"
+    },
+    {
+     "check": "velocity 20: loudness (LUFS M max) / brightness (dB)",
+     "value": -35.56,
+     "ok": null,
+     "limit": "",
+     "info": "-11.72"
+    },
+    {
+     "check": "velocity 32: loudness (LUFS M max) / brightness (dB)",
+     "value": -33.1,
+     "ok": null,
+     "limit": "",
+     "info": "-10.34"
+    },
+    {
+     "check": "velocity 44: loudness (LUFS M max) / brightness (dB)",
+     "value": -30.65,
+     "ok": null,
+     "limit": "",
+     "info": "-7.27"
+    },
+    {
+     "check": "velocity 56: loudness (LUFS M max) / brightness (dB)",
+     "value": -28.19,
+     "ok": null,
+     "limit": "",
+     "info": "-6.26"
+    },
+    {
+     "check": "velocity 68: loudness (LUFS M max) / brightness (dB)",
+     "value": -25.73,
+     "ok": null,
+     "limit": "",
+     "info": "-5.58"
+    },
+    {
+     "check": "velocity 80: loudness (LUFS M max) / brightness (dB)",
+     "value": -23.28,
+     "ok": null,
+     "limit": "",
+     "info": "-4.87"
+    },
+    {
+     "check": "velocity 96: loudness (LUFS M max) / brightness (dB)",
+     "value": -20.0,
+     "ok": null,
+     "limit": "",
+     "info": "-4.31"
+    },
+    {
+     "check": "velocity 104: loudness (LUFS M max) / brightness (dB)",
+     "value": -19.5,
+     "ok": null,
+     "limit": "",
+     "info": "-4.28"
+    },
+    {
+     "check": "velocity 112: loudness (LUFS M max) / brightness (dB)",
+     "value": -19.05,
+     "ok": null,
+     "limit": "",
+     "info": "-4.01"
+    },
+    {
+     "check": "velocity 120: loudness (LUFS M max) / brightness (dB)",
+     "value": -18.62,
+     "ok": null,
+     "limit": "",
+     "info": "-3.75"
+    },
+    {
+     "check": "velocity 127: loudness (LUFS M max) / brightness (dB)",
+     "value": -18.24,
+     "ok": null,
+     "limit": "",
+     "info": "-3.51"
+    },
+    {
+     "check": "loudness across a layer border (1.2 velocity steps apart), worst",
+     "value": 0.25,
+     "ok": true,
+     "limit": "<= 0.6 dB",
+     "info": ""
+    },
+    {
+     "check": "colour across a layer border (mean over every 3rd semitone), largest",
+     "value": 0.8,
+     "ok": true,
+     "limit": "|step| <= 2 dB",
+     "info": "borders +0.5 +0.7 +0.8; the recorded layers are +3.5 +4.0 +2.4 dB apart"
+    },
+    {
+     "check": "peak of a single note at velocity 127, every 5th semitone",
+     "value": -3.3,
+     "ok": true,
+     "limit": "<= -3 dBFS",
+     "info": ""
+    },
+    {
+     "check": "a stopped note is gone 0.3 s after its end (A2)",
+     "value": 111.9,
+     "ok": true,
+     "limit": ">= 40 dB down",
+     "info": ""
+    },
+    {
+     "check": "params.ring: the note rings on past its end (A2)",
+     "value": 3.5,
+     "ok": true,
+     "limit": "<= 8 dB down",
+     "info": ""
+    },
+    {
+     "check": "natural decay of A2 at velocity 96: seconds to -20 dB / -40 dB",
+     "value": 0.65,
+     "ok": null,
+     "limit": "",
+     "info": "2.82"
+    },
+    {
+     "check": "a stopped note is gone 0.3 s after its end (D4)",
+     "value": 262.3,
+     "ok": true,
+     "limit": ">= 40 dB down",
+     "info": ""
+    },
+    {
+     "check": "params.ring: the note rings on past its end (D4)",
+     "value": 4.9,
+     "ok": true,
+     "limit": "<= 8 dB down",
+     "info": ""
+    },
+    {
+     "check": "natural decay of D4 at velocity 96: seconds to -20 dB / -40 dB",
+     "value": 1.08,
+     "ok": null,
+     "limit": "",
+     "info": "2.61"
+    },
+    {
+     "check": "a string plucked again: the note it held ends",
+     "value": 272.8,
+     "ok": true,
+     "limit": ">= 40 dB down within 30 ms",
+     "info": "string 6"
+    },
+    {
+     "check": "a pluck on another string leaves the ringing note alone",
+     "value": 2.7,
+     "ok": true,
+     "limit": "<= 6 dB down",
+     "info": ""
+    },
+    {
+     "check": "repeated notes: no take twice in a row",
+     "value": 3,
+     "ok": true,
+     "limit": "4 strokes",
+     "info": "eb4_vl3_rr1 eb4_vl3_rr2 eb4_vl3_rr3 eb4_vl3_rr4"
+    },
+    {
+     "check": "repeated notes: waveforms differ (largest correlation of neighbours)",
+     "value": 0.976,
+     "ok": true,
+     "limit": "< 0.99",
+     "info": ""
+    },
+    {
+     "check": "repeated notes: level spread",
+     "value": 0.73,
+     "ok": true,
+     "limit": "<= 1.5 dB",
+     "info": ""
+    },
+    {
+     "check": "strum down: order of the strings",
+     "value": "6 5 4 3 2 1",
+     "ok": true,
+     "limit": "6 5 4 3 2 1",
+     "info": ""
+    },
+    {
+     "check": "strum down: time between strings (plan, ms)",
+     "value": 12.95,
+     "ok": true,
+     "limit": "12 ms +-25 % each",
+     "info": "11.0 14.9 10.9 13.7 14.2"
+    },
+    {
+     "check": "strum down: the first string is on the written time",
+     "value": 0.5,
+     "ok": true,
+     "limit": "0.5 s",
+     "info": ""
+    },
+    {
+     "check": "strum down: the audio follows the plan (each string sounds within)",
+     "value": 0.62,
+     "ok": true,
+     "limit": "0..5 ms after its time",
+     "info": "plain gaps 12.0 12.0 12.0 12.0 12.0 ms"
+    },
+    {
+     "check": "strum up: order of the strings",
+     "value": "1 2 3 4 5 6",
+     "ok": true,
+     "limit": "1 2 3 4 5 6",
+     "info": ""
+    },
+    {
+     "check": "strum up: time between strings (plan, ms)",
+     "value": 12.95,
+     "ok": true,
+     "limit": "12 ms +-25 % each",
+     "info": "11.0 14.9 10.9 13.7 14.2"
+    },
+    {
+     "check": "strum up: the first string is on the written time",
+     "value": 0.5,
+     "ok": true,
+     "limit": "0.5 s",
+     "info": ""
+    },
+    {
+     "check": "strum up: the audio follows the plan (each string sounds within)",
+     "value": 0.4,
+     "ok": true,
+     "limit": "0..5 ms after its time",
+     "info": "plain gaps 12.0 12.0 12.0 12.0 12.0 ms"
+    },
+    {
+     "check": "strum: a loud strum is quicker than a soft one (ms across six strings)",
+     "value": 40.1,
+     "ok": true,
+     "limit": "< soft",
+     "info": "soft 91.1 ms"
+    },
+    {
+     "check": "strum: seeded (same seed same samples, another seed another strum)",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "a chord without strum is plucked together (ms across the strings)",
+     "value": 2.67,
+     "ok": true,
+     "limit": "<= 4 ms",
+     "info": ""
+    },
+    {
+     "check": "limiter idle on a six-string strum at velocity 96",
+     "value": 0.0,
+     "ok": true,
+     "limit": "<= 0.5 dB",
+     "info": "peak -6.4 dBFS, -17.0 LUFS"
+    },
+    {
+     "check": "six-string strum at velocity 127: true peak",
+     "value": -2.3,
+     "ok": true,
+     "limit": "< -0.5 dBTP",
+     "info": "limiter 0.0 dB"
+    },
+    {
+     "check": "legato: hammer-on and pull-off stay on the string of the note before",
+     "value": "3 3 3",
+     "ok": true,
+     "limit": "one string, slurred",
+     "info": ""
+    },
+    {
+     "check": "legato: a hammer-on has less pluck noise than a pluck (HF in the first 12 ms)",
+     "value": -21.5,
+     "ok": true,
+     "limit": "<= -3 dB",
+     "info": "hammer -30.5 dB, pluck -9.0 dB; take acoustic/ord/c4_vl3_rr1"
+    },
+    {
+     "check": "legato: a hammer-on is softer than a pluck at the same velocity",
+     "value": -2.01,
+     "ok": true,
+     "limit": "-5..-0.5 dB",
+     "info": ""
+    },
+    {
+     "check": "legato beyond a hand's reach on the string is plucked",
+     "value": -1,
+     "ok": true,
+     "limit": "-1 (no slur)",
+     "info": ""
+    },
+    {
+     "check": "staccato B2: 30 dB down after (s)",
+     "value": 0.19,
+     "ok": true,
+     "limit": "0.08..0.45 s",
+     "info": ""
+    },
+    {
+     "check": "mute B2: 30 dB down after (s)",
+     "value": 0.15,
+     "ok": true,
+     "limit": "0.05..0.5 s, before sustain",
+     "info": "sustain None"
+    },
+    {
+     "check": "mute B2: darker than the open note",
+     "value": -2.17,
+     "ok": true,
+     "limit": "<= -2 dB",
+     "info": ""
+    },
+    {
+     "check": "staccato D4: 30 dB down after (s)",
+     "value": 0.18,
+     "ok": true,
+     "limit": "0.08..0.45 s",
+     "info": ""
+    },
+    {
+     "check": "mute D4: 30 dB down after (s)",
+     "value": 0.09,
+     "ok": true,
+     "limit": "0.05..0.5 s, before sustain",
+     "info": "sustain None"
+    },
+    {
+     "check": "mute D4: darker than the open note",
+     "value": -3.03,
+     "ok": true,
+     "limit": "<= -2 dB",
+     "info": ""
+    },
+    {
+     "check": "staccato F5: 30 dB down after (s)",
+     "value": 0.17,
+     "ok": true,
+     "limit": "0.08..0.45 s",
+     "info": ""
+    },
+    {
+     "check": "mute F5: 30 dB down after (s)",
+     "value": 0.08,
+     "ok": true,
+     "limit": "0.05..0.5 s, before sustain",
+     "info": "sustain None"
+    },
+    {
+     "check": "mute F5: darker than the open note",
+     "value": -3.46,
+     "ok": true,
+     "limit": "<= -2 dB",
+     "info": ""
+    },
+    {
+     "check": "dead stroke on string 6: 30 dB down after (s)",
+     "value": 0.12,
+     "ok": true,
+     "limit": "<= 0.25 s",
+     "info": "acoustic/dead/s6_rr1"
+    },
+    {
+     "check": "dead stroke on string 5: 30 dB down after (s)",
+     "value": 0.22,
+     "ok": true,
+     "limit": "<= 0.25 s",
+     "info": "acoustic/dead/s5_rr1"
+    },
+    {
+     "check": "dead stroke on string 4: 30 dB down after (s)",
+     "value": 0.12,
+     "ok": true,
+     "limit": "<= 0.25 s",
+     "info": "acoustic/dead/s4_rr1"
+    },
+    {
+     "check": "dead stroke on string 3: 30 dB down after (s)",
+     "value": 0.12,
+     "ok": true,
+     "limit": "<= 0.25 s",
+     "info": "acoustic/dead/s3_rr1"
+    },
+    {
+     "check": "dead stroke on string 2: 30 dB down after (s)",
+     "value": 0.14,
+     "ok": true,
+     "limit": "<= 0.25 s",
+     "info": "acoustic/dead/s2_rr1"
+    },
+    {
+     "check": "dead stroke on string 1: 30 dB down after (s)",
+     "value": 0.12,
+     "ok": true,
+     "limit": "<= 0.25 s",
+     "info": "acoustic/dead/s1_rr1"
+    },
+    {
+     "check": "dead strokes: each on the string its pitch asks for",
+     "value": "6 5 4 3 2 1",
+     "ok": true,
+     "limit": "6..1",
+     "info": ""
+    },
+    {
+     "check": "dead strokes: level at velocity 96 (spread over the strings)",
+     "value": 0.0,
+     "ok": true,
+     "limit": "<= 1 dB",
+     "info": "-25.0 LUFS"
+    },
+    {
+     "check": "hiss above 5 kHz under a soft note (velocity 24, 1-2 s in), worst",
+     "value": -90.7,
+     "ok": true,
+     "limit": "<= -78 dBFS",
+     "info": "F#4 acoustic/ord/gb4_vl1_rr1"
+    },
+    {
+     "check": "rejected: below the range",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": "guitar_acoustic: pitch 39 outside sustain range 40..84 at t=0.00"
+    },
+    {
+     "check": "rejected: above the range",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": "guitar_acoustic: pitch 85 outside sustain range 40..84 at t=0.00"
+    },
+    {
+     "check": "rejected: seven notes at once",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": "guitar_acoustic: 7 simultaneous notes at t=0.00 (max 6)"
+    },
+    {
+     "check": "rejected: two notes that only the low E string has, together",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": "guitar_acoustic: E2 at t=0.00: chord (40, 42) needs one string twice"
+    },
+    {
+     "check": "rejected: a note on a string that still holds another",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": "guitar_acoustic: G2 at t=0.50: needs string 6, which still holds pitch 41 until t=2.00"
+    },
+    {
+     "check": "rejected: a chord that needs a stretch of 8 frets",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": "guitar_acoustic: F2 at t=0.00: chord needs a stretch of 8 frets (max 5)"
+    },
+    {
+     "check": "rejected: params.string that cannot play the pitch",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": "guitar_acoustic: E2 at t=0.00: pitch 40 is not on string 1"
+    },
+    {
+     "check": "rejected: params.strum that is no direction",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": "guitar_acoustic: params.strum 'sideways' is neither 'down' nor 'up' at t=0.00"
+    },
+    {
+     "check": "playable: an open E major chord over six strings",
+     "value": true,
+     "ok": true,
+     "limit": "renders",
+     "info": ""
+    },
+    {
+     "check": "playable: a barre chord (F major, first fret)",
+     "value": true,
+     "ok": true,
+     "limit": "renders",
+     "info": ""
+    },
+    {
+     "check": "playable: a melody over a ringing bass note",
+     "value": true,
+     "ok": true,
+     "limit": "renders",
+     "info": ""
+    },
+    {
+     "check": "playable: the same note twice in a row, the first still held",
+     "value": true,
+     "ok": true,
+     "limit": "renders",
+     "info": ""
+    },
+    {
+     "check": "problems() names the string conflict",
+     "value": 1,
+     "ok": true,
+     "limit": "1 message",
+     "info": "guitar_acoustic: G2 at t=0.50: needs string 6, which still holds pitch 41 until t=2.00"
+    },
+    {
+     "check": "phrase: clicks away from plucks and stops",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": "[]"
+    },
+    {
+     "check": "phrase: the render ends silent",
+     "value": -240.0,
+     "ok": true,
+     "limit": "< -70 dBFS",
+     "info": "52 notes, limiter 0.00 dB"
+    },
+    {
+     "check": "phrase: click score at every note stop (worst)",
+     "value": -1.56,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "deterministic (the phrase, same seed, same samples)",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "another seed, another performance",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "render speed: phrase seconds per second of audio (takes loaded)",
+     "value": 0.007,
+     "ok": null,
+     "limit": "",
+     "info": "52 notes in 0.08 s"
+    }
+   ]
+  },
+  "guitar_classical": {
+   "name": "guitar_classical",
+   "failures": 0,
+   "rows": [
+    {
+     "check": "calibration.json was measured with this code",
+     "value": "91a2f9212c71feef",
+     "ok": true,
+     "limit": "91a2f9212c71feef",
+     "info": "run guitars_calibrate.py after changing guitars_takes.py or guitars_iowa.py"
+    },
+    {
+     "check": "pitch sustain E2",
+     "value": -0.44,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch sustain A2",
+     "value": -0.27,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch sustain D3",
+     "value": -0.17,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch sustain G3",
+     "value": -0.23,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch sustain C4",
+     "value": -0.29,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch sustain F4",
+     "value": -0.04,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch sustain A#4",
+     "value": -0.1,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch sustain D#5",
+     "value": 0.04,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch sustain G#5",
+     "value": 0.13,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch sustain B5",
+     "value": -0.21,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch staccato E2",
+     "value": 0.5,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch staccato A2",
+     "value": -0.06,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch staccato D3",
+     "value": 0.17,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch staccato G3",
+     "value": -0.05,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch staccato C4",
+     "value": 0.04,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch staccato F4",
+     "value": -0.09,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch staccato A#4",
+     "value": -0.03,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch staccato D#5",
+     "value": -0.13,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch staccato G#5",
+     "value": -0.07,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch staccato B5",
+     "value": -0.38,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch mute E2",
+     "value": 0.08,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch mute A2",
+     "value": 1.37,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch mute D3",
+     "value": 0.4,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch mute G3",
+     "value": 0.26,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch mute C4",
+     "value": 0.49,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch mute F4",
+     "value": 0.26,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch mute A#4",
+     "value": 0.18,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch mute D#5",
+     "value": 0.24,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch mute G#5",
+     "value": -0.18,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch mute B5",
+     "value": -0.34,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch worst |cents|",
+     "value": 1.37,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "loudness spread sustain",
+     "value": 0.0,
+     "ok": true,
+     "limit": "<= 3.0 dB",
+     "info": "min G5 -20.1 / max A#2 -20.1"
+    },
+    {
+     "check": "reference level sustain vel96",
+     "value": -20.11,
+     "ok": true,
+     "limit": "-20.0+-2.0 LUFS(M max)",
+     "info": ""
+    },
+    {
+     "check": "dynamic range vel30->vel120",
+     "value": 15.07,
+     "ok": true,
+     "limit": ">= 12.0 dB",
+     "info": ""
+    },
+    {
+     "check": "peak ff (max polyphony)",
+     "value": -1.68,
+     "ok": true,
+     "limit": "< -1 dBFS",
+     "info": ""
+    },
+    {
+     "check": "true peak ff",
+     "value": -1.67,
+     "ok": true,
+     "limit": "< -0.5 dBTP",
+     "info": ""
+    },
+    {
+     "check": "peak ff single note",
+     "value": -7.24,
+     "ok": true,
+     "limit": "<= -3 dBFS",
+     "info": ""
+    },
+    {
+     "check": "DC offset",
+     "value": 3.7959347697832376e-06,
+     "ok": true,
+     "limit": "< 1e-3 (-60 dBFS)",
+     "info": ""
+    },
+    {
+     "check": "click at note-off sustain",
+     "value": -0.68,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "onset HF score sustain",
+     "value": -42.95,
+     "ok": null,
+     "limit": "",
+     "info": "a natural attack scores high; a click is a spike"
+    },
+    {
+     "check": "click at note-off legato",
+     "value": -0.68,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "click at note-off staccato",
+     "value": 0.0,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "click at note-off mute",
+     "value": -0.0,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "click at legato junction t=1.0",
+     "value": -42.47,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "click at legato junction t=1.8",
+     "value": -52.65,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "release sustain: tail reaches silence",
+     "value": -200.0,
+     "ok": true,
+     "limit": "end < -70 dBFS",
+     "info": ""
+    },
+    {
+     "check": "release sustain: no re-swell",
+     "value": 0.0,
+     "ok": true,
+     "limit": "rise < 4 dB",
+     "info": ""
+    },
+    {
+     "check": "release sustain: t60 (s)",
+     "value": 0.2,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "deterministic (same seed, same samples)",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "out-of-range note rejected",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": ""
+    },
+    {
+     "check": "pitch sustain every semitone x 2 dynamics (88 notes, worst)",
+     "value": 1.15,
+     "ok": true,
+     "limit": "|c|<=5",
+     "info": "A#3 vel 118 classical/ord/s3_f04_ff_0"
+    },
+    {
+     "check": "pitch every fret of every string (120 places, worst)",
+     "value": -3.52,
+     "ok": true,
+     "limit": "|c|<=5",
+     "info": "string 3 fret 14 (A4) classical/ord/s3_f14_mf_0"
+    },
+    {
+     "check": "pitch staccato every 2nd semitone (worst)",
+     "value": 2.25,
+     "ok": true,
+     "limit": "|c|<=5",
+     "info": "G#2"
+    },
+    {
+     "check": "pitch mute every 2nd semitone (worst)",
+     "value": -4.11,
+     "ok": true,
+     "limit": "|c|<=5",
+     "info": "G#2"
+    },
+    {
+     "check": "pitch legato every 2nd semitone (worst)",
+     "value": -1.09,
+     "ok": true,
+     "limit": "|c|<=5",
+     "info": "G#3"
+    },
+    {
+     "check": "reference level vel 96, every semitone (median)",
+     "value": -20.0,
+     "ok": true,
+     "limit": "-20+-0.5 LUFS",
+     "info": ""
+    },
+    {
+     "check": "loudness vel 96, every semitone: spread",
+     "value": 0.58,
+     "ok": true,
+     "limit": "<= 1.5 dB",
+     "info": "min G#4 max E5"
+    },
+    {
+     "check": "loudness rises with velocity: smallest step",
+     "value": 0.44,
+     "ok": true,
+     "limit": "> +0.1 dB",
+     "info": "8:-38.0 20:-35.6 32:-33.1 44:-30.6 56:-28.2 68:-25.7 80:-23.3 96:-20.0 104:-19.5 112:-19.0 120:-18.5 127:-18.0"
+    },
+    {
+     "check": "dynamic range vel 20 -> 120",
+     "value": 17.07,
+     "ok": true,
+     "limit": ">= 12 dB",
+     "info": ""
+    },
+    {
+     "check": "colour brightens with velocity (vel 20 -> 120)",
+     "value": 6.64,
+     "ok": true,
+     "limit": ">= 3.0 dB",
+     "info": "8:-21.9 20:-21.4 32:-20.9 44:-20.5 56:-18.9 68:-18.4 80:-18.0 96:-15.7 104:-15.4 112:-15.1 120:-14.8 127:-14.5"
+    },
+    {
+     "check": "colour against velocity: largest step down",
+     "value": 0.29,
+     "ok": true,
+     "limit": ">= -1.5 dB",
+     "info": ""
+    },
+    {
+     "check": "velocity 8: loudness (LUFS M max) / brightness (dB)",
+     "value": -38.02,
+     "ok": null,
+     "limit": "",
+     "info": "-21.86"
+    },
+    {
+     "check": "velocity 20: loudness (LUFS M max) / brightness (dB)",
+     "value": -35.56,
+     "ok": null,
+     "limit": "",
+     "info": "-21.40"
+    },
+    {
+     "check": "velocity 32: loudness (LUFS M max) / brightness (dB)",
+     "value": -33.1,
+     "ok": null,
+     "limit": "",
+     "info": "-20.94"
+    },
+    {
+     "check": "velocity 44: loudness (LUFS M max) / brightness (dB)",
+     "value": -30.65,
+     "ok": null,
+     "limit": "",
+     "info": "-20.46"
+    },
+    {
+     "check": "velocity 56: loudness (LUFS M max) / brightness (dB)",
+     "value": -28.19,
+     "ok": null,
+     "limit": "",
+     "info": "-18.93"
+    },
+    {
+     "check": "velocity 68: loudness (LUFS M max) / brightness (dB)",
+     "value": -25.73,
+     "ok": null,
+     "limit": "",
+     "info": "-18.42"
+    },
+    {
+     "check": "velocity 80: loudness (LUFS M max) / brightness (dB)",
+     "value": -23.28,
+     "ok": null,
+     "limit": "",
+     "info": "-17.97"
+    },
+    {
+     "check": "velocity 96: loudness (LUFS M max) / brightness (dB)",
+     "value": -20.0,
+     "ok": null,
+     "limit": "",
+     "info": "-15.75"
+    },
+    {
+     "check": "velocity 104: loudness (LUFS M max) / brightness (dB)",
+     "value": -19.5,
+     "ok": null,
+     "limit": "",
+     "info": "-15.42"
+    },
+    {
+     "check": "velocity 112: loudness (LUFS M max) / brightness (dB)",
+     "value": -18.99,
+     "ok": null,
+     "limit": "",
+     "info": "-15.09"
+    },
+    {
+     "check": "velocity 120: loudness (LUFS M max) / brightness (dB)",
+     "value": -18.49,
+     "ok": null,
+     "limit": "",
+     "info": "-14.76"
+    },
+    {
+     "check": "velocity 127: loudness (LUFS M max) / brightness (dB)",
+     "value": -18.05,
+     "ok": null,
+     "limit": "",
+     "info": "-14.47"
+    },
+    {
+     "check": "loudness across a layer border (1.2 velocity steps apart), worst",
+     "value": 0.25,
+     "ok": true,
+     "limit": "<= 0.6 dB",
+     "info": ""
+    },
+    {
+     "check": "colour across a layer border (mean over every 3rd semitone), largest",
+     "value": 0.92,
+     "ok": true,
+     "limit": "|step| <= 3 dB",
+     "info": "borders -0.1 +0.9; the recorded layers are -3.1 +6.3 dB apart"
+    },
+    {
+     "check": "peak of a single note at velocity 127, every 5th semitone",
+     "value": -3.3,
+     "ok": true,
+     "limit": "<= -3 dBFS",
+     "info": ""
+    },
+    {
+     "check": "a stopped note is gone 0.3 s after its end (A2)",
+     "value": 112.5,
+     "ok": true,
+     "limit": ">= 40 dB down",
+     "info": ""
+    },
+    {
+     "check": "params.ring: the note rings on past its end (A2)",
+     "value": 4.7,
+     "ok": true,
+     "limit": "<= 8 dB down",
+     "info": ""
+    },
+    {
+     "check": "natural decay of A2 at velocity 96: seconds to -20 dB / -40 dB",
+     "value": 0.17,
+     "ok": null,
+     "limit": "",
+     "info": "1.47"
+    },
+    {
+     "check": "a stopped note is gone 0.3 s after its end (C#4)",
+     "value": 258.9,
+     "ok": true,
+     "limit": ">= 40 dB down",
+     "info": ""
+    },
+    {
+     "check": "params.ring: the note rings on past its end (C#4)",
+     "value": 6.3,
+     "ok": true,
+     "limit": "<= 8 dB down",
+     "info": ""
+    },
+    {
+     "check": "natural decay of C#4 at velocity 96: seconds to -20 dB / -40 dB",
+     "value": 0.73,
+     "ok": null,
+     "limit": "",
+     "info": "1.78"
+    },
+    {
+     "check": "a string plucked again: the note it held ends",
+     "value": 274.9,
+     "ok": true,
+     "limit": ">= 40 dB down within 30 ms",
+     "info": "string 6"
+    },
+    {
+     "check": "a pluck on another string leaves the ringing note alone",
+     "value": 1.6,
+     "ok": true,
+     "limit": "<= 6 dB down",
+     "info": ""
+    },
+    {
+     "check": "repeated notes: no take twice in a row",
+     "value": 3,
+     "ok": true,
+     "limit": "4 strokes",
+     "info": "s2_f02_mf_0 s2_f01_mf_0 s2_f03_mf_0 s2_f02_mf_0"
+    },
+    {
+     "check": "repeated notes: waveforms differ (largest correlation of neighbours)",
+     "value": 0.713,
+     "ok": true,
+     "limit": "< 0.99",
+     "info": ""
+    },
+    {
+     "check": "repeated notes: level spread",
+     "value": 0.72,
+     "ok": true,
+     "limit": "<= 1.5 dB",
+     "info": ""
+    },
+    {
+     "check": "strum down: order of the strings",
+     "value": "6 5 4 3 2 1",
+     "ok": true,
+     "limit": "6 5 4 3 2 1",
+     "info": ""
+    },
+    {
+     "check": "strum down: time between strings (plan, ms)",
+     "value": 12.95,
+     "ok": true,
+     "limit": "12 ms +-25 % each",
+     "info": "11.0 14.9 10.9 13.7 14.2"
+    },
+    {
+     "check": "strum down: the first string is on the written time",
+     "value": 0.5,
+     "ok": true,
+     "limit": "0.5 s",
+     "info": ""
+    },
+    {
+     "check": "strum down: the audio follows the plan (each string sounds within)",
+     "value": 3.46,
+     "ok": true,
+     "limit": "0..5 ms after its time",
+     "info": "plain gaps 12.0 12.0 12.0 12.0 12.0 ms"
+    },
+    {
+     "check": "strum up: order of the strings",
+     "value": "1 2 3 4 5 6",
+     "ok": true,
+     "limit": "1 2 3 4 5 6",
+     "info": ""
+    },
+    {
+     "check": "strum up: time between strings (plan, ms)",
+     "value": 12.95,
+     "ok": true,
+     "limit": "12 ms +-25 % each",
+     "info": "11.0 14.9 10.9 13.7 14.2"
+    },
+    {
+     "check": "strum up: the first string is on the written time",
+     "value": 0.5,
+     "ok": true,
+     "limit": "0.5 s",
+     "info": ""
+    },
+    {
+     "check": "strum up: the audio follows the plan (each string sounds within)",
+     "value": 2.02,
+     "ok": true,
+     "limit": "0..5 ms after its time",
+     "info": "plain gaps 12.0 12.0 12.0 12.0 12.0 ms"
+    },
+    {
+     "check": "strum: a loud strum is quicker than a soft one (ms across six strings)",
+     "value": 40.1,
+     "ok": true,
+     "limit": "< soft",
+     "info": "soft 91.1 ms"
+    },
+    {
+     "check": "strum: seeded (same seed same samples, another seed another strum)",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "a chord without strum is plucked together (ms across the strings)",
+     "value": 2.67,
+     "ok": true,
+     "limit": "<= 4 ms",
+     "info": ""
+    },
+    {
+     "check": "limiter idle on a six-string strum at velocity 96",
+     "value": 0.0,
+     "ok": true,
+     "limit": "<= 0.5 dB",
+     "info": "peak -8.1 dBFS, -17.0 LUFS"
+    },
+    {
+     "check": "six-string strum at velocity 127: true peak",
+     "value": -5.2,
+     "ok": true,
+     "limit": "< -0.5 dBTP",
+     "info": "limiter 0.0 dB"
+    },
+    {
+     "check": "legato: hammer-on and pull-off stay on the string of the note before",
+     "value": "3 3 3",
+     "ok": true,
+     "limit": "one string, slurred",
+     "info": ""
+    },
+    {
+     "check": "legato: a hammer-on has less pluck noise than a pluck (HF in the first 12 ms)",
+     "value": -16.9,
+     "ok": true,
+     "limit": "<= -3 dB",
+     "info": "hammer -37.8 dB, pluck -20.9 dB; take classical/ord/s3_f04_mf_0"
+    },
+    {
+     "check": "legato: a hammer-on is softer than a pluck at the same velocity",
+     "value": -1.99,
+     "ok": true,
+     "limit": "-5..-0.5 dB",
+     "info": ""
+    },
+    {
+     "check": "legato beyond a hand's reach on the string is plucked",
+     "value": -1,
+     "ok": true,
+     "limit": "-1 (no slur)",
+     "info": ""
+    },
+    {
+     "check": "staccato B2: 30 dB down after (s)",
+     "value": 0.2,
+     "ok": true,
+     "limit": "0.08..0.45 s",
+     "info": ""
+    },
+    {
+     "check": "mute B2: 30 dB down after (s)",
+     "value": 0.17,
+     "ok": true,
+     "limit": "0.05..0.5 s, before sustain",
+     "info": "sustain None"
+    },
+    {
+     "check": "mute B2: darker than the open note",
+     "value": -5.76,
+     "ok": true,
+     "limit": "<= -2 dB",
+     "info": ""
+    },
+    {
+     "check": "staccato C#4: 30 dB down after (s)",
+     "value": 0.17,
+     "ok": true,
+     "limit": "0.08..0.45 s",
+     "info": ""
+    },
+    {
+     "check": "mute C#4: 30 dB down after (s)",
+     "value": 0.1,
+     "ok": true,
+     "limit": "0.05..0.5 s, before sustain",
+     "info": "sustain None"
+    },
+    {
+     "check": "mute C#4: darker than the open note",
+     "value": -8.6,
+     "ok": true,
+     "limit": "<= -2 dB",
+     "info": ""
+    },
+    {
+     "check": "staccato E5: 30 dB down after (s)",
+     "value": 0.17,
+     "ok": true,
+     "limit": "0.08..0.45 s",
+     "info": ""
+    },
+    {
+     "check": "mute E5: 30 dB down after (s)",
+     "value": 0.08,
+     "ok": true,
+     "limit": "0.05..0.5 s, before sustain",
+     "info": "sustain 0.83"
+    },
+    {
+     "check": "mute E5: darker than the open note",
+     "value": -3.71,
+     "ok": true,
+     "limit": "<= -2 dB",
+     "info": ""
+    },
+    {
+     "check": "hiss above 5 kHz under a soft note (velocity 24, 1-2 s in), worst",
+     "value": -92.8,
+     "ok": true,
+     "limit": "<= -78 dBFS",
+     "info": "F#4 classical/ord/s1_f02_pp_0"
+    },
+    {
+     "check": "rejected: below the range",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": "guitar_classical: pitch 39 outside sustain range 40..83 at t=0.00"
+    },
+    {
+     "check": "rejected: above the range",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": "guitar_classical: pitch 84 outside sustain range 40..83 at t=0.00"
+    },
+    {
+     "check": "rejected: seven notes at once",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": "guitar_classical: 7 simultaneous notes at t=0.00 (max 6)"
+    },
+    {
+     "check": "rejected: two notes that only the low E string has, together",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": "guitar_classical: E2 at t=0.00: chord (40, 42) needs one string twice"
+    },
+    {
+     "check": "rejected: a note on a string that still holds another",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": "guitar_classical: G2 at t=0.50: needs string 6, which still holds pitch 41 until t=2.00"
+    },
+    {
+     "check": "rejected: a chord that needs a stretch of 8 frets",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": "guitar_classical: F2 at t=0.00: chord needs a stretch of 8 frets (max 5)"
+    },
+    {
+     "check": "rejected: params.string that cannot play the pitch",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": "guitar_classical: E2 at t=0.00: pitch 40 is not on string 1"
+    },
+    {
+     "check": "rejected: params.strum that is no direction",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": "guitar_classical: params.strum 'sideways' is neither 'down' nor 'up' at t=0.00"
+    },
+    {
+     "check": "playable: an open E major chord over six strings",
+     "value": true,
+     "ok": true,
+     "limit": "renders",
+     "info": ""
+    },
+    {
+     "check": "playable: a barre chord (F major, first fret)",
+     "value": true,
+     "ok": true,
+     "limit": "renders",
+     "info": ""
+    },
+    {
+     "check": "playable: a melody over a ringing bass note",
+     "value": true,
+     "ok": true,
+     "limit": "renders",
+     "info": ""
+    },
+    {
+     "check": "playable: the same note twice in a row, the first still held",
+     "value": true,
+     "ok": true,
+     "limit": "renders",
+     "info": ""
+    },
+    {
+     "check": "problems() names the string conflict",
+     "value": 1,
+     "ok": true,
+     "limit": "1 message",
+     "info": "guitar_classical: G2 at t=0.50: needs string 6, which still holds pitch 41 until t=2.00"
+    },
+    {
+     "check": "phrase: clicks away from plucks and stops",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": "[]"
+    },
+    {
+     "check": "phrase: the render ends silent",
+     "value": -240.0,
+     "ok": true,
+     "limit": "< -70 dBFS",
+     "info": "52 notes, limiter 0.00 dB"
+    },
+    {
+     "check": "phrase: click score at every note stop (worst)",
+     "value": -0.42,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "deterministic (the phrase, same seed, same samples)",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "another seed, another performance",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "render speed: phrase seconds per second of audio (takes loaded)",
+     "value": 0.006,
+     "ok": null,
+     "limit": "",
+     "info": "52 notes in 0.07 s"
+    }
+   ]
+  },
+  "guitar_overdrive": {
+   "name": "guitar_overdrive",
+   "failures": 0,
+   "rows": [
+    {
+     "check": "calibration.json was measured with this code",
+     "value": "91a2f9212c71feef",
+     "ok": true,
+     "limit": "91a2f9212c71feef",
+     "info": "run guitars_calibrate.py after changing guitars_takes.py or guitars_iowa.py"
+    },
+    {
+     "check": "the default sound",
+     "value": "rhythm",
+     "ok": true,
+     "limit": "rhythm",
+     "info": ""
+    },
+    {
+     "check": "pitch sustain E2",
+     "value": -1.55,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch sustain A2",
+     "value": -0.83,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch sustain D3",
+     "value": -0.21,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch sustain G3",
+     "value": -0.81,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch sustain C4",
+     "value": -0.38,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch sustain F4",
+     "value": -0.05,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch sustain A#4",
+     "value": -0.08,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch sustain D#5",
+     "value": 0.26,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch sustain G#5",
+     "value": -0.06,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch sustain C#6",
+     "value": -0.73,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch sustain D6",
+     "value": 4.28,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch staccato E2",
+     "value": -1.15,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch staccato A2",
+     "value": 0.55,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch staccato D3",
+     "value": 0.07,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch staccato G3",
+     "value": 0.54,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch staccato C4",
+     "value": -0.26,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch staccato F4",
+     "value": -0.13,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch staccato A#4",
+     "value": -0.36,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch staccato D#5",
+     "value": -0.18,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch staccato G#5",
+     "value": -0.53,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch staccato C#6",
+     "value": -0.41,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch staccato D6",
+     "value": -0.89,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch mute E2",
+     "value": -1.98,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch mute A2",
+     "value": -0.76,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch mute D3",
+     "value": -0.29,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch mute G3",
+     "value": -0.31,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch mute C4",
+     "value": 0.31,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch mute F4",
+     "value": 0.08,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch mute A#4",
+     "value": 0.04,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch mute D#5",
+     "value": 0.42,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch mute G#5",
+     "value": 0.07,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch mute C#6",
+     "value": 0.08,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch mute D6",
+     "value": -0.43,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "yin"
+    },
+    {
+     "check": "pitch worst |cents|",
+     "value": 4.28,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "loudness spread sustain",
+     "value": 2.49,
+     "ok": true,
+     "limit": "<= 3.0 dB",
+     "info": "min E2 -21.8 / max D6 -19.3"
+    },
+    {
+     "check": "reference level sustain vel96",
+     "value": -20.46,
+     "ok": true,
+     "limit": "-20.0+-2.0 LUFS(M max)",
+     "info": ""
+    },
+    {
+     "check": "dynamic range vel30->vel120",
+     "value": 6.66,
+     "ok": true,
+     "limit": ">= 6.0 dB",
+     "info": ""
+    },
+    {
+     "check": "peak ff (max polyphony)",
+     "value": -12.05,
+     "ok": true,
+     "limit": "< -1 dBFS",
+     "info": ""
+    },
+    {
+     "check": "true peak ff",
+     "value": -11.97,
+     "ok": true,
+     "limit": "< -0.5 dBTP",
+     "info": ""
+    },
+    {
+     "check": "peak ff single note",
+     "value": -15.41,
+     "ok": true,
+     "limit": "<= -3 dBFS",
+     "info": ""
+    },
+    {
+     "check": "DC offset",
+     "value": 3.3770682525489524e-07,
+     "ok": true,
+     "limit": "< 1e-3 (-60 dBFS)",
+     "info": ""
+    },
+    {
+     "check": "click at note-off sustain",
+     "value": 0.06,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "onset HF score sustain",
+     "value": -39.41,
+     "ok": null,
+     "limit": "",
+     "info": "a natural attack scores high; a click is a spike"
+    },
+    {
+     "check": "click at note-off legato",
+     "value": 0.06,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "click at note-off staccato",
+     "value": 0.0,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "click at note-off mute",
+     "value": 0.0,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "click at legato junction t=1.0",
+     "value": -2.38,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "click at legato junction t=1.8",
+     "value": -2.04,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "release sustain: tail reaches silence",
+     "value": -200.0,
+     "ok": true,
+     "limit": "end < -70 dBFS",
+     "info": ""
+    },
+    {
+     "check": "release sustain: no re-swell",
+     "value": 0.0,
+     "ok": true,
+     "limit": "rise < 4 dB",
+     "info": ""
+    },
+    {
+     "check": "release sustain: t60 (s)",
+     "value": 0.21,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "deterministic (same seed, same samples)",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "out-of-range note rejected",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": ""
+    },
+    {
+     "check": "[crunch] pitch sustain every 6th semitone x 2 dynamics (16 notes, worst)",
+     "value": -0.89,
+     "ok": true,
+     "limit": "|c|<=5",
+     "info": "B5 vel 118 electric/ord/b6_f_rr1"
+    },
+    {
+     "check": "[crunch] pitch staccato every 12th semitone (worst)",
+     "value": 2.65,
+     "ok": true,
+     "limit": "|c|<=5",
+     "info": "F3"
+    },
+    {
+     "check": "[crunch] pitch mute every 12th semitone (worst)",
+     "value": -2.74,
+     "ok": true,
+     "limit": "|c|<=5",
+     "info": "F2"
+    },
+    {
+     "check": "[crunch] pitch legato every 12th semitone (worst)",
+     "value": 1.0,
+     "ok": true,
+     "limit": "|c|<=5",
+     "info": "F4"
+    },
+    {
+     "check": "[crunch] velocity 96, 16 notes over the range: largest distance from the stroke's target",
+     "value": 0.023,
+     "ok": true,
+     "limit": "<= 0.1 dB",
+     "info": ""
+    },
+    {
+     "check": "[crunch] reference level vel 96 (median over the range)",
+     "value": -20.05,
+     "ok": true,
+     "limit": "-20+-0.5 LUFS",
+     "info": ""
+    },
+    {
+     "check": "[crunch] loudness vel 96 over the range: spread",
+     "value": 2.43,
+     "ok": true,
+     "limit": "<= 3 dB",
+     "info": "by design 2.5 dB from E2 to D6; the amplifier alone: 7.6 dB"
+    },
+    {
+     "check": "[crunch] velocity 8: loudness (LUFS M max) / compression (dB) / distortion (dB)",
+     "value": -32.55,
+     "ok": null,
+     "limit": "",
+     "info": "0.2 / -30.1"
+    },
+    {
+     "check": "[crunch] velocity 20: loudness (LUFS M max) / compression (dB) / distortion (dB)",
+     "value": -30.85,
+     "ok": null,
+     "limit": "",
+     "info": "0.4 / -26.7"
+    },
+    {
+     "check": "[crunch] velocity 32: loudness (LUFS M max) / compression (dB) / distortion (dB)",
+     "value": -29.15,
+     "ok": null,
+     "limit": "",
+     "info": "0.6 / -23.0"
+    },
+    {
+     "check": "[crunch] velocity 44: loudness (LUFS M max) / compression (dB) / distortion (dB)",
+     "value": -27.45,
+     "ok": null,
+     "limit": "",
+     "info": "1.0 / -19.3"
+    },
+    {
+     "check": "[crunch] velocity 56: loudness (LUFS M max) / compression (dB) / distortion (dB)",
+     "value": -25.75,
+     "ok": null,
+     "limit": "",
+     "info": "1.6 / -16.0"
+    },
+    {
+     "check": "[crunch] velocity 68: loudness (LUFS M max) / compression (dB) / distortion (dB)",
+     "value": -24.05,
+     "ok": null,
+     "limit": "",
+     "info": "2.3 / -12.9"
+    },
+    {
+     "check": "[crunch] velocity 80: loudness (LUFS M max) / compression (dB) / distortion (dB)",
+     "value": -22.35,
+     "ok": null,
+     "limit": "",
+     "info": "3.3 / -10.4"
+    },
+    {
+     "check": "[crunch] velocity 96: loudness (LUFS M max) / compression (dB) / distortion (dB)",
+     "value": -20.08,
+     "ok": null,
+     "limit": "",
+     "info": "4.5 / -7.3"
+    },
+    {
+     "check": "[crunch] velocity 104: loudness (LUFS M max) / compression (dB) / distortion (dB)",
+     "value": -19.71,
+     "ok": null,
+     "limit": "",
+     "info": "4.8 / -6.9"
+    },
+    {
+     "check": "[crunch] velocity 112: loudness (LUFS M max) / compression (dB) / distortion (dB)",
+     "value": -19.33,
+     "ok": null,
+     "limit": "",
+     "info": "5.1 / -6.5"
+    },
+    {
+     "check": "[crunch] velocity 120: loudness (LUFS M max) / compression (dB) / distortion (dB)",
+     "value": -18.95,
+     "ok": null,
+     "limit": "",
+     "info": "5.5 / -6.2"
+    },
+    {
+     "check": "[crunch] velocity 127: loudness (LUFS M max) / compression (dB) / distortion (dB)",
+     "value": -18.62,
+     "ok": null,
+     "limit": "",
+     "info": "5.8 / -6.0"
+    },
+    {
+     "check": "[crunch] loudness rises with velocity: smallest step",
+     "value": 0.33,
+     "ok": true,
+     "limit": "> +0.1 dB",
+     "info": "8:-32.6 20:-30.9 32:-29.2 44:-27.5 56:-25.8 68:-24.1 80:-22.4 96:-20.1 104:-19.7 112:-19.3 120:-19.0 127:-18.6"
+    },
+    {
+     "check": "[crunch] loudness vel 20 -> 120 follows the sound's law",
+     "value": 11.9,
+     "ok": true,
+     "limit": "11.9+-0.3 dB",
+     "info": ""
+    },
+    {
+     "check": "[crunch] only a part of the pick's dynamics comes out as level (vel 20 -> 120)",
+     "value": 11.9,
+     "ok": true,
+     "limit": "<= 12.8 dB",
+     "info": "the pick gives the amplifier 17.8 dB more"
+    },
+    {
+     "check": "[crunch] harder playing drives the amplifier harder: compression, smallest velocity step",
+     "value": 0.15,
+     "ok": true,
+     "limit": "> 0 dB",
+     "info": "8:0.2 20:0.4 32:0.6 44:1.0 56:1.6 68:2.3 80:3.3 96:4.5 104:4.8 112:5.1 120:5.5 127:5.8"
+    },
+    {
+     "check": "[crunch] compression vel 20 -> 120",
+     "value": 5.13,
+     "ok": true,
+     "limit": ">= 5 dB",
+     "info": ""
+    },
+    {
+     "check": "[crunch] cleans up when played softly: distortion at velocity 32",
+     "value": -23.0,
+     "ok": true,
+     "limit": "<= -20 dB",
+     "info": ""
+    },
+    {
+     "check": "[crunch] and breaks up when hit: distortion at velocity 112",
+     "value": -6.5,
+     "ok": true,
+     "limit": ">= -9 dB",
+     "info": ""
+    },
+    {
+     "check": "[crunch] compression at velocity 96",
+     "value": 4.5,
+     "ok": true,
+     "limit": "2..8 dB",
+     "info": ""
+    },
+    {
+     "check": "[rhythm] pitch sustain every 3th semitone x 2 dynamics (32 notes, worst)",
+     "value": 2.05,
+     "ok": true,
+     "limit": "|c|<=5",
+     "info": "G#2 vel 118 electric/ord/ab3_f_rr2"
+    },
+    {
+     "check": "[rhythm] pitch staccato every 6th semitone (worst)",
+     "value": 3.05,
+     "ok": true,
+     "limit": "|c|<=5",
+     "info": "F3"
+    },
+    {
+     "check": "[rhythm] pitch mute every 6th semitone (worst)",
+     "value": -3.64,
+     "ok": true,
+     "limit": "|c|<=5",
+     "info": "F2"
+    },
+    {
+     "check": "[rhythm] pitch legato every 6th semitone (worst)",
+     "value": 0.75,
+     "ok": true,
+     "limit": "|c|<=5",
+     "info": "B3"
+    },
+    {
+     "check": "[rhythm] velocity 96, 24 notes over the range: largest distance from the stroke's target",
+     "value": 0.023,
+     "ok": true,
+     "limit": "<= 0.1 dB",
+     "info": ""
+    },
+    {
+     "check": "[rhythm] reference level vel 96 (median over the range)",
+     "value": -20.01,
+     "ok": true,
+     "limit": "-20+-0.5 LUFS",
+     "info": ""
+    },
+    {
+     "check": "[rhythm] loudness vel 96 over the range: spread",
+     "value": 2.5,
+     "ok": true,
+     "limit": "<= 3 dB",
+     "info": "by design 2.5 dB from E2 to D6; the amplifier alone: 8.5 dB"
+    },
+    {
+     "check": "[rhythm] velocity 8: loudness (LUFS M max) / compression (dB) / distortion (dB)",
+     "value": -27.7,
+     "ok": null,
+     "limit": "",
+     "info": "3.0 / -11.1"
+    },
+    {
+     "check": "[rhythm] velocity 20: loudness (LUFS M max) / compression (dB) / distortion (dB)",
+     "value": -26.66,
+     "ok": null,
+     "limit": "",
+     "info": "4.2 / -8.9"
+    },
+    {
+     "check": "[rhythm] velocity 32: loudness (LUFS M max) / compression (dB) / distortion (dB)",
+     "value": -25.62,
+     "ok": null,
+     "limit": "",
+     "info": "5.6 / -7.0"
+    },
+    {
+     "check": "[rhythm] velocity 44: loudness (LUFS M max) / compression (dB) / distortion (dB)",
+     "value": -24.59,
+     "ok": null,
+     "limit": "",
+     "info": "7.1 / -5.6"
+    },
+    {
+     "check": "[rhythm] velocity 56: loudness (LUFS M max) / compression (dB) / distortion (dB)",
+     "value": -23.55,
+     "ok": null,
+     "limit": "",
+     "info": "9.4 / -4.3"
+    },
+    {
+     "check": "[rhythm] velocity 68: loudness (LUFS M max) / compression (dB) / distortion (dB)",
+     "value": -22.51,
+     "ok": null,
+     "limit": "",
+     "info": "11.3 / -3.5"
+    },
+    {
+     "check": "[rhythm] velocity 80: loudness (LUFS M max) / compression (dB) / distortion (dB)",
+     "value": -21.47,
+     "ok": null,
+     "limit": "",
+     "info": "13.2 / -3.0"
+    },
+    {
+     "check": "[rhythm] velocity 96: loudness (LUFS M max) / compression (dB) / distortion (dB)",
+     "value": -20.08,
+     "ok": null,
+     "limit": "",
+     "info": "14.7 / -3.1"
+    },
+    {
+     "check": "[rhythm] velocity 104: loudness (LUFS M max) / compression (dB) / distortion (dB)",
+     "value": -19.77,
+     "ok": null,
+     "limit": "",
+     "info": "15.4 / -3.2"
+    },
+    {
+     "check": "[rhythm] velocity 112: loudness (LUFS M max) / compression (dB) / distortion (dB)",
+     "value": -19.45,
+     "ok": null,
+     "limit": "",
+     "info": "16.0 / -3.2"
+    },
+    {
+     "check": "[rhythm] velocity 120: loudness (LUFS M max) / compression (dB) / distortion (dB)",
+     "value": -19.14,
+     "ok": null,
+     "limit": "",
+     "info": "16.6 / -3.2"
+    },
+    {
+     "check": "[rhythm] velocity 127: loudness (LUFS M max) / compression (dB) / distortion (dB)",
+     "value": -18.86,
+     "ok": null,
+     "limit": "",
+     "info": "17.1 / -3.3"
+    },
+    {
+     "check": "[rhythm] loudness rises with velocity: smallest step",
+     "value": 0.28,
+     "ok": true,
+     "limit": "> +0.1 dB",
+     "info": "8:-27.7 20:-26.7 32:-25.6 44:-24.6 56:-23.5 68:-22.5 80:-21.5 96:-20.1 104:-19.8 112:-19.5 120:-19.1 127:-18.9"
+    },
+    {
+     "check": "[rhythm] loudness vel 20 -> 120 follows the sound's law",
+     "value": 7.52,
+     "ok": true,
+     "limit": "7.5+-0.3 dB",
+     "info": ""
+    },
+    {
+     "check": "[rhythm] only a part of the pick's dynamics comes out as level (vel 20 -> 120)",
+     "value": 7.52,
+     "ok": true,
+     "limit": "<= 12.8 dB",
+     "info": "the pick gives the amplifier 17.8 dB more"
+    },
+    {
+     "check": "[rhythm] harder playing drives the amplifier harder: compression, smallest velocity step",
+     "value": 0.54,
+     "ok": true,
+     "limit": "> 0 dB",
+     "info": "8:3.0 20:4.2 32:5.6 44:7.1 56:9.4 68:11.3 80:13.2 96:14.7 104:15.4 112:16.0 120:16.6 127:17.1"
+    },
+    {
+     "check": "[rhythm] compression vel 20 -> 120",
+     "value": 12.41,
+     "ok": true,
+     "limit": ">= 10 dB",
+     "info": ""
+    },
+    {
+     "check": "[rhythm] a full overdrive: distortion at velocity 96",
+     "value": -3.1,
+     "ok": true,
+     "limit": ">= -4 dB",
+     "info": ""
+    },
+    {
+     "check": "[rhythm] compression at velocity 96",
+     "value": 14.7,
+     "ok": true,
+     "limit": "11..20 dB",
+     "info": ""
+    },
+    {
+     "check": "[lead] pitch sustain every 6th semitone x 2 dynamics (16 notes, worst)",
+     "value": 1.47,
+     "ok": true,
+     "limit": "|c|<=5",
+     "info": "E2 vel 60 electric/ord/e3_mf_rr1"
+    },
+    {
+     "check": "[lead] pitch staccato every 12th semitone (worst)",
+     "value": 1.38,
+     "ok": true,
+     "limit": "|c|<=5",
+     "info": "F3"
+    },
+    {
+     "check": "[lead] pitch mute every 12th semitone (worst)",
+     "value": -1.16,
+     "ok": true,
+     "limit": "|c|<=5",
+     "info": "F4"
+    },
+    {
+     "check": "[lead] pitch legato every 12th semitone (worst)",
+     "value": 0.65,
+     "ok": true,
+     "limit": "|c|<=5",
+     "info": "F3"
+    },
+    {
+     "check": "[lead] velocity 96, 16 notes over the range: largest distance from the stroke's target",
+     "value": 0.018,
+     "ok": true,
+     "limit": "<= 0.1 dB",
+     "info": ""
+    },
+    {
+     "check": "[lead] reference level vel 96 (median over the range)",
+     "value": -20.02,
+     "ok": true,
+     "limit": "-20+-0.5 LUFS",
+     "info": ""
+    },
+    {
+     "check": "[lead] loudness vel 96 over the range: spread",
+     "value": 1.17,
+     "ok": true,
+     "limit": "<= 3 dB",
+     "info": "by design 1.2 dB from E2 to D6; the amplifier alone: 3.4 dB"
+    },
+    {
+     "check": "[lead] velocity 8: loudness (LUFS M max) / compression (dB) / distortion (dB)",
+     "value": -24.2,
+     "ok": null,
+     "limit": "",
+     "info": "13.3 / -4.1"
+    },
+    {
+     "check": "[lead] velocity 20: loudness (LUFS M max) / compression (dB) / distortion (dB)",
+     "value": -23.63,
+     "ok": null,
+     "limit": "",
+     "info": "15.4 / -3.7"
+    },
+    {
+     "check": "[lead] velocity 32: loudness (LUFS M max) / compression (dB) / distortion (dB)",
+     "value": -23.06,
+     "ok": null,
+     "limit": "",
+     "info": "17.6 / -3.4"
+    },
+    {
+     "check": "[lead] velocity 44: loudness (LUFS M max) / compression (dB) / distortion (dB)",
+     "value": -22.49,
+     "ok": null,
+     "limit": "",
+     "info": "20.0 / -3.3"
+    },
+    {
+     "check": "[lead] velocity 56: loudness (LUFS M max) / compression (dB) / distortion (dB)",
+     "value": -21.93,
+     "ok": null,
+     "limit": "",
+     "info": "22.4 / -2.8"
+    },
+    {
+     "check": "[lead] velocity 68: loudness (LUFS M max) / compression (dB) / distortion (dB)",
+     "value": -21.36,
+     "ok": null,
+     "limit": "",
+     "info": "24.9 / -2.7"
+    },
+    {
+     "check": "[lead] velocity 80: loudness (LUFS M max) / compression (dB) / distortion (dB)",
+     "value": -20.79,
+     "ok": null,
+     "limit": "",
+     "info": "27.4 / -2.6"
+    },
+    {
+     "check": "[lead] velocity 96: loudness (LUFS M max) / compression (dB) / distortion (dB)",
+     "value": -20.04,
+     "ok": null,
+     "limit": "",
+     "info": "29.9 / -2.7"
+    },
+    {
+     "check": "[lead] velocity 104: loudness (LUFS M max) / compression (dB) / distortion (dB)",
+     "value": -19.82,
+     "ok": null,
+     "limit": "",
+     "info": "30.5 / -2.8"
+    },
+    {
+     "check": "[lead] velocity 112: loudness (LUFS M max) / compression (dB) / distortion (dB)",
+     "value": -19.6,
+     "ok": null,
+     "limit": "",
+     "info": "31.2 / -2.8"
+    },
+    {
+     "check": "[lead] velocity 120: loudness (LUFS M max) / compression (dB) / distortion (dB)",
+     "value": -19.38,
+     "ok": null,
+     "limit": "",
+     "info": "31.8 / -2.9"
+    },
+    {
+     "check": "[lead] velocity 127: loudness (LUFS M max) / compression (dB) / distortion (dB)",
+     "value": -19.19,
+     "ok": null,
+     "limit": "",
+     "info": "32.4 / -3.0"
+    },
+    {
+     "check": "[lead] loudness rises with velocity: smallest step",
+     "value": 0.19,
+     "ok": true,
+     "limit": "> +0.1 dB",
+     "info": "8:-24.2 20:-23.6 32:-23.1 44:-22.5 56:-21.9 68:-21.4 80:-20.8 96:-20.0 104:-19.8 112:-19.6 120:-19.4 127:-19.2"
+    },
+    {
+     "check": "[lead] loudness vel 20 -> 120 follows the sound's law",
+     "value": 4.25,
+     "ok": true,
+     "limit": "4.3+-0.3 dB",
+     "info": ""
+    },
+    {
+     "check": "[lead] only a part of the pick's dynamics comes out as level (vel 20 -> 120)",
+     "value": 4.25,
+     "ok": true,
+     "limit": "<= 12.8 dB",
+     "info": "the pick gives the amplifier 17.8 dB more"
+    },
+    {
+     "check": "[lead] harder playing drives the amplifier harder: compression, smallest velocity step",
+     "value": 0.58,
+     "ok": true,
+     "limit": "> 0 dB",
+     "info": "8:13.3 20:15.4 32:17.6 44:20.0 56:22.4 68:24.9 80:27.4 96:29.9 104:30.5 112:31.2 120:31.8 127:32.4"
+    },
+    {
+     "check": "[lead] compression vel 20 -> 120",
+     "value": 16.42,
+     "ok": true,
+     "limit": ">= 13 dB",
+     "info": ""
+    },
+    {
+     "check": "[lead] at the limit at every dynamic: compression at velocity 20",
+     "value": 15.4,
+     "ok": true,
+     "limit": ">= 10 dB",
+     "info": ""
+    },
+    {
+     "check": "[lead] compression at velocity 96",
+     "value": 29.9,
+     "ok": true,
+     "limit": ">= 24 dB",
+     "info": ""
+    },
+    {
+     "check": "three sounds: compression at velocity 96, crunch < rhythm < lead",
+     "value": "4.5 < 14.7 < 29.9",
+     "ok": true,
+     "limit": "at least 6 and 8 dB apart",
+     "info": ""
+    },
+    {
+     "check": "[lead] long sustain: A2 holds its level (6 dB) x times as long as the clean guitar",
+     "value": 7.4,
+     "ok": true,
+     "limit": ">= 4",
+     "info": "clean 0.73 s crunch 2.21 s rhythm 3.25 s lead 5.42 s"
+    },
+    {
+     "check": "[lead] long sustain: A3 holds its level (6 dB) x times as long as the clean guitar",
+     "value": 8.7,
+     "ok": true,
+     "limit": ">= 4",
+     "info": "clean 0.47 s crunch 0.87 s rhythm 1.8299999999999998 s lead 4.090000000000001 s"
+    },
+    {
+     "check": "[lead] long sustain: E4 holds its level (6 dB) x times as long as the clean guitar",
+     "value": 10.9,
+     "ok": true,
+     "limit": ">= 4",
+     "info": "clean 0.52 s crunch 0.72 s rhythm 2.13 s lead 5.66 s"
+    },
+    {
+     "check": "[crunch] alias floor, gain +0 dB, 8x: 6 sines E2..D6 and 2x, 4x the top note, 2 string-like tones (dB re f0)",
+     "value": -123.7,
+     "ok": true,
+     "limit": "< -80 dB",
+     "info": "sine at 4699 Hz, worst at 3410 Hz"
+    },
+    {
+     "check": "[crunch] alias floor, gain +6 dB, 16x: 6 sines E2..D6 and 2x, 4x the top note, 2 string-like tones (dB re f0)",
+     "value": -135.4,
+     "ok": true,
+     "limit": "< -80 dB",
+     "info": "sine at 4699 Hz, worst at 2122 Hz"
+    },
+    {
+     "check": "[rhythm] alias floor, gain +0 dB, 8x: 6 sines E2..D6 and 2x, 4x the top note, 2 string-like tones (dB re f0)",
+     "value": -107.2,
+     "ok": true,
+     "limit": "< -80 dB",
+     "info": "sine at 4699 Hz, worst at 3410 Hz"
+    },
+    {
+     "check": "[rhythm] alias floor, gain +6 dB, 16x: 6 sines E2..D6 and 2x, 4x the top note, 2 string-like tones (dB re f0)",
+     "value": -112.6,
+     "ok": true,
+     "limit": "< -80 dB",
+     "info": "sine at 4699 Hz, worst at 2577 Hz"
+    },
+    {
+     "check": "[lead] alias floor, gain +0 dB, 8x: 6 sines E2..D6 and 2x, 4x the top note, 2 string-like tones (dB re f0)",
+     "value": -94.4,
+     "ok": true,
+     "limit": "< -80 dB",
+     "info": "sine at 4699 Hz, worst at 3410 Hz"
+    },
+    {
+     "check": "[lead] alias floor, gain +6 dB, 16x: 6 sines E2..D6 and 2x, 4x the top note, 2 string-like tones (dB re f0)",
+     "value": -97.2,
+     "ok": true,
+     "limit": "< -80 dB",
+     "info": "sine at 4699 Hz, worst at 2122 Hz"
+    },
+    {
+     "check": "alias detector sensitivity: the lead sound without oversampling, D6",
+     "value": -32.4,
+     "ok": true,
+     "limit": "> -60 dB (must detect)",
+     "info": ""
+    },
+    {
+     "check": "[crunch] asymmetric clipping: even harmonics of a soft 220 Hz sine (-34 dBFS) re the fundamental",
+     "value": -38.3,
+     "ok": true,
+     "limit": ">= -45 dB",
+     "info": "2nd -38.3 dB, 3rd -39.2 dB, all -35.7 dB"
+    },
+    {
+     "check": "[rhythm] asymmetric clipping: even harmonics of a soft 220 Hz sine (-34 dBFS) re the fundamental",
+     "value": -27.2,
+     "ok": true,
+     "limit": ">= -45 dB",
+     "info": "2nd -27.7 dB, 3rd -21.1 dB, all -20.0 dB"
+    },
+    {
+     "check": "[lead] asymmetric clipping: even harmonics of a soft 220 Hz sine (-34 dBFS) re the fundamental",
+     "value": -23.3,
+     "ok": true,
+     "limit": ">= -45 dB",
+     "info": "2nd -26.1 dB, 3rd -15.1 dB, all -13.4 dB"
+    },
+    {
+     "check": "alias floor worst (dB re fundamental)",
+     "value": -94.4,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "[rhythm] one amplifier: A5 power chord, the sum tone A2 + E3 (275 Hz) re the root's fundamental",
+     "value": -0.6,
+     "ok": true,
+     "limit": ">= -20 dB",
+     "info": ""
+    },
+    {
+     "check": "[rhythm] the same notes amplified one by one and added: no sum tone",
+     "value": -52.9,
+     "ok": true,
+     "limit": "<= -40 dB",
+     "info": ""
+    },
+    {
+     "check": "[rhythm] energy between the chord's partials (50 Hz..1.5 kHz): one amplifier against one per note",
+     "value": 35.5,
+     "ok": true,
+     "limit": ">= 20 dB more",
+     "info": "one -10.5 dB, per note -46.0 dB"
+    },
+    {
+     "check": "[rhythm] power chords stay clear: energy off the harmonic series of the octave under the root (worst of 4)",
+     "value": -35.8,
+     "ok": true,
+     "limit": "<= -25 dB",
+     "info": "E5: between -12.2, off the series -39.6, below the root -62.1; A5: between -10.5, off the series -45.6, below the root -33.4; D5: between -12.2, off the series -35.8, below the root -21.1; G5: between -12.8, off the series -37.0, below the root -20.6"
+    },
+    {
+     "check": "full chords at lower gain: E major on six strings, energy between the partials, crunch against rhythm",
+     "value": -11.2,
+     "ok": true,
+     "limit": "<= -5 dB",
+     "info": "crunch -24.6 dB rhythm -13.4 dB lead -13.1 dB"
+    },
+    {
+     "check": "six-string strum at velocity 127: true peak",
+     "value": -10.41,
+     "ok": true,
+     "limit": "< -0.5 dBTP",
+     "info": "limiter 0.0 dB"
+    },
+    {
+     "check": "strum down: order of the strings",
+     "value": "6 5 4 3 2 1",
+     "ok": true,
+     "limit": "6 5 4 3 2 1",
+     "info": ""
+    },
+    {
+     "check": "strum up: order of the strings",
+     "value": "1 2 3 4 5 6",
+     "ok": true,
+     "limit": "1 2 3 4 5 6",
+     "info": ""
+    },
+    {
+     "check": "a strummed chord is one stroke for the amplifier (one gain for all its strings)",
+     "value": 1,
+     "ok": true,
+     "limit": "1",
+     "info": ""
+    },
+    {
+     "check": "[crunch] palm mute E2: level of the stroke (first 100 ms) against the open string",
+     "value": -3.6,
+     "ok": true,
+     "limit": "-6..+0.5 dB",
+     "info": ""
+    },
+    {
+     "check": "[crunch] palm mute E2: 20 dB down after (s)",
+     "value": 0.14,
+     "ok": true,
+     "limit": "<= 0.3 s, before the open string",
+     "info": "open None"
+    },
+    {
+     "check": "[crunch] chugging eighths at 150 bpm on the low E: each stroke stands apart (level falls between strokes)",
+     "value": 22.2,
+     "ok": true,
+     "limit": ">= 10 dB",
+     "info": ""
+    },
+    {
+     "check": "[crunch] chugging eighths: clicks",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": ""
+    },
+    {
+     "check": "[rhythm] palm mute E2: level of the stroke (first 100 ms) against the open string",
+     "value": -2.7,
+     "ok": true,
+     "limit": "-6..+0.5 dB",
+     "info": ""
+    },
+    {
+     "check": "[rhythm] palm mute E2: 20 dB down after (s)",
+     "value": 0.19,
+     "ok": true,
+     "limit": "<= 0.3 s, before the open string",
+     "info": "open None"
+    },
+    {
+     "check": "[rhythm] chugging eighths at 150 bpm on the low E: each stroke stands apart (level falls between strokes)",
+     "value": 15.9,
+     "ok": true,
+     "limit": ">= 10 dB",
+     "info": ""
+    },
+    {
+     "check": "[rhythm] chugging eighths: clicks",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": ""
+    },
+    {
+     "check": "params.sound on a note is the sound of the instrument made with sound=",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "a change of sound between two notes: before it the first sound, after it the second (difference to each alone)",
+     "value": -141.5,
+     "ok": true,
+     "limit": "<= -60 dB",
+     "info": "before -274.9 dB, after -141.5 dB"
+    },
+    {
+     "check": "params.gain -12 / 0 / +6 dB: compression",
+     "value": "6.0 / 13.5 / 18.5",
+     "ok": true,
+     "limit": "rising",
+     "info": ""
+    },
+    {
+     "check": "params.gain does not move the level (the stroke is levelled): spread",
+     "value": 0.001,
+     "ok": true,
+     "limit": "<= 0.1 dB",
+     "info": ""
+    },
+    {
+     "check": "params.tone -1 / 0 / +1: spectral centroid (Hz)",
+     "value": "856 / 1022 / 1213",
+     "ok": true,
+     "limit": "rising",
+     "info": ""
+    },
+    {
+     "check": "[crunch] no hum or hiss by default: level between two notes (0.8 s after the stop)",
+     "value": -300.0,
+     "ok": true,
+     "limit": "<= -100 dBFS",
+     "info": ""
+    },
+    {
+     "check": "[rhythm] no hum or hiss by default: level between two notes (0.8 s after the stop)",
+     "value": -300.0,
+     "ok": true,
+     "limit": "<= -100 dBFS",
+     "info": ""
+    },
+    {
+     "check": "[lead] no hum or hiss by default: level between two notes (0.8 s after the stop)",
+     "value": -300.0,
+     "ok": true,
+     "limit": "<= -100 dBFS",
+     "info": ""
+    },
+    {
+     "check": "params.noise = 1: the amplifier's own hiss and hum between two notes (crunch / rhythm / lead, dBFS)",
+     "value": "-72.8 / -64.6 / -55.9",
+     "ok": true,
+     "limit": "-80..-40 dBFS, more with more gain",
+     "info": ""
+    },
+    {
+     "check": "params.noise is seeded (same seed same samples, another seed another noise)",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "[rhythm] hiss late in a ringing note (1.5-5 kHz between its partials, 2.5-3.5 s in), worst of 5",
+     "value": -76.5,
+     "ok": true,
+     "limit": "<= -58 dBFS",
+     "info": "E4 vel 96"
+    },
+    {
+     "check": "[lead] hiss late in a ringing note (1.5-5 kHz between its partials, 2.5-3.5 s in), worst of 5",
+     "value": -61.6,
+     "ok": true,
+     "limit": "<= -44 dBFS",
+     "info": "E4 vel 96"
+    },
+    {
+     "check": "rejected: params.sound that does not exist",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": "guitar_overdrive: params.sound 'fuzz' is not one of ['crunch', 'lead', 'rhythm'] at t=0.00"
+    },
+    {
+     "check": "rejected: params.gain above the range",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": "guitar_overdrive: params.gain 20.0 outside -18..6 dB at t=0.00"
+    },
+    {
+     "check": "rejected: params.tone outside -1..1",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": "guitar_overdrive: params.tone 3.0 outside -1..1 at t=0.00"
+    },
+    {
+     "check": "rejected: params.noise outside 0..1",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": "guitar_overdrive: params.noise 2.0 outside 0..1 at t=0.00"
+    },
+    {
+     "check": "rejected: a bend downwards",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": "guitar_overdrive: params.bend must be [[seconds, semitones], ...], times rising, 0..4 semitones up (a string c"
+    },
+    {
+     "check": "rejected: a bend of an octave",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": "guitar_overdrive: params.bend must be [[seconds, semitones], ...], times rising, 0..4 semitones up (a string c"
+    },
+    {
+     "check": "bend: a whole tone up on A4, held: pitch against B4",
+     "value": 0.55,
+     "ok": true,
+     "limit": "|c|<=5",
+     "info": ""
+    },
+    {
+     "check": "bend: the note starts at its written pitch (first 60 ms, cents above A4)",
+     "value": 20.1,
+     "ok": true,
+     "limit": "-10..+45 (the bend has begun)",
+     "info": ""
+    },
+    {
+     "check": "bend: the bent note is stopped at its written end (0.35 s after it)",
+     "value": 271.2,
+     "ok": true,
+     "limit": ">= 40 dB down",
+     "info": ""
+    },
+    {
+     "check": "vibrato of 40 cents: mean pitch above the written note (a string is only bent up)",
+     "value": 21.4,
+     "ok": true,
+     "limit": "20+-6 cents",
+     "info": ""
+    },
+    {
+     "check": "vibrato of 40 cents: depth (standard deviation, cents)",
+     "value": 13.8,
+     "ok": true,
+     "limit": "14+-4 (a sine of 40 cents peak to peak)",
+     "info": ""
+    },
+    {
+     "check": "vibrato does not change the level",
+     "value": 0.0,
+     "ok": true,
+     "limit": "+-0.5 dB",
+     "info": ""
+    },
+    {
+     "check": "vibrato: clicks",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": ""
+    },
+    {
+     "check": "[crunch] a stopped note is gone 0.4 s after its end",
+     "value": 271.3,
+     "ok": true,
+     "limit": ">= 40 dB down",
+     "info": "60 dB down after 0.21 s"
+    },
+    {
+     "check": "[crunch] params.ring: the note rings on past its end",
+     "value": 3.8,
+     "ok": true,
+     "limit": "<= 8 dB down",
+     "info": ""
+    },
+    {
+     "check": "[crunch] the amplifier adds no delay: a note at 0 s sounds after (ms)",
+     "value": 2.23,
+     "ok": true,
+     "limit": "0..6 ms",
+     "info": ""
+    },
+    {
+     "check": "[rhythm] a stopped note is gone 0.4 s after its end",
+     "value": 272.9,
+     "ok": true,
+     "limit": ">= 40 dB down",
+     "info": "60 dB down after 0.22 s"
+    },
+    {
+     "check": "[rhythm] params.ring: the note rings on past its end",
+     "value": 1.0,
+     "ok": true,
+     "limit": "<= 8 dB down",
+     "info": ""
+    },
+    {
+     "check": "[rhythm] the amplifier adds no delay: a note at 0 s sounds after (ms)",
+     "value": 1.17,
+     "ok": true,
+     "limit": "0..6 ms",
+     "info": ""
+    },
+    {
+     "check": "[lead] a stopped note is gone 0.4 s after its end",
+     "value": 275.2,
+     "ok": true,
+     "limit": ">= 40 dB down",
+     "info": "60 dB down after 0.25 s"
+    },
+    {
+     "check": "[lead] params.ring: the note rings on past its end",
+     "value": 0.6,
+     "ok": true,
+     "limit": "<= 8 dB down",
+     "info": ""
+    },
+    {
+     "check": "[lead] the amplifier adds no delay: a note at 0 s sounds after (ms)",
+     "value": 0.4,
+     "ok": true,
+     "limit": "0..6 ms",
+     "info": ""
+    },
+    {
+     "check": "repeated notes: no take twice in a row",
+     "value": 3,
+     "ok": true,
+     "limit": "4 strokes",
+     "info": "eb5_mf_rr1 eb5_mf_rr2 eb5_mf_rr3 eb5_mf_rr4"
+    },
+    {
+     "check": "repeated notes: waveforms differ (largest correlation of neighbours)",
+     "value": 0.11,
+     "ok": true,
+     "limit": "< 0.99",
+     "info": ""
+    },
+    {
+     "check": "repeated notes: level spread",
+     "value": 0.55,
+     "ok": true,
+     "limit": "<= 1.5 dB",
+     "info": ""
+    },
+    {
+     "check": "rejected: below the range",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": "guitar_overdrive: pitch 39 outside sustain range 40..86 at t=0.00"
+    },
+    {
+     "check": "rejected: above the range",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": "guitar_overdrive: pitch 87 outside sustain range 40..86 at t=0.00"
+    },
+    {
+     "check": "rejected: seven notes at once",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": "guitar_overdrive: 7 simultaneous notes at t=0.00 (max 6)"
+    },
+    {
+     "check": "rejected: two notes that only the low E string has, together",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": "guitar_overdrive: E2 at t=0.00: chord (40, 42) needs one string twice"
+    },
+    {
+     "check": "rejected: a note on a string that still holds another",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": "guitar_overdrive: G2 at t=0.50: needs string 6, which still holds pitch 41 until t=2.00"
+    },
+    {
+     "check": "rejected: a chord that needs a stretch of 8 frets",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": "guitar_overdrive: F2 at t=0.00: chord needs a stretch of 8 frets (max 5)"
+    },
+    {
+     "check": "rejected: params.string that cannot play the pitch",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": "guitar_overdrive: E2 at t=0.00: pitch 40 is not on string 1"
+    },
+    {
+     "check": "rejected: params.strum that is no direction",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": "guitar_overdrive: params.strum 'sideways' is neither 'down' nor 'up' at t=0.00"
+    },
+    {
+     "check": "playable: an open E major chord over six strings",
+     "value": true,
+     "ok": true,
+     "limit": "renders",
+     "info": ""
+    },
+    {
+     "check": "playable: a barre chord (F major, first fret)",
+     "value": true,
+     "ok": true,
+     "limit": "renders",
+     "info": ""
+    },
+    {
+     "check": "playable: a melody over a ringing bass note",
+     "value": true,
+     "ok": true,
+     "limit": "renders",
+     "info": ""
+    },
+    {
+     "check": "playable: the same note twice in a row, the first still held",
+     "value": true,
+     "ok": true,
+     "limit": "renders",
+     "info": ""
+    },
+    {
+     "check": "problems() names the string conflict",
+     "value": 1,
+     "ok": true,
+     "limit": "1 message",
+     "info": "guitar_overdrive: G2 at t=0.50: needs string 6, which still holds pitch 41 until t=2.00"
+    },
+    {
+     "check": "[crunch] phrase: clicks away from plucks and stops",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": "[]"
+    },
+    {
+     "check": "[crunch] phrase: the render ends silent",
+     "value": -240.0,
+     "ok": true,
+     "limit": "< -70 dBFS",
+     "info": "52 notes, limiter 0.00 dB"
+    },
+    {
+     "check": "[crunch] phrase: click score at every note stop (worst)",
+     "value": -3.0,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "[rhythm] phrase: clicks away from plucks and stops",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": "[]"
+    },
+    {
+     "check": "[rhythm] phrase: the render ends silent",
+     "value": -240.0,
+     "ok": true,
+     "limit": "< -70 dBFS",
+     "info": "52 notes, limiter 0.00 dB"
+    },
+    {
+     "check": "[rhythm] phrase: click score at every note stop (worst)",
+     "value": -1.57,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "[lead] phrase: clicks away from plucks and stops",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": "[]"
+    },
+    {
+     "check": "[lead] phrase: the render ends silent",
+     "value": -240.0,
+     "ok": true,
+     "limit": "< -70 dBFS",
+     "info": "52 notes, limiter 0.00 dB"
+    },
+    {
+     "check": "[lead] phrase: click score at every note stop (worst)",
+     "value": -0.24,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "phrase: the strokes' gains after the amplifier (dB), smallest / largest",
+     "value": -10.7,
+     "ok": null,
+     "limit": "",
+     "info": "-5.91 (40 strokes)"
+    },
+    {
+     "check": "phrase: limiter idle",
+     "value": 0.0,
+     "ok": true,
+     "limit": "<= 0.5 dB",
+     "info": "peak -12.1 dBFS"
+    },
+    {
+     "check": "deterministic (the phrase, same seed, same samples)",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "another seed, another performance",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "render speed: phrase seconds per second of audio (takes loaded)",
+     "value": 0.123,
+     "ok": null,
+     "limit": "",
+     "info": "52 notes in 1.45 s"
+    }
+   ]
+  }
+ }
+}

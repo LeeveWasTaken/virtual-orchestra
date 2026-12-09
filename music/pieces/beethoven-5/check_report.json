@@ -1,0 +1,263 @@
+{
+ "units": {
+  "mvt1": {
+   "events": 11510,
+   "length_seconds": 374.693,
+   "source_midi_notes": 10135,
+   "source_midi_matched": 10135,
+   "source_midi_durations": {
+    "equal": 10134,
+    "unison_ended_by_shorter_voice": 1
+   },
+   "sounding_notes": 10819,
+   "sounding_notes_in_events": 10819,
+   "omitted_on_purpose": 0,
+   "playability_errors": 0,
+   "instruments_own_problems": {},
+   "instruments_not_available_yet": {},
+   "tempo_worst_error": 0.00077,
+   "tempo_marks": [
+    {
+     "at": "bar 1 (score bar 1, pass 1)",
+     "mark_qpm": 216.0,
+     "measured_qpm": 216.002,
+     "error": 1e-05
+    },
+    {
+     "at": "bar 125 (score bar 1, pass 2)",
+     "mark_qpm": 216.0,
+     "measured_qpm": 216.017,
+     "error": 8e-05
+    },
+    {
+     "at": "bar 392 (score bar 268) +2",
+     "mark_qpm": 56.0,
+     "measured_qpm": 55.957,
+     "error": -0.00077
+    },
+    {
+     "at": "bar 393 (score bar 269)",
+     "mark_qpm": 216.0,
+     "measured_qpm": 215.995,
+     "error": -2e-05
+    }
+   ],
+   "fermatas": 15,
+   "fermatas_ok": 15,
+   "fermata_worst_hold_error_s": 0.0,
+   "events_sha256": "ccbf0b17c3e6ebc3abde841bb096380ffb3522d753c41f50997167f7e5b00a0f"
+  },
+  "mvt2": {
+   "events": 7709,
+   "length_seconds": 479.918,
+   "source_midi_notes": 6619,
+   "source_midi_matched": 6619,
+   "source_midi_durations": {
+    "equal": 6595,
+    "shortened_before_grace": 8,
+    "principal_after_grace_shortened": 2
+   },
+   "sounding_notes": 6807,
+   "sounding_notes_in_events": 6806,
+   "omitted_on_purpose": 1,
+   "playability_errors": 0,
+   "instruments_own_problems": {},
+   "instruments_not_available_yet": {},
+   "tempo_worst_error": 2e-05,
+   "tempo_marks": [
+    {
+     "at": "bar 0",
+     "mark_qpm": 46.0,
+     "measured_qpm": 46.0,
+     "error": -0.0
+    },
+    {
+     "at": "bar 205",
+     "mark_qpm": 58.0,
+     "measured_qpm": 57.999,
+     "error": -2e-05
+    },
+    {
+     "at": "bar 218 +1/2",
+     "mark_qpm": 46.0,
+     "measured_qpm": 46.0,
+     "error": 1e-05
+    }
+   ],
+   "fermatas": 1,
+   "fermatas_ok": 1,
+   "fermata_worst_hold_error_s": 0.0,
+   "events_sha256": "e66c4ecd4b8cbd8b19cfd969175df14001561ee36dc91eb698d98e48dc076282"
+  },
+  "mvt3-4": {
+   "events": 38694,
+   "length_seconds": 887.933,
+   "source_midi_notes": null,
+   "source_midi_matched": null,
+   "source_midi_durations": null,
+   "sounding_notes": 33074,
+   "sounding_notes_in_events": 33074,
+   "omitted_on_purpose": 0,
+   "playability_errors": 0,
+   "instruments_own_problems": {},
+   "instruments_not_available_yet": {},
+   "tempo_worst_error": 0.00158,
+   "tempo_marks": [
+    {
+     "at": "III bar 1 (unit bar 0)",
+     "mark_qpm": 288.0,
+     "measured_qpm": 287.544,
+     "error": -0.00158
+    },
+    {
+     "at": "III bar 9 (unit bar 8) +2",
+     "mark_qpm": 288.0,
+     "measured_qpm": 287.702,
+     "error": -0.00104
+    },
+    {
+     "at": "III bar 20 (unit bar 19)",
+     "mark_qpm": 288.0,
+     "measured_qpm": 288.053,
+     "error": 0.00019
+    },
+    {
+     "at": "III bar 53 (unit bar 52) +2",
+     "mark_qpm": 288.0,
+     "measured_qpm": 288.0,
+     "error": 0.0
+    },
+    {
+     "at": "III bar 247 (unit bar 266) +2",
+     "mark_qpm": 288.0,
+     "measured_qpm": 288.139,
+     "error": 0.00048
+    },
+    {
+     "at": "III bar 258 (unit bar 277)",
+     "mark_qpm": 288.0,
+     "measured_qpm": 287.878,
+     "error": -0.00042
+    },
+    {
+     "at": "III bar 269 (unit bar 288) +1",
+     "mark_qpm": 288.0,
+     "measured_qpm": 287.995,
+     "error": -2e-05
+    },
+    {
+     "at": "IV bar 1 (unit bar 396)",
+     "mark_qpm": 168.0,
+     "measured_qpm": 168.0,
+     "error": 0.0
+    },
+    {
+     "at": "IV bar 155 (unit bar 633)",
+     "mark_qpm": 288.0,
+     "measured_qpm": 287.992,
+     "error": -3e-05
+    },
+    {
+     "at": "IV bar 209 (unit bar 687)",
+     "mark_qpm": 168.0,
+     "measured_qpm": 168.0,
+     "error": -0.0
+    },
+    {
+     "at": "IV bar 364 (unit bar 842)",
+     "mark_qpm": 448.0,
+     "measured_qpm": 447.996,
+     "error": -1e-05
+    }
+   ],
+   "fermatas": 6,
+   "fermatas_ok": 6,
+   "fermata_worst_hold_error_s": 0.0004,
+   "events_sha256": "da8808bc6155532c68459d1b85e17bb86ed596abeaed8047fc33125392ae8eee"
+  }
+ },
+ "problems": [],
+ "source_comparison": {
+  "movements_1_2_against_mutopia": {
+   "mvt1": {
+    "sounding_notes_compared": 11006,
+    "identical": 10634,
+    "identical_share": 0.9662,
+    "differences": {
+     "length": 18,
+     "only_musescore": 16,
+     "only_mutopia": 140,
+     "pitch": 90
+    },
+    "who_is_right": {
+     "cannot tell": 176,
+     "musescore": 26,
+     "mutopia": 62
+    },
+    "importer_not_understood": {}
+   },
+   "mvt2": {
+    "sounding_notes_compared": 7010,
+    "identical": 6748,
+    "identical_share": 0.9626,
+    "differences": {
+     "length": 20,
+     "only_musescore": 2,
+     "only_mutopia": 58,
+     "pitch": 79,
+     "players": 4
+    },
+    "who_is_right": {
+     "cannot tell": 140,
+     "mutopia": 13,
+     "musescore": 10
+    },
+    "importer_not_understood": {}
+   }
+  },
+  "vector_truth": {
+   "truth": "vector_truth_p57-60.json",
+   "movement": "III",
+   "bars": [
+    1,
+    65
+   ],
+   "staves": 18,
+   "staff_bars": 986,
+   "note_heads": 875,
+   "staff_bars_that_differ": 0,
+   "ok": true
+  },
+  "bars_to_proofread": {
+   "mvt3-4": 14
+  }
+ },
+ "loudness": {
+  "excerpts": 167,
+  "spearman_all_parts": 0.902,
+  "spearman_by_part": {
+   "basses": 0.892,
+   "bassoons": 0.975,
+   "cellos": 0.93,
+   "clarinets": 0.922,
+   "flutes": 0.934,
+   "horns": 0.951,
+   "oboes": 0.976,
+   "timpani": 0.546,
+   "trumpets": 0.873,
+   "violas": 0.925,
+   "violins1": 0.965,
+   "violins2": 0.861
+  },
+  "ok": true,
+  "made_from_these_events": false,
+  "units": [
+   "mvt1",
+   "mvt2"
+  ],
+  "units_not_measured": [
+   "mvt3-4"
+  ]
+ },
+ "ok": true
+}

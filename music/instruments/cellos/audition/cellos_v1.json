@@ -1,0 +1,79 @@
+{
+ "instrument": "cellos",
+ "tag": "v1",
+ "seconds": 99.9875,
+ "dry": {
+  "lufs_integrated": -22.262856581959866,
+  "lufs_momentary_max": -15.706693469639383,
+  "peak_dbfs": -5.767101287841797,
+  "true_peak_dbtp": -5.756456290953908,
+  "dc": [
+   -5.79447772871529e-06,
+   -1.5017300515294743e-05
+  ],
+  "bands_db": {
+   "sub": -42.169071733324365,
+   "low": -3.4819954147331145,
+   "low_mid": -3.5691321071233277,
+   "mid": -9.553853735104726,
+   "high": -30.49392082254147
+  },
+  "centroid_hz": 415.7385585962603,
+  "clicks": []
+ },
+ "wet_trim_db": 0.0,
+ "marks": [
+  [
+   0.3,
+   "scale"
+  ],
+  [
+   6.4875,
+   "staccato"
+  ],
+  [
+   12.9875,
+   "chord"
+  ],
+  [
+   17.9875,
+   "crescendo"
+  ],
+  [
+   25.4875,
+   "leitmotif"
+  ],
+  [
+   34.9875,
+   "ostinato 16ths"
+  ],
+  [
+   44.9875,
+   "ostinato cresc"
+  ],
+  [
+   47.4875,
+   "ostinato 8ths"
+  ],
+  [
+   51.4875,
+   "leitmotif tenor"
+  ],
+  [
+   60.9875,
+   "pizzicato"
+  ],
+  [
+   68.4875,
+   "tremolo cresc"
+  ],
+  [
+   78.9875,
+   "12 s held D2"
+  ],
+  [
+   92.9875,
+   "soft chord"
+  ]
+ ]
+}

@@ -1,0 +1,191 @@
+{
+ "instrument": "soprano_sax",
+ "tag": "v1",
+ "seconds": 82.52,
+ "dry": {
+  "lufs_integrated": -21.960076550955325,
+  "lufs_momentary_max": -15.917035128675742,
+  "peak_dbfs": -8.901216506958008,
+  "true_peak_dbtp": -8.89417125674605,
+  "dc": [
+   9.298915620109213e-09,
+   9.298915620109213e-09
+  ],
+  "bands_db": {
+   "sub": -98.27650562002572,
+   "low": -23.95041270165489,
+   "low_mid": -3.194317482682779,
+   "mid": -2.8802563796140483,
+   "high": -28.194351450771066
+  },
+  "centroid_hz": 986.1814327507245,
+  "clicks": []
+ },
+ "wet_trim_db": 0.0,
+ "marks": [
+  [
+   0.3,
+   "scale"
+  ],
+  [
+   9.8,
+   "staccato scale"
+  ],
+  [
+   16.6,
+   "ballad"
+  ],
+  [
+   36.236363636363635,
+   "fast slurred"
+  ],
+  [
+   40.45636363636363,
+   "fast tongued"
+  ],
+  [
+   45.45636363636363,
+   "crescendo"
+  ],
+  [
+   52.656363636363636,
+   "phrase pp"
+  ],
+  [
+   59.01090909090909,
+   "phrase mf"
+  ],
+  [
+   65.36545454545454,
+   "phrase ff"
+  ],
+  [
+   71.72,
+   "accents"
+  ],
+  [
+   76.32,
+   "top of the range"
+  ]
+ ],
+ "sections": {
+  "scale": {
+   "notes": 29,
+   "pitch_worst_cents": 0.91,
+   "pitch_mean_abs_cents": 0.49,
+   "lufs_momentary_max": -22.75,
+   "lufs_momentary_median": -23.55
+  },
+  "staccato scale": {
+   "notes": 29,
+   "pitch_worst_cents": 0.87,
+   "pitch_mean_abs_cents": 0.39,
+   "lufs_momentary_max": -21.77,
+   "lufs_momentary_median": -23.13
+  },
+  "ballad": {
+   "notes": 11,
+   "pitch_worst_cents": 0.97,
+   "pitch_mean_abs_cents": 0.52,
+   "lufs_momentary_max": -24.26,
+   "lufs_momentary_median": -24.36,
+   "vibrato_longest_note": {
+    "cents": 11.6,
+    "hz": 5.08,
+    "level_db": 0.55,
+    "first_0.4s_cents": 0.5
+   },
+   "centroid_longest_note_hz": 784
+  },
+  "fast slurred": {
+   "notes": 32,
+   "pitch_worst_cents": 2.4,
+   "pitch_mean_abs_cents": 1.22,
+   "lufs_momentary_max": -21.17,
+   "lufs_momentary_median": -21.39
+  },
+  "fast tongued": {
+   "notes": 32,
+   "pitch_worst_cents": 1.27,
+   "pitch_mean_abs_cents": 0.58,
+   "lufs_momentary_max": -22.74,
+   "lufs_momentary_median": -23.76
+  },
+  "crescendo": {
+   "notes": 1,
+   "pitch_worst_cents": 0.08,
+   "pitch_mean_abs_cents": 0.08,
+   "lufs_momentary_max": -15.92,
+   "lufs_momentary_median": -23.23,
+   "lufs_at_s": {
+    "0.5": -38.4,
+    "1.5": -32.5,
+    "2.5": -26.9,
+    "3.5": -21.1,
+    "4.5": -17.5,
+    "5.5": -16.0
+   },
+   "centroid_at_s": {
+    "0.5": 623,
+    "2.5": 883,
+    "5.5": 1207
+   }
+  },
+  "phrase pp": {
+   "notes": 6,
+   "pitch_worst_cents": 0.65,
+   "pitch_mean_abs_cents": 0.42,
+   "lufs_momentary_max": -36.64,
+   "lufs_momentary_median": -36.92,
+   "vibrato_longest_note": {
+    "cents": 7.1,
+    "hz": 5.3,
+    "level_db": 0.31,
+    "first_0.4s_cents": 0.9
+   },
+   "centroid_longest_note_hz": 706
+  },
+  "phrase mf": {
+   "notes": 6,
+   "pitch_worst_cents": 0.72,
+   "pitch_mean_abs_cents": 0.41,
+   "lufs_momentary_max": -24.98,
+   "lufs_momentary_median": -25.51,
+   "vibrato_longest_note": {
+    "cents": 9.8,
+    "hz": 5.22,
+    "level_db": 0.45,
+    "first_0.4s_cents": 0.9
+   },
+   "centroid_longest_note_hz": 772
+  },
+  "phrase ff": {
+   "notes": 6,
+   "pitch_worst_cents": 1.02,
+   "pitch_mean_abs_cents": 0.39,
+   "lufs_momentary_max": -16.15,
+   "lufs_momentary_median": -16.35,
+   "vibrato_longest_note": {
+    "cents": 11.6,
+    "hz": 5.32,
+    "level_db": 0.6,
+    "first_0.4s_cents": 0.9
+   },
+   "centroid_longest_note_hz": 1212
+  },
+  "accents": {
+   "notes": 8,
+   "pitch_worst_cents": 0.84,
+   "pitch_mean_abs_cents": 0.31,
+   "lufs_momentary_max": -18.24,
+   "lufs_momentary_median": -20.24
+  },
+  "top of the range": {
+   "notes": 13,
+   "pitch_worst_cents": 1.63,
+   "pitch_mean_abs_cents": 0.82,
+   "lufs_momentary_max": -22.05,
+   "lufs_momentary_median": -22.29
+  }
+ }
+}

@@ -1,0 +1,480 @@
+{
+ "sections_lufs": {
+  "A": {
+   "master": -25.37,
+   "sax": -Infinity,
+   "vibes": -33.93,
+   "guitar": -26.02,
+   "rhodes": -Infinity,
+   "bass": -Infinity,
+   "brushes": -Infinity,
+   "sticks": -Infinity
+  },
+  "B": {
+   "master": -23.64,
+   "sax": -Infinity,
+   "vibes": -58.78,
+   "guitar": -28.04,
+   "rhodes": -34.55,
+   "bass": -28.01,
+   "brushes": -30.87,
+   "sticks": -Infinity
+  },
+  "C": {
+   "master": -19.86,
+   "sax": -23.23,
+   "vibes": -Infinity,
+   "guitar": -27.61,
+   "rhodes": -30.0,
+   "bass": -27.47,
+   "brushes": -30.01,
+   "sticks": -Infinity
+  },
+  "D": {
+   "master": -18.86,
+   "sax": -22.31,
+   "vibes": -32.85,
+   "guitar": -27.38,
+   "rhodes": -29.7,
+   "bass": -27.0,
+   "brushes": -28.46,
+   "sticks": -Infinity
+  },
+  "E": {
+   "master": -20.75,
+   "sax": -28.85,
+   "vibes": -34.81,
+   "guitar": -23.45,
+   "rhodes": -32.14,
+   "bass": -29.88,
+   "brushes": -33.81,
+   "sticks": -Infinity
+  },
+  "F": {
+   "master": -17.03,
+   "sax": -19.87,
+   "vibes": -28.63,
+   "guitar": -26.67,
+   "rhodes": -29.49,
+   "bass": -26.29,
+   "brushes": -26.96,
+   "sticks": -63.83
+  },
+  "G": {
+   "master": -17.18,
+   "sax": -37.4,
+   "vibes": -19.83,
+   "guitar": -28.7,
+   "rhodes": -70.44,
+   "bass": -23.37,
+   "brushes": -76.19,
+   "sticks": -25.56
+  },
+  "H": {
+   "master": -14.78,
+   "sax": -16.67,
+   "vibes": -83.2,
+   "guitar": -28.55,
+   "rhodes": -28.68,
+   "bass": -22.69,
+   "brushes": -Infinity,
+   "sticks": -24.62
+  },
+  "I": {
+   "master": -12.47,
+   "sax": -14.64,
+   "vibes": -20.79,
+   "guitar": -23.95,
+   "rhodes": -29.63,
+   "bass": -24.53,
+   "brushes": -Infinity,
+   "sticks": -22.81
+  },
+  "J": {
+   "master": -13.18,
+   "sax": -16.07,
+   "vibes": -19.71,
+   "guitar": -23.7,
+   "rhodes": -27.75,
+   "bass": -23.54,
+   "brushes": -62.8,
+   "sticks": -25.54
+  },
+  "K": {
+   "master": -21.23,
+   "sax": -24.15,
+   "vibes": -36.16,
+   "guitar": -29.62,
+   "rhodes": -32.52,
+   "bass": -28.96,
+   "brushes": -34.11,
+   "sticks": -41.68
+  }
+ },
+ "arc_steps_db": {
+  "A<B": 1.73,
+  "B<C": 3.78,
+  "C<D": 1.0,
+  "E<D": 1.89,
+  "E<F": 3.72,
+  "D<F": 1.83,
+  "F<H": 2.25,
+  "G<H": 2.4,
+  "C<G": 2.68,
+  "H<J": 1.6,
+  "H<I": 2.31,
+  "F<J": 3.85,
+  "K<J": 8.05,
+  "A<C": 5.51,
+  "K<F": 4.2
+ },
+ "checks": [
+  {
+   "check": "the loudness arc: 15 intended steps, each at least 0.5 dB",
+   "pass": true,
+   "value": {
+    "A<B": 1.73,
+    "B<C": 3.78,
+    "C<D": 1.0,
+    "E<D": 1.89,
+    "E<F": 3.72,
+    "D<F": 1.83,
+    "F<H": 2.25,
+    "G<H": 2.4,
+    "C<G": 2.68,
+    "H<J": 1.6,
+    "H<I": 2.31,
+    "F<J": 3.85,
+    "K<J": 8.05,
+    "A<C": 5.51,
+    "K<F": 4.2
+   }
+  },
+  {
+   "check": "the loudest three seconds lie in the lift (the break) or in the last head",
+   "pass": true,
+   "value": {
+    "max_lufs": -11.91,
+    "min_lufs": -33.08,
+    "range_db": 21.17,
+    "loudest_at_s": 147.0
+   }
+  },
+  {
+   "check": "C: sax leads; everyone else inside the window of their role (dB under the leader)",
+   "pass": true,
+   "value": {
+    "guitar": 4.4,
+    "rhodes": 6.8,
+    "bass": 4.2,
+    "brushes": 6.8
+   }
+  },
+  {
+   "check": "D: sax leads; everyone else inside the window of their role (dB under the leader)",
+   "pass": true,
+   "value": {
+    "guitar": 5.1,
+    "rhodes": 7.4,
+    "bass": 4.7,
+    "brushes": 6.2
+   }
+  },
+  {
+   "check": "E: guitar leads; everyone else inside the window of their role (dB under the leader)",
+   "pass": true,
+   "value": {
+    "rhodes": 8.7,
+    "bass": 6.4,
+    "brushes": 10.4
+   }
+  },
+  {
+   "check": "F: sax leads; everyone else inside the window of their role (dB under the leader)",
+   "pass": true,
+   "value": {
+    "vibes": 8.8,
+    "guitar": 6.8,
+    "rhodes": 9.6,
+    "bass": 6.4,
+    "brushes": 7.1
+   }
+  },
+  {
+   "check": "G: vibes leads; everyone else inside the window of their role (dB under the leader)",
+   "pass": true,
+   "value": {
+    "guitar": 8.9,
+    "bass": 3.5,
+    "sticks": 5.7
+   }
+  },
+  {
+   "check": "H: sax leads; everyone else inside the window of their role (dB under the leader)",
+   "pass": true,
+   "value": {
+    "rhodes": 12.0,
+    "bass": 6.0,
+    "sticks": 8.0
+   }
+  },
+  {
+   "check": "J: sax leads; everyone else inside the window of their role (dB under the leader)",
+   "pass": true,
+   "value": {
+    "vibes": 3.6,
+    "guitar": 7.6,
+    "rhodes": 11.7,
+    "bass": 7.5,
+    "sticks": 9.5
+   }
+  },
+  {
+   "check": "K: sax leads; everyone else inside the window of their role (dB under the leader)",
+   "pass": true,
+   "value": {
+    "guitar": 5.5,
+    "rhodes": 8.4,
+    "bass": 4.8,
+    "brushes": 10.0
+   }
+  },
+  {
+   "check": "the spectrum is not lopsided: every octave from 60 Hz to 8 kHz within 4 dB of the range of The Tithe and Beethoven 5 (I, II)",
+   "pass": true,
+   "value": {
+    "centroid_hz": 722
+   }
+  },
+  {
+   "check": "lows and highs both present: below 120 Hz and above 6 kHz each between -30 and -6 dB of the total",
+   "pass": true,
+   "value": [
+    -6.7,
+    -20.6
+   ]
+  },
+  {
+   "check": "isolated clicks in the master (the mixer's count; clicks at note onsets are attacks)",
+   "pass": true,
+   "value": {
+    "isolated": 0,
+    "at_note_onsets": 0
+   }
+  },
+  {
+   "check": "isolated clicks in the stems",
+   "pass": true,
+   "value": {
+    "lead": 0,
+    "vibes": 0,
+    "chords": 0,
+    "bass": 0,
+    "drums": 0
+   }
+  },
+  {
+   "check": "the limiter stays a safety net: at most 3 dB, over 1.5 dB for less than 1 % of the time",
+   "pass": true,
+   "value": {
+    "max_db": 2.84,
+    "over_1.5_dB_pct": 0.09
+   }
+  },
+  {
+   "check": "the last chord rings out: 3 s or more to fall 40 dB, no cut",
+   "pass": true,
+   "value": {
+    "-20 dB": 5.03,
+    "-40 dB": 7.38,
+    "-60 dB": 7.68
+   }
+  },
+  {
+   "check": "the unit ends in silence (last 50 ms under -80 dBFS)",
+   "pass": true,
+   "value": -240.0
+  }
+ ],
+ "short_term": {
+  "max_lufs": -11.91,
+  "min_lufs": -33.08,
+  "range_db": 21.17,
+  "loudest_at_s": 147.0
+ },
+ "db_under_the_leader": {
+  "C": {
+   "leader": "sax",
+   "leader_re_master": -3.4,
+   "guitar": 4.4,
+   "rhodes": 6.8,
+   "bass": 4.2,
+   "brushes": 6.8
+  },
+  "D": {
+   "leader": "sax",
+   "leader_re_master": -3.4,
+   "guitar": 5.1,
+   "rhodes": 7.4,
+   "bass": 4.7,
+   "brushes": 6.2
+  },
+  "E": {
+   "leader": "guitar",
+   "leader_re_master": -2.7,
+   "rhodes": 8.7,
+   "bass": 6.4,
+   "brushes": 10.4
+  },
+  "F": {
+   "leader": "sax",
+   "leader_re_master": -2.8,
+   "vibes": 8.8,
+   "guitar": 6.8,
+   "rhodes": 9.6,
+   "bass": 6.4,
+   "brushes": 7.1
+  },
+  "G": {
+   "leader": "vibes",
+   "leader_re_master": -2.6,
+   "guitar": 8.9,
+   "bass": 3.5,
+   "sticks": 5.7
+  },
+  "H": {
+   "leader": "sax",
+   "leader_re_master": -1.9,
+   "rhodes": 12.0,
+   "bass": 6.0,
+   "sticks": 8.0
+  },
+  "J": {
+   "leader": "sax",
+   "leader_re_master": -2.9,
+   "vibes": 3.6,
+   "guitar": 7.6,
+   "rhodes": 11.7,
+   "bass": 7.5,
+   "sticks": 9.5
+  },
+  "K": {
+   "leader": "sax",
+   "leader_re_master": -2.9,
+   "guitar": 5.5,
+   "rhodes": 8.4,
+   "bass": 4.8,
+   "brushes": 10.0
+  }
+ },
+ "role_windows_db": {
+  "second": [
+   3.0,
+   9.0
+  ],
+  "bass": [
+   3.0,
+   8.0
+  ],
+  "drums": [
+   5.0,
+   11.0
+  ],
+  "comp": [
+   4.0,
+   9.0
+  ],
+  "pad": [
+   6.0,
+   13.0
+  ]
+ },
+ "spectrum": {
+  "bands_db_re_total": {
+   "20-60": -13.7,
+   "60-120": -7.6,
+   "120-250": -10.6,
+   "250-500": -5.0,
+   "500-1000": -7.0,
+   "1000-2000": -10.2,
+   "2000-4000": -11.7,
+   "4000-8000": -20.5,
+   "8000-20000": -22.8
+  },
+  "centroid_hz": 722,
+  "below_120_db": -6.7,
+  "above_6k_db": -20.6,
+  "reference_bands": {
+   "60-120": [
+    -11.2,
+    -7.9
+   ],
+   "120-250": [
+    -9.2,
+    -8.1
+   ],
+   "250-500": [
+    -6.7,
+    -5.9
+   ],
+   "500-1000": [
+    -5.2,
+    -4.7
+   ],
+   "1000-2000": [
+    -10.3,
+    -7.7
+   ],
+   "2000-4000": [
+    -14.3,
+    -12.6
+   ],
+   "4000-8000": [
+    -24.6,
+    -20.9
+   ]
+  }
+ },
+ "master": {
+  "lufs_integrated": -16.5023,
+  "true_peak_dbtp": -1.35,
+  "peak_dbfs": -1.3555,
+  "short_term_max_lufs": -11.9094,
+  "momentary_max_lufs": -9.9926,
+  "end_level_dbfs": -200.0,
+  "isolated_clicks": 0
+ },
+ "dynamics": {
+  "glue_gr_max_db": 0.9343,
+  "limiter_gr_max_db": 2.8375,
+  "limiter_gr_mean_db": 0.0122,
+  "limiter_time_share_pct": {
+   "gr>0.1dB": 2.3159,
+   "gr>0.5dB": 0.7157,
+   "gr>1.5dB": 0.0945,
+   "gr>3dB": 0.0
+  }
+ },
+ "tracks_lufs_integrated": {
+  "sax": -17.8979,
+  "vibes": -20.9203,
+  "guitar": -25.4469,
+  "rhodes": -29.2431,
+  "bass": -24.7664,
+  "brushes": -29.7342,
+  "sticks": -25.0714
+ },
+ "ending": {
+  "last_chord_at_s": 192.92,
+  "its_level_lufs": -22.4,
+  "falls": {
+   "-20 dB": 5.03,
+   "-40 dB": 7.38,
+   "-60 dB": 7.68
+  },
+  "unit_seconds": 210.13,
+  "last_50_ms_peak_dbfs": -240.0,
+  "tag_starts_s": 178.021
+ },
+ "ok": true
+}

@@ -1,0 +1,93 @@
+{
+ "instrument": "oboe",
+ "tag": "v1",
+ "seconds": 64.1125,
+ "dry": {
+  "lufs_integrated": -22.738292580714255,
+  "lufs_momentary_max": -15.555587802636943,
+  "peak_dbfs": -10.465953826904297,
+  "true_peak_dbtp": -10.4475690434628,
+  "dc": [
+   4.305323405947381e-06,
+   1.1695226715396438e-05
+  ],
+  "bands_db": {
+   "sub": -24.842014703736446,
+   "low": -34.06288973133225,
+   "low_mid": -10.406909540063179,
+   "mid": -0.4525313050662549,
+   "high": -25.506689969734005
+  },
+  "centroid_hz": 1121.443815842134,
+  "clicks": []
+ },
+ "wet_trim_db": 0.0,
+ "marks": [
+  [
+   0.3,
+   "scale"
+  ],
+  [
+   6.4875,
+   "staccato"
+  ],
+  [
+   12.9875,
+   "chord"
+  ],
+  [
+   17.9875,
+   "crescendo"
+  ],
+  [
+   25.4875,
+   "leitmotif"
+  ],
+  [
+   34.9875,
+   "breath pp"
+  ],
+  [
+   40.1125,
+   "vibrato"
+  ],
+  [
+   46.1125,
+   "a2 thirds"
+  ],
+  [
+   55.6125,
+   "lonely intro"
+  ]
+ ],
+ "woodwinds": {
+  "vibrato_f": {
+   "depth_cents": 5.82,
+   "rate_hz": 4.88,
+   "am_db": 2.22
+  },
+  "brightness_by_velocity": {
+   "30": {
+    "centroid_hz": 1041,
+    "harmonic_brightness_db": -24.35
+   },
+   "64": {
+    "centroid_hz": 1116,
+    "harmonic_brightness_db": -23.74
+   },
+   "96": {
+    "centroid_hz": 1000,
+    "harmonic_brightness_db": -21.8
+   },
+   "120": {
+    "centroid_hz": 1028,
+    "harmonic_brightness_db": -21.18
+   }
+  },
+  "leitmotif": {
+   "worst_pitch_cents": 4.42,
+   "max_junction_dip_db": 4.44,
+   "max_old_residue_db": -37.33
+  }
+ }
+}

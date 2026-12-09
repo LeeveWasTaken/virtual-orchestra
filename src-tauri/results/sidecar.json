@@ -1,0 +1,72 @@
+{
+ "date": "2026-12-06T20:49:03.302Z",
+ "build": "debug",
+ "checks": [
+  {
+   "name": "ping",
+   "ok": true,
+   "text": "pong from pid 67208; 200 round trips: median 0.10 ms, p95 0.17 ms, max 0.49 ms; 2 processes in the engine's job object when idle",
+   "pid": 67208,
+   "medianMs": 0.104,
+   "p95Ms": 0.1712,
+   "maxMs": 0.48500000000000004,
+   "idleProcesses": 2
+  },
+  {
+   "name": "pieces",
+   "ok": true,
+   "text": "beethoven-5, the-tithe in 96 ms",
+   "ids": [
+    "beethoven-5",
+    "the-tithe"
+   ],
+   "ms": 96.00999999046326
+  },
+  {
+   "name": "two jobs at once",
+   "ok": true,
+   "text": "vo pieces back in 95 ms while vo instruments still ran (6151 ms, 36 instruments, 36 progress lines)",
+   "quickMs": 94.53499999642372,
+   "slowMs": 6151.135000020266
+  },
+  {
+   "name": "a cancelled job",
+   "ok": true,
+   "text": "47 progress lines in 25 s (first: \">>> libraries: music/tools/fetch_libraries.py --check\", last step: \">>> render events: music/render.py music/pieces/the-tithe/events.json --out music/out/the-tithe/tracks --jobs 6 --tail 16\"); the job had 8 processes (8 python.exe; 10 in the job object); cancel answered in 62 ms, the job's promise rejected with -32800 \"cancelled\" after 65 ms; 0 of its processes left (looked for 578 ms), 2 in the job object, the engine is still pid 67208",
+   "progressLines": 47,
+   "firstLine": ">>> libraries: music/tools/fetch_libraries.py --check",
+   "lastStep": ">>> render events: music/render.py music/pieces/the-tithe/events.json --out music/out/the-tithe/tracks --jobs 6 --tail 16",
+   "jobProcesses": 8,
+   "jobProcessNames": "8 python.exe",
+   "cancelReplyMs": 62,
+   "rejectMs": 65,
+   "left": 0,
+   "processesAfter": 2
+  },
+  {
+   "name": "a killed engine",
+   "ok": true,
+   "text": "killed pid 67208 under a build with 8 processes (8 python.exe); the job's promise rejected with -32000 \"the engine process ended (exit code 1)\" after 209 ms; events: exited, running; a new engine (pid 25768, restarts 1) was running 459 ms after the kill and answered ping in 69.22 ms and vo pieces in 102 ms; 0 of the old engine's processes left (looked for 1871 ms), 2 in the new job object",
+   "killedPid": 67208,
+   "newPid": 25768,
+   "jobProcesses": 8,
+   "failMs": 209,
+   "restartMs": 459,
+   "states": [
+    "exited",
+    "running"
+   ],
+   "left": 0
+  },
+  {
+   "name": "the window closes",
+   "ok": true,
+   "text": "closed under a build with 8 processes (8 python.exe): the shell ended with code 0 after 576 ms; 0 processes of the engine left (looked for 476 ms)",
+   "jobProcesses": 8,
+   "exitCode": 0,
+   "exitMs": 576,
+   "left": 0
+  }
+ ],
+ "webview": "Edg/158.0.4370.61"
+}

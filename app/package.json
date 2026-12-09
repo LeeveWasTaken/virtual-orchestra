@@ -1,0 +1,37 @@
+{
+  "name": "orchestra-visualizer",
+  "private": true,
+  "version": "0.1.0",
+  "description": "The Orchestra Visualizer: hear the virtual orchestra play and see every instrument and note.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "shots": "node scripts/capture.mjs",
+    "data": "cd .. && python music/vo.py export --app",
+    "perf": "node scripts/perf.mjs",
+    "schema": "json2ts -i ../docs/formats/piece-v2.schema.json -o src/data/piece-v2.d.ts --bannerComment \"/* Generated from docs/formats/piece-v2.schema.json by pnpm schema. Do not edit. */\"",
+    "decodecheck": "node scripts/decodecheck.mjs",
+    "stress": "node scripts/make-stress-piece.mjs",
+    "memdump": "node scripts/memdump.mjs",
+    "stills": "node scripts/stills.mjs",
+    "handover": "node scripts/handover.mjs"
+  },
+  "packageManager": "pnpm@11.0.8",
+  "dependencies": {
+    "@fontsource/cinzel": "^5.3.0",
+    "@fontsource/cormorant-garamond": "^5.3.0",
+    "@fontsource/inter": "^5.3.0",
+    "pixi.js": "^8.23.0"
+  },
+  "devDependencies": {
+    "json-schema-to-typescript": "^16.0.0",
+    "playwright-core": "^1.65.2",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  }
+}

@@ -1,0 +1,119 @@
+{
+ "instrument": "piano_concert",
+ "tag": "v1",
+ "seconds": 50.515,
+ "dry": {
+  "lufs_integrated": -20.163250128848173,
+  "lufs_momentary_max": -13.021295358315546,
+  "peak_dbfs": -2.000000238418579,
+  "true_peak_dbtp": -1.9765289948185105,
+  "dc": [
+   -1.5918759261024644e-06,
+   5.574244246774479e-06
+  ],
+  "bands_db": {
+   "sub": -28.964116718273768,
+   "low": -5.472467585242621,
+   "low_mid": -3.0497718478451197,
+   "mid": -6.620942050419459,
+   "high": -28.273744174402683
+  },
+  "centroid_hz": 555.830239148721,
+  "clicks": [
+   [
+    46.894,
+    15.475873123943016
+   ]
+  ]
+ },
+ "wet_trim_db": 0.0,
+ "marks": [
+  [
+   0.3,
+   "scale"
+  ],
+  [
+   6.4875,
+   "staccato"
+  ],
+  [
+   12.675,
+   "chord"
+  ],
+  [
+   17.675,
+   "crescendo"
+  ],
+  [
+   24.015,
+   "leitmotif"
+  ],
+  [
+   33.015,
+   "low octaves ff"
+  ],
+  [
+   42.515,
+   "bell register"
+  ]
+ ],
+ "piano": {
+  "limiter_gain_reduction_db": 0.7844677951029693,
+  "notes": {
+   "36_v40": {
+    "centroid_hz": 584.8,
+    "brightness_db": -24.06,
+    "knock_db": -8.61,
+    "rise_10_50_ms": 0.75
+   },
+   "36_v96": {
+    "centroid_hz": 682.0,
+    "brightness_db": -18.28,
+    "knock_db": -6.49,
+    "rise_10_50_ms": 0.0
+   },
+   "36_v120": {
+    "centroid_hz": 691.0,
+    "brightness_db": -17.93,
+    "knock_db": -6.37,
+    "rise_10_50_ms": 0.0
+   },
+   "62_v40": {
+    "centroid_hz": 393.7,
+    "brightness_db": -26.08,
+    "knock_db": -13.58,
+    "rise_10_50_ms": 3.0
+   },
+   "62_v96": {
+    "centroid_hz": 438.0,
+    "brightness_db": -20.2,
+    "knock_db": -10.25,
+    "rise_10_50_ms": 2.75
+   },
+   "62_v120": {
+    "centroid_hz": 441.8,
+    "brightness_db": -19.8,
+    "knock_db": -9.99,
+    "rise_10_50_ms": 2.75
+   },
+   "86_v40": {
+    "centroid_hz": 1158.5,
+    "brightness_db": -31.06,
+    "knock_db": -37.02,
+    "rise_10_50_ms": 0.75
+   },
+   "86_v96": {
+    "centroid_hz": 1230.0,
+    "brightness_db": -22.92,
+    "knock_db": -26.16,
+    "rise_10_50_ms": 0.75
+   },
+   "86_v120": {
+    "centroid_hz": 1233.7,
+    "brightness_db": -22.45,
+    "knock_db": -25.34,
+    "rise_10_50_ms": 0.75
+   }
+  }
+ }
+}

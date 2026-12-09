@@ -1,0 +1,209 @@
+{
+ "instrument": "baritone_sax",
+ "tag": "v1",
+ "seconds": 97.356375,
+ "dry": {
+  "lufs_integrated": -22.243333110084794,
+  "lufs_momentary_max": -15.893428940543375,
+  "peak_dbfs": -7.653794765472412,
+  "true_peak_dbtp": -7.601106167390052,
+  "dc": [
+   5.725578259570766e-07,
+   5.725578259570766e-07
+  ],
+  "bands_db": {
+   "sub": -51.77658638495622,
+   "low": -5.20911894953886,
+   "low_mid": -5.298725269256703,
+   "mid": -4.103671231885691,
+   "high": -18.329726666346215
+  },
+  "centroid_hz": 984.0603319883737,
+  "clicks": []
+ },
+ "wet_trim_db": 0.0,
+ "marks": [
+  [
+   0.3,
+   "scale"
+  ],
+  [
+   9.8,
+   "staccato scale"
+  ],
+  [
+   16.6,
+   "ballad"
+  ],
+  [
+   36.236363636363635,
+   "fast slurred"
+  ],
+  [
+   40.45636363636363,
+   "fast tongued"
+  ],
+  [
+   45.45636363636363,
+   "crescendo"
+  ],
+  [
+   52.656363636363636,
+   "phrase pp"
+  ],
+  [
+   59.01090909090909,
+   "phrase mf"
+  ],
+  [
+   65.36545454545454,
+   "phrase ff"
+  ],
+  [
+   71.72,
+   "accents"
+  ],
+  [
+   76.32,
+   "top of the range"
+  ],
+  [
+   82.72,
+   "subtone"
+  ]
+ ],
+ "sections": {
+  "scale": {
+   "notes": 29,
+   "pitch_worst_cents": 1.36,
+   "pitch_mean_abs_cents": 0.5,
+   "lufs_momentary_max": -22.02,
+   "lufs_momentary_median": -22.72
+  },
+  "staccato scale": {
+   "notes": 29,
+   "pitch_worst_cents": 1.32,
+   "pitch_mean_abs_cents": 0.48,
+   "lufs_momentary_max": -21.26,
+   "lufs_momentary_median": -22.8
+  },
+  "ballad": {
+   "notes": 11,
+   "pitch_worst_cents": 1.48,
+   "pitch_mean_abs_cents": 0.68,
+   "lufs_momentary_max": -23.92,
+   "lufs_momentary_median": -24.35,
+   "vibrato_longest_note": {
+    "cents": 9.5,
+    "hz": 4.79,
+    "level_db": 0.93,
+    "first_0.4s_cents": 0.4
+   },
+   "centroid_longest_note_hz": 863
+  },
+  "fast slurred": {
+   "notes": 32,
+   "pitch_worst_cents": 2.17,
+   "pitch_mean_abs_cents": 0.75,
+   "lufs_momentary_max": -20.92,
+   "lufs_momentary_median": -21.46
+  },
+  "fast tongued": {
+   "notes": 32,
+   "pitch_worst_cents": 1.4,
+   "pitch_mean_abs_cents": 0.64,
+   "lufs_momentary_max": -19.95,
+   "lufs_momentary_median": -20.72
+  },
+  "crescendo": {
+   "notes": 1,
+   "pitch_worst_cents": 0.5,
+   "pitch_mean_abs_cents": 0.5,
+   "lufs_momentary_max": -15.89,
+   "lufs_momentary_median": -23.25,
+   "lufs_at_s": {
+    "0.5": -38.4,
+    "1.5": -32.6,
+    "2.5": -26.8,
+    "3.5": -21.1,
+    "4.5": -17.6,
+    "5.5": -15.9
+   },
+   "centroid_at_s": {
+    "0.5": 254,
+    "2.5": 435,
+    "5.5": 1134
+   }
+  },
+  "phrase pp": {
+   "notes": 6,
+   "pitch_worst_cents": 0.71,
+   "pitch_mean_abs_cents": 0.47,
+   "lufs_momentary_max": -36.42,
+   "lufs_momentary_median": -36.9,
+   "vibrato_longest_note": {
+    "cents": 4.7,
+    "hz": 5.18,
+    "level_db": 0.5,
+    "first_0.4s_cents": 4.1
+   },
+   "centroid_longest_note_hz": 477
+  },
+  "phrase mf": {
+   "notes": 6,
+   "pitch_worst_cents": 0.87,
+   "pitch_mean_abs_cents": 0.51,
+   "lufs_momentary_max": -24.8,
+   "lufs_momentary_median": -25.47,
+   "vibrato_longest_note": {
+    "cents": 7.2,
+    "hz": 4.88,
+    "level_db": 0.77,
+    "first_0.4s_cents": 4.6
+   },
+   "centroid_longest_note_hz": 787
+  },
+  "phrase ff": {
+   "notes": 6,
+   "pitch_worst_cents": 1.56,
+   "pitch_mean_abs_cents": 0.61,
+   "lufs_momentary_max": -16.06,
+   "lufs_momentary_median": -16.35,
+   "vibrato_longest_note": {
+    "cents": 8.7,
+    "hz": 4.93,
+    "level_db": 0.91,
+    "first_0.4s_cents": 0.8
+   },
+   "centroid_longest_note_hz": 1490
+  },
+  "accents": {
+   "notes": 8,
+   "pitch_worst_cents": 1.22,
+   "pitch_mean_abs_cents": 0.48,
+   "lufs_momentary_max": -17.58,
+   "lufs_momentary_median": -19.12
+  },
+  "top of the range": {
+   "notes": 13,
+   "pitch_worst_cents": 1.55,
+   "pitch_mean_abs_cents": 0.54,
+   "lufs_momentary_max": -21.94,
+   "lufs_momentary_median": -22.33
+  },
+  "subtone": {
+   "notes": 8,
+   "pitch_worst_cents": 0.9,
+   "pitch_mean_abs_cents": 0.47,
+   "lufs_momentary_max": -29.56,
+   "lufs_momentary_median": -29.85,
+   "vibrato_longest_note": {
+    "cents": 6.5,
+    "hz": 4.88,
+    "level_db": 0.76,
+    "first_0.4s_cents": 0.7
+   },
+   "centroid_longest_note_hz": 233
+  }
+ }
+}

@@ -1,0 +1,3254 @@
+{
+ "name": "trombones",
+ "failures": 0,
+ "rows": [
+  {
+   "check": "pitch sustain A#1",
+   "value": 0.5,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch sustain D#2",
+   "value": 0.52,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch sustain G#2",
+   "value": 0.84,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch sustain C#3",
+   "value": 1.2,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch sustain F#3",
+   "value": 1.22,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch sustain B3",
+   "value": 1.44,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch sustain E4",
+   "value": 1.17,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch sustain A4",
+   "value": 1.21,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch sustain D5",
+   "value": 1.48,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch legato A#1",
+   "value": 0.5,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch legato D#2",
+   "value": 0.52,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch legato G#2",
+   "value": 0.84,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch legato C#3",
+   "value": 1.2,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch legato F#3",
+   "value": 1.22,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch legato B3",
+   "value": 1.44,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch legato E4",
+   "value": 1.17,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch legato A4",
+   "value": 1.21,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch legato D5",
+   "value": 1.48,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch marcato A#1",
+   "value": 0.26,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch marcato D#2",
+   "value": 0.52,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch marcato G#2",
+   "value": 0.84,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch marcato C#3",
+   "value": 1.19,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch marcato F#3",
+   "value": 1.21,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch marcato B3",
+   "value": 1.44,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch marcato E4",
+   "value": 1.17,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch marcato A4",
+   "value": 1.21,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch marcato D5",
+   "value": 1.48,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch staccato A#1",
+   "value": 1.2,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch staccato D#2",
+   "value": 0.69,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch staccato G#2",
+   "value": 1.37,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch staccato C#3",
+   "value": 1.06,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch staccato F#3",
+   "value": 2.11,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch staccato B3",
+   "value": 1.03,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch staccato E4",
+   "value": 1.26,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch staccato A4",
+   "value": 1.25,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch staccato A#4",
+   "value": 1.25,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "pitch worst |cents|",
+   "value": 2.11,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "loudness spread sustain",
+   "value": 0.9,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min E4 -20.0 / max A#1 -19.1"
+  },
+  {
+   "check": "reference level sustain vel96",
+   "value": -19.98,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": ""
+  },
+  {
+   "check": "loudness spread legato",
+   "value": 0.9,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min E4 -20.0 / max A#1 -19.1"
+  },
+  {
+   "check": "dynamic range vel30->vel120",
+   "value": 21.29,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": ""
+  },
+  {
+   "check": "peak ff (max polyphony)",
+   "value": -1.84,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "true peak ff",
+   "value": -1.83,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "peak ff single note",
+   "value": -8.59,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "DC offset",
+   "value": 4.0809830487216e-06,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": ""
+  },
+  {
+   "check": "click at note-off sustain",
+   "value": -0.29,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "onset HF score sustain",
+   "value": -53.44,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "click at note-off legato",
+   "value": -0.29,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "onset HF score legato",
+   "value": -53.44,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "click at note-off marcato",
+   "value": -1.05,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "click at note-off staccato",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "click at legato junction t=1.0",
+   "value": -0.23,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "click at legato junction t=1.8",
+   "value": -6.76,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "release sustain: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "release sustain: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "release sustain: t60 (s)",
+   "value": 0.39,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "release legato: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "release legato: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "release legato: t60 (s)",
+   "value": 0.39,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "deterministic (same seed, same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "out-of-range note rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "loudness spread staccato",
+   "value": 0.81,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "median -20.4 LUFS"
+  },
+  {
+   "check": "loudness spread marcato",
+   "value": 1.66,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "median -19.8 LUFS"
+  },
+  {
+   "check": "centroid rises with dynamic A2",
+   "value": "504 549 698 1011 1104",
+   "ok": true,
+   "limit": "non-decreasing (25 Hz tol)",
+   "info": "vel (30, 60, 96, 115, 127)"
+  },
+  {
+   "check": "ff brightens faster than it gets louder A2",
+   "value": 1.85,
+   "ok": true,
+   "limit": ">= 0.8 octave of centroid per 10 dB (vel 96->127)",
+   "info": "centroid x1.58, level +3.6 dB"
+  },
+  {
+   "check": "1-3 kHz share pp -> ff A2",
+   "value": 17.6,
+   "ok": true,
+   "limit": ">= +6 dB",
+   "info": "vel30 -22.1 dB, vel120 -4.5 dB of total"
+  },
+  {
+   "check": "centroid rises with dynamic G3",
+   "value": "439 468 746 1386 1548",
+   "ok": true,
+   "limit": "non-decreasing (25 Hz tol)",
+   "info": "vel (30, 60, 96, 115, 127)"
+  },
+  {
+   "check": "ff brightens faster than it gets louder G3",
+   "value": 2.67,
+   "ok": true,
+   "limit": ">= 0.8 octave of centroid per 10 dB (vel 96->127)",
+   "info": "centroid x2.07, level +3.9 dB"
+  },
+  {
+   "check": "1-3 kHz share pp -> ff G3",
+   "value": 19.7,
+   "ok": true,
+   "limit": ">= +6 dB",
+   "info": "vel30 -23.4 dB, vel120 -3.7 dB of total"
+  },
+  {
+   "check": "ff 1-3 kHz share (G3 vel 120)",
+   "value": -3.7,
+   "ok": true,
+   "limit": ">= -9 dB of total",
+   "info": ""
+  },
+  {
+   "check": "ff share above 9.5 kHz (G3 vel 120)",
+   "value": -45.2,
+   "ok": null,
+   "limit": "",
+   "info": "fizz guard: brass band stops at 9 kHz"
+  },
+  {
+   "check": "centroid rises with dynamic D4",
+   "value": "695 777 918 1186 1282",
+   "ok": true,
+   "limit": "non-decreasing (25 Hz tol)",
+   "info": "vel (30, 60, 96, 115, 127)"
+  },
+  {
+   "check": "ff brightens faster than it gets louder D4",
+   "value": 1.35,
+   "ok": true,
+   "limit": ">= 0.8 octave of centroid per 10 dB (vel 96->127)",
+   "info": "centroid x1.40, level +3.6 dB"
+  },
+  {
+   "check": "1-3 kHz share pp -> ff D4",
+   "value": 13.6,
+   "ok": true,
+   "limit": ">= +6 dB",
+   "info": "vel30 -17.1 dB, vel120 -3.5 dB of total"
+  },
+  {
+   "check": "no aliasing / ultrasonic junk D4 vel127",
+   "value": -92.4,
+   "ok": true,
+   "limit": "19-24 kHz < -60 dB of total",
+   "info": ""
+  },
+  {
+   "check": "no aliasing / ultrasonic junk D5 vel127",
+   "value": -73.5,
+   "ok": true,
+   "limit": "19-24 kHz < -60 dB of total",
+   "info": ""
+  },
+  {
+   "check": "legato junction t=1.0: level dip",
+   "value": 1.0,
+   "ok": true,
+   "limit": "0..6 dB (soft tongue, no gap)",
+   "info": ""
+  },
+  {
+   "check": "legato junction t=1.0: no bump",
+   "value": -0.11,
+   "ok": true,
+   "limit": "|after - before| <= 3 dB",
+   "info": ""
+  },
+  {
+   "check": "legato junction t=1.0: old note gone",
+   "value": 47.8,
+   "ok": true,
+   "limit": "new-pitch harmonics >= 20 dB above old 120..420 ms later (no smear)",
+   "info": ""
+  },
+  {
+   "check": "legato new note in tune t=1.0",
+   "value": 0.64,
+   "ok": true,
+   "limit": "|c| <= 5 from 60 ms",
+   "info": ""
+  },
+  {
+   "check": "legato junction t=1.8: level dip",
+   "value": 0.58,
+   "ok": true,
+   "limit": "0..6 dB (soft tongue, no gap)",
+   "info": ""
+  },
+  {
+   "check": "legato junction t=1.8: no bump",
+   "value": 0.55,
+   "ok": true,
+   "limit": "|after - before| <= 3 dB",
+   "info": ""
+  },
+  {
+   "check": "legato junction t=1.8: old note gone",
+   "value": 36.8,
+   "ok": true,
+   "limit": "new-pitch harmonics >= 20 dB above old 120..420 ms later (no smear)",
+   "info": ""
+  },
+  {
+   "check": "legato new note in tune t=1.8",
+   "value": 1.45,
+   "ok": true,
+   "limit": "|c| <= 5 from 60 ms",
+   "info": ""
+  },
+  {
+   "check": "legato phrase clicks (pitch-synchronous scan)",
+   "value": 0,
+   "ok": true,
+   "limit": "0 frames > 10 dB",
+   "info": "[]"
+  },
+  {
+   "check": "legato phrase clicks (core find_clicks)",
+   "value": 0,
+   "ok": true,
+   "limit": "== 0",
+   "info": ""
+  },
+  {
+   "check": "9 s sustain: level steady (loops)",
+   "value": 2.12,
+   "ok": true,
+   "limit": "max-min <= 3 dB",
+   "info": ""
+  },
+  {
+   "check": "9 s sustain: no clicks at loop seams (pitch-synchronous)",
+   "value": 0,
+   "ok": true,
+   "limit": "0 frames > 10 dB",
+   "info": "[]"
+  },
+  {
+   "check": "9 s sustain: core find_clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "== 0",
+   "info": ""
+  },
+  {
+   "check": "9 s pp sustain: core find_clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "== 0",
+   "info": ""
+  },
+  {
+   "check": "crescendo pp->ff: monotone level",
+   "value": 0.86,
+   "ok": true,
+   "limit": "largest drop <= 1.5 dB",
+   "info": ""
+  },
+  {
+   "check": "crescendo range",
+   "value": 21.3,
+   "ok": true,
+   "limit": ">= 18 dB",
+   "info": ""
+  },
+  {
+   "check": "crescendo brightens",
+   "value": 3.12,
+   "ok": true,
+   "limit": "centroid end/start >= 2",
+   "info": ""
+  },
+  {
+   "check": "crescendo clicks (layer morph, pitch-synchronous)",
+   "value": 0,
+   "ok": true,
+   "limit": "0 frames > 10 dB",
+   "info": "[]"
+  },
+  {
+   "check": "crescendo clicks (core find_clicks)",
+   "value": 0,
+   "ok": true,
+   "limit": "== 0",
+   "info": ""
+  },
+  {
+   "check": "staccato is short",
+   "value": 0.26,
+   "ok": true,
+   "limit": "-20 dB length <= 0.6 s",
+   "info": ""
+  },
+  {
+   "check": "marcato accent (attack over body)",
+   "value": 4.62,
+   "ok": true,
+   "limit": ">= 2.5 dB more than sustain",
+   "info": "sustain -1.7, marcato 2.9"
+  },
+  {
+   "check": "chord voicing: top=1st tenor, bottom=bass trombone",
+   "value": "{50: 2, 57: 1, 62: 0}",
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "a3 unison louder than solo",
+   "value": 5.51,
+   "ok": true,
+   "limit": "+2..+6 dB",
+   "info": ""
+  },
+  {
+   "check": "a3 unison pitch (player mean, YIN)",
+   "value": 0.75,
+   "ok": true,
+   "limit": "|c| <= 5",
+   "info": "spectral peak -2.96"
+  },
+  {
+   "check": "a3 + another note rejected (player polyphony)",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "below Bb1 rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "peak ff marcato chord",
+   "value": -1.21,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "render 2 min dense writing",
+   "value": 7.0,
+   "ok": true,
+   "limit": "< 40 s",
+   "info": "390 notes"
+  },
+  {
+   "check": "dense render peak",
+   "value": -3.02,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "dense render: core find_clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "<= 3 (hard-tongued ff staccato attacks may score)",
+   "info": "[]"
+  },
+  {
+   "check": "trombone_alto: pitch sustain A2",
+   "value": 0.09,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_alto: pitch sustain D3",
+   "value": 0.06,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_alto: pitch sustain G3",
+   "value": 0.27,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_alto: pitch sustain C4",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_alto: pitch sustain F4",
+   "value": -0.01,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_alto: pitch sustain A#4",
+   "value": 0.04,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_alto: pitch sustain D#5",
+   "value": 0.36,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_alto: pitch sustain F5",
+   "value": 0.44,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_alto: pitch legato A2",
+   "value": 0.09,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_alto: pitch legato D3",
+   "value": 0.06,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_alto: pitch legato G3",
+   "value": 0.27,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_alto: pitch legato C4",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_alto: pitch legato F4",
+   "value": -0.01,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_alto: pitch legato A#4",
+   "value": 0.04,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_alto: pitch legato D#5",
+   "value": 0.36,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_alto: pitch legato F5",
+   "value": 0.44,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_alto: pitch marcato A2",
+   "value": 0.09,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_alto: pitch marcato D3",
+   "value": 0.05,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_alto: pitch marcato G3",
+   "value": 0.26,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_alto: pitch marcato C4",
+   "value": -0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_alto: pitch marcato F4",
+   "value": -0.01,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_alto: pitch marcato A#4",
+   "value": 0.04,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_alto: pitch marcato D#5",
+   "value": 0.35,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_alto: pitch marcato F5",
+   "value": 0.44,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_alto: pitch staccato A2",
+   "value": 0.2,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_alto: pitch staccato D3",
+   "value": 0.14,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_alto: pitch staccato G3",
+   "value": 0.54,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_alto: pitch staccato C4",
+   "value": 0.11,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_alto: pitch staccato F4",
+   "value": 1.28,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_alto: pitch staccato A#4",
+   "value": 0.02,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_alto: pitch staccato D#5",
+   "value": -0.13,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_alto: pitch staccato F5",
+   "value": -0.14,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_alto: pitch worst |cents|",
+   "value": 1.28,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "trombone_alto: loudness spread sustain",
+   "value": 0.25,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min D#4 -20.1 / max C3 -19.9"
+  },
+  {
+   "check": "trombone_alto: reference level sustain vel96",
+   "value": -20.03,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": ""
+  },
+  {
+   "check": "trombone_alto: loudness spread legato",
+   "value": 0.25,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min D#4 -20.1 / max C3 -19.9"
+  },
+  {
+   "check": "trombone_alto: dynamic range vel30->vel120",
+   "value": 21.1,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_alto: peak ff (max polyphony)",
+   "value": -9.52,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "trombone_alto: true peak ff",
+   "value": -9.41,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "trombone_alto: peak ff single note",
+   "value": -11.11,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "trombone_alto: DC offset",
+   "value": 6.30251259639323e-05,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": ""
+  },
+  {
+   "check": "trombone_alto: click at note-off sustain",
+   "value": 0.68,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_alto: onset HF score sustain",
+   "value": -71.2,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "trombone_alto: click at note-off legato",
+   "value": 0.68,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_alto: onset HF score legato",
+   "value": -71.2,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "trombone_alto: click at note-off marcato",
+   "value": 1.21,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_alto: click at note-off staccato",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_alto: click at legato junction t=1.0",
+   "value": -6.87,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_alto: click at legato junction t=1.8",
+   "value": -0.27,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_alto: release sustain: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "trombone_alto: release sustain: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_alto: release sustain: t60 (s)",
+   "value": 0.39,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "trombone_alto: release legato: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "trombone_alto: release legato: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_alto: release legato: t60 (s)",
+   "value": 0.39,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "trombone_alto: deterministic (same seed, same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "trombone_alto: out-of-range note rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "trombone_alto: loudness spread staccato",
+   "value": 0.34,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "median -20.7 LUFS, 0.25 s events"
+  },
+  {
+   "check": "trombone_alto: loudness spread marcato",
+   "value": 0.98,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "median -19.7 LUFS, 2.0 s events"
+  },
+  {
+   "check": "trombone_alto: pitch at every semitone sustain",
+   "value": 1.04,
+   "ok": true,
+   "limit": "|c| <= 5",
+   "info": "worst at B2 vel 96 seed 1; 33 semitones x 1 velocities x 1 seeds"
+  },
+  {
+   "check": "trombone_alto: pitch at every semitone staccato",
+   "value": 1.82,
+   "ok": true,
+   "limit": "|c| <= 5",
+   "info": "worst at F4 vel 120 seed 1; 33 semitones x 3 velocities x 2 seeds"
+  },
+  {
+   "check": "trombone_alto: loudness rises with velocity at every semitone sustain",
+   "value": 0.74,
+   "ok": true,
+   "limit": "smallest step > 0 dB",
+   "info": "at B3 vel 120 -> 127; 33 semitones x 12 velocities; vel 20 -> 127: 27.9..28.0 dB"
+  },
+  {
+   "check": "trombone_alto: loudness rises with velocity at every semitone staccato",
+   "value": 0.75,
+   "ok": true,
+   "limit": "smallest step > 0 dB",
+   "info": "at E4 vel 120 -> 127; 33 semitones x 12 velocities; vel 20 -> 127: 28.2..28.3 dB"
+  },
+  {
+   "check": "trombone_alto: centroid rises with dynamic F3",
+   "value": "602 689 978 1228 1317",
+   "ok": true,
+   "limit": "non-decreasing (25 Hz tol)",
+   "info": "vel (30, 60, 96, 115, 127)"
+  },
+  {
+   "check": "trombone_alto: ff brightens faster than it gets louder F3",
+   "value": 6.8,
+   "ok": true,
+   "limit": "2-8 kHz share rises >= 2 dB more than the level (vel 96->127)",
+   "info": "level +3.7 dB, centroid x1.35"
+  },
+  {
+   "check": "trombone_alto: 1-3 kHz share pp -> ff F3",
+   "value": 7.0,
+   "ok": true,
+   "limit": ">= +6 dB",
+   "info": "vel30 -10.1 dB, vel120 -3.1 dB of total"
+  },
+  {
+   "check": "trombone_alto: centroid rises with dynamic C#4",
+   "value": "563 662 927 1183 1306",
+   "ok": true,
+   "limit": "non-decreasing (25 Hz tol)",
+   "info": "vel (30, 60, 96, 115, 127)"
+  },
+  {
+   "check": "trombone_alto: ff brightens faster than it gets louder C#4",
+   "value": 8.6,
+   "ok": true,
+   "limit": "2-8 kHz share rises >= 2 dB more than the level (vel 96->127)",
+   "info": "level +3.6 dB, centroid x1.41"
+  },
+  {
+   "check": "trombone_alto: 1-3 kHz share pp -> ff C#4",
+   "value": 11.8,
+   "ok": true,
+   "limit": ">= +6 dB",
+   "info": "vel30 -15.7 dB, vel120 -3.8 dB of total"
+  },
+  {
+   "check": "trombone_alto: centroid rises with dynamic A4",
+   "value": "535 652 778 841 934",
+   "ok": true,
+   "limit": "non-decreasing (25 Hz tol)",
+   "info": "vel (30, 60, 96, 115, 127)"
+  },
+  {
+   "check": "trombone_alto: ff brightens faster than it gets louder A4",
+   "value": 10.0,
+   "ok": true,
+   "limit": "2-8 kHz share rises >= 2 dB more than the level (vel 96->127)",
+   "info": "level +3.6 dB, centroid x1.20"
+  },
+  {
+   "check": "trombone_alto: 1-3 kHz share pp -> ff A4",
+   "value": 12.0,
+   "ok": true,
+   "limit": ">= +6 dB",
+   "info": "vel30 -20.6 dB, vel120 -8.6 dB of total"
+  },
+  {
+   "check": "trombone_alto: ff sustain vs real ff short notes, 3-5 kHz (median)",
+   "value": -5.0,
+   "ok": true,
+   "limit": "-7..+2 dB (target -3)",
+   "info": "worst note -7.1 dB; 8 notes, vel 121"
+  },
+  {
+   "check": "trombone_alto: ff sustain vs real ff short notes, 5-8 kHz (median)",
+   "value": -4.6,
+   "ok": true,
+   "limit": "-8..+2 dB (target -3)",
+   "info": "worst note -7.0 dB"
+  },
+  {
+   "check": "trombone_alto: ff sustain vs real ff short notes: worst note",
+   "value": -7.1,
+   "ok": true,
+   "limit": ">= -12 dB",
+   "info": "A#4"
+  },
+  {
+   "check": "trombone_alto: the same without the shock partials (median 3-5 / 5-8 kHz)",
+   "value": "-10.8 / -17.9",
+   "ok": null,
+   "limit": "",
+   "info": "worst note -30.7 dB"
+  },
+  {
+   "check": "trombone_alto: ff upper partials are harmonic C#4",
+   "value": 27.1,
+   "ok": true,
+   "limit": "HNR 3-8 kHz >= 12 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_alto: ff upper partials are harmonic C5",
+   "value": 35.2,
+   "ok": true,
+   "limit": "HNR 3-8 kHz >= 12 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_alto: no aliasing / ultrasonic junk F5 vel127",
+   "value": -53.8,
+   "ok": true,
+   "limit": "19-24 kHz < -50 dB of total, and the shock partials add < 1 dB there",
+   "info": "without them -53.7 dB"
+  },
+  {
+   "check": "trombone_alto: formant shift against the tenor",
+   "value": 3.0,
+   "ok": true,
+   "limit": "+3 +-1 semitones",
+   "info": "spectral envelope pooled over A2..G4, least-squares shift"
+  },
+  {
+   "check": "trombone_alto: centroid against the tenor at the same pitch",
+   "value": 1.213,
+   "ok": true,
+   "limit": ">= 1.06 (lighter, brighter)",
+   "info": "median over A2..G4, vel 96"
+  },
+  {
+   "check": "trombone_alto: top note F5: formant EQ darkens the plain transposition",
+   "value": 0.631,
+   "ok": true,
+   "limit": "centroid ratio < 0.97",
+   "info": "1355 -> 855 Hz"
+  },
+  {
+   "check": "trombone_alto: ff sustain speaks (start to -3 dB of the body), median",
+   "value": 53,
+   "ok": true,
+   "limit": "<= 80 ms",
+   "info": "max 121 ms over the range, both round robins, vel 110"
+  },
+  {
+   "check": "trombone_alto: ff sustain speaks, slowest note (start to -6 dB)",
+   "value": 71,
+   "ok": true,
+   "limit": "<= 110 ms",
+   "info": ""
+  },
+  {
+   "check": "trombone_alto: a plain note starts at its level, not above it",
+   "value": 0.34,
+   "ok": true,
+   "limit": "overshoot over the body: median <= 2 dB",
+   "info": "max 1.2 dB"
+  },
+  {
+   "check": "trombone_alto: marcato accent (attack over body)",
+   "value": 4.28,
+   "ok": true,
+   "limit": ">= 1.5 dB more than a plain note (which is tongued too)",
+   "info": "sustain 0.2, marcato 4.5"
+  },
+  {
+   "check": "trombone_alto: staccato is short",
+   "value": 0.21,
+   "ok": true,
+   "limit": "-20 dB length <= 0.6 s",
+   "info": ""
+  },
+  {
+   "check": "trombone_alto: fanfare: every tongued note reaches its level",
+   "value": 0.96,
+   "ok": true,
+   "limit": "spread of the notes' peaks <= 3 dB",
+   "info": "12 notes at q = 0.357 s"
+  },
+  {
+   "check": "trombone_alto: fanfare: core find_clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "<= 2 (hard-tongued ff attacks may score)",
+   "info": "[]"
+  },
+  {
+   "check": "trombone_alto: legato junction t=1.0: level dip",
+   "value": 0.22,
+   "ok": true,
+   "limit": "0..6 dB (soft tongue, no gap)",
+   "info": ""
+  },
+  {
+   "check": "trombone_alto: legato junction t=1.0: no bump",
+   "value": -0.37,
+   "ok": true,
+   "limit": "|after - before| <= 3 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_alto: legato junction t=1.0: old note gone",
+   "value": 34.6,
+   "ok": true,
+   "limit": "new-pitch harmonics >= 20 dB above old 120..420 ms later (no smear)",
+   "info": ""
+  },
+  {
+   "check": "trombone_alto: legato new note in tune t=1.0",
+   "value": 0.19,
+   "ok": true,
+   "limit": "|c| <= 5 from 60 ms",
+   "info": ""
+  },
+  {
+   "check": "trombone_alto: legato junction t=1.8: level dip",
+   "value": 0.59,
+   "ok": true,
+   "limit": "0..6 dB (soft tongue, no gap)",
+   "info": ""
+  },
+  {
+   "check": "trombone_alto: legato junction t=1.8: no bump",
+   "value": 0.35,
+   "ok": true,
+   "limit": "|after - before| <= 3 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_alto: legato junction t=1.8: old note gone",
+   "value": 37.9,
+   "ok": true,
+   "limit": "new-pitch harmonics >= 20 dB above old 120..420 ms later (no smear)",
+   "info": ""
+  },
+  {
+   "check": "trombone_alto: legato new note in tune t=1.8",
+   "value": -1.45,
+   "ok": true,
+   "limit": "|c| <= 5 from 60 ms",
+   "info": ""
+  },
+  {
+   "check": "trombone_alto: legato phrase clicks (pitch-synchronous scan)",
+   "value": 0,
+   "ok": true,
+   "limit": "0 frames > 10 dB",
+   "info": "[]"
+  },
+  {
+   "check": "trombone_alto: legato phrase clicks (core find_clicks)",
+   "value": 0,
+   "ok": true,
+   "limit": "== 0",
+   "info": ""
+  },
+  {
+   "check": "trombone_alto: 9 s f sustain: level steady (loops)",
+   "value": 0.37,
+   "ok": true,
+   "limit": "max-min <= 3 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_alto: 9 s f sustain: no clicks at loop seams (pitch-synchronous)",
+   "value": 0,
+   "ok": true,
+   "limit": "0 frames > 10 dB",
+   "info": "[]"
+  },
+  {
+   "check": "trombone_alto: 9 s f sustain: core find_clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "== 0",
+   "info": ""
+  },
+  {
+   "check": "trombone_alto: 9 s ff sustain: level steady (loops)",
+   "value": 0.25,
+   "ok": true,
+   "limit": "max-min <= 3 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_alto: 9 s ff sustain: no clicks at loop seams (pitch-synchronous)",
+   "value": 0,
+   "ok": true,
+   "limit": "0 frames > 10 dB",
+   "info": "[]"
+  },
+  {
+   "check": "trombone_alto: 9 s ff sustain: core find_clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "== 0",
+   "info": ""
+  },
+  {
+   "check": "trombone_alto: 9 s ff sustain: 3-8 kHz level steady (shock partials across the loops)",
+   "value": 1.68,
+   "ok": true,
+   "limit": "max-min <= 6 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_alto: 9 s pp sustain: core find_clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "== 0",
+   "info": ""
+  },
+  {
+   "check": "trombone_alto: crescendo pp->ff: monotone level",
+   "value": 0.0,
+   "ok": true,
+   "limit": "largest drop <= 1.5 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_alto: crescendo range",
+   "value": 21.9,
+   "ok": true,
+   "limit": ">= 18 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_alto: crescendo brightens",
+   "value": 2.0,
+   "ok": true,
+   "limit": "centroid end/start >= 1.8",
+   "info": ""
+  },
+  {
+   "check": "trombone_alto: crescendo clicks (layer morph, pitch-synchronous)",
+   "value": 0,
+   "ok": true,
+   "limit": "0 frames > 10 dB",
+   "info": "[]"
+  },
+  {
+   "check": "trombone_alto: crescendo clicks (core find_clicks)",
+   "value": 0,
+   "ok": true,
+   "limit": "== 0",
+   "info": ""
+  },
+  {
+   "check": "trombone_alto: two notes at once rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "trombone_alto: params.players = 2 rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "trombone_alto: below the range rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "trombone_alto: left/right balance of one note (the recording's own image, no seat)",
+   "value": 0.0,
+   "ok": null,
+   "limit": "",
+   "info": "dB"
+  },
+  {
+   "check": "trombone_alto: finale part G#3..F5 playable in every articulation",
+   "value": true,
+   "ok": true,
+   "limit": "inside A2..F5",
+   "info": ""
+  },
+  {
+   "check": "trombone_alto: render 1 min of the finale's writing at ff",
+   "value": 4.8,
+   "ok": true,
+   "limit": "< 40 s",
+   "info": "125 notes"
+  },
+  {
+   "check": "trombone_alto: finale writing: peak",
+   "value": -5.71,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "trombone_alto: finale writing: core find_clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "<= 3 (hard-tongued ff attacks may score)",
+   "info": "[]"
+  },
+  {
+   "check": "trombone_tenor: pitch sustain E2",
+   "value": -0.21,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_tenor: pitch sustain A2",
+   "value": 0.08,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_tenor: pitch sustain D3",
+   "value": -0.02,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_tenor: pitch sustain G3",
+   "value": -0.01,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_tenor: pitch sustain C4",
+   "value": 0.16,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_tenor: pitch sustain F4",
+   "value": -0.01,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_tenor: pitch sustain A#4",
+   "value": 0.04,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_tenor: pitch sustain D5",
+   "value": 0.29,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_tenor: pitch legato E2",
+   "value": -0.21,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_tenor: pitch legato A2",
+   "value": 0.08,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_tenor: pitch legato D3",
+   "value": -0.02,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_tenor: pitch legato G3",
+   "value": -0.01,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_tenor: pitch legato C4",
+   "value": 0.16,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_tenor: pitch legato F4",
+   "value": -0.01,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_tenor: pitch legato A#4",
+   "value": 0.04,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_tenor: pitch legato D5",
+   "value": 0.29,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_tenor: pitch marcato E2",
+   "value": -0.21,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_tenor: pitch marcato A2",
+   "value": 0.1,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_tenor: pitch marcato D3",
+   "value": -0.03,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_tenor: pitch marcato G3",
+   "value": -0.01,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_tenor: pitch marcato C4",
+   "value": 0.15,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_tenor: pitch marcato F4",
+   "value": -0.02,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_tenor: pitch marcato A#4",
+   "value": 0.04,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_tenor: pitch marcato D5",
+   "value": 0.28,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_tenor: pitch staccato E2",
+   "value": -0.15,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_tenor: pitch staccato A2",
+   "value": 0.71,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_tenor: pitch staccato D3",
+   "value": 0.04,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_tenor: pitch staccato G3",
+   "value": 0.79,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_tenor: pitch staccato C4",
+   "value": -0.11,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_tenor: pitch staccato F4",
+   "value": 0.08,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_tenor: pitch staccato A#4",
+   "value": -0.03,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_tenor: pitch staccato D5",
+   "value": -0.13,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_tenor: pitch worst |cents|",
+   "value": 0.79,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "trombone_tenor: loudness spread sustain",
+   "value": 0.12,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min C#5 -20.1 / max E4 -19.9"
+  },
+  {
+   "check": "trombone_tenor: reference level sustain vel96",
+   "value": -20.01,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": ""
+  },
+  {
+   "check": "trombone_tenor: loudness spread legato",
+   "value": 0.12,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min C#5 -20.1 / max E4 -19.9"
+  },
+  {
+   "check": "trombone_tenor: dynamic range vel30->vel120",
+   "value": 21.07,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_tenor: peak ff (max polyphony)",
+   "value": -7.99,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "trombone_tenor: true peak ff",
+   "value": -7.97,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "trombone_tenor: peak ff single note",
+   "value": -11.56,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "trombone_tenor: DC offset",
+   "value": 1.2575830649728092e-05,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": ""
+  },
+  {
+   "check": "trombone_tenor: click at note-off sustain",
+   "value": 0.77,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_tenor: onset HF score sustain",
+   "value": -69.6,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "trombone_tenor: click at note-off legato",
+   "value": 0.77,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_tenor: onset HF score legato",
+   "value": -69.6,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "trombone_tenor: click at note-off marcato",
+   "value": 1.23,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_tenor: click at note-off staccato",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_tenor: click at legato junction t=1.0",
+   "value": -3.49,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_tenor: click at legato junction t=1.8",
+   "value": 0.33,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_tenor: release sustain: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "trombone_tenor: release sustain: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_tenor: release sustain: t60 (s)",
+   "value": 0.39,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "trombone_tenor: release legato: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "trombone_tenor: release legato: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_tenor: release legato: t60 (s)",
+   "value": 0.39,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "trombone_tenor: deterministic (same seed, same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "trombone_tenor: out-of-range note rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "trombone_tenor: loudness spread staccato",
+   "value": 0.22,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "median -20.7 LUFS, 0.25 s events"
+  },
+  {
+   "check": "trombone_tenor: loudness spread marcato",
+   "value": 1.28,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "median -19.8 LUFS, 2.0 s events"
+  },
+  {
+   "check": "trombone_tenor: pitch at every semitone sustain",
+   "value": 1.3,
+   "ok": true,
+   "limit": "|c| <= 5",
+   "info": "worst at G#2 vel 96 seed 1; 35 semitones x 1 velocities x 1 seeds"
+  },
+  {
+   "check": "trombone_tenor: pitch at every semitone staccato",
+   "value": 1.65,
+   "ok": true,
+   "limit": "|c| <= 5",
+   "info": "worst at E3 vel 96 seed 1; 35 semitones x 3 velocities x 2 seeds"
+  },
+  {
+   "check": "trombone_tenor: loudness rises with velocity at every semitone sustain",
+   "value": 0.74,
+   "ok": true,
+   "limit": "smallest step > 0 dB",
+   "info": "at A3 vel 120 -> 127; 35 semitones x 12 velocities; vel 20 -> 127: 27.9..28.2 dB"
+  },
+  {
+   "check": "trombone_tenor: loudness rises with velocity at every semitone staccato",
+   "value": 0.75,
+   "ok": true,
+   "limit": "smallest step > 0 dB",
+   "info": "at C#4 vel 120 -> 127; 35 semitones x 12 velocities; vel 20 -> 127: 28.2..28.3 dB"
+  },
+  {
+   "check": "trombone_tenor: centroid rises with dynamic C3",
+   "value": "438 572 752 1098 1218",
+   "ok": true,
+   "limit": "non-decreasing (25 Hz tol)",
+   "info": "vel (30, 60, 96, 115, 127)"
+  },
+  {
+   "check": "trombone_tenor: ff brightens faster than it gets louder C3",
+   "value": 10.5,
+   "ok": true,
+   "limit": "2-8 kHz share rises >= 2 dB more than the level (vel 96->127)",
+   "info": "level +3.7 dB, centroid x1.62"
+  },
+  {
+   "check": "trombone_tenor: 1-3 kHz share pp -> ff C3",
+   "value": 15.5,
+   "ok": true,
+   "limit": ">= +6 dB",
+   "info": "vel30 -19.7 dB, vel120 -4.2 dB of total"
+  },
+  {
+   "check": "trombone_tenor: centroid rises with dynamic A3",
+   "value": "505 539 746 1033 1144",
+   "ok": true,
+   "limit": "non-decreasing (25 Hz tol)",
+   "info": "vel (30, 60, 96, 115, 127)"
+  },
+  {
+   "check": "trombone_tenor: ff brightens faster than it gets louder A3",
+   "value": 13.7,
+   "ok": true,
+   "limit": "2-8 kHz share rises >= 2 dB more than the level (vel 96->127)",
+   "info": "level +3.7 dB, centroid x1.53"
+  },
+  {
+   "check": "trombone_tenor: 1-3 kHz share pp -> ff A3",
+   "value": 15.2,
+   "ok": true,
+   "limit": ">= +6 dB",
+   "info": "vel30 -18.6 dB, vel120 -3.4 dB of total"
+  },
+  {
+   "check": "trombone_tenor: centroid rises with dynamic F#4",
+   "value": "458 552 660 718 798",
+   "ok": true,
+   "limit": "non-decreasing (25 Hz tol)",
+   "info": "vel (30, 60, 96, 115, 127)"
+  },
+  {
+   "check": "trombone_tenor: ff brightens faster than it gets louder F#4",
+   "value": 13.0,
+   "ok": true,
+   "limit": "2-8 kHz share rises >= 2 dB more than the level (vel 96->127)",
+   "info": "level +3.6 dB, centroid x1.21"
+  },
+  {
+   "check": "trombone_tenor: 1-3 kHz share pp -> ff F#4",
+   "value": 12.0,
+   "ok": true,
+   "limit": ">= +6 dB",
+   "info": "vel30 -20.0 dB, vel120 -8.0 dB of total"
+  },
+  {
+   "check": "trombone_tenor: ff sustain vs real ff short notes, 3-5 kHz (median)",
+   "value": -4.3,
+   "ok": true,
+   "limit": "-7..+2 dB (target -3)",
+   "info": "worst note -7.1 dB; 9 notes, vel 121"
+  },
+  {
+   "check": "trombone_tenor: ff sustain vs real ff short notes, 5-8 kHz (median)",
+   "value": -3.5,
+   "ok": true,
+   "limit": "-8..+2 dB (target -3)",
+   "info": "worst note -7.8 dB"
+  },
+  {
+   "check": "trombone_tenor: ff sustain vs real ff short notes: worst note",
+   "value": -7.8,
+   "ok": true,
+   "limit": ">= -12 dB",
+   "info": "A4"
+  },
+  {
+   "check": "trombone_tenor: the same without the shock partials (median 3-5 / 5-8 kHz)",
+   "value": "-14.3 / -23.3",
+   "ok": null,
+   "limit": "",
+   "info": "worst note -29.7 dB"
+  },
+  {
+   "check": "trombone_tenor: ff upper partials are harmonic F3",
+   "value": 24.9,
+   "ok": true,
+   "limit": "HNR 3-8 kHz >= 12 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_tenor: ff upper partials are harmonic E4",
+   "value": 34.3,
+   "ok": true,
+   "limit": "HNR 3-8 kHz >= 12 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_tenor: no aliasing / ultrasonic junk D5 vel127",
+   "value": -57.7,
+   "ok": true,
+   "limit": "19-24 kHz < -50 dB of total, and the shock partials add < 1 dB there",
+   "info": "without them -57.6 dB"
+  },
+  {
+   "check": "trombone_tenor: top note D5: formant EQ darkens the plain transposition",
+   "value": 0.629,
+   "ok": true,
+   "limit": "centroid ratio < 0.97",
+   "info": "1133 -> 713 Hz"
+  },
+  {
+   "check": "trombone_tenor: ff sustain speaks (start to -3 dB of the body), median",
+   "value": 59,
+   "ok": true,
+   "limit": "<= 80 ms",
+   "info": "max 101 ms over the range, both round robins, vel 110"
+  },
+  {
+   "check": "trombone_tenor: ff sustain speaks, slowest note (start to -6 dB)",
+   "value": 87,
+   "ok": true,
+   "limit": "<= 110 ms",
+   "info": ""
+  },
+  {
+   "check": "trombone_tenor: a plain note starts at its level, not above it",
+   "value": 0.4,
+   "ok": true,
+   "limit": "overshoot over the body: median <= 2 dB",
+   "info": "max 1.8 dB"
+  },
+  {
+   "check": "trombone_tenor: marcato accent (attack over body)",
+   "value": 4.37,
+   "ok": true,
+   "limit": ">= 1.5 dB more than a plain note (which is tongued too)",
+   "info": "sustain -0.1, marcato 4.3"
+  },
+  {
+   "check": "trombone_tenor: staccato is short",
+   "value": 0.25,
+   "ok": true,
+   "limit": "-20 dB length <= 0.6 s",
+   "info": ""
+  },
+  {
+   "check": "trombone_tenor: fanfare: every tongued note reaches its level",
+   "value": 0.59,
+   "ok": true,
+   "limit": "spread of the notes' peaks <= 3 dB",
+   "info": "12 notes at q = 0.357 s"
+  },
+  {
+   "check": "trombone_tenor: fanfare: core find_clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "<= 2 (hard-tongued ff attacks may score)",
+   "info": "[]"
+  },
+  {
+   "check": "trombone_tenor: legato junction t=1.0: level dip",
+   "value": 0.32,
+   "ok": true,
+   "limit": "0..6 dB (soft tongue, no gap)",
+   "info": ""
+  },
+  {
+   "check": "trombone_tenor: legato junction t=1.0: no bump",
+   "value": -0.31,
+   "ok": true,
+   "limit": "|after - before| <= 3 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_tenor: legato junction t=1.0: old note gone",
+   "value": 39.8,
+   "ok": true,
+   "limit": "new-pitch harmonics >= 20 dB above old 120..420 ms later (no smear)",
+   "info": ""
+  },
+  {
+   "check": "trombone_tenor: legato new note in tune t=1.0",
+   "value": 0.41,
+   "ok": true,
+   "limit": "|c| <= 5 from 60 ms",
+   "info": ""
+  },
+  {
+   "check": "trombone_tenor: legato junction t=1.8: level dip",
+   "value": 0.37,
+   "ok": true,
+   "limit": "0..6 dB (soft tongue, no gap)",
+   "info": ""
+  },
+  {
+   "check": "trombone_tenor: legato junction t=1.8: no bump",
+   "value": 0.29,
+   "ok": true,
+   "limit": "|after - before| <= 3 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_tenor: legato junction t=1.8: old note gone",
+   "value": 40.3,
+   "ok": true,
+   "limit": "new-pitch harmonics >= 20 dB above old 120..420 ms later (no smear)",
+   "info": ""
+  },
+  {
+   "check": "trombone_tenor: legato new note in tune t=1.8",
+   "value": 0.28,
+   "ok": true,
+   "limit": "|c| <= 5 from 60 ms",
+   "info": ""
+  },
+  {
+   "check": "trombone_tenor: legato phrase clicks (pitch-synchronous scan)",
+   "value": 0,
+   "ok": true,
+   "limit": "0 frames > 10 dB",
+   "info": "[]"
+  },
+  {
+   "check": "trombone_tenor: legato phrase clicks (core find_clicks)",
+   "value": 0,
+   "ok": true,
+   "limit": "== 0",
+   "info": ""
+  },
+  {
+   "check": "trombone_tenor: 9 s f sustain: level steady (loops)",
+   "value": 0.39,
+   "ok": true,
+   "limit": "max-min <= 3 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_tenor: 9 s f sustain: no clicks at loop seams (pitch-synchronous)",
+   "value": 0,
+   "ok": true,
+   "limit": "0 frames > 10 dB",
+   "info": "[]"
+  },
+  {
+   "check": "trombone_tenor: 9 s f sustain: core find_clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "== 0",
+   "info": ""
+  },
+  {
+   "check": "trombone_tenor: 9 s ff sustain: level steady (loops)",
+   "value": 0.29,
+   "ok": true,
+   "limit": "max-min <= 3 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_tenor: 9 s ff sustain: no clicks at loop seams (pitch-synchronous)",
+   "value": 0,
+   "ok": true,
+   "limit": "0 frames > 10 dB",
+   "info": "[]"
+  },
+  {
+   "check": "trombone_tenor: 9 s ff sustain: core find_clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "== 0",
+   "info": ""
+  },
+  {
+   "check": "trombone_tenor: 9 s ff sustain: 3-8 kHz level steady (shock partials across the loops)",
+   "value": 1.91,
+   "ok": true,
+   "limit": "max-min <= 6 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_tenor: 9 s pp sustain: core find_clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "== 0",
+   "info": ""
+  },
+  {
+   "check": "trombone_tenor: crescendo pp->ff: monotone level",
+   "value": 0.0,
+   "ok": true,
+   "limit": "largest drop <= 1.5 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_tenor: crescendo range",
+   "value": 21.9,
+   "ok": true,
+   "limit": ">= 18 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_tenor: crescendo brightens",
+   "value": 2.22,
+   "ok": true,
+   "limit": "centroid end/start >= 1.8",
+   "info": ""
+  },
+  {
+   "check": "trombone_tenor: crescendo clicks (layer morph, pitch-synchronous)",
+   "value": 0,
+   "ok": true,
+   "limit": "0 frames > 10 dB",
+   "info": "[]"
+  },
+  {
+   "check": "trombone_tenor: crescendo clicks (core find_clicks)",
+   "value": 0,
+   "ok": true,
+   "limit": "== 0",
+   "info": ""
+  },
+  {
+   "check": "trombone_tenor: two notes at once rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "trombone_tenor: params.players = 2 rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "trombone_tenor: below the range rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "trombone_tenor: left/right balance of one note (the recording's own image, no seat)",
+   "value": 0.09,
+   "ok": null,
+   "limit": "",
+   "info": "dB"
+  },
+  {
+   "check": "trombone_tenor: finale part C3..A4 playable in every articulation",
+   "value": true,
+   "ok": true,
+   "limit": "inside E2..D5",
+   "info": ""
+  },
+  {
+   "check": "trombone_tenor: render 1 min of the finale's writing at ff",
+   "value": 5.4,
+   "ok": true,
+   "limit": "< 40 s",
+   "info": "125 notes"
+  },
+  {
+   "check": "trombone_tenor: finale writing: peak",
+   "value": -4.07,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "trombone_tenor: finale writing: core find_clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "<= 3 (hard-tongued ff attacks may score)",
+   "info": "[]"
+  },
+  {
+   "check": "trombone_bass: pitch sustain A#1",
+   "value": -0.39,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_bass: pitch sustain D#2",
+   "value": 0.2,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_bass: pitch sustain G#2",
+   "value": 0.07,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_bass: pitch sustain C#3",
+   "value": 0.67,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_bass: pitch sustain F#3",
+   "value": -0.08,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_bass: pitch sustain B3",
+   "value": -0.23,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_bass: pitch sustain E4",
+   "value": -0.03,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_bass: pitch sustain G4",
+   "value": -0.01,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_bass: pitch legato A#1",
+   "value": -0.39,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_bass: pitch legato D#2",
+   "value": 0.2,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_bass: pitch legato G#2",
+   "value": 0.07,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_bass: pitch legato C#3",
+   "value": 0.67,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_bass: pitch legato F#3",
+   "value": -0.08,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_bass: pitch legato B3",
+   "value": -0.23,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_bass: pitch legato E4",
+   "value": -0.03,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_bass: pitch legato G4",
+   "value": -0.01,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_bass: pitch marcato A#1",
+   "value": -0.37,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_bass: pitch marcato D#2",
+   "value": 0.2,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_bass: pitch marcato G#2",
+   "value": 0.06,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_bass: pitch marcato C#3",
+   "value": 0.66,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_bass: pitch marcato F#3",
+   "value": -0.07,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_bass: pitch marcato B3",
+   "value": -0.23,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_bass: pitch marcato E4",
+   "value": -0.03,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_bass: pitch marcato G4",
+   "value": -0.01,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_bass: pitch staccato A#1",
+   "value": -0.88,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_bass: pitch staccato D#2",
+   "value": 0.39,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_bass: pitch staccato G#2",
+   "value": 2.84,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_bass: pitch staccato C#3",
+   "value": 2.96,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_bass: pitch staccato F#3",
+   "value": 0.27,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_bass: pitch staccato B3",
+   "value": -0.96,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_bass: pitch staccato E4",
+   "value": 0.09,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_bass: pitch staccato G4",
+   "value": -0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "trombone_bass: pitch worst |cents|",
+   "value": 2.96,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "trombone_bass: loudness spread sustain",
+   "value": 0.11,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min A#2 -20.0 / max C#3 -19.9"
+  },
+  {
+   "check": "trombone_bass: reference level sustain vel96",
+   "value": -20.0,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": ""
+  },
+  {
+   "check": "trombone_bass: loudness spread legato",
+   "value": 0.11,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min A#2 -20.0 / max C#3 -19.9"
+  },
+  {
+   "check": "trombone_bass: dynamic range vel30->vel120",
+   "value": 21.14,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_bass: peak ff (max polyphony)",
+   "value": -7.32,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "trombone_bass: true peak ff",
+   "value": -7.3,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "trombone_bass: peak ff single note",
+   "value": -10.79,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "trombone_bass: DC offset",
+   "value": 1.347946395712531e-05,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": ""
+  },
+  {
+   "check": "trombone_bass: click at note-off sustain",
+   "value": 1.17,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_bass: onset HF score sustain",
+   "value": -56.04,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "trombone_bass: click at note-off legato",
+   "value": 1.17,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_bass: onset HF score legato",
+   "value": -56.04,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "trombone_bass: click at note-off marcato",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_bass: click at note-off staccato",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_bass: click at legato junction t=1.0",
+   "value": 0.61,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_bass: click at legato junction t=1.8",
+   "value": 0.33,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_bass: release sustain: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "trombone_bass: release sustain: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_bass: release sustain: t60 (s)",
+   "value": 0.39,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "trombone_bass: release legato: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "trombone_bass: release legato: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_bass: release legato: t60 (s)",
+   "value": 0.39,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "trombone_bass: deterministic (same seed, same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "trombone_bass: out-of-range note rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "trombone_bass: loudness spread staccato",
+   "value": 0.32,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "median -20.6 LUFS, 0.25 s events"
+  },
+  {
+   "check": "trombone_bass: loudness spread marcato",
+   "value": 1.11,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "median -19.8 LUFS, 2.0 s events"
+  },
+  {
+   "check": "trombone_bass: pitch at every semitone sustain",
+   "value": 1.42,
+   "ok": true,
+   "limit": "|c| <= 5",
+   "info": "worst at F2 vel 96 seed 1; 34 semitones x 1 velocities x 1 seeds"
+  },
+  {
+   "check": "trombone_bass: pitch at every semitone staccato",
+   "value": 3.65,
+   "ok": true,
+   "limit": "|c| <= 5",
+   "info": "worst at F2 vel 96 seed 2; 34 semitones x 3 velocities x 2 seeds"
+  },
+  {
+   "check": "trombone_bass: loudness rises with velocity at every semitone sustain",
+   "value": 0.74,
+   "ok": true,
+   "limit": "smallest step > 0 dB",
+   "info": "at D#4 vel 120 -> 127; 34 semitones x 12 velocities; vel 20 -> 127: 27.9..28.2 dB"
+  },
+  {
+   "check": "trombone_bass: loudness rises with velocity at every semitone staccato",
+   "value": 0.74,
+   "ok": true,
+   "limit": "smallest step > 0 dB",
+   "info": "at C2 vel 120 -> 127; 34 semitones x 12 velocities; vel 20 -> 127: 28.2..28.3 dB"
+  },
+  {
+   "check": "trombone_bass: centroid rises with dynamic F#2",
+   "value": "435 467 577 909 986",
+   "ok": true,
+   "limit": "non-decreasing (25 Hz tol)",
+   "info": "vel (30, 60, 96, 115, 127)"
+  },
+  {
+   "check": "trombone_bass: ff brightens faster than it gets louder F#2",
+   "value": 15.7,
+   "ok": true,
+   "limit": "2-8 kHz share rises >= 2 dB more than the level (vel 96->127)",
+   "info": "level +3.7 dB, centroid x1.71"
+  },
+  {
+   "check": "trombone_bass: 1-3 kHz share pp -> ff F#2",
+   "value": 18.6,
+   "ok": true,
+   "limit": ">= +6 dB",
+   "info": "vel30 -23.4 dB, vel120 -4.8 dB of total"
+  },
+  {
+   "check": "trombone_bass: centroid rises with dynamic D3",
+   "value": "470 500 678 893 973",
+   "ok": true,
+   "limit": "non-decreasing (25 Hz tol)",
+   "info": "vel (30, 60, 96, 115, 127)"
+  },
+  {
+   "check": "trombone_bass: ff brightens faster than it gets louder D3",
+   "value": 11.5,
+   "ok": true,
+   "limit": "2-8 kHz share rises >= 2 dB more than the level (vel 96->127)",
+   "info": "level +3.7 dB, centroid x1.43"
+  },
+  {
+   "check": "trombone_bass: 1-3 kHz share pp -> ff D3",
+   "value": 18.8,
+   "ok": true,
+   "limit": ">= +6 dB",
+   "info": "vel30 -23.6 dB, vel120 -4.8 dB of total"
+  },
+  {
+   "check": "trombone_bass: centroid rises with dynamic B3",
+   "value": "597 660 801 892 964",
+   "ok": true,
+   "limit": "non-decreasing (25 Hz tol)",
+   "info": "vel (30, 60, 96, 115, 127)"
+  },
+  {
+   "check": "trombone_bass: ff brightens faster than it gets louder B3",
+   "value": 9.3,
+   "ok": true,
+   "limit": "2-8 kHz share rises >= 2 dB more than the level (vel 96->127)",
+   "info": "level +3.6 dB, centroid x1.20"
+  },
+  {
+   "check": "trombone_bass: 1-3 kHz share pp -> ff B3",
+   "value": 17.5,
+   "ok": true,
+   "limit": ">= +6 dB",
+   "info": "vel30 -24.2 dB, vel120 -6.8 dB of total"
+  },
+  {
+   "check": "trombone_bass: ff sustain vs real ff short notes, 3-5 kHz (median)",
+   "value": -4.3,
+   "ok": true,
+   "limit": "-7..+2 dB (target -3)",
+   "info": "worst note -7.1 dB; 9 notes, vel 121"
+  },
+  {
+   "check": "trombone_bass: ff sustain vs real ff short notes, 5-8 kHz (median)",
+   "value": -2.9,
+   "ok": true,
+   "limit": "-8..+2 dB (target -3)",
+   "info": "worst note -7.4 dB"
+  },
+  {
+   "check": "trombone_bass: ff sustain vs real ff short notes: worst note",
+   "value": -7.4,
+   "ok": true,
+   "limit": ">= -12 dB",
+   "info": "G4"
+  },
+  {
+   "check": "trombone_bass: the same without the shock partials (median 3-5 / 5-8 kHz)",
+   "value": "-7.2 / -12.7",
+   "ok": null,
+   "limit": "",
+   "info": "worst note -30.8 dB"
+  },
+  {
+   "check": "trombone_bass: ff upper partials are harmonic A#2",
+   "value": 18.0,
+   "ok": true,
+   "limit": "HNR 3-8 kHz >= 12 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_bass: ff upper partials are harmonic G3",
+   "value": 28.1,
+   "ok": true,
+   "limit": "HNR 3-8 kHz >= 12 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_bass: no aliasing / ultrasonic junk G4 vel127",
+   "value": -73.2,
+   "ok": true,
+   "limit": "19-24 kHz < -50 dB of total, and the shock partials add < 1 dB there",
+   "info": "without them -73.2 dB"
+  },
+  {
+   "check": "trombone_bass: formant shift against the tenor",
+   "value": -2.5,
+   "ok": true,
+   "limit": "-3 +-1 semitones",
+   "info": "spectral envelope pooled over A2..G4, least-squares shift"
+  },
+  {
+   "check": "trombone_bass: centroid against the tenor at the same pitch",
+   "value": 0.833,
+   "ok": true,
+   "limit": "<= 0.94 (broader, darker)",
+   "info": "median over A2..G4, vel 96"
+  },
+  {
+   "check": "trombone_bass: top note G4: formant EQ darkens the plain transposition",
+   "value": 0.693,
+   "ok": true,
+   "limit": "centroid ratio < 0.97",
+   "info": "762 -> 529 Hz"
+  },
+  {
+   "check": "trombone_bass: ff sustain speaks (start to -3 dB of the body), median",
+   "value": 74,
+   "ok": true,
+   "limit": "<= 80 ms",
+   "info": "max 121 ms over the range, both round robins, vel 110"
+  },
+  {
+   "check": "trombone_bass: ff sustain speaks, slowest note (start to -6 dB)",
+   "value": 103,
+   "ok": true,
+   "limit": "<= 110 ms",
+   "info": ""
+  },
+  {
+   "check": "trombone_bass: a plain note starts at its level, not above it",
+   "value": 0.46,
+   "ok": true,
+   "limit": "overshoot over the body: median <= 2 dB",
+   "info": "max 1.5 dB"
+  },
+  {
+   "check": "trombone_bass: marcato accent (attack over body)",
+   "value": 3.5,
+   "ok": true,
+   "limit": ">= 1.5 dB more than a plain note (which is tongued too)",
+   "info": "sustain 0.3, marcato 3.8"
+  },
+  {
+   "check": "trombone_bass: staccato is short",
+   "value": 0.31,
+   "ok": true,
+   "limit": "-20 dB length <= 0.6 s",
+   "info": ""
+  },
+  {
+   "check": "trombone_bass: fanfare: every tongued note reaches its level",
+   "value": 0.43,
+   "ok": true,
+   "limit": "spread of the notes' peaks <= 3 dB",
+   "info": "12 notes at q = 0.357 s"
+  },
+  {
+   "check": "trombone_bass: fanfare: core find_clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "<= 2 (hard-tongued ff attacks may score)",
+   "info": "[]"
+  },
+  {
+   "check": "trombone_bass: legato junction t=1.0: level dip",
+   "value": 0.71,
+   "ok": true,
+   "limit": "0..6 dB (soft tongue, no gap)",
+   "info": ""
+  },
+  {
+   "check": "trombone_bass: legato junction t=1.0: no bump",
+   "value": -0.27,
+   "ok": true,
+   "limit": "|after - before| <= 3 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_bass: legato junction t=1.0: old note gone",
+   "value": 40.5,
+   "ok": true,
+   "limit": "new-pitch harmonics >= 20 dB above old 120..420 ms later (no smear)",
+   "info": ""
+  },
+  {
+   "check": "trombone_bass: legato new note in tune t=1.0",
+   "value": 0.03,
+   "ok": true,
+   "limit": "|c| <= 5 from 60 ms",
+   "info": ""
+  },
+  {
+   "check": "trombone_bass: legato junction t=1.8: level dip",
+   "value": 0.53,
+   "ok": true,
+   "limit": "0..6 dB (soft tongue, no gap)",
+   "info": ""
+  },
+  {
+   "check": "trombone_bass: legato junction t=1.8: no bump",
+   "value": 0.08,
+   "ok": true,
+   "limit": "|after - before| <= 3 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_bass: legato junction t=1.8: old note gone",
+   "value": 32.2,
+   "ok": true,
+   "limit": "new-pitch harmonics >= 20 dB above old 120..420 ms later (no smear)",
+   "info": ""
+  },
+  {
+   "check": "trombone_bass: legato new note in tune t=1.8",
+   "value": -0.61,
+   "ok": true,
+   "limit": "|c| <= 5 from 60 ms",
+   "info": ""
+  },
+  {
+   "check": "trombone_bass: legato phrase clicks (pitch-synchronous scan)",
+   "value": 0,
+   "ok": true,
+   "limit": "0 frames > 10 dB",
+   "info": "[]"
+  },
+  {
+   "check": "trombone_bass: legato phrase clicks (core find_clicks)",
+   "value": 0,
+   "ok": true,
+   "limit": "== 0",
+   "info": ""
+  },
+  {
+   "check": "trombone_bass: 9 s f sustain: level steady (loops)",
+   "value": 0.4,
+   "ok": true,
+   "limit": "max-min <= 3 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_bass: 9 s f sustain: no clicks at loop seams (pitch-synchronous)",
+   "value": 0,
+   "ok": true,
+   "limit": "0 frames > 10 dB",
+   "info": "[]"
+  },
+  {
+   "check": "trombone_bass: 9 s f sustain: core find_clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "== 0",
+   "info": ""
+  },
+  {
+   "check": "trombone_bass: 9 s ff sustain: level steady (loops)",
+   "value": 0.25,
+   "ok": true,
+   "limit": "max-min <= 3 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_bass: 9 s ff sustain: no clicks at loop seams (pitch-synchronous)",
+   "value": 0,
+   "ok": true,
+   "limit": "0 frames > 10 dB",
+   "info": "[]"
+  },
+  {
+   "check": "trombone_bass: 9 s ff sustain: core find_clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "== 0",
+   "info": ""
+  },
+  {
+   "check": "trombone_bass: 9 s ff sustain: 3-8 kHz level steady (shock partials across the loops)",
+   "value": 2.3,
+   "ok": true,
+   "limit": "max-min <= 6 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_bass: 9 s pp sustain: core find_clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "== 0",
+   "info": ""
+  },
+  {
+   "check": "trombone_bass: crescendo pp->ff: monotone level",
+   "value": 0.0,
+   "ok": true,
+   "limit": "largest drop <= 1.5 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_bass: crescendo range",
+   "value": 22.0,
+   "ok": true,
+   "limit": ">= 18 dB",
+   "info": ""
+  },
+  {
+   "check": "trombone_bass: crescendo brightens",
+   "value": 2.09,
+   "ok": true,
+   "limit": "centroid end/start >= 1.8",
+   "info": ""
+  },
+  {
+   "check": "trombone_bass: crescendo clicks (layer morph, pitch-synchronous)",
+   "value": 0,
+   "ok": true,
+   "limit": "0 frames > 10 dB",
+   "info": "[]"
+  },
+  {
+   "check": "trombone_bass: crescendo clicks (core find_clicks)",
+   "value": 0,
+   "ok": true,
+   "limit": "== 0",
+   "info": ""
+  },
+  {
+   "check": "trombone_bass: two notes at once rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "trombone_bass: params.players = 2 rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "trombone_bass: below the range rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "trombone_bass: left/right balance of one note (the recording's own image, no seat)",
+   "value": 0.21,
+   "ok": null,
+   "limit": "",
+   "info": "dB"
+  },
+  {
+   "check": "trombone_bass: finale part F2..C4 playable in every articulation",
+   "value": true,
+   "ok": true,
+   "limit": "inside A#1..G4",
+   "info": ""
+  },
+  {
+   "check": "trombone_bass: render 1 min of the finale's writing at ff",
+   "value": 4.3,
+   "ok": true,
+   "limit": "< 40 s",
+   "info": "125 notes"
+  },
+  {
+   "check": "trombone_bass: finale writing: peak",
+   "value": -5.32,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "trombone_bass: finale writing: core find_clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "<= 3 (hard-tongued ff attacks may score)",
+   "info": "[]"
+  }
+ ]
+}

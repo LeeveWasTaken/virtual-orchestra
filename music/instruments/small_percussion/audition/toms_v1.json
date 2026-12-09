@@ -1,0 +1,105 @@
+{
+ "instrument": "toms",
+ "tag": "v1",
+ "seconds": 45.3,
+ "dry": {
+  "lufs_integrated": -19.73560774546517,
+  "lufs_momentary_max": -13.327477085896199,
+  "peak_dbfs": -1.8055272102355957,
+  "true_peak_dbtp": -1.7999997791824627,
+  "dc": [
+   9.104189400778394e-06,
+   1.3812190973010108e-05
+  ],
+  "bands_db": {
+   "sub": -32.545744184719666,
+   "low": -1.3487855735268697,
+   "low_mid": -6.033146132962224,
+   "mid": -17.863134949835988,
+   "high": -31.76215028812217
+  },
+  "centroid_hz": 223.54927519628964,
+  "clicks": [
+   [
+    0.445,
+    22.920616881672853
+   ],
+   [
+    33.745,
+    18.240936841393157
+   ]
+  ]
+ },
+ "wet_trim_db": -0.36005065716505646,
+ "marks": [
+  [
+   0.3,
+   "41 tom 4, floor"
+  ],
+  [
+   5.85,
+   "45 tom 3"
+  ],
+  [
+   11.399999999999999,
+   "47 tom 2"
+  ],
+  [
+   16.95,
+   "50 tom 1, high"
+  ],
+  [
+   23.1,
+   "groove 100 BPM"
+  ]
+ ],
+ "events": {
+  "every_key_alone": 16,
+  "groove": 95
+ },
+ "bus_limiter_gain_reduction_db": -3.91,
+ "levels": {
+  "41": {
+   "name": "tom 4, floor (about D2)",
+   "hit_level_db": -1.17,
+   "roll_level_db": 0.0,
+   "distinct_takes_per_layer": [
+    5,
+    5,
+    2,
+    3,
+    4
+   ]
+  },
+  "45": {
+   "name": "tom 3 (about F#2)",
+   "hit_level_db": -0.44,
+   "roll_level_db": 0.0,
+   "distinct_takes_per_layer": [
+    2,
+    2,
+    2
+   ]
+  },
+  "47": {
+   "name": "tom 2 (about A2)",
+   "hit_level_db": 0.0,
+   "roll_level_db": -0.59,
+   "distinct_takes_per_layer": [
+    2,
+    2,
+    2
+   ]
+  },
+  "50": {
+   "name": "tom 1, high (about C3)",
+   "hit_level_db": -0.81,
+   "roll_level_db": -0.73,
+   "distinct_takes_per_layer": [
+    2,
+    2,
+    2
+   ]
+  }
+ }
+}

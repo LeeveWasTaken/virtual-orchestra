@@ -1,0 +1,616 @@
+{
+ "pass": true,
+ "ffmpeg": "ffmpeg version 8.0.1-full_build-www.gyan.dev Copyright (c) 2000-2025 the FFmpeg developers",
+ "codec": "Opus 96 kbps VBR (libopus, bit-exact)",
+ "sample_rate": 48000,
+ "data_dir": "app/public/data/lemon-street",
+ "data_bytes": 14643918,
+ "ogg_bytes": 14345080,
+ "ogg_dir": "music/out/lemon-street/app_export/ogg",
+ "stream_bytes": 14346323,
+ "piece_v2_json_bytes": 297595,
+ "tracks": 7,
+ "seat_separation_sweeps": 0,
+ "articulations": [
+  "choke",
+  "ghost",
+  "hit",
+  "legato",
+  "marcato",
+  "pizzicato",
+  "staccato",
+  "sustain",
+  "swish"
+ ],
+ "expr_curves": 18,
+ "units": {
+  "main": {
+   "frames": 10086182,
+   "seconds": 210.129,
+   "music_seconds": 197.657,
+   "notes": 3508,
+   "bars": 99,
+   "sections": 11,
+   "keys": 2,
+   "chords": 122,
+   "motifs": [
+    {
+     "label": "Statement 1",
+     "name": "The tune",
+     "bar": 9,
+     "tracks": [
+      "sax"
+     ],
+     "start": 23.181,
+     "end": 37.636,
+     "notes": 28
+    },
+    {
+     "label": "Statement 2",
+     "name": "The tune",
+     "bar": 17,
+     "tracks": [
+      "sax",
+      "vibes"
+     ],
+     "start": 38.684,
+     "end": 53.91,
+     "notes": 40
+    },
+    {
+     "label": "Statement 3",
+     "name": "The tune",
+     "bar": 33,
+     "tracks": [
+      "sax",
+      "vibes"
+     ],
+     "start": 69.631,
+     "end": 84.82,
+     "notes": 60
+    },
+    {
+     "label": "Statement 4",
+     "name": "The tune",
+     "bar": 76,
+     "tracks": [
+      "sax",
+      "vibes"
+     ],
+     "start": 147.781,
+     "end": 177.302,
+     "notes": 116
+    },
+    {
+     "label": "Statement 5",
+     "name": "The tune",
+     "bar": 92,
+     "tracks": [
+      "sax"
+     ],
+     "start": 178.479,
+     "end": 197.183,
+     "notes": 22
+    }
+   ],
+   "master_lufs": -16.502,
+   "mixer_written_shares_sum_residual_db": -122.099,
+   "shares_sum_residual_db": -122.099,
+   "decoded_sum_residual_db": -21.065,
+   "tracks_own_errors_sum_db": -21.069,
+   "decoded_sum_spectrum_rms_db": 0.165,
+   "decoded_sum_spectrum_p95_db": 0.802,
+   "decoded_sum_level_db": 0.003,
+   "decoded_sum_lag_samples": -0.015,
+   "tracks": {
+    "bass": {
+     "stem": "bass",
+     "lufs": -24.766,
+     "peak_dbfs": -6.635,
+     "ogg_bytes": 2354592,
+     "stream_bytes": 2356022,
+     "packets": 10507,
+     "silent_blocks": 264,
+     "decoded_samples": 10086182,
+     "lag_samples": -0.688,
+     "snr_db": 25.948,
+     "spectrum_rms_db": 0.179,
+     "spectrum_p95_db": 0.587,
+     "level_db": 0.007,
+     "active_share_above_-90dB": 0.87,
+     "sha256": "05e0099a5f74861b"
+    },
+    "brushes": {
+     "stem": "drums",
+     "lufs": -29.734,
+     "peak_dbfs": -7.893,
+     "ogg_bytes": 1022412,
+     "stream_bytes": 1026884,
+     "packets": 10507,
+     "silent_blocks": 1190,
+     "decoded_samples": 10086182,
+     "lag_samples": -0.004,
+     "snr_db": 12.489,
+     "spectrum_rms_db": 0.332,
+     "spectrum_p95_db": 1.025,
+     "level_db": 0.006,
+     "active_share_above_-90dB": 0.429,
+     "sha256": "cb09c2f3d0982af7"
+    },
+    "guitar": {
+     "stem": "chords",
+     "lufs": -25.447,
+     "peak_dbfs": -5.216,
+     "ogg_bytes": 2874752,
+     "stream_bytes": 2870908,
+     "packets": 10507,
+     "silent_blocks": 236,
+     "decoded_samples": 10086182,
+     "lag_samples": -0.043,
+     "snr_db": 24.425,
+     "spectrum_rms_db": 0.197,
+     "spectrum_p95_db": 0.565,
+     "level_db": 0.006,
+     "active_share_above_-90dB": 0.883,
+     "sha256": "f2ed10dbe471afe8"
+    },
+    "rhodes": {
+     "stem": "chords",
+     "lufs": -29.243,
+     "peak_dbfs": -12.269,
+     "ogg_bytes": 2260461,
+     "stream_bytes": 2259498,
+     "packets": 10507,
+     "silent_blocks": 565,
+     "decoded_samples": 10086182,
+     "lag_samples": -0.236,
+     "snr_db": 26.618,
+     "spectrum_rms_db": 0.158,
+     "spectrum_p95_db": 0.682,
+     "level_db": 0.003,
+     "active_share_above_-90dB": 0.724,
+     "sha256": "d821d333b0f710da"
+    },
+    "sax": {
+     "stem": "lead",
+     "lufs": -17.898,
+     "peak_dbfs": -4.116,
+     "ogg_bytes": 2380223,
+     "stream_bytes": 2377890,
+     "packets": 10507,
+     "silent_blocks": 692,
+     "decoded_samples": 10086182,
+     "lag_samples": -0.013,
+     "snr_db": 28.068,
+     "spectrum_rms_db": 0.145,
+     "spectrum_p95_db": 0.632,
+     "level_db": -0.001,
+     "active_share_above_-90dB": 0.663,
+     "sha256": "dde6b881d790a751"
+    },
+    "sticks": {
+     "stem": "drums",
+     "lufs": -25.071,
+     "peak_dbfs": -2.124,
+     "ogg_bytes": 1235995,
+     "stream_bytes": 1240177,
+     "packets": 10507,
+     "silent_blocks": 1084,
+     "decoded_samples": 10086182,
+     "lag_samples": -0.003,
+     "snr_db": 11.571,
+     "spectrum_rms_db": 0.302,
+     "spectrum_p95_db": 0.949,
+     "level_db": 0.002,
+     "active_share_above_-90dB": 0.482,
+     "sha256": "ce9a8f718eef08cd"
+    },
+    "vibes": {
+     "stem": "vibes",
+     "lufs": -20.92,
+     "peak_dbfs": -6.427,
+     "ogg_bytes": 2216645,
+     "stream_bytes": 2214944,
+     "packets": 10507,
+     "silent_blocks": 763,
+     "decoded_samples": 10086182,
+     "lag_samples": -0.028,
+     "snr_db": 34.013,
+     "spectrum_rms_db": 0.052,
+     "spectrum_p95_db": 0.764,
+     "level_db": 0.002,
+     "active_share_above_-90dB": 0.62,
+     "sha256": "69679f83a8a535a4"
+    }
+   }
+  }
+ },
+ "checks": [
+  {
+   "check": "every track with notes is mixed in the unit it plays in",
+   "pass": true,
+   "value": [
+    "bass",
+    "brushes",
+    "guitar",
+    "rhodes",
+    "sax",
+    "sticks",
+    "vibes"
+   ],
+   "target": [
+    "bass",
+    "brushes",
+    "guitar",
+    "rhodes",
+    "sax",
+    "sticks",
+    "vibes"
+   ]
+  },
+  {
+   "check": "a track has the same seat (pan, send, width) and stem in every unit",
+   "pass": true,
+   "value": true,
+   "target": true
+  },
+  {
+   "check": "main: master length = the unit's frames",
+   "pass": true,
+   "value": 10086182,
+   "target": 10086182
+  },
+  {
+   "check": "main/bass: packet stream = the unit (10507 x 960 samples after a 312 pre-skip)",
+   "pass": true,
+   "value": [
+    10086494,
+    312
+   ],
+   "target": 10086182
+  },
+  {
+   "check": "main/bass: decoded length = the unit",
+   "pass": true,
+   "value": 10086182,
+   "target": 10086182
+  },
+  {
+   "check": "main/bass: decoded audio aligned with the share",
+   "pass": true,
+   "value": -0.688,
+   "target": "|lag| < 24 samples (0.5 ms)"
+  },
+  {
+   "check": "main/bass: decoded level and spectrum = the share's (band energies per 20 ms, weighted rms)",
+   "pass": true,
+   "value": 0.179,
+   "target": "< 1.0 dB"
+  },
+  {
+   "check": "main/brushes: packet stream = the unit (10507 x 960 samples after a 312 pre-skip)",
+   "pass": true,
+   "value": [
+    10086494,
+    312
+   ],
+   "target": 10086182
+  },
+  {
+   "check": "main/brushes: decoded length = the unit",
+   "pass": true,
+   "value": 10086182,
+   "target": 10086182
+  },
+  {
+   "check": "main/brushes: decoded audio aligned with the share",
+   "pass": true,
+   "value": -0.004,
+   "target": "|lag| < 24 samples (0.5 ms)"
+  },
+  {
+   "check": "main/brushes: decoded level and spectrum = the share's (band energies per 20 ms, weighted rms)",
+   "pass": true,
+   "value": 0.332,
+   "target": "< 1.0 dB"
+  },
+  {
+   "check": "main/guitar: packet stream = the unit (10507 x 960 samples after a 312 pre-skip)",
+   "pass": true,
+   "value": [
+    10086494,
+    312
+   ],
+   "target": 10086182
+  },
+  {
+   "check": "main/guitar: decoded length = the unit",
+   "pass": true,
+   "value": 10086182,
+   "target": 10086182
+  },
+  {
+   "check": "main/guitar: decoded audio aligned with the share",
+   "pass": true,
+   "value": -0.043,
+   "target": "|lag| < 24 samples (0.5 ms)"
+  },
+  {
+   "check": "main/guitar: decoded level and spectrum = the share's (band energies per 20 ms, weighted rms)",
+   "pass": true,
+   "value": 0.197,
+   "target": "< 1.0 dB"
+  },
+  {
+   "check": "main/rhodes: packet stream = the unit (10507 x 960 samples after a 312 pre-skip)",
+   "pass": true,
+   "value": [
+    10086494,
+    312
+   ],
+   "target": 10086182
+  },
+  {
+   "check": "main/rhodes: decoded length = the unit",
+   "pass": true,
+   "value": 10086182,
+   "target": 10086182
+  },
+  {
+   "check": "main/rhodes: decoded audio aligned with the share",
+   "pass": true,
+   "value": -0.236,
+   "target": "|lag| < 24 samples (0.5 ms)"
+  },
+  {
+   "check": "main/rhodes: decoded level and spectrum = the share's (band energies per 20 ms, weighted rms)",
+   "pass": true,
+   "value": 0.158,
+   "target": "< 1.0 dB"
+  },
+  {
+   "check": "main/sax: packet stream = the unit (10507 x 960 samples after a 312 pre-skip)",
+   "pass": true,
+   "value": [
+    10086494,
+    312
+   ],
+   "target": 10086182
+  },
+  {
+   "check": "main/sax: decoded length = the unit",
+   "pass": true,
+   "value": 10086182,
+   "target": 10086182
+  },
+  {
+   "check": "main/sax: decoded audio aligned with the share",
+   "pass": true,
+   "value": -0.013,
+   "target": "|lag| < 24 samples (0.5 ms)"
+  },
+  {
+   "check": "main/sax: decoded level and spectrum = the share's (band energies per 20 ms, weighted rms)",
+   "pass": true,
+   "value": 0.145,
+   "target": "< 1.0 dB"
+  },
+  {
+   "check": "main/sticks: packet stream = the unit (10507 x 960 samples after a 312 pre-skip)",
+   "pass": true,
+   "value": [
+    10086494,
+    312
+   ],
+   "target": 10086182
+  },
+  {
+   "check": "main/sticks: decoded length = the unit",
+   "pass": true,
+   "value": 10086182,
+   "target": 10086182
+  },
+  {
+   "check": "main/sticks: decoded audio aligned with the share",
+   "pass": true,
+   "value": -0.003,
+   "target": "|lag| < 24 samples (0.5 ms)"
+  },
+  {
+   "check": "main/sticks: decoded level and spectrum = the share's (band energies per 20 ms, weighted rms)",
+   "pass": true,
+   "value": 0.302,
+   "target": "< 1.0 dB"
+  },
+  {
+   "check": "main/vibes: packet stream = the unit (10507 x 960 samples after a 312 pre-skip)",
+   "pass": true,
+   "value": [
+    10086494,
+    312
+   ],
+   "target": 10086182
+  },
+  {
+   "check": "main/vibes: decoded length = the unit",
+   "pass": true,
+   "value": 10086182,
+   "target": 10086182
+  },
+  {
+   "check": "main/vibes: decoded audio aligned with the share",
+   "pass": true,
+   "value": -0.028,
+   "target": "|lag| < 24 samples (0.5 ms)"
+  },
+  {
+   "check": "main/vibes: decoded level and spectrum = the share's (band energies per 20 ms, weighted rms)",
+   "pass": true,
+   "value": 0.052,
+   "target": "< 1.0 dB"
+  },
+  {
+   "check": "main: the shares as written (24-bit) sum to the master (residual re master RMS)",
+   "pass": true,
+   "value": -122.099,
+   "target": "< -100 dB"
+  },
+  {
+   "check": "main: decoded tracks sum to the master (level and spectrum: band energies per 20 ms, weighted rms)",
+   "pass": true,
+   "value": 0.165,
+   "target": "< 0.5 dB"
+  },
+  {
+   "check": "main: decoded sum has the master's level",
+   "pass": true,
+   "value": 0.003,
+   "target": "|difference| < 0.1 dB"
+  },
+  {
+   "check": "main: decoded sum aligned with the master",
+   "pass": true,
+   "value": -0.015,
+   "target": "|lag| < 0.5 samples"
+  },
+  {
+   "check": "main: every event exported as a note",
+   "pass": true,
+   "value": 3508,
+   "target": 3508
+  },
+  {
+   "check": "main: every note starts and ends inside the unit",
+   "pass": true,
+   "value": 200.026,
+   "target": "<= 210.129 s"
+  },
+  {
+   "check": "main: bar and beat tables = the score's own (meta.timeline)",
+   "pass": true,
+   "value": 99,
+   "target": 99
+  },
+  {
+   "check": "main: bars rise and the music ends inside the unit",
+   "pass": true,
+   "value": [
+    99,
+    197.657
+   ],
+   "target": "rising, end <= 210.129 s"
+  },
+  {
+   "check": "main: chords in order, none longer than to the next, all inside the music",
+   "pass": true,
+   "value": [
+    0.0,
+    197.657
+   ],
+   "target": "rising, 0 to 197.657 s"
+  },
+  {
+   "check": "main: every chord starts on its bar and beat of the unit's tables",
+   "pass": true,
+   "value": 122,
+   "target": "all"
+  },
+  {
+   "check": "main: chord times = the score's own (meta.harmony start_s, end_s)",
+   "pass": true,
+   "value": 0.0,
+   "target": "< 0.0002 s"
+  },
+  {
+   "check": "main: every declared motif statement has notes",
+   "pass": true,
+   "value": 5,
+   "target": 5
+  },
+  {
+   "check": "main: motif statements inside the unit, their notes on their tracks",
+   "pass": true,
+   "value": [
+    [
+     9,
+     23.181,
+     37.636,
+     28
+    ],
+    [
+     17,
+     38.684,
+     53.91,
+     40
+    ],
+    [
+     33,
+     69.631,
+     84.82,
+     60
+    ],
+    [
+     76,
+     147.781,
+     177.302,
+     116
+    ],
+    [
+     92,
+     178.479,
+     197.183,
+     22
+    ]
+   ],
+   "target": "all"
+  },
+  {
+   "check": "main/bass: envelope frames = the unit",
+   "pass": true,
+   "value": 10506,
+   "target": 10506
+  },
+  {
+   "check": "main/brushes: envelope frames = the unit",
+   "pass": true,
+   "value": 10506,
+   "target": 10506
+  },
+  {
+   "check": "main/guitar: envelope frames = the unit",
+   "pass": true,
+   "value": 10506,
+   "target": 10506
+  },
+  {
+   "check": "main/rhodes: envelope frames = the unit",
+   "pass": true,
+   "value": 10506,
+   "target": 10506
+  },
+  {
+   "check": "main/sax: envelope frames = the unit",
+   "pass": true,
+   "value": 10506,
+   "target": 10506
+  },
+  {
+   "check": "main/sticks: envelope frames = the unit",
+   "pass": true,
+   "value": 10506,
+   "target": 10506
+  },
+  {
+   "check": "main/vibes: envelope frames = the unit",
+   "pass": true,
+   "value": 10506,
+   "target": 10506
+  },
+  {
+   "check": "piece.v2.json valid against docs/formats/piece-v2.schema.json",
+   "pass": true,
+   "value": "valid",
+   "target": "valid"
+  }
+ ]
+}

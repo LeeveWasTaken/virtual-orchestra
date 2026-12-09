@@ -1,0 +1,6000 @@
+{
+ "name": "woodwinds",
+ "ids": [
+  "flute",
+  "oboe",
+  "clarinet",
+  "bassoon",
+  "piccolo",
+  "contrabassoon",
+  "bass_clarinet",
+  "english_horn"
+ ],
+ "failures": 0,
+ "rows": [
+  {
+   "check": "pitch sustain C4",
+   "value": -0.26,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "flute"
+  },
+  {
+   "check": "pitch sustain F4",
+   "value": -0.47,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "flute"
+  },
+  {
+   "check": "pitch sustain A#4",
+   "value": -0.45,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "flute"
+  },
+  {
+   "check": "pitch sustain D#5",
+   "value": -0.44,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "flute"
+  },
+  {
+   "check": "pitch sustain G#5",
+   "value": -0.34,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "flute"
+  },
+  {
+   "check": "pitch sustain C#6",
+   "value": -0.16,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "flute"
+  },
+  {
+   "check": "pitch sustain F#6",
+   "value": 0.3,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "flute"
+  },
+  {
+   "check": "pitch sustain B6",
+   "value": 0.67,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "flute"
+  },
+  {
+   "check": "pitch sustain C7",
+   "value": 1.05,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "flute"
+  },
+  {
+   "check": "pitch legato C4",
+   "value": -0.26,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "flute"
+  },
+  {
+   "check": "pitch legato F4",
+   "value": -0.47,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "flute"
+  },
+  {
+   "check": "pitch legato A#4",
+   "value": -0.45,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "flute"
+  },
+  {
+   "check": "pitch legato D#5",
+   "value": -0.44,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "flute"
+  },
+  {
+   "check": "pitch legato G#5",
+   "value": -0.34,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "flute"
+  },
+  {
+   "check": "pitch legato C#6",
+   "value": -0.16,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "flute"
+  },
+  {
+   "check": "pitch legato F#6",
+   "value": 0.3,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "flute"
+  },
+  {
+   "check": "pitch legato B6",
+   "value": 0.67,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "flute"
+  },
+  {
+   "check": "pitch legato C7",
+   "value": 1.05,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "flute"
+  },
+  {
+   "check": "pitch worst |cents|",
+   "value": 1.05,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "loudness spread sustain",
+   "value": 3.53,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min C4 -23.3 / max A6 -19.8",
+   "instrument": "flute"
+  },
+  {
+   "check": "reference level sustain vel96",
+   "value": -20.73,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "loudness spread legato",
+   "value": 3.53,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min C4 -23.3 / max A6 -19.8",
+   "instrument": "flute"
+  },
+  {
+   "check": "dynamic range vel30->vel120",
+   "value": 18.61,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "peak ff (max polyphony)",
+   "value": -6.46,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "true peak ff",
+   "value": -6.45,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "peak ff single note",
+   "value": -10.12,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "DC offset",
+   "value": 1.4072408532588605e-08,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "click at note-off sustain",
+   "value": 1.7,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "onset HF score sustain",
+   "value": -25.27,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike",
+   "instrument": "flute"
+  },
+  {
+   "check": "click at note-off legato",
+   "value": 1.7,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "onset HF score legato",
+   "value": -56.38,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike",
+   "instrument": "flute"
+  },
+  {
+   "check": "click at note-off staccato",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "click at legato junction t=1.0",
+   "value": -2.49,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "click at legato junction t=1.8",
+   "value": -1.46,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "release sustain: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "release sustain: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "release sustain: t60 (s)",
+   "value": 0.3,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "release legato: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "release legato: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "release legato: t60 (s)",
+   "value": 0.3,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "deterministic (same seed, same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "out-of-range note rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "flute staccato pitch, battery spectral / yin method (info, see README)",
+   "value": "11.0 / 2.3",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "flute track pitch worst sustain (74 notes, every semitone/layer/rr)",
+   "value": 1.75,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "flute track pitch worst staccato (192 notes, every semitone/layer/rr)",
+   "value": 3.31,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "flute leitmotif legato: worst note pitch",
+   "value": 1.47,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "flute leitmotif legato: worst junction click",
+   "value": 0.16,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "flute legato junction level dip (max)",
+   "value": 3.48,
+   "ok": true,
+   "limit": "< 5 dB (no hole)",
+   "info": "junction +-30 ms vs the tone's own troughs around it",
+   "instrument": "flute"
+  },
+  {
+   "check": "flute legato old-pitch residue 60-120 ms after (max)",
+   "value": -35.37,
+   "ok": true,
+   "limit": "< -15 dB (no smear)",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "flute leitmotif: no isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "flute vibrato depth at f (cents)",
+   "value": 10.12,
+   "ok": true,
+   "limit": "5.7..17.0 (design 11.3 = library vibrato)",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "flute vibrato rate (Hz)",
+   "value": 5.3,
+   "ok": true,
+   "limit": "4.3..6.2",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "flute vibrato delayed: depth in first 0.3 s",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 60 % of full",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "flute vibrato AM (dB)",
+   "value": 3.07,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "flute soft = still: vibrato depth at vel 30",
+   "value": 0.28,
+   "ok": true,
+   "limit": "< 1.5 cents",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "flute timbre: harmonic centroid vel120/vel30 (median over range)",
+   "value": 1.043,
+   "ok": true,
+   "limit": ">= 1.03",
+   "info": "min 1.00, darker at f on 0 % of keys",
+   "instrument": "flute"
+  },
+  {
+   "check": "flute mid F#5: centroid vel30 / vel120 (Hz), harmonic brightness diff (dB)",
+   "value": "745 / 916, +17.0",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "flute staccato dynamic range vel30->120",
+   "value": 17.6,
+   "ok": true,
+   "limit": ">= 10 dB",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "flute staccato timbre: harmonic centroid vel120/vel30 (median)",
+   "value": 1.093,
+   "ok": true,
+   "limit": ">= 1.05",
+   "info": "min 1.00",
+   "instrument": "flute"
+  },
+  {
+   "check": "flute sustain onset latency (worst, -20 dB point)",
+   "value": 0.02,
+   "ok": true,
+   "limit": "<= 60 ms",
+   "info": "soft chalumeau clarinet speaks slowest (README)",
+   "instrument": "flute"
+  },
+  {
+   "check": "flute staccato onset latency (worst, -20 dB re peak)",
+   "value": 0.016,
+   "ok": true,
+   "limit": "<= 30 ms",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "flute staccato decays 40 dB within (s)",
+   "value": 0.278,
+   "ok": true,
+   "limit": "<= 0.7 s",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "flute staccato line: old note gone 60-120 ms after the next (dB)",
+   "value": -47.74,
+   "ok": true,
+   "limit": "< -12 dB",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "flute repeated staccato not identical (correlation)",
+   "value": 0.277,
+   "ok": true,
+   "limit": "< 0.98",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "flute repeated sustain notes: colour spread of the takes (median)",
+   "value": 0.9,
+   "ok": true,
+   "limit": "<= 18 % harmonic centroid",
+   "info": "worst 7 %",
+   "instrument": "flute"
+  },
+  {
+   "check": "flute repeated sustain notes: similarity of consecutive takes (median)",
+   "value": 0.92,
+   "ok": true,
+   "limit": "<= 0.95 (one take replayed: 0.99+)",
+   "info": "worst 0.993",
+   "instrument": "flute"
+  },
+  {
+   "check": "flute a2 unison: correlation of the two players",
+   "value": -0.024,
+   "ok": true,
+   "limit": "|r| < 0.3",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "flute a2 unison level vs one player (dB, RMS)",
+   "value": 3.32,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "flute 14 s note: clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "flute 14 s note: loudness swing 1-13.5 s (LUFS-M)",
+   "value": 0.49,
+   "ok": true,
+   "limit": "< 3 dB (no pumping, no drift)",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "flute energy below 0.6 f0 (worst, every 3 st, vel 35/100)",
+   "value": -52.9,
+   "ok": true,
+   "limit": "< -40 dB",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "flute 3-note chord rejected (a2)",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "flute render 120 s dense a2 part (s)",
+   "value": 6.48,
+   "ok": true,
+   "limit": "< 30 s",
+   "info": "654 notes",
+   "instrument": "flute"
+  },
+  {
+   "check": "flute dense part peak (dBFS)",
+   "value": -6.52,
+   "ok": true,
+   "limit": "< -1",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "flute dense part: isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "<= 2",
+   "info": "[]",
+   "instrument": "flute"
+  },
+  {
+   "check": "flute seed changes the performance",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "flute sustain: velocity -> loudness monotonic at every semitone (37 x 19 notes), worst step",
+   "value": -0.46,
+   "ok": true,
+   "limit": ">= -0.5 dB",
+   "info": "F#4 vel 62->64",
+   "instrument": "flute"
+  },
+  {
+   "check": "flute sustain: loudness vel 20 -> 127 (dB, min / median / max over the range)",
+   "value": "20.7 / 21.5 / 22.2",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "flute sustain: colour across the layer crossover, largest centroid step per 2-6 velocities",
+   "value": 1.099,
+   "ok": true,
+   "limit": "<= 1.20",
+   "info": "at F#4; median 1.009 (v4: one step of up to 1.7 at vel 63)",
+   "instrument": "flute"
+  },
+  {
+   "check": "flute staccato: velocity -> loudness monotonic at every semitone (32 x 19 notes), worst step",
+   "value": 0.43,
+   "ok": true,
+   "limit": ">= -0.5 dB",
+   "info": "C#5 vel 66->68",
+   "instrument": "flute"
+  },
+  {
+   "check": "flute staccato: loudness vel 20 -> 127 (dB, min / median / max over the range)",
+   "value": "20.7 / 20.8 / 21.1",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "flute register spread at vel 92 (S7: 25/50/75 % of the range)",
+   "value": 1.47,
+   "ok": true,
+   "limit": "<= 2.5 dB (v4 flute 4.7)",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "flute sustain dynamic range vel 30 -> 120 (mid)",
+   "value": 18.26,
+   "ok": true,
+   "limit": ">= 15 dB (aim 15-20)",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "flute neighbouring keys: largest centroid step at vel 40",
+   "value": 1.1,
+   "ok": true,
+   "limit": "<= 1.45",
+   "info": "C5->C#5; median 1.058",
+   "instrument": "flute"
+  },
+  {
+   "check": "flute neighbouring keys: largest centroid step at vel 100",
+   "value": 1.16,
+   "ok": true,
+   "limit": "<= 1.45",
+   "info": "D#6->E6; median 1.052",
+   "instrument": "flute"
+  },
+  {
+   "check": "flute idiom: crescendo run p -> ff, worst note-to-note step",
+   "value": 0.48,
+   "ok": true,
+   "limit": ">= -1.0 dB",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "flute idiom: crescendo run, worst step over two notes",
+   "value": 1.44,
+   "ok": true,
+   "limit": ">= 0 dB (rises over every two notes)",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "flute idiom: crescendo run rise",
+   "value": 24.68,
+   "ok": true,
+   "limit": ">= 12 dB",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "flute idiom: sf inside p, weakest sf over the p notes",
+   "value": 13.32,
+   "ok": true,
+   "limit": ">= 6 dB",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "flute idiom: ff motto over the p dolce line",
+   "value": 13.78,
+   "ok": true,
+   "limit": ">= 12 dB",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "flute idiom: worst click score at slur junctions and note-offs",
+   "value": 0.92,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "flute idiom: isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "flute idiom: slurred neighbours, centroid step max / median",
+   "value": "1.112 / 1.012",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "flute test time (s)",
+   "value": 67.3,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "flute"
+  },
+  {
+   "check": "pitch sustain A#3",
+   "value": 2.46,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "oboe"
+  },
+  {
+   "check": "pitch sustain D#4",
+   "value": 2.36,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "oboe"
+  },
+  {
+   "check": "pitch sustain G#4",
+   "value": 1.88,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "oboe"
+  },
+  {
+   "check": "pitch sustain C#5",
+   "value": -0.06,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "oboe"
+  },
+  {
+   "check": "pitch sustain F#5",
+   "value": 2.35,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "oboe"
+  },
+  {
+   "check": "pitch sustain B5",
+   "value": 1.79,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "oboe"
+  },
+  {
+   "check": "pitch sustain E6",
+   "value": 0.29,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "oboe"
+  },
+  {
+   "check": "pitch sustain F6",
+   "value": 0.3,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "oboe"
+  },
+  {
+   "check": "pitch legato A#3",
+   "value": 2.46,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "oboe"
+  },
+  {
+   "check": "pitch legato D#4",
+   "value": 2.36,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "oboe"
+  },
+  {
+   "check": "pitch legato G#4",
+   "value": 1.88,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "oboe"
+  },
+  {
+   "check": "pitch legato C#5",
+   "value": -0.06,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "oboe"
+  },
+  {
+   "check": "pitch legato F#5",
+   "value": 2.35,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "oboe"
+  },
+  {
+   "check": "pitch legato B5",
+   "value": 1.79,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "oboe"
+  },
+  {
+   "check": "pitch legato E6",
+   "value": 0.29,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "oboe"
+  },
+  {
+   "check": "pitch legato F6",
+   "value": 0.3,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "oboe"
+  },
+  {
+   "check": "pitch worst |cents|",
+   "value": 2.46,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "loudness spread sustain",
+   "value": 1.3,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min F6 -21.0 / max C#4 -19.7",
+   "instrument": "oboe"
+  },
+  {
+   "check": "reference level sustain vel96",
+   "value": -20.49,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "loudness spread legato",
+   "value": 1.3,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min F6 -21.0 / max C#4 -19.7",
+   "instrument": "oboe"
+  },
+  {
+   "check": "dynamic range vel30->vel120",
+   "value": 16.9,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "peak ff (max polyphony)",
+   "value": -5.5,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "true peak ff",
+   "value": -5.47,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "peak ff single note",
+   "value": -9.66,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "DC offset",
+   "value": 1.1962536337855913e-08,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "click at note-off sustain",
+   "value": -1.26,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "onset HF score sustain",
+   "value": -46.02,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike",
+   "instrument": "oboe"
+  },
+  {
+   "check": "click at note-off legato",
+   "value": -1.26,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "onset HF score legato",
+   "value": -58.72,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike",
+   "instrument": "oboe"
+  },
+  {
+   "check": "click at note-off staccato",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "click at legato junction t=1.0",
+   "value": -0.92,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "click at legato junction t=1.8",
+   "value": -1.77,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "release sustain: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "release sustain: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "release sustain: t60 (s)",
+   "value": 0.31,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "release legato: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "release legato: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "release legato: t60 (s)",
+   "value": 0.31,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "deterministic (same seed, same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "out-of-range note rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "oboe staccato pitch, battery spectral / yin method (info, see README)",
+   "value": "7.1 / 2.6",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "oboe track pitch worst sustain (64 notes, every semitone/layer/rr)",
+   "value": 2.69,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "oboe track pitch worst staccato (192 notes, every semitone/layer/rr)",
+   "value": 2.0,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "oboe leitmotif legato: worst note pitch",
+   "value": 4.78,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "oboe leitmotif legato: worst junction click",
+   "value": 0.07,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "oboe legato junction level dip (max)",
+   "value": 4.61,
+   "ok": true,
+   "limit": "< 5 dB (no hole)",
+   "info": "junction +-30 ms vs the tone's own troughs around it",
+   "instrument": "oboe"
+  },
+  {
+   "check": "oboe legato old-pitch residue 60-120 ms after (max)",
+   "value": -33.29,
+   "ok": true,
+   "limit": "< -15 dB (no smear)",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "oboe leitmotif: no isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "oboe vibrato depth at f (cents)",
+   "value": 5.6,
+   "ok": true,
+   "limit": "3.1..9.3 (design 6.2 = library vibrato)",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "oboe vibrato rate (Hz)",
+   "value": 4.88,
+   "ok": true,
+   "limit": "4.3..6.2",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "oboe vibrato delayed: depth in first 0.3 s",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 60 % of full",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "oboe vibrato AM (dB)",
+   "value": 2.16,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "oboe soft = still: vibrato depth at vel 30",
+   "value": 0.71,
+   "ok": true,
+   "limit": "< 1.5 cents",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "oboe timbre: harmonic centroid vel120/vel30 (median over range)",
+   "value": 1.256,
+   "ok": true,
+   "limit": ">= 1.08",
+   "info": "min 0.88, darker at f on 6 % of keys",
+   "instrument": "oboe"
+  },
+  {
+   "check": "oboe mid D5: centroid vel30 / vel120 (Hz), harmonic brightness diff (dB)",
+   "value": "974 / 1396, -1.5",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "oboe staccato dynamic range vel30->120",
+   "value": 17.03,
+   "ok": true,
+   "limit": ">= 10 dB",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "oboe staccato timbre: harmonic centroid vel120/vel30 (median)",
+   "value": 1.08,
+   "ok": true,
+   "limit": ">= 1.05",
+   "info": "min 1.02",
+   "instrument": "oboe"
+  },
+  {
+   "check": "oboe sustain onset latency (worst, -20 dB point)",
+   "value": 0.03,
+   "ok": true,
+   "limit": "<= 60 ms",
+   "info": "soft chalumeau clarinet speaks slowest (README)",
+   "instrument": "oboe"
+  },
+  {
+   "check": "oboe staccato onset latency (worst, -20 dB re peak)",
+   "value": 0.02,
+   "ok": true,
+   "limit": "<= 30 ms",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "oboe staccato decays 40 dB within (s)",
+   "value": 0.387,
+   "ok": true,
+   "limit": "<= 0.7 s",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "oboe staccato line: old note gone 60-120 ms after the next (dB)",
+   "value": -52.16,
+   "ok": true,
+   "limit": "< -12 dB",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "oboe repeated staccato not identical (correlation)",
+   "value": -0.516,
+   "ok": true,
+   "limit": "< 0.98",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "oboe repeated sustain notes: colour spread of the takes (median)",
+   "value": 9.2,
+   "ok": true,
+   "limit": "<= 18 % harmonic centroid",
+   "info": "worst 19 %",
+   "instrument": "oboe"
+  },
+  {
+   "check": "oboe repeated sustain notes: similarity of consecutive takes (median)",
+   "value": 0.65,
+   "ok": true,
+   "limit": "<= 0.95 (one take replayed: 0.99+)",
+   "info": "worst 0.996",
+   "instrument": "oboe"
+  },
+  {
+   "check": "oboe a2 unison: correlation of the two players",
+   "value": -0.028,
+   "ok": true,
+   "limit": "|r| < 0.3",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "oboe a2 unison level vs one player (dB, RMS)",
+   "value": 3.2,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "oboe 14 s note: clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "oboe 14 s note: loudness swing 1-13.5 s (LUFS-M)",
+   "value": 1.09,
+   "ok": true,
+   "limit": "< 3 dB (no pumping, no drift)",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "oboe energy below 0.6 f0 (worst, every 3 st, vel 35/100)",
+   "value": -47.5,
+   "ok": true,
+   "limit": "< -40 dB",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "oboe 3-note chord rejected (a2)",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "oboe render 120 s dense a2 part (s)",
+   "value": 6.55,
+   "ok": true,
+   "limit": "< 30 s",
+   "info": "654 notes",
+   "instrument": "oboe"
+  },
+  {
+   "check": "oboe dense part peak (dBFS)",
+   "value": -6.45,
+   "ok": true,
+   "limit": "< -1",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "oboe dense part: isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "<= 2",
+   "info": "[]",
+   "instrument": "oboe"
+  },
+  {
+   "check": "oboe seed changes the performance",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "oboe sustain: velocity -> loudness monotonic at every semitone (32 x 19 notes), worst step",
+   "value": -0.31,
+   "ok": true,
+   "limit": ">= -0.5 dB",
+   "info": "C5 vel 62->64",
+   "instrument": "oboe"
+  },
+  {
+   "check": "oboe sustain: loudness vel 20 -> 127 (dB, min / median / max over the range)",
+   "value": "19.4 / 20.1 / 21.8",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "oboe sustain: colour across the layer crossover, largest centroid step per 2-6 velocities",
+   "value": 1.152,
+   "ok": true,
+   "limit": "<= 1.20",
+   "info": "at F4; median 1.039 (v4: one step of up to 1.7 at vel 63)",
+   "instrument": "oboe"
+  },
+  {
+   "check": "oboe staccato: velocity -> loudness monotonic at every semitone (32 x 19 notes), worst step",
+   "value": 0.41,
+   "ok": true,
+   "limit": ">= -0.5 dB",
+   "info": "C#6 vel 62->64",
+   "instrument": "oboe"
+  },
+  {
+   "check": "oboe staccato: loudness vel 20 -> 127 (dB, min / median / max over the range)",
+   "value": "19.6 / 20.0 / 20.3",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "oboe register spread at vel 92 (S7: 25/50/75 % of the range)",
+   "value": 0.7,
+   "ok": true,
+   "limit": "<= 2.5 dB (v4 flute 4.7)",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "oboe sustain dynamic range vel 30 -> 120 (mid)",
+   "value": 16.81,
+   "ok": true,
+   "limit": ">= 15 dB (aim 15-20)",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "oboe neighbouring keys: largest centroid step at vel 40",
+   "value": 1.296,
+   "ok": true,
+   "limit": "<= 1.45",
+   "info": "D#4->E4; median 1.075",
+   "instrument": "oboe"
+  },
+  {
+   "check": "oboe neighbouring keys: largest centroid step at vel 100",
+   "value": 1.166,
+   "ok": true,
+   "limit": "<= 1.45",
+   "info": "B4->C5; median 1.040",
+   "instrument": "oboe"
+  },
+  {
+   "check": "oboe idiom: crescendo run p -> ff, worst note-to-note step",
+   "value": -0.64,
+   "ok": true,
+   "limit": ">= -1.0 dB",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "oboe idiom: crescendo run, worst step over two notes",
+   "value": 0.5,
+   "ok": true,
+   "limit": ">= 0 dB (rises over every two notes)",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "oboe idiom: crescendo run rise",
+   "value": 14.95,
+   "ok": true,
+   "limit": ">= 12 dB",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "oboe idiom: sf inside p, weakest sf over the p notes",
+   "value": 10.53,
+   "ok": true,
+   "limit": ">= 6 dB",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "oboe idiom: ff motto over the p dolce line",
+   "value": 12.82,
+   "ok": true,
+   "limit": ">= 12 dB",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "oboe idiom: worst click score at slur junctions and note-offs",
+   "value": 0.43,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "oboe idiom: isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "oboe idiom: slurred neighbours, centroid step max / median",
+   "value": "1.492 / 1.082",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "oboe test time (s)",
+   "value": 62.8,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "oboe"
+  },
+  {
+   "check": "pitch sustain D3",
+   "value": 1.74,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "pitch sustain G3",
+   "value": 0.67,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "pitch sustain C4",
+   "value": 1.5,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "pitch sustain F4",
+   "value": 0.74,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "pitch sustain A#4",
+   "value": 1.75,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "pitch sustain D#5",
+   "value": 1.2,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "pitch sustain G#5",
+   "value": 0.67,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "pitch sustain C#6",
+   "value": -0.96,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "pitch sustain F#6",
+   "value": 0.51,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "pitch sustain G6",
+   "value": -0.51,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "pitch legato D3",
+   "value": 1.74,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "pitch legato G3",
+   "value": 0.67,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "pitch legato C4",
+   "value": 1.5,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "pitch legato F4",
+   "value": 0.74,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "pitch legato A#4",
+   "value": 1.75,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "pitch legato D#5",
+   "value": 1.2,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "pitch legato G#5",
+   "value": 0.67,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "pitch legato C#6",
+   "value": -0.96,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "pitch legato F#6",
+   "value": 0.51,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "pitch legato G6",
+   "value": -0.51,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "pitch worst |cents|",
+   "value": 1.75,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "loudness spread sustain",
+   "value": 2.62,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min G#4 -22.6 / max G#5 -20.0",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "reference level sustain vel96",
+   "value": -21.19,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": "",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "loudness spread legato",
+   "value": 2.62,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min G#4 -22.6 / max G#5 -20.0",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "dynamic range vel30->vel120",
+   "value": 21.93,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": "",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "peak ff (max polyphony)",
+   "value": -4.51,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": "",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "true peak ff",
+   "value": -4.5,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": "",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "peak ff single note",
+   "value": -13.05,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": "",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "DC offset",
+   "value": 9.219386187065035e-08,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": "",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "click at note-off sustain",
+   "value": -0.09,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "onset HF score sustain",
+   "value": -26.97,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "click at note-off legato",
+   "value": -0.09,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "onset HF score legato",
+   "value": -57.4,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "click at note-off staccato",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "click at legato junction t=1.0",
+   "value": -2.47,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "click at legato junction t=1.8",
+   "value": -1.73,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "release sustain: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": "",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "release sustain: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": "",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "release sustain: t60 (s)",
+   "value": 0.31,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "release legato: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": "",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "release legato: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": "",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "release legato: t60 (s)",
+   "value": 0.31,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "deterministic (same seed, same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "out-of-range note rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": "",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "clarinet staccato pitch, battery spectral / yin method (info, see README)",
+   "value": "35.3 / 6.9",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "clarinet track pitch worst sustain (84 notes, every semitone/layer/rr)",
+   "value": 4.46,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "clarinet track pitch worst staccato (252 notes, every semitone/layer/rr)",
+   "value": 3.48,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "clarinet leitmotif legato: worst note pitch",
+   "value": 2.88,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "clarinet leitmotif legato: worst junction click",
+   "value": 1.08,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "clarinet legato junction level dip (max)",
+   "value": 1.87,
+   "ok": true,
+   "limit": "< 5 dB (no hole)",
+   "info": "junction +-30 ms vs the tone's own troughs around it",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "clarinet legato old-pitch residue 60-120 ms after (max)",
+   "value": -27.18,
+   "ok": true,
+   "limit": "< -15 dB (no smear)",
+   "info": "",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "clarinet leitmotif: no isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "clarinet straight tone by default: vibrato depth",
+   "value": 0.14,
+   "ok": true,
+   "limit": "< 1.5 cents",
+   "info": "",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "clarinet params.vib=1 gives vibrato (cents)",
+   "value": 4.52,
+   "ok": true,
+   "limit": ">= 2",
+   "info": "",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "clarinet soft = still: vibrato depth at vel 30",
+   "value": 0.2,
+   "ok": true,
+   "limit": "< 1.5 cents",
+   "info": "",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "clarinet timbre: harmonic centroid vel120/vel30 (median over range)",
+   "value": 1.425,
+   "ok": true,
+   "limit": ">= 1.08",
+   "info": "min 0.86, darker at f on 5 % of keys",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "clarinet mid A#4: centroid vel30 / vel120 (Hz), harmonic brightness diff (dB)",
+   "value": "486 / 687, +11.0",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "clarinet staccato dynamic range vel30->120",
+   "value": 19.26,
+   "ok": true,
+   "limit": ">= 10 dB",
+   "info": "",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "clarinet staccato timbre: harmonic centroid vel120/vel30 (median)",
+   "value": 1.577,
+   "ok": true,
+   "limit": ">= 1.05",
+   "info": "min 1.11",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "clarinet sustain onset latency (worst, -20 dB point)",
+   "value": 0.05,
+   "ok": true,
+   "limit": "<= 60 ms",
+   "info": "soft chalumeau clarinet speaks slowest (README)",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "clarinet staccato onset latency (worst, -20 dB re peak)",
+   "value": 0.015,
+   "ok": true,
+   "limit": "<= 30 ms",
+   "info": "",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "clarinet staccato decays 40 dB within (s)",
+   "value": 0.19,
+   "ok": true,
+   "limit": "<= 0.7 s",
+   "info": "",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "clarinet staccato line: old note gone 60-120 ms after the next (dB)",
+   "value": -43.71,
+   "ok": true,
+   "limit": "< -12 dB",
+   "info": "",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "clarinet repeated staccato not identical (correlation)",
+   "value": -0.239,
+   "ok": true,
+   "limit": "< 0.98",
+   "info": "",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "clarinet repeated sustain notes: colour spread of the takes (median)",
+   "value": 2.5,
+   "ok": true,
+   "limit": "<= 18 % harmonic centroid",
+   "info": "worst 27 %",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "clarinet repeated sustain notes: similarity of consecutive takes (median)",
+   "value": 0.764,
+   "ok": true,
+   "limit": "<= 0.95 (one take replayed: 0.99+)",
+   "info": "worst 0.996",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "clarinet a2 unison: correlation of the two players",
+   "value": -0.003,
+   "ok": true,
+   "limit": "|r| < 0.3",
+   "info": "",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "clarinet a2 unison level vs one player (dB, RMS)",
+   "value": 3.01,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "clarinet 14 s note: clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "clarinet 14 s note: loudness swing 1-13.5 s (LUFS-M)",
+   "value": 0.5,
+   "ok": true,
+   "limit": "< 3 dB (no pumping, no drift)",
+   "info": "",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "clarinet energy below 0.6 f0 (worst, every 3 st, vel 35/100)",
+   "value": -45.6,
+   "ok": true,
+   "limit": "< -40 dB",
+   "info": "",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "clarinet 3-note chord rejected (a2)",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": "",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "clarinet render 120 s dense a2 part (s)",
+   "value": 4.9,
+   "ok": true,
+   "limit": "< 30 s",
+   "info": "654 notes",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "clarinet dense part peak (dBFS)",
+   "value": -5.53,
+   "ok": true,
+   "limit": "< -1",
+   "info": "",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "clarinet dense part: isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "<= 2",
+   "info": "[]",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "clarinet seed changes the performance",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "clarinet test time (s)",
+   "value": 26.2,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "clarinet"
+  },
+  {
+   "check": "pitch sustain A#1",
+   "value": -0.66,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "pitch sustain D#2",
+   "value": -0.63,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "pitch sustain G#2",
+   "value": -0.64,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "pitch sustain C#3",
+   "value": -0.6,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "pitch sustain F#3",
+   "value": -0.66,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "pitch sustain B3",
+   "value": -0.59,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "pitch sustain E4",
+   "value": -0.74,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "pitch sustain A4",
+   "value": -0.36,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "pitch sustain D5",
+   "value": -0.43,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "pitch sustain E5",
+   "value": -0.4,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "pitch legato A#1",
+   "value": -0.66,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "pitch legato D#2",
+   "value": -0.63,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "pitch legato G#2",
+   "value": -0.64,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "pitch legato C#3",
+   "value": -0.6,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "pitch legato F#3",
+   "value": -0.66,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "pitch legato B3",
+   "value": -0.59,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "pitch legato E4",
+   "value": -0.74,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "pitch legato A4",
+   "value": -0.36,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "pitch legato D5",
+   "value": -0.43,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "pitch legato E5",
+   "value": -0.4,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "pitch worst |cents|",
+   "value": 0.74,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "loudness spread sustain",
+   "value": 3.47,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min A#4 -21.7 / max E5 -18.3",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "reference level sustain vel96",
+   "value": -20.13,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": "",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "loudness spread legato",
+   "value": 3.47,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min A#4 -21.7 / max E5 -18.3",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "dynamic range vel30->vel120",
+   "value": 18.57,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": "",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "peak ff (max polyphony)",
+   "value": -2.31,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": "",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "true peak ff",
+   "value": -2.31,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": "",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "peak ff single note",
+   "value": -6.43,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": "",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "DC offset",
+   "value": 2.699338815821265e-08,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": "",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "click at note-off sustain",
+   "value": -3.58,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "onset HF score sustain",
+   "value": -29.15,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "click at note-off legato",
+   "value": -3.58,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "onset HF score legato",
+   "value": -56.01,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "click at note-off staccato",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "click at legato junction t=1.0",
+   "value": -3.57,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "click at legato junction t=1.8",
+   "value": -1.81,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "release sustain: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": "",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "release sustain: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": "",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "release sustain: t60 (s)",
+   "value": 0.31,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "release legato: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": "",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "release legato: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": "",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "release legato: t60 (s)",
+   "value": 0.31,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "deterministic (same seed, same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "out-of-range note rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": "",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "bassoon staccato pitch, battery spectral / yin method (info, see README)",
+   "value": "4.0 / 2.7",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "bassoon track pitch worst sustain (86 notes, every semitone/layer/rr)",
+   "value": 0.73,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "bassoon track pitch worst staccato (246 notes, every semitone/layer/rr)",
+   "value": 2.05,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "bassoon leitmotif legato: worst note pitch",
+   "value": 0.76,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "bassoon leitmotif legato: worst junction click",
+   "value": 0.26,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "bassoon legato junction level dip (max)",
+   "value": 2.31,
+   "ok": true,
+   "limit": "< 5 dB (no hole)",
+   "info": "junction +-30 ms vs the tone's own troughs around it",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "bassoon legato old-pitch residue 60-120 ms after (max)",
+   "value": -22.88,
+   "ok": true,
+   "limit": "< -15 dB (no smear)",
+   "info": "",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "bassoon leitmotif: no isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "bassoon vibrato depth at f (cents)",
+   "value": 2.32,
+   "ok": true,
+   "limit": "1.4..4.1 (design 2.7 = library vibrato)",
+   "info": "",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "bassoon vibrato rate (Hz)",
+   "value": 5.62,
+   "ok": true,
+   "limit": "4.3..6.2",
+   "info": "",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "bassoon vibrato delayed: depth in first 0.3 s",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 60 % of full",
+   "info": "",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "bassoon vibrato AM (dB)",
+   "value": 0.8,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "bassoon soft = still: vibrato depth at vel 30",
+   "value": 0.71,
+   "ok": true,
+   "limit": "< 1.5 cents",
+   "info": "",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "bassoon timbre: harmonic centroid vel120/vel30 (median over range)",
+   "value": 1.117,
+   "ok": true,
+   "limit": ">= 1.08",
+   "info": "min 0.95, darker at f on 9 % of keys",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "bassoon mid G3: centroid vel30 / vel120 (Hz), harmonic brightness diff (dB)",
+   "value": "501 / 580, +1.8",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "bassoon staccato dynamic range vel30->120",
+   "value": 19.75,
+   "ok": true,
+   "limit": ">= 10 dB",
+   "info": "",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "bassoon staccato timbre: harmonic centroid vel120/vel30 (median)",
+   "value": 1.073,
+   "ok": true,
+   "limit": ">= 1.05",
+   "info": "min 1.02",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "bassoon sustain onset latency (worst, -20 dB point)",
+   "value": 0.03,
+   "ok": true,
+   "limit": "<= 60 ms",
+   "info": "soft chalumeau clarinet speaks slowest (README)",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "bassoon staccato onset latency (worst, -20 dB re peak)",
+   "value": 0.028,
+   "ok": true,
+   "limit": "<= 30 ms",
+   "info": "",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "bassoon staccato decays 40 dB within (s)",
+   "value": 0.547,
+   "ok": true,
+   "limit": "<= 0.7 s",
+   "info": "",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "bassoon staccato line: old note gone 60-120 ms after the next (dB)",
+   "value": -27.52,
+   "ok": true,
+   "limit": "< -12 dB",
+   "info": "",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "bassoon repeated staccato not identical (correlation)",
+   "value": -0.624,
+   "ok": true,
+   "limit": "< 0.98",
+   "info": "",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "bassoon repeated sustain notes: colour spread of the takes (median)",
+   "value": 9.7,
+   "ok": true,
+   "limit": "<= 18 % harmonic centroid",
+   "info": "worst 32 %",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "bassoon repeated sustain notes: similarity of consecutive takes (median)",
+   "value": 0.834,
+   "ok": true,
+   "limit": "<= 0.95 (one take replayed: 0.99+)",
+   "info": "worst 0.998",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "bassoon a2 unison: correlation of the two players",
+   "value": 0.022,
+   "ok": true,
+   "limit": "|r| < 0.3",
+   "info": "",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "bassoon a2 unison level vs one player (dB, RMS)",
+   "value": 3.37,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "bassoon 14 s note: clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "bassoon 14 s note: loudness swing 1-13.5 s (LUFS-M)",
+   "value": 0.32,
+   "ok": true,
+   "limit": "< 3 dB (no pumping, no drift)",
+   "info": "",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "bassoon energy below 0.6 f0 (worst, every 3 st, vel 35/100)",
+   "value": -64.1,
+   "ok": true,
+   "limit": "< -40 dB",
+   "info": "",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "bassoon 3-note chord rejected (a2)",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": "",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "bassoon render 120 s dense a2 part (s)",
+   "value": 4.45,
+   "ok": true,
+   "limit": "< 30 s",
+   "info": "654 notes",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "bassoon dense part peak (dBFS)",
+   "value": -4.98,
+   "ok": true,
+   "limit": "< -1",
+   "info": "",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "bassoon dense part: isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "<= 2",
+   "info": "[]",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "bassoon seed changes the performance",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "bassoon test time (s)",
+   "value": 25.6,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "bassoon"
+  },
+  {
+   "check": "pitch sustain D5",
+   "value": 2.58,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "pitch sustain G5",
+   "value": -0.16,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "pitch sustain C6",
+   "value": 1.42,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "pitch sustain F6",
+   "value": -0.22,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "pitch sustain A#6",
+   "value": 0.62,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "pitch sustain D#7",
+   "value": 1.37,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "pitch sustain G#7",
+   "value": 1.36,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "pitch sustain C8",
+   "value": 2.17,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "pitch legato D5",
+   "value": 2.58,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "pitch legato G5",
+   "value": -0.16,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "pitch legato C6",
+   "value": 1.42,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "pitch legato F6",
+   "value": -0.22,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "pitch legato A#6",
+   "value": 0.62,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "pitch legato D#7",
+   "value": 1.37,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "pitch legato G#7",
+   "value": 1.36,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "pitch legato C8",
+   "value": 2.17,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "pitch worst |cents|",
+   "value": 2.58,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "loudness spread sustain",
+   "value": 2.03,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min D5 -22.3 / max C8 -20.3",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "reference level sustain vel96",
+   "value": -20.5,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "loudness spread legato",
+   "value": 2.03,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min D5 -22.3 / max C8 -20.3",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "dynamic range vel30->vel120",
+   "value": 17.95,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "peak ff (max polyphony)",
+   "value": -11.0,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "true peak ff",
+   "value": -10.97,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "peak ff single note",
+   "value": -13.69,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "DC offset",
+   "value": 7.059028615962069e-10,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "click at note-off sustain",
+   "value": -0.98,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "onset HF score sustain",
+   "value": -28.15,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "click at note-off legato",
+   "value": -0.98,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "onset HF score legato",
+   "value": -59.38,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "click at note-off staccato",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "click at legato junction t=1.0",
+   "value": 0.27,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "click at legato junction t=1.8",
+   "value": -1.58,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "release sustain: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "release sustain: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "release sustain: t60 (s)",
+   "value": 0.31,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "release legato: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "release legato: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "release legato: t60 (s)",
+   "value": 0.31,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "deterministic (same seed, same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "out-of-range note rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo staccato pitch, battery spectral / yin method (info, see README)",
+   "value": "4.2 / 12.4",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo track pitch worst sustain (70 notes, every semitone/layer/rr)",
+   "value": 0.73,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo track pitch worst staccato (210 notes, every semitone/layer/rr)",
+   "value": 3.66,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo leitmotif legato: worst note pitch",
+   "value": 0.86,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo leitmotif legato: worst junction click",
+   "value": 0.32,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo legato junction level dip (max)",
+   "value": 2.13,
+   "ok": true,
+   "limit": "< 5 dB (no hole)",
+   "info": "junction +-30 ms vs the tone's own troughs around it",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo legato old-pitch residue 60-120 ms after (max)",
+   "value": -41.53,
+   "ok": true,
+   "limit": "< -15 dB (no smear)",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo leitmotif: no isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo vibrato depth at f (cents)",
+   "value": 3.71,
+   "ok": true,
+   "limit": "2.1..6.2 (design 4.1 = library vibrato)",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo vibrato rate (Hz)",
+   "value": 5.49,
+   "ok": true,
+   "limit": "4.3..6.2",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo vibrato delayed: depth in first 0.3 s",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 60 % of full",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo vibrato AM (dB)",
+   "value": 1.93,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo soft = still: vibrato depth at vel 30",
+   "value": 0.04,
+   "ok": true,
+   "limit": "< 1.5 cents",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo timbre: harmonic centroid vel120/vel30 (median over range)",
+   "value": 1.008,
+   "ok": true,
+   "limit": ">= 1.0",
+   "info": "min 1.00, darker at f on 0 % of keys",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo mid G6: centroid vel30 / vel120 (Hz), harmonic brightness diff (dB)",
+   "value": "1576 / 1581, -0.7",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo staccato dynamic range vel30->120",
+   "value": 17.68,
+   "ok": true,
+   "limit": ">= 10 dB",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo staccato timbre: harmonic centroid vel120/vel30 (median)",
+   "value": 1.016,
+   "ok": true,
+   "limit": ">= 1.0",
+   "info": "min 1.00",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo sustain onset latency (worst, -20 dB point)",
+   "value": 0.02,
+   "ok": true,
+   "limit": "<= 60 ms",
+   "info": "soft chalumeau clarinet speaks slowest (README)",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo staccato onset latency (worst, -20 dB re peak)",
+   "value": 0.015,
+   "ok": true,
+   "limit": "<= 30 ms",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo staccato decays 40 dB within (s)",
+   "value": 0.201,
+   "ok": true,
+   "limit": "<= 0.7 s",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo staccato line: old note gone 60-120 ms after the next (dB)",
+   "value": -56.36,
+   "ok": true,
+   "limit": "< -12 dB",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo repeated staccato not identical (correlation)",
+   "value": -0.079,
+   "ok": true,
+   "limit": "< 0.98",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo repeated sustain notes: colour spread of the takes (median)",
+   "value": 0.7,
+   "ok": true,
+   "limit": "<= 18 % harmonic centroid",
+   "info": "worst 12 %",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo repeated sustain notes: similarity of consecutive takes (median)",
+   "value": 0.921,
+   "ok": true,
+   "limit": "<= 0.95 (one take replayed: 0.99+)",
+   "info": "worst 0.946",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo 14 s note: clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo 14 s note: loudness swing 1-13.5 s (LUFS-M)",
+   "value": 0.32,
+   "ok": true,
+   "limit": "< 3 dB (no pumping, no drift)",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo energy below 0.6 f0 (worst, every 3 st, vel 35/100)",
+   "value": -52.4,
+   "ok": true,
+   "limit": "< -40 dB",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo 2 notes at once rejected (one player)",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo render 120 s dense solo part (s)",
+   "value": 1.77,
+   "ok": true,
+   "limit": "< 30 s",
+   "info": "338 notes",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo dense part peak (dBFS)",
+   "value": -10.95,
+   "ok": true,
+   "limit": "< -1",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo dense part: isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "<= 2",
+   "info": "[]",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo seed changes the performance",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo sustain: velocity -> loudness monotonic at every semitone (35 x 19 notes), worst step",
+   "value": 0.45,
+   "ok": true,
+   "limit": ">= -0.5 dB",
+   "info": "F6 vel 66->68",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo sustain: loudness vel 20 -> 127 (dB, min / median / max over the range)",
+   "value": "20.9 / 21.1 / 22.6",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo sustain: colour across the layer crossover, largest centroid step per 2-6 velocities",
+   "value": 1.028,
+   "ok": true,
+   "limit": "<= 1.20",
+   "info": "at A5; median 1.001 (v4: one step of up to 1.7 at vel 63)",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo staccato: velocity -> loudness monotonic at every semitone (35 x 19 notes), worst step",
+   "value": 0.44,
+   "ok": true,
+   "limit": ">= -0.5 dB",
+   "info": "D6 vel 66->68",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo staccato: loudness vel 20 -> 127 (dB, min / median / max over the range)",
+   "value": "20.7 / 20.8 / 21.1",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo register spread at vel 92 (S7: 25/50/75 % of the range)",
+   "value": 0.54,
+   "ok": true,
+   "limit": "<= 2.5 dB (v4 flute 4.7)",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo sustain dynamic range vel 30 -> 120 (mid)",
+   "value": 17.86,
+   "ok": true,
+   "limit": ">= 15 dB (aim 15-20)",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo neighbouring keys: largest centroid step at vel 40",
+   "value": 1.082,
+   "ok": true,
+   "limit": "<= 1.45",
+   "info": "C#6->D6; median 1.059",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo neighbouring keys: largest centroid step at vel 100",
+   "value": 1.083,
+   "ok": true,
+   "limit": "<= 1.45",
+   "info": "F5->F#5; median 1.059",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo idiom: crescendo run p -> ff, worst note-to-note step",
+   "value": -0.31,
+   "ok": true,
+   "limit": ">= -1.0 dB",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo idiom: crescendo run, worst step over two notes",
+   "value": 1.04,
+   "ok": true,
+   "limit": ">= 0 dB (rises over every two notes)",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo idiom: crescendo run rise",
+   "value": 20.75,
+   "ok": true,
+   "limit": ">= 12 dB",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo idiom: sf inside p, weakest sf over the p notes",
+   "value": 11.0,
+   "ok": true,
+   "limit": ">= 6 dB",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo idiom: ff motto over the p dolce line",
+   "value": 13.41,
+   "ok": true,
+   "limit": ">= 12 dB",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo idiom: worst click score at slur junctions and note-offs",
+   "value": 0.73,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo idiom: isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo idiom: slurred neighbours, centroid step max / median",
+   "value": "1.076 / 1.006",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo finale: ff run in slurred sixteenths, worst note pitch",
+   "value": 2.58,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "20 ms after each junction to its end",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo finale: ff run, level spread of the slurred sixteenths",
+   "value": 1.05,
+   "ok": true,
+   "limit": "<= 2.5 dB",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo finale: tongued sixteenths, level spread",
+   "value": 2.43,
+   "ok": true,
+   "limit": "<= 4 dB",
+   "info": "two takes per key alternate",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo finale: eight repeated ff staccato eighths, level spread",
+   "value": 0.86,
+   "ok": true,
+   "limit": "<= 3 dB",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo finale: repeated ff eighths, similarity of consecutive notes (max)",
+   "value": 0.951,
+   "ok": true,
+   "limit": "<= 0.98 (not one take replayed)",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo finale: Presto staccato quarters (0.134 s), level spread / level over the p dolce line (dB)",
+   "value": "2.45 / 16.79",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo sustain: semitones with two or more takes to alternate (at f)",
+   "value": "25 of 35",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo staccato: semitones with two or more takes to alternate (at f)",
+   "value": "25 of 35",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "piccolo test time (s)",
+   "value": 50.2,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "piccolo"
+  },
+  {
+   "check": "pitch sustain A#0",
+   "value": -0.52,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "pitch sustain D#1",
+   "value": -0.69,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "pitch sustain G#1",
+   "value": -0.65,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "pitch sustain C#2",
+   "value": -0.78,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "pitch sustain F#2",
+   "value": -0.89,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "pitch sustain B2",
+   "value": -1.04,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "pitch sustain E3",
+   "value": -1.03,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "pitch sustain A3",
+   "value": -0.5,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "pitch sustain A#3",
+   "value": -0.45,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "pitch legato A#0",
+   "value": -0.52,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "pitch legato D#1",
+   "value": -0.69,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "pitch legato G#1",
+   "value": -0.65,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "pitch legato C#2",
+   "value": -0.78,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "pitch legato F#2",
+   "value": -0.89,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "pitch legato B2",
+   "value": -1.04,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "pitch legato E3",
+   "value": -1.03,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "pitch legato A3",
+   "value": -0.5,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "pitch legato A#3",
+   "value": -0.45,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "pitch worst |cents|",
+   "value": 1.04,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "loudness spread sustain",
+   "value": 1.42,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min G3 -21.6 / max E2 -20.1",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "reference level sustain vel96",
+   "value": -20.42,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "loudness spread legato",
+   "value": 1.42,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min G3 -21.6 / max E2 -20.1",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "dynamic range vel30->vel120",
+   "value": 17.5,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "peak ff (max polyphony)",
+   "value": -7.3,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "true peak ff",
+   "value": -7.29,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "peak ff single note",
+   "value": -8.73,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "DC offset",
+   "value": 9.342249684632067e-07,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "click at note-off sustain",
+   "value": -0.31,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "onset HF score sustain",
+   "value": -18.29,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "click at note-off legato",
+   "value": -0.31,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "onset HF score legato",
+   "value": -45.62,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "click at note-off staccato",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "click at legato junction t=1.0",
+   "value": -2.99,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "click at legato junction t=1.8",
+   "value": -2.88,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "release sustain: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "release sustain: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "release sustain: t60 (s)",
+   "value": 0.31,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "release legato: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "release legato: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "release legato: t60 (s)",
+   "value": 0.31,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "deterministic (same seed, same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "out-of-range note rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon staccato pitch, battery spectral / yin method (info, see README)",
+   "value": "10.6 / 1.8",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon track pitch worst sustain (74 notes, every semitone/layer/rr)",
+   "value": 0.93,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon track pitch worst staccato (222 notes, every semitone/layer/rr)",
+   "value": 2.68,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon leitmotif legato: worst note pitch",
+   "value": 0.65,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon leitmotif legato: worst junction click",
+   "value": 0.24,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon legato junction level dip (max)",
+   "value": 1.36,
+   "ok": true,
+   "limit": "< 5 dB (no hole)",
+   "info": "junction +-30 ms vs the tone's own troughs around it",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon legato old-pitch residue 60-120 ms after (max)",
+   "value": -20.31,
+   "ok": true,
+   "limit": "< -15 dB (no smear)",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon legato: aperiodicity 60-260 ms after a junction (YIN, max)",
+   "value": 0.002,
+   "ok": true,
+   "limit": "< 0.2 (one pitch, no smear)",
+   "info": "pitch there within 1.6 cents",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon leitmotif: no isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon straight tone by default: vibrato depth",
+   "value": 0.13,
+   "ok": true,
+   "limit": "< 1.5 cents",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon params.vib=1 gives vibrato (cents)",
+   "value": 2.55,
+   "ok": true,
+   "limit": ">= 2",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon soft = still: vibrato depth at vel 30",
+   "value": 0.44,
+   "ok": true,
+   "limit": "< 1.5 cents",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon timbre: harmonic centroid vel120/vel30 (median over range)",
+   "value": 1.138,
+   "ok": true,
+   "limit": ">= 1.08",
+   "info": "min 1.03, darker at f on 0 % of keys",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon mid E2: centroid vel30 / vel120 (Hz), harmonic brightness diff (dB)",
+   "value": "263 / 278, +16.2",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon staccato dynamic range vel30->120",
+   "value": 17.04,
+   "ok": true,
+   "limit": ">= 10 dB",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon staccato timbre: harmonic centroid vel120/vel30 (median)",
+   "value": 1.092,
+   "ok": true,
+   "limit": ">= 1.05",
+   "info": "min 1.03",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon sustain onset latency (worst, -20 dB point)",
+   "value": 0.02,
+   "ok": true,
+   "limit": "<= 60 ms",
+   "info": "soft chalumeau clarinet speaks slowest (README)",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon staccato onset latency (worst, -20 dB re peak)",
+   "value": 0.023,
+   "ok": true,
+   "limit": "<= 30 ms",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon staccato decays 40 dB within (s)",
+   "value": 0.378,
+   "ok": true,
+   "limit": "<= 0.7 s",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon staccato line: old note gone 60-120 ms after the next (dB)",
+   "value": -34.14,
+   "ok": true,
+   "limit": "< -12 dB",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon repeated staccato not identical (correlation)",
+   "value": 0.782,
+   "ok": true,
+   "limit": "< 0.98",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon repeated sustain notes: colour spread of the takes (median)",
+   "value": 6.6,
+   "ok": true,
+   "limit": "<= 18 % harmonic centroid",
+   "info": "worst 16 %",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon repeated sustain notes: similarity of consecutive takes (median)",
+   "value": 0.827,
+   "ok": true,
+   "limit": "<= 0.95 (one take replayed: 0.99+)",
+   "info": "worst 1.000",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon 14 s note: clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon 14 s note: loudness swing 1-13.5 s (LUFS-M)",
+   "value": 0.77,
+   "ok": true,
+   "limit": "< 3 dB (no pumping, no drift)",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon energy below 0.6 f0 (worst, every 3 st, vel 35/100)",
+   "value": -61.1,
+   "ok": true,
+   "limit": "< -40 dB",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon 2 notes at once rejected (one player)",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon render 120 s dense solo part (s)",
+   "value": 3.65,
+   "ok": true,
+   "limit": "< 30 s",
+   "info": "338 notes",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon dense part peak (dBFS)",
+   "value": -8.31,
+   "ok": true,
+   "limit": "< -1",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon dense part: isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "<= 2",
+   "info": "[]",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon seed changes the performance",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon sustain: velocity -> loudness monotonic at every semitone (37 x 19 notes), worst step",
+   "value": -0.1,
+   "ok": true,
+   "limit": ">= -0.5 dB",
+   "info": "F#1 vel 62->64",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon sustain: loudness vel 20 -> 127 (dB, min / median / max over the range)",
+   "value": "19.6 / 20.0 / 21.1",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon sustain: colour across the layer crossover, largest centroid step per 2-6 velocities",
+   "value": 1.107,
+   "ok": true,
+   "limit": "<= 1.20",
+   "info": "at A#0; median 1.025 (v4: one step of up to 1.7 at vel 63)",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon staccato: velocity -> loudness monotonic at every semitone (37 x 19 notes), worst step",
+   "value": 0.41,
+   "ok": true,
+   "limit": ">= -0.5 dB",
+   "info": "G2 vel 62->64",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon staccato: loudness vel 20 -> 127 (dB, min / median / max over the range)",
+   "value": "20.0 / 20.1 / 20.3",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon register spread at vel 92 (S7: 25/50/75 % of the range)",
+   "value": 0.9,
+   "ok": true,
+   "limit": "<= 2.5 dB (v4 flute 4.7)",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon sustain dynamic range vel 30 -> 120 (mid)",
+   "value": 17.5,
+   "ok": true,
+   "limit": ">= 15 dB (aim 15-20)",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon neighbouring keys: largest centroid step at vel 40",
+   "value": 1.337,
+   "ok": true,
+   "limit": "<= 1.45",
+   "info": "A1->A#1; median 1.044",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon neighbouring keys: largest centroid step at vel 100",
+   "value": 1.172,
+   "ok": true,
+   "limit": "<= 1.45",
+   "info": "C1->C#1; median 1.033",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon idiom: crescendo run p -> ff, worst note-to-note step",
+   "value": -0.06,
+   "ok": true,
+   "limit": ">= -1.0 dB",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon idiom: crescendo run, worst step over two notes",
+   "value": 0.68,
+   "ok": true,
+   "limit": ">= 0 dB (rises over every two notes)",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon idiom: crescendo run rise",
+   "value": 16.05,
+   "ok": true,
+   "limit": ">= 12 dB",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon idiom: sf inside p, weakest sf over the p notes",
+   "value": 10.59,
+   "ok": true,
+   "limit": ">= 6 dB",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon idiom: ff motto over the p dolce line",
+   "value": 12.7,
+   "ok": true,
+   "limit": ">= 12 dB",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon idiom: worst click score at slur junctions and note-offs",
+   "value": 2.52,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon idiom: isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon idiom: slurred neighbours, centroid step max / median",
+   "value": "1.26 / 1.096",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon finale: eight repeated ff staccato eighths, level spread",
+   "value": 0.95,
+   "ok": true,
+   "limit": "<= 3 dB",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon finale: repeated ff eighths, similarity of consecutive notes (max)",
+   "value": 0.949,
+   "ok": true,
+   "limit": "<= 0.98 (not one take replayed)",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon finale: Presto staccato quarters (0.134 s), level spread / level over the p dolce line (dB)",
+   "value": "2.7 / 11.31",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon sustain: semitones with two or more takes to alternate (at f)",
+   "value": "28 of 37",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon staccato: semitones with two or more takes to alternate (at f)",
+   "value": "37 of 37",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "contrabassoon test time (s)",
+   "value": 68.5,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "contrabassoon"
+  },
+  {
+   "check": "pitch sustain A#1",
+   "value": -0.49,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "pitch sustain D#2",
+   "value": -0.48,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "pitch sustain G#2",
+   "value": -0.56,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "pitch sustain C#3",
+   "value": -0.55,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "pitch sustain F#3",
+   "value": -0.57,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "pitch sustain B3",
+   "value": -0.52,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "pitch sustain E4",
+   "value": -0.47,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "pitch sustain A4",
+   "value": -0.46,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "pitch sustain D5",
+   "value": -0.48,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "pitch sustain G5",
+   "value": -0.31,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "pitch sustain A#5",
+   "value": -0.49,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "pitch legato A#1",
+   "value": -0.49,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "pitch legato D#2",
+   "value": -0.48,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "pitch legato G#2",
+   "value": -0.56,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "pitch legato C#3",
+   "value": -0.55,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "pitch legato F#3",
+   "value": -0.57,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "pitch legato B3",
+   "value": -0.52,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "pitch legato E4",
+   "value": -0.47,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "pitch legato A4",
+   "value": -0.46,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "pitch legato D5",
+   "value": -0.48,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "pitch legato G5",
+   "value": -0.31,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "pitch legato A#5",
+   "value": -0.49,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "pitch worst |cents|",
+   "value": 0.57,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "loudness spread sustain",
+   "value": 0.27,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min E2 -20.5 / max C#5 -20.2",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "reference level sustain vel96",
+   "value": -20.37,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "loudness spread legato",
+   "value": 0.27,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min E2 -20.5 / max C#5 -20.2",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "dynamic range vel30->vel120",
+   "value": 20.03,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "peak ff (max polyphony)",
+   "value": -10.06,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "true peak ff",
+   "value": -10.05,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "peak ff single note",
+   "value": -10.03,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "DC offset",
+   "value": 2.203048740064458e-07,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "click at note-off sustain",
+   "value": -0.07,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "onset HF score sustain",
+   "value": -20.96,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "click at note-off legato",
+   "value": -0.07,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "onset HF score legato",
+   "value": -52.69,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "click at note-off staccato",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "click at legato junction t=1.0",
+   "value": -7.35,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "click at legato junction t=1.8",
+   "value": -7.83,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "release sustain: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "release sustain: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "release sustain: t60 (s)",
+   "value": 0.31,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "release legato: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "release legato: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "release legato: t60 (s)",
+   "value": 0.31,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "deterministic (same seed, same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "out-of-range note rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet staccato pitch, battery spectral / yin method (info, see README)",
+   "value": "2.5 / 2.3",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet track pitch worst sustain (98 notes, every semitone/layer/rr)",
+   "value": 0.61,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet track pitch worst staccato (294 notes, every semitone/layer/rr)",
+   "value": 3.62,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet leitmotif legato: worst note pitch",
+   "value": 0.69,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet leitmotif legato: worst junction click",
+   "value": -0.01,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet legato junction level dip (max)",
+   "value": 0.73,
+   "ok": true,
+   "limit": "< 5 dB (no hole)",
+   "info": "junction +-30 ms vs the tone's own troughs around it",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet legato old-pitch residue 60-120 ms after (max)",
+   "value": -31.03,
+   "ok": true,
+   "limit": "< -15 dB (no smear)",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet leitmotif: no isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet straight tone by default: vibrato depth",
+   "value": 0.05,
+   "ok": true,
+   "limit": "< 1.5 cents",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet params.vib=1 gives vibrato (cents)",
+   "value": 3.33,
+   "ok": true,
+   "limit": ">= 2",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet soft = still: vibrato depth at vel 30",
+   "value": 0.08,
+   "ok": true,
+   "limit": "< 1.5 cents",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet timbre: harmonic centroid vel120/vel30 (median over range)",
+   "value": 3.729,
+   "ok": true,
+   "limit": ">= 1.08",
+   "info": "min 1.82, darker at f on 0 % of keys",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet mid A#3: centroid vel30 / vel120 (Hz), harmonic brightness diff (dB)",
+   "value": "235 / 924, +29.7",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet staccato dynamic range vel30->120",
+   "value": 20.19,
+   "ok": true,
+   "limit": ">= 10 dB",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet staccato timbre: harmonic centroid vel120/vel30 (median)",
+   "value": 2.581,
+   "ok": true,
+   "limit": ">= 1.05",
+   "info": "min 1.61",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet sustain onset latency (worst, -20 dB point)",
+   "value": 0.04,
+   "ok": true,
+   "limit": "<= 60 ms",
+   "info": "soft chalumeau clarinet speaks slowest (README)",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet staccato onset latency (worst, -20 dB re peak)",
+   "value": 0.011,
+   "ok": true,
+   "limit": "<= 30 ms",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet staccato decays 40 dB within (s)",
+   "value": 0.268,
+   "ok": true,
+   "limit": "<= 0.7 s",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet staccato line: old note gone 60-120 ms after the next (dB)",
+   "value": -46.66,
+   "ok": true,
+   "limit": "< -12 dB",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet repeated staccato not identical (correlation)",
+   "value": 0.367,
+   "ok": true,
+   "limit": "< 0.98",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet repeated sustain notes: colour spread of the takes (median)",
+   "value": 7.7,
+   "ok": true,
+   "limit": "<= 18 % harmonic centroid",
+   "info": "worst 24 %",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet repeated sustain notes: similarity of consecutive takes (median)",
+   "value": 0.874,
+   "ok": true,
+   "limit": "<= 0.95 (one take replayed: 0.99+)",
+   "info": "worst 0.974",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet 14 s note: clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet 14 s note: loudness swing 1-13.5 s (LUFS-M)",
+   "value": 0.24,
+   "ok": true,
+   "limit": "< 3 dB (no pumping, no drift)",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet energy below 0.6 f0 (worst, every 3 st, vel 35/100)",
+   "value": -52.4,
+   "ok": true,
+   "limit": "< -40 dB",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet 2 notes at once rejected (one player)",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet render 120 s dense solo part (s)",
+   "value": 3.27,
+   "ok": true,
+   "limit": "< 30 s",
+   "info": "338 notes",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet dense part peak (dBFS)",
+   "value": -10.12,
+   "ok": true,
+   "limit": "< -1",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet dense part: isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "<= 2",
+   "info": "[]",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet seed changes the performance",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet sustain: velocity -> loudness monotonic at every semitone (49 x 19 notes), worst step",
+   "value": 0.45,
+   "ok": true,
+   "limit": ">= -0.5 dB",
+   "info": "C#5 vel 62->64",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet sustain: loudness vel 20 -> 127 (dB, min / median / max over the range)",
+   "value": "22.0 / 23.7 / 24.3",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet sustain: colour across the layer crossover, largest centroid step per 2-6 velocities",
+   "value": 1.142,
+   "ok": true,
+   "limit": "<= 1.20",
+   "info": "at C2; median 1.058 (v4: one step of up to 1.7 at vel 63)",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet staccato: velocity -> loudness monotonic at every semitone (49 x 19 notes), worst step",
+   "value": 0.45,
+   "ok": true,
+   "limit": ">= -0.5 dB",
+   "info": "A4 vel 62->64",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet staccato: loudness vel 20 -> 127 (dB, min / median / max over the range)",
+   "value": "23.7 / 23.8 / 23.8",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet register spread at vel 92 (S7: 25/50/75 % of the range)",
+   "value": 0.22,
+   "ok": true,
+   "limit": "<= 2.5 dB (v4 flute 4.7)",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet sustain dynamic range vel 30 -> 120 (mid)",
+   "value": 20.04,
+   "ok": true,
+   "limit": ">= 15 dB (aim 15-20)",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet neighbouring keys: largest centroid step at vel 40",
+   "value": 1.206,
+   "ok": true,
+   "limit": "<= 1.6",
+   "info": "G#4->A4; median 1.058",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet neighbouring keys: largest centroid step at vel 100",
+   "value": 1.497,
+   "ok": true,
+   "limit": "<= 1.6",
+   "info": "F#2->G2; median 1.084",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet idiom: crescendo run p -> ff, worst note-to-note step",
+   "value": 0.0,
+   "ok": true,
+   "limit": ">= -1.0 dB",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet idiom: crescendo run, worst step over two notes",
+   "value": 1.09,
+   "ok": true,
+   "limit": ">= 0 dB (rises over every two notes)",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet idiom: crescendo run rise",
+   "value": 22.58,
+   "ok": true,
+   "limit": ">= 12 dB",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet idiom: sf inside p, weakest sf over the p notes",
+   "value": 12.48,
+   "ok": true,
+   "limit": ">= 6 dB",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet idiom: ff motto over the p dolce line",
+   "value": 14.59,
+   "ok": true,
+   "limit": ">= 12 dB",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet idiom: worst click score at slur junctions and note-offs",
+   "value": 1.63,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet idiom: isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet idiom: slurred neighbours, centroid step max / median",
+   "value": "1.724 / 1.121",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet fast passage: slurred sixteenths (125 ms), worst note pitch",
+   "value": 1.49,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "20 ms after each junction to its end",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet fast passage: level spread of the slurred sixteenths",
+   "value": 0.87,
+   "ok": true,
+   "limit": "<= 2.5 dB",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet fast passage: tongued sixteenths, level spread",
+   "value": 1.72,
+   "ok": true,
+   "limit": "<= 4 dB",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet eight repeated f staccato eighths, level spread",
+   "value": 0.56,
+   "ok": true,
+   "limit": "<= 3 dB",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet repeated f eighths, similarity of consecutive notes (max)",
+   "value": 0.864,
+   "ok": true,
+   "limit": "<= 0.98 (not one take replayed)",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet short notes at p (vel 45): level spread of eight staccato sixteenths",
+   "value": 1.02,
+   "ok": true,
+   "limit": "<= 3 dB",
+   "info": "median -30.93; +2.20 dB against a held note of that velocity; the first note within 3 dB of its peak 35 ms after its start; centroid / f0 1.02",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet short notes at f (vel 96): level spread of eight staccato sixteenths",
+   "value": 1.06,
+   "ok": true,
+   "limit": "<= 3 dB",
+   "info": "median -18.21; +2.15 dB against a held note of that velocity; the first note within 3 dB of its peak 40 ms after its start; centroid / f0 1.65",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet short notes at ff (vel 120): level spread of eight staccato sixteenths",
+   "value": 1.12,
+   "ok": true,
+   "limit": "<= 3 dB",
+   "info": "median -14.64; +2.06 dB against a held note of that velocity; the first note within 3 dB of its peak 46 ms after its start; centroid / f0 2.76",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet short notes: louder from p to f to ff (dB)",
+   "value": "+12.7 / +3.6",
+   "ok": true,
+   "limit": "both > 0",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet same notes after other notes: largest difference, a used instance against a fresh one (dBFS)",
+   "value": -192.7,
+   "ok": true,
+   "limit": "<= -120 (-200 = identical)",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet made dynamics: attack -20 -> -3 dB at velocity 20 / 64 / 117 (ms, median over the range)",
+   "value": "85 / 50 / 35",
+   "ok": true,
+   "limit": "slower the softer",
+   "info": "the reference clarinet at the same levels under ff (22 / 11 / 0 dB): 72 / 44 / 30",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet made dynamics: harmonic centroid at velocity 117 over 64 / over 20 (median over the range)",
+   "value": "2.22 / 3.86",
+   "ok": true,
+   "limit": "brighter the louder",
+   "info": "levels under the recording: 11.2 / 22.2 dB",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet made dynamics: largest centroid step between velocities 4 apart (16..124, every 4th semitone)",
+   "value": 1.17,
+   "ok": true,
+   "limit": "<= 1.30 (no jump: a layer crossover of the older instruments was 1.7-2.0)",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet crescendo on one note (expr 0.12 -> 1, 5.5 s): worst loudness step per 50 ms",
+   "value": 0.11,
+   "ok": true,
+   "limit": ">= -0.3 dB",
+   "info": "rise 21.5 dB, clicks 0",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet crescendo on one note: isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet sustain: semitones with two or more takes to alternate (at f)",
+   "value": "47 of 49",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet staccato: semitones with two or more takes to alternate (at f)",
+   "value": "46 of 49",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "bass_clarinet test time (s)",
+   "value": 92.0,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "bass_clarinet"
+  },
+  {
+   "check": "pitch sustain E3",
+   "value": -0.55,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "pitch sustain A3",
+   "value": -0.52,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "pitch sustain D4",
+   "value": -0.46,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "pitch sustain G4",
+   "value": -0.44,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "pitch sustain C5",
+   "value": -0.43,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "pitch sustain F5",
+   "value": -0.36,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "pitch sustain A#5",
+   "value": -0.21,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "pitch legato E3",
+   "value": -0.55,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "pitch legato A3",
+   "value": -0.52,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "pitch legato D4",
+   "value": -0.46,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "pitch legato G4",
+   "value": -0.44,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "pitch legato C5",
+   "value": -0.43,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "pitch legato F5",
+   "value": -0.36,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "pitch legato A#5",
+   "value": -0.21,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "pitch worst |cents|",
+   "value": 0.55,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "loudness spread sustain",
+   "value": 1.64,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min A#5 -21.2 / max E3 -19.6",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "reference level sustain vel96",
+   "value": -20.56,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "loudness spread legato",
+   "value": 1.64,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min A#5 -21.2 / max E3 -19.6",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "dynamic range vel30->vel120",
+   "value": 16.98,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "peak ff (max polyphony)",
+   "value": -9.03,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "true peak ff",
+   "value": -9.01,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "peak ff single note",
+   "value": -9.18,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "DC offset",
+   "value": 3.146341561035024e-08,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "click at note-off sustain",
+   "value": -0.86,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "onset HF score sustain",
+   "value": -36.74,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "click at note-off legato",
+   "value": -0.86,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "onset HF score legato",
+   "value": -47.33,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "click at note-off staccato",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "click at legato junction t=1.0",
+   "value": -3.49,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "click at legato junction t=1.8",
+   "value": -4.13,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "release sustain: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "release sustain: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "release sustain: t60 (s)",
+   "value": 0.31,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "release legato: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "release legato: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "release legato: t60 (s)",
+   "value": 0.31,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "deterministic (same seed, same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "out-of-range note rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn staccato pitch, battery spectral / yin method (info, see README)",
+   "value": "2.7 / 2.2",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn track pitch worst sustain (62 notes, every semitone/layer/rr)",
+   "value": 1.11,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn track pitch worst staccato (186 notes, every semitone/layer/rr)",
+   "value": 2.93,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn leitmotif legato: worst note pitch",
+   "value": 0.74,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn leitmotif legato: worst junction click",
+   "value": -1.05,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn legato junction level dip (max)",
+   "value": 4.81,
+   "ok": true,
+   "limit": "< 5 dB (no hole)",
+   "info": "junction +-30 ms vs the tone's own troughs around it",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn legato old-pitch residue 60-120 ms after (max)",
+   "value": -28.0,
+   "ok": true,
+   "limit": "< -15 dB (no smear)",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn leitmotif: no isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn vibrato depth at f (cents)",
+   "value": 3.53,
+   "ok": true,
+   "limit": "2.1..6.2 (design 4.1 = library vibrato)",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn vibrato rate (Hz)",
+   "value": 4.79,
+   "ok": true,
+   "limit": "4.3..6.2",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn vibrato delayed: depth in first 0.3 s",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 60 % of full",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn vibrato AM (dB)",
+   "value": 1.42,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn soft = still: vibrato depth at vel 30",
+   "value": 0.07,
+   "ok": true,
+   "limit": "< 1.5 cents",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn timbre: harmonic centroid vel120/vel30 (median over range)",
+   "value": 1.19,
+   "ok": true,
+   "limit": ">= 1.08",
+   "info": "min 0.97, darker at f on 6 % of keys",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn mid G4: centroid vel30 / vel120 (Hz), harmonic brightness diff (dB)",
+   "value": "645 / 980, +1.8",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn staccato dynamic range vel30->120",
+   "value": 17.03,
+   "ok": true,
+   "limit": ">= 10 dB",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn staccato timbre: harmonic centroid vel120/vel30 (median)",
+   "value": 1.107,
+   "ok": true,
+   "limit": ">= 1.05",
+   "info": "min 1.01",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn sustain onset latency (worst, -20 dB point)",
+   "value": 0.03,
+   "ok": true,
+   "limit": "<= 60 ms",
+   "info": "soft chalumeau clarinet speaks slowest (README)",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn staccato onset latency (worst, -20 dB re peak)",
+   "value": 0.016,
+   "ok": true,
+   "limit": "<= 30 ms",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn staccato decays 40 dB within (s)",
+   "value": 0.306,
+   "ok": true,
+   "limit": "<= 0.7 s",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn staccato line: old note gone 60-120 ms after the next (dB)",
+   "value": -49.15,
+   "ok": true,
+   "limit": "< -12 dB",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn repeated staccato not identical (correlation)",
+   "value": -0.409,
+   "ok": true,
+   "limit": "< 0.98",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn repeated sustain notes: colour spread of the takes (median)",
+   "value": 6.0,
+   "ok": true,
+   "limit": "<= 18 % harmonic centroid",
+   "info": "worst 18 %",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn repeated sustain notes: similarity of consecutive takes (median)",
+   "value": 0.849,
+   "ok": true,
+   "limit": "<= 0.95 (one take replayed: 0.99+)",
+   "info": "worst 0.996",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn 14 s note: clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn 14 s note: loudness swing 1-13.5 s (LUFS-M)",
+   "value": 0.69,
+   "ok": true,
+   "limit": "< 3 dB (no pumping, no drift)",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn energy below 0.6 f0 (worst, every 3 st, vel 35/100)",
+   "value": -48.7,
+   "ok": true,
+   "limit": "< -40 dB",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn 2 notes at once rejected (one player)",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn render 120 s dense solo part (s)",
+   "value": 3.12,
+   "ok": true,
+   "limit": "< 30 s",
+   "info": "338 notes",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn dense part peak (dBFS)",
+   "value": -10.37,
+   "ok": true,
+   "limit": "< -1",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn dense part: isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "<= 2",
+   "info": "[]",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn seed changes the performance",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn sustain: velocity -> loudness monotonic at every semitone (31 x 19 notes), worst step",
+   "value": -0.01,
+   "ok": true,
+   "limit": ">= -0.5 dB",
+   "info": "A3 vel 62->64",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn sustain: loudness vel 20 -> 127 (dB, min / median / max over the range)",
+   "value": "19.9 / 20.2 / 20.6",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn sustain: colour across the layer crossover, largest centroid step per 2-6 velocities",
+   "value": 1.227,
+   "ok": true,
+   "limit": "<= 1.25",
+   "info": "at F4; median 1.042 (v4: one step of up to 1.7 at vel 63)",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn staccato: velocity -> loudness monotonic at every semitone (31 x 19 notes), worst step",
+   "value": 0.41,
+   "ok": true,
+   "limit": ">= -0.5 dB",
+   "info": "F#5 vel 62->64",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn staccato: loudness vel 20 -> 127 (dB, min / median / max over the range)",
+   "value": "19.8 / 20.1 / 20.3",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn register spread at vel 92 (S7: 25/50/75 % of the range)",
+   "value": 0.42,
+   "ok": true,
+   "limit": "<= 2.5 dB (v4 flute 4.7)",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn sustain dynamic range vel 30 -> 120 (mid)",
+   "value": 17.05,
+   "ok": true,
+   "limit": ">= 15 dB (aim 15-20)",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn neighbouring keys: largest centroid step at vel 40",
+   "value": 1.36,
+   "ok": true,
+   "limit": "<= 1.45",
+   "info": "C4->C#4; median 1.051",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn neighbouring keys: largest centroid step at vel 100",
+   "value": 1.12,
+   "ok": true,
+   "limit": "<= 1.45",
+   "info": "E3->F3; median 1.032",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn idiom: crescendo run p -> ff, worst note-to-note step",
+   "value": -0.07,
+   "ok": true,
+   "limit": ">= -1.0 dB",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn idiom: crescendo run, worst step over two notes",
+   "value": 0.32,
+   "ok": true,
+   "limit": ">= 0 dB (rises over every two notes)",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn idiom: crescendo run rise",
+   "value": 16.31,
+   "ok": true,
+   "limit": ">= 12 dB",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn idiom: sf inside p, weakest sf over the p notes",
+   "value": 9.67,
+   "ok": true,
+   "limit": ">= 6 dB",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn idiom: ff motto over the p dolce line",
+   "value": 13.28,
+   "ok": true,
+   "limit": ">= 12 dB",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn idiom: worst click score at slur junctions and note-offs",
+   "value": 0.94,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn idiom: isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn idiom: slurred neighbours, centroid step max / median",
+   "value": "1.379 / 1.081",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn fast passage: slurred sixteenths (125 ms), worst note pitch",
+   "value": 1.72,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "20 ms after each junction to its end",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn fast passage: level spread of the slurred sixteenths",
+   "value": 2.46,
+   "ok": true,
+   "limit": "<= 2.5 dB",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn fast passage: tongued sixteenths, level spread",
+   "value": 2.29,
+   "ok": true,
+   "limit": "<= 4 dB",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn eight repeated f staccato eighths, level spread",
+   "value": 1.28,
+   "ok": true,
+   "limit": "<= 3 dB",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn repeated f eighths, similarity of consecutive notes (max)",
+   "value": 0.968,
+   "ok": true,
+   "limit": "<= 0.98 (not one take replayed)",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn short notes at p (vel 45): level spread of eight staccato sixteenths",
+   "value": 0.94,
+   "ok": true,
+   "limit": "<= 3 dB",
+   "info": "median -29.87; +0.96 dB against a held note of that velocity; the first note within 3 dB of its peak 46 ms after its start; centroid / f0 1.98",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn short notes at f (vel 96): level spread of eight staccato sixteenths",
+   "value": 1.91,
+   "ok": true,
+   "limit": "<= 3 dB",
+   "info": "median -19.14; +1.03 dB against a held note of that velocity; the first note within 3 dB of its peak 32 ms after its start; centroid / f0 2.05",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn short notes at ff (vel 120): level spread of eight staccato sixteenths",
+   "value": 1.87,
+   "ok": true,
+   "limit": "<= 3 dB",
+   "info": "median -16.1; +0.96 dB against a held note of that velocity; the first note within 3 dB of its peak 32 ms after its start; centroid / f0 2.09",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn short notes: louder from p to f to ff (dB)",
+   "value": "+10.7 / +3.0",
+   "ok": true,
+   "limit": "both > 0",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn same notes after other notes: largest difference, a used instance against a fresh one (dBFS)",
+   "value": -200.0,
+   "ok": true,
+   "limit": "<= -120 (-200 = identical)",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn derived: main formant (strongest sixth-octave band of the harmonic envelope, Hz)",
+   "value": 848,
+   "ok": true,
+   "limit": "0.60..0.75 of the oboe's (2/3 = a fifth down)",
+   "info": "oboe 1345 Hz; mean frequency of the envelope 901 against 1342 Hz",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn sustain: semitones with two or more takes to alternate (at f)",
+   "value": "21 of 31",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn staccato: semitones with two or more takes to alternate (at f)",
+   "value": "27 of 31",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "english_horn"
+  },
+  {
+   "check": "english_horn test time (s)",
+   "value": 66.0,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "english_horn"
+  }
+ ]
+}

@@ -1,0 +1,1616 @@
+{
+ "name": "choir",
+ "failures": 0,
+ "rows": [
+  {
+   "check": "pitch aah E2",
+   "value": -1.33,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch aah A2",
+   "value": -2.21,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch aah D3",
+   "value": -2.25,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch aah G3",
+   "value": -0.76,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch aah C4",
+   "value": 0.36,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch aah F4",
+   "value": 0.94,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch aah A#4",
+   "value": -1.64,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch aah D#5",
+   "value": -1.11,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch aah G#5",
+   "value": -0.02,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch aah B5",
+   "value": 0.19,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch ooh E2",
+   "value": 0.36,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch ooh A2",
+   "value": -1.83,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch ooh D3",
+   "value": -0.79,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch ooh G3",
+   "value": -3.33,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch ooh C4",
+   "value": -2.77,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch ooh F4",
+   "value": 1.17,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch ooh A#4",
+   "value": 0.34,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch ooh D#5",
+   "value": 2.87,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch ooh G#5",
+   "value": 4.03,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch ooh B5",
+   "value": 1.55,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch mmm E2",
+   "value": -0.57,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch mmm A2",
+   "value": -0.85,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch mmm D3",
+   "value": -1.74,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch mmm G3",
+   "value": -4.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch mmm C4",
+   "value": -2.69,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch mmm F4",
+   "value": 1.57,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch mmm A#4",
+   "value": 0.8,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch mmm D#5",
+   "value": 1.32,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch mmm G5",
+   "value": -1.51,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch legato E2",
+   "value": -1.33,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch legato A2",
+   "value": -2.21,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch legato D3",
+   "value": -2.25,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch legato G3",
+   "value": -0.76,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch legato C4",
+   "value": 0.36,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch legato F4",
+   "value": 0.94,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch legato A#4",
+   "value": -1.64,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch legato D#5",
+   "value": -1.11,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch legato G#5",
+   "value": -0.02,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch legato B5",
+   "value": 0.19,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin"
+  },
+  {
+   "check": "pitch worst |cents|",
+   "value": 4.03,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "loudness spread aah",
+   "value": 2.44,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min E2 -21.9 / max G5 -19.5"
+  },
+  {
+   "check": "reference level aah vel96",
+   "value": -20.93,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": ""
+  },
+  {
+   "check": "loudness spread ooh",
+   "value": 3.81,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min A#3 -23.5 / max E3 -19.7"
+  },
+  {
+   "check": "loudness spread mmm",
+   "value": 5.71,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min G3 -30.4 / max G5 -24.7"
+  },
+  {
+   "check": "loudness spread legato",
+   "value": 2.44,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min E2 -21.9 / max G5 -19.5"
+  },
+  {
+   "check": "dynamic range vel30->vel120",
+   "value": 21.84,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": ""
+  },
+  {
+   "check": "peak ff (max polyphony)",
+   "value": -1.82,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "true peak ff",
+   "value": -1.81,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "peak ff single note",
+   "value": -11.13,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "DC offset",
+   "value": 4.518915339532217e-12,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": ""
+  },
+  {
+   "check": "click at note-off aah",
+   "value": 1.72,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "onset HF score aah",
+   "value": -55.05,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "click at note-off ooh",
+   "value": 0.22,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "onset HF score ooh",
+   "value": -39.99,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "click at note-off mmm",
+   "value": 1.81,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "onset HF score mmm",
+   "value": -38.99,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "click at note-off legato",
+   "value": 1.72,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "onset HF score legato",
+   "value": -55.05,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "click at legato junction t=1.0",
+   "value": -4.25,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "click at legato junction t=1.8",
+   "value": -1.44,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "release aah: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "release aah: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "release aah: t60 (s)",
+   "value": 0.33,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "release ooh: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "release ooh: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "release ooh: t60 (s)",
+   "value": 0.34,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "release mmm: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "release mmm: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "release mmm: t60 (s)",
+   "value": 0.34,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "release legato: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "release legato: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "release legato: t60 (s)",
+   "value": 0.33,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "deterministic (same seed, same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "out-of-range note rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "release aah x3 pitches: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "release aah x3 pitches: no re-swell (ensemble)",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": "core.release_report (50 ms) and choir_analysis.release_rise_db"
+  },
+  {
+   "check": "release aah x3 pitches: no re-swell (one singer, 10 ms)",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "release ooh x3 pitches: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "release ooh x3 pitches: no re-swell (ensemble)",
+   "value": 0.02,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": "core.release_report (50 ms) and choir_analysis.release_rise_db"
+  },
+  {
+   "check": "release ooh x3 pitches: no re-swell (one singer, 10 ms)",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "release mmm x3 pitches: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "release mmm x3 pitches: no re-swell (ensemble)",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": "core.release_report (50 ms) and choir_analysis.release_rise_db"
+  },
+  {
+   "check": "release mmm x3 pitches: no re-swell (one singer, 10 ms)",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "release legato x3 pitches: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "release legato x3 pitches: no re-swell (ensemble)",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": "core.release_report (50 ms) and choir_analysis.release_rise_db"
+  },
+  {
+   "check": "release legato x3 pitches: no re-swell (one singer, 10 ms)",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "pitch ensemble aah E2",
+   "value": -2.81,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "no vibrato, 8 singers"
+  },
+  {
+   "check": "pitch vibrato mean aah E2",
+   "value": 0.13,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "1 singer, full vibrato"
+  },
+  {
+   "check": "pitch ensemble aah A2",
+   "value": -3.2,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "no vibrato, 8 singers"
+  },
+  {
+   "check": "pitch vibrato mean aah A2",
+   "value": 0.12,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "1 singer, full vibrato"
+  },
+  {
+   "check": "pitch ensemble aah D3",
+   "value": -1.44,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "no vibrato, 8 singers"
+  },
+  {
+   "check": "pitch vibrato mean aah D3",
+   "value": 0.13,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "1 singer, full vibrato"
+  },
+  {
+   "check": "pitch ensemble aah G3",
+   "value": -2.13,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "no vibrato, 8 singers"
+  },
+  {
+   "check": "pitch vibrato mean aah G3",
+   "value": 0.15,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "1 singer, full vibrato"
+  },
+  {
+   "check": "pitch ensemble aah C4",
+   "value": -2.44,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "no vibrato, 8 singers"
+  },
+  {
+   "check": "pitch vibrato mean aah C4",
+   "value": 0.15,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "1 singer, full vibrato"
+  },
+  {
+   "check": "pitch ensemble aah F4",
+   "value": -1.92,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "no vibrato, 8 singers"
+  },
+  {
+   "check": "pitch vibrato mean aah F4",
+   "value": 0.15,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "1 singer, full vibrato"
+  },
+  {
+   "check": "pitch ensemble aah A#4",
+   "value": 0.19,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "no vibrato, 8 singers"
+  },
+  {
+   "check": "pitch vibrato mean aah A#4",
+   "value": 0.16,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "1 singer, full vibrato"
+  },
+  {
+   "check": "pitch ensemble aah D#5",
+   "value": 0.29,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "no vibrato, 8 singers"
+  },
+  {
+   "check": "pitch vibrato mean aah D#5",
+   "value": 0.16,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "1 singer, full vibrato"
+  },
+  {
+   "check": "pitch ensemble aah G#5",
+   "value": 0.5,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "no vibrato, 8 singers"
+  },
+  {
+   "check": "pitch vibrato mean aah G#5",
+   "value": 0.15,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "1 singer, full vibrato"
+  },
+  {
+   "check": "pitch ensemble aah B5",
+   "value": -0.27,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "no vibrato, 8 singers"
+  },
+  {
+   "check": "pitch vibrato mean aah B5",
+   "value": 0.18,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "1 singer, full vibrato"
+  },
+  {
+   "check": "pitch ensemble ooh E2",
+   "value": -2.01,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "no vibrato, 8 singers"
+  },
+  {
+   "check": "pitch vibrato mean ooh E2",
+   "value": 0.12,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "1 singer, full vibrato"
+  },
+  {
+   "check": "pitch ensemble ooh A2",
+   "value": -2.09,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "no vibrato, 8 singers"
+  },
+  {
+   "check": "pitch vibrato mean ooh A2",
+   "value": 0.12,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "1 singer, full vibrato"
+  },
+  {
+   "check": "pitch ensemble ooh D3",
+   "value": -1.39,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "no vibrato, 8 singers"
+  },
+  {
+   "check": "pitch vibrato mean ooh D3",
+   "value": 0.13,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "1 singer, full vibrato"
+  },
+  {
+   "check": "pitch ensemble ooh G3",
+   "value": -1.28,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "no vibrato, 8 singers"
+  },
+  {
+   "check": "pitch vibrato mean ooh G3",
+   "value": 0.14,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "1 singer, full vibrato"
+  },
+  {
+   "check": "pitch ensemble ooh C4",
+   "value": -1.92,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "no vibrato, 8 singers"
+  },
+  {
+   "check": "pitch vibrato mean ooh C4",
+   "value": 0.14,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "1 singer, full vibrato"
+  },
+  {
+   "check": "pitch ensemble ooh F4",
+   "value": -1.33,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "no vibrato, 8 singers"
+  },
+  {
+   "check": "pitch vibrato mean ooh F4",
+   "value": 0.13,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "1 singer, full vibrato"
+  },
+  {
+   "check": "pitch ensemble ooh A#4",
+   "value": -1.11,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "no vibrato, 8 singers"
+  },
+  {
+   "check": "pitch vibrato mean ooh A#4",
+   "value": 0.14,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "1 singer, full vibrato"
+  },
+  {
+   "check": "pitch ensemble ooh D#5",
+   "value": -2.07,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "no vibrato, 8 singers"
+  },
+  {
+   "check": "pitch vibrato mean ooh D#5",
+   "value": 0.14,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "1 singer, full vibrato"
+  },
+  {
+   "check": "pitch ensemble ooh G#5",
+   "value": 0.45,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "no vibrato, 8 singers"
+  },
+  {
+   "check": "pitch vibrato mean ooh G#5",
+   "value": 0.15,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "1 singer, full vibrato"
+  },
+  {
+   "check": "pitch ensemble ooh B5",
+   "value": -0.35,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "no vibrato, 8 singers"
+  },
+  {
+   "check": "pitch vibrato mean ooh B5",
+   "value": 0.15,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "1 singer, full vibrato"
+  },
+  {
+   "check": "pitch ensemble mmm E2",
+   "value": -1.91,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "no vibrato, 8 singers"
+  },
+  {
+   "check": "pitch vibrato mean mmm E2",
+   "value": 0.12,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "1 singer, full vibrato"
+  },
+  {
+   "check": "pitch ensemble mmm A2",
+   "value": -3.83,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "no vibrato, 8 singers"
+  },
+  {
+   "check": "pitch vibrato mean mmm A2",
+   "value": 0.11,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "1 singer, full vibrato"
+  },
+  {
+   "check": "pitch ensemble mmm D3",
+   "value": -0.85,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "no vibrato, 8 singers"
+  },
+  {
+   "check": "pitch vibrato mean mmm D3",
+   "value": 0.12,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "1 singer, full vibrato"
+  },
+  {
+   "check": "pitch ensemble mmm G3",
+   "value": -2.46,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "no vibrato, 8 singers"
+  },
+  {
+   "check": "pitch vibrato mean mmm G3",
+   "value": 0.13,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "1 singer, full vibrato"
+  },
+  {
+   "check": "pitch ensemble mmm C4",
+   "value": -0.89,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "no vibrato, 8 singers"
+  },
+  {
+   "check": "pitch vibrato mean mmm C4",
+   "value": 0.12,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "1 singer, full vibrato"
+  },
+  {
+   "check": "pitch ensemble mmm F4",
+   "value": 0.32,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "no vibrato, 8 singers"
+  },
+  {
+   "check": "pitch vibrato mean mmm F4",
+   "value": 0.12,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "1 singer, full vibrato"
+  },
+  {
+   "check": "pitch ensemble mmm A#4",
+   "value": -1.13,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "no vibrato, 8 singers"
+  },
+  {
+   "check": "pitch vibrato mean mmm A#4",
+   "value": 0.13,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "1 singer, full vibrato"
+  },
+  {
+   "check": "pitch ensemble mmm D#5",
+   "value": -2.22,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "no vibrato, 8 singers"
+  },
+  {
+   "check": "pitch vibrato mean mmm D#5",
+   "value": 0.14,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "1 singer, full vibrato"
+  },
+  {
+   "check": "pitch ensemble mmm G5",
+   "value": -1.05,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "no vibrato, 8 singers"
+  },
+  {
+   "check": "pitch vibrato mean mmm G5",
+   "value": 0.14,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "1 singer, full vibrato"
+  },
+  {
+   "check": "pitch ensemble legato E2",
+   "value": -2.81,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "no vibrato, 8 singers"
+  },
+  {
+   "check": "pitch vibrato mean legato E2",
+   "value": 0.13,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "1 singer, full vibrato"
+  },
+  {
+   "check": "pitch ensemble legato A2",
+   "value": -3.2,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "no vibrato, 8 singers"
+  },
+  {
+   "check": "pitch vibrato mean legato A2",
+   "value": 0.12,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "1 singer, full vibrato"
+  },
+  {
+   "check": "pitch ensemble legato D3",
+   "value": -1.44,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "no vibrato, 8 singers"
+  },
+  {
+   "check": "pitch vibrato mean legato D3",
+   "value": 0.13,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "1 singer, full vibrato"
+  },
+  {
+   "check": "pitch ensemble legato G3",
+   "value": -2.13,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "no vibrato, 8 singers"
+  },
+  {
+   "check": "pitch vibrato mean legato G3",
+   "value": 0.15,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "1 singer, full vibrato"
+  },
+  {
+   "check": "pitch ensemble legato C4",
+   "value": -2.44,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "no vibrato, 8 singers"
+  },
+  {
+   "check": "pitch vibrato mean legato C4",
+   "value": 0.15,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "1 singer, full vibrato"
+  },
+  {
+   "check": "pitch ensemble legato F4",
+   "value": -1.92,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "no vibrato, 8 singers"
+  },
+  {
+   "check": "pitch vibrato mean legato F4",
+   "value": 0.15,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "1 singer, full vibrato"
+  },
+  {
+   "check": "pitch ensemble legato A#4",
+   "value": 0.19,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "no vibrato, 8 singers"
+  },
+  {
+   "check": "pitch vibrato mean legato A#4",
+   "value": 0.16,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "1 singer, full vibrato"
+  },
+  {
+   "check": "pitch ensemble legato D#5",
+   "value": 0.29,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "no vibrato, 8 singers"
+  },
+  {
+   "check": "pitch vibrato mean legato D#5",
+   "value": 0.16,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "1 singer, full vibrato"
+  },
+  {
+   "check": "pitch ensemble legato G#5",
+   "value": 0.5,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "no vibrato, 8 singers"
+  },
+  {
+   "check": "pitch vibrato mean legato G#5",
+   "value": 0.15,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "1 singer, full vibrato"
+  },
+  {
+   "check": "pitch ensemble legato B5",
+   "value": -0.27,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "no vibrato, 8 singers"
+  },
+  {
+   "check": "pitch vibrato mean legato B5",
+   "value": 0.18,
+   "ok": true,
+   "limit": "|c|<=5",
+   "info": "1 singer, full vibrato"
+  },
+  {
+   "check": "pitch worst |cents| ensemble (no vibrato)",
+   "value": 3.83,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "pitch worst |cents| vibrato time-mean (1 singer)",
+   "value": 0.18,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "pitch worst |cents| full ensemble, power centroid",
+   "value": 3.82,
+   "ok": null,
+   "limit": "",
+   "info": "biased by formant-induced AM of the vibrato: perceptual pitch follows the time-mean"
+  },
+  {
+   "check": "pitch worst |cents| core.measure_f0 (FFT peak)",
+   "value": 22.71,
+   "ok": null,
+   "limit": "",
+   "info": "invalid for vibrato ensembles"
+  },
+  {
+   "check": "vibrato rate B C3",
+   "value": 4.74,
+   "ok": true,
+   "limit": "4.5..6.5 Hz",
+   "info": ""
+  },
+  {
+   "check": "vibrato depth B C3",
+   "value": 26.2,
+   "ok": true,
+   "limit": "15..60 cents peak",
+   "info": ""
+  },
+  {
+   "check": "vibrato delayed onset B",
+   "value": 3.0,
+   "ok": true,
+   "limit": "first 0.3 s < 60% of steady depth",
+   "info": ""
+  },
+  {
+   "check": "vibrato rate T A3",
+   "value": 4.93,
+   "ok": true,
+   "limit": "4.5..6.5 Hz",
+   "info": ""
+  },
+  {
+   "check": "vibrato depth T A3",
+   "value": 32.9,
+   "ok": true,
+   "limit": "15..60 cents peak",
+   "info": ""
+  },
+  {
+   "check": "vibrato delayed onset T",
+   "value": 1.0,
+   "ok": true,
+   "limit": "first 0.3 s < 60% of steady depth",
+   "info": ""
+  },
+  {
+   "check": "vibrato rate A E4",
+   "value": 5.44,
+   "ok": true,
+   "limit": "4.5..6.5 Hz",
+   "info": ""
+  },
+  {
+   "check": "vibrato depth A E4",
+   "value": 18.2,
+   "ok": true,
+   "limit": "15..60 cents peak",
+   "info": ""
+  },
+  {
+   "check": "vibrato delayed onset A",
+   "value": 1.2,
+   "ok": true,
+   "limit": "first 0.3 s < 60% of steady depth",
+   "info": ""
+  },
+  {
+   "check": "vibrato rate S C5",
+   "value": 5.44,
+   "ok": true,
+   "limit": "4.5..6.5 Hz",
+   "info": ""
+  },
+  {
+   "check": "vibrato depth S C5",
+   "value": 44.7,
+   "ok": true,
+   "limit": "15..60 cents peak",
+   "info": ""
+  },
+  {
+   "check": "vibrato delayed onset S",
+   "value": 2.7,
+   "ok": true,
+   "limit": "first 0.3 s < 60% of steady depth",
+   "info": ""
+  },
+  {
+   "check": "vibrato rate S G5",
+   "value": 5.59,
+   "ok": true,
+   "limit": "4.5..6.5 Hz",
+   "info": ""
+  },
+  {
+   "check": "vibrato depth S G5",
+   "value": 46.5,
+   "ok": true,
+   "limit": "15..60 cents peak",
+   "info": ""
+  },
+  {
+   "check": "vibrato delayed onset S",
+   "value": 1.5,
+   "ok": true,
+   "limit": "first 0.3 s < 60% of steady depth",
+   "info": ""
+  },
+  {
+   "check": "vibrato depth ensemble (cents, H1 track)",
+   "value": 25.1,
+   "ok": null,
+   "limit": "",
+   "info": "8 singers with independent vibrato average out"
+  },
+  {
+   "check": "brightness ff-pp alpha ratio T",
+   "value": 16.6,
+   "ok": true,
+   "limit": ">= 8 dB",
+   "info": "pp -31.7 / ff -15.1"
+  },
+  {
+   "check": "singer's formant grows with dynamic T",
+   "value": 15.1,
+   "ok": true,
+   "limit": ">= 5 dB",
+   "info": "pp -42.1 / ff -27.0 dB re LTAS max"
+  },
+  {
+   "check": "brightness ff-pp alpha ratio A",
+   "value": 9.2,
+   "ok": true,
+   "limit": ">= 8 dB",
+   "info": "pp -17.1 / ff -7.9"
+  },
+  {
+   "check": "singer's formant grows with dynamic A",
+   "value": 19.4,
+   "ok": true,
+   "limit": ">= 5 dB",
+   "info": "pp -50.1 / ff -30.8 dB re LTAS max"
+  },
+  {
+   "check": "breathier when soft: HNR 2-5 kHz ff - pp",
+   "value": 26.1,
+   "ok": true,
+   "limit": ">= 10 dB",
+   "info": "pp 9.3 / ff 35.4 dB"
+  },
+  {
+   "check": "HNR 2-5 kHz pp (breathy)",
+   "value": 9.3,
+   "ok": true,
+   "limit": "<= 10 dB",
+   "info": ""
+  },
+  {
+   "check": "HNR 2-5 kHz ff (clear)",
+   "value": 35.4,
+   "ok": true,
+   "limit": ">= 15 dB",
+   "info": ""
+  },
+  {
+   "check": "HNR full band (to 5 kHz) pp / ff",
+   "value": "34.2 / 42.7",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "formant F1 B 'a'",
+   "value": 608.0,
+   "ok": true,
+   "limit": "608 +-12%",
+   "info": ""
+  },
+  {
+   "check": "formant F2 B 'a'",
+   "value": 995.0,
+   "ok": true,
+   "limit": "1040 +-12%",
+   "info": ""
+  },
+  {
+   "check": "formant F1 B 'u'",
+   "value": 357.0,
+   "ok": true,
+   "limit": "356 +-12%",
+   "info": ""
+  },
+  {
+   "check": "formant F2 B 'u'",
+   "value": 596.0,
+   "ok": true,
+   "limit": "600 +-12%",
+   "info": ""
+  },
+  {
+   "check": "formant F1 T 'a'",
+   "value": 649.0,
+   "ok": true,
+   "limit": "659 +-12%",
+   "info": ""
+  },
+  {
+   "check": "formant F2 T 'a'",
+   "value": 1100.0,
+   "ok": true,
+   "limit": "1080 +-12%",
+   "info": ""
+  },
+  {
+   "check": "formant F1 T 'u'",
+   "value": 347.0,
+   "ok": true,
+   "limit": "361 +-12%",
+   "info": ""
+  },
+  {
+   "check": "formant F2 T 'u'",
+   "value": 596.0,
+   "ok": true,
+   "limit": "600 +-12%",
+   "info": ""
+  },
+  {
+   "check": "formant F1 A 'a'",
+   "value": 825.0,
+   "ok": true,
+   "limit": "812 +-12%",
+   "info": ""
+  },
+  {
+   "check": "formant F2 A 'a'",
+   "value": 1142.0,
+   "ok": true,
+   "limit": "1150 +-12%",
+   "info": ""
+  },
+  {
+   "check": "formant F1 A 'u'",
+   "value": 357.0,
+   "ok": true,
+   "limit": "352 +-12%",
+   "info": ""
+  },
+  {
+   "check": "formant F2 A 'u'",
+   "value": 692.0,
+   "ok": true,
+   "limit": "700 +-12%",
+   "info": ""
+  },
+  {
+   "check": "formant F1 S 'a'",
+   "value": 775.0,
+   "ok": true,
+   "limit": "814 +-12%",
+   "info": ""
+  },
+  {
+   "check": "formant F2 S 'a'",
+   "value": 1063.0,
+   "ok": true,
+   "limit": "1150 +-12%",
+   "info": ""
+  },
+  {
+   "check": "formant F1 S 'u'",
+   "value": 356.0,
+   "ok": true,
+   "limit": "372 +-12%",
+   "info": ""
+  },
+  {
+   "check": "formant F2 S 'u'",
+   "value": 714.0,
+   "ok": true,
+   "limit": "700 +-12%",
+   "info": ""
+  },
+  {
+   "check": "vowel colour centroid mmm < ooh < aah D3",
+   "value": 223.0,
+   "ok": true,
+   "limit": "Hz",
+   "info": "mmm 223 / ooh 305 / aah 492"
+  },
+  {
+   "check": "vowel colour centroid mmm < ooh < aah D4",
+   "value": 302.0,
+   "ok": true,
+   "limit": "Hz",
+   "info": "mmm 302 / ooh 367 / aah 695"
+  },
+  {
+   "check": "vowel colour centroid mmm < ooh < aah C5",
+   "value": 526.0,
+   "ok": true,
+   "limit": "Hz",
+   "info": "mmm 526 / ooh 532 / aah 997"
+  },
+  {
+   "check": "inter-channel correlation (SATB chord)",
+   "value": 0.31,
+   "ok": true,
+   "limit": "0.15..0.85",
+   "info": "100-500:0.61 500-2000:0.22 2000-8000:-0.00"
+  },
+  {
+   "check": "mono fold-down loss",
+   "value": -1.8300000429153442,
+   "ok": true,
+   "limit": "> -4 dB",
+   "info": ""
+  },
+  {
+   "check": "legato: no re-attack (mean level dip at junction)",
+   "value": 3.14,
+   "ok": true,
+   "limit": "< 4 dB",
+   "info": "max of 4 renders 5.2 dB (a sung slur dips a little as partials leave the formants)"
+  },
+  {
+   "check": "legato glide time 10-90 %",
+   "value": 60.0,
+   "ok": true,
+   "limit": "30..160 ms",
+   "info": ""
+  },
+  {
+   "check": "no click in aah->ooh slur",
+   "value": 0.81,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "no click in vowel morph o->a",
+   "value": -0.05,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "rejected: bass above E4",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "rejected: soprano below C4",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "rejected: hum above G5",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "rejected: unknown vowel",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "rejected: below E2",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "rejected: 9 simultaneous notes",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "no aliasing: harmonic/inharmonic energy > 5 kHz (B5 ff)",
+   "value": 98.7,
+   "ok": true,
+   "limit": "> 40 dB",
+   "info": ""
+  },
+  {
+   "check": "energy above 20 kHz (B5 ff)",
+   "value": -156.5,
+   "ok": true,
+   "limit": "< -90 dB",
+   "info": ""
+  },
+  {
+   "check": "render speed: 30 s of 8-voice writing",
+   "value": 2.69,
+   "ok": true,
+   "limit": "< 22.5 s (2 min < 90 s)",
+   "info": ""
+  },
+  {
+   "check": "no clicks in a 30 s 8-voice passage",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "[]"
+  },
+  {
+   "check": "30 s passage peak dBFS",
+   "value": -6.03000020980835,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "repeated note is not a copy (correlation)",
+   "value": 0.037,
+   "ok": true,
+   "limit": "|r| < 0.5",
+   "info": ""
+  },
+  {
+   "check": "repeated note level consistent",
+   "value": 0.31,
+   "ok": true,
+   "limit": "< 2 dB",
+   "info": ""
+  }
+ ]
+}

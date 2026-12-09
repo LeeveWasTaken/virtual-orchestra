@@ -1,0 +1,91 @@
+{
+ "about": "How the edition's files are read (music/perform/importers/lilypond.py). Facts about the notation only; how it is played is interpretation.json. The source files are never edited.",
+ "importer": "lilypond",
+ "lilypond": "2.24.4",
+ "structure_voices": ["text"],
+ "parts": {
+  "one":    {"id": "flutes",    "name": "Flauti",          "players": 2, "octave_shift": 0},
+  "two":    {"id": "oboes",     "name": "Oboi",            "players": 2, "octave_shift": 0},
+  "three":  {"id": "clarinets", "name": "Clarinetti in B", "players": 2, "octave_shift": 0},
+  "four":   {"id": "bassoons",  "name": "Fagotti",         "players": 2, "octave_shift": 0},
+  "five":   {"id": "horns",     "name": "Corni in Es",     "players": 2, "octave_shift": 0},
+  "six":    {"id": "trumpets",  "name": "Trombe in C",     "players": 2, "octave_shift": 0},
+  "seven":  {"id": "timpani",   "name": "Timpani in C.G.", "players": 1, "octave_shift": 0},
+  "eight":  {"id": "violins1",  "name": "Violino I",       "players": null, "octave_shift": 0},
+  "nine":   {"id": "violins2",  "name": "Violino II",      "players": null, "octave_shift": 0},
+  "ten":    {"id": "violas",    "name": "Viola",           "players": null, "octave_shift": 0},
+  "eleven": {"id": "cellos",    "name": "Violoncello",     "players": null, "octave_shift": 0},
+  "twelve": {"id": "basses",    "name": "Basso",           "players": null, "octave_shift": -12,
+             "octave_shift_why": "double basses sound an octave below their notation; the source (and both MIDI files) play the written pitch"}
+ },
+ "units": {
+  "mvt1": {
+   "title": "I. Allegro con brio",
+   "source": "source/Symphony5_1-lys",
+   "main": "Symphony5_1.ly",
+   "midi": "source/Symphony5_1.mid",
+   "part_variables": ["flauti", "oboi", "clarinetti", "fagotti", "cornies", "trombec", "timpani",
+                      "violinoone", "violinotwo", "viola", "violoncello", "basso"],
+   "structure_variable": "struktur",
+   "repeat_reference": "violinoone",
+   "repeats": "unfold"
+  },
+  "mvt2": {
+   "title": "II. Andante con moto",
+   "source": "source/Symphony5_2-lys",
+   "main": "Symphony5_2.ly",
+   "midi": "source/Symphony5_2.mid",
+   "part_variables": ["flauti", "oboi", "clarinetti", "fagotti", "cornic", "trombec", "timpani",
+                      "violinoone", "violinotwo", "viola", "violoncello", "basso"],
+   "structure_variable": "struktur",
+   "repeat_reference": "violinoone",
+   "repeats": "unfold",
+   "parts": {
+    "five": {"name": "Corni in C", "octave_shift": -12,
+             "octave_shift_why": "horns in C (basso) sound an octave below their notation; the source has no \\transposition for them, so its MIDI plays them an octave high"}
+   }
+  },
+  "mvt3-4": {
+   "importer": "musicxml",
+   "title": "III. Scherzo: Allegro, attacca IV. Allegro",
+   "why_one_unit": "the scherzo runs into the finale without a break (attacca): tails and the hall must cross the join",
+   "source": "source/musescore-7878515/symphony-no5-op67-ludwig-van-beethoven.mxl",
+   "measures": [751, 1572],
+   "movements": [
+    {"id": "III", "title": "III. Scherzo: Allegro", "key": "C minor", "first": 751},
+    {"id": "IV", "title": "IV. Allegro", "key": "C major", "first": 1127}
+   ],
+   "repeats": "unfold",
+   "jumps": "not taken: the file's '(optional) D.S. al Fine' at III bar 238 is a choice for the owner (see interpretation.json)",
+   "parts": [
+    {"id": "piccolo",        "name": "Flauto piccolo",   "players": 1, "from": ["P1"]},
+    {"id": "flutes",         "name": "Flauti",           "players": 2, "from": ["P2", "P3"]},
+    {"id": "oboes",          "name": "Oboi",             "players": 2, "from": ["P4", "P5"]},
+    {"id": "clarinets",      "name": "Clarinetti",       "players": 2, "from": ["P6", "P7"]},
+    {"id": "bassoons",       "name": "Fagotti",          "players": 2, "from": ["P8", "P9"]},
+    {"id": "contrabassoon",  "name": "Contrafagotto",    "players": 1, "from": ["P10"]},
+    {"id": "horns",          "name": "Corni",            "players": 2, "from": ["P11", "P12"]},
+    {"id": "trumpets",       "name": "Trombe in C",      "players": 2, "from": ["P13", "P14"]},
+    {"id": "alto_trombone",  "name": "Trombone alto",    "players": 1, "from": ["P15"]},
+    {"id": "tenor_trombone", "name": "Trombone tenore",  "players": 1, "from": ["P16"]},
+    {"id": "bass_trombone",  "name": "Trombone basso",   "players": 1, "from": ["P17"]},
+    {"id": "timpani",        "name": "Timpani in C.G.",  "players": 1, "from": ["P18"]},
+    {"id": "violins1",       "name": "Violino I",        "players": null, "from": ["P19"]},
+    {"id": "violins2",       "name": "Violino II",       "players": null, "from": ["P20"]},
+    {"id": "violas",         "name": "Viola",            "players": null, "from": ["P21"]},
+    {"id": "cellos",         "name": "Violoncello",      "players": null, "from": ["P22"]},
+    {"id": "basses",         "name": "Basso",            "players": null, "from": ["P23"]}
+   ]
+  }
+ },
+ "source_check": {
+  "about": "The MusicXML file also holds movements I and II. compare_sources.py imports them with the MusicXML importer and compares them note by note with the verified Mutopia import: the importer's proof before it is trusted on III and IV. Printed bar numbers: the file counts II's pickup as bar 1, Mutopia as bar 0.",
+  "file": "source/musescore-7878515/symphony-no5-op67-ludwig-van-beethoven.mxl",
+  "parts_from": "mvt3-4",
+  "units": {"mvt1": {"measures": [1, 502], "bar_shift": 0}, "mvt2": {"measures": [503, 750], "bar_shift": -1}},
+  "truth": {"file": "source/vector_truth_p57-60.json", "first_measure": 751,
+            "parts": {"fl1": "P2", "fl2": "P3", "ob1": "P4", "ob2": "P5", "cl1": "P6", "cl2": "P7", "bn1": "P8",
+                      "bn2": "P9", "hn1": "P11", "hn2": "P12", "tp1": "P13", "tp2": "P14", "timp": "P18",
+                      "vn1": "P19", "vn2": "P20", "va": "P21", "vc": "P22", "cb": "P23"}}
+ }
+}

@@ -1,0 +1,467 @@
+{
+ "note": "per-key trims measured at run time (deterministic); per-sample loudness after preparation (before normalisation)",
+ "instruments": {
+  "taiko": {
+   "hit_trim_db": {
+    "36": -3.296,
+    "38": -0.992,
+    "39": -1.76,
+    "41": 0.671,
+    "43": -5.871
+   },
+   "roll_trim_db": {
+    "36": -6.327,
+    "38": -5.21,
+    "41": -6.881
+   },
+   "level_db": {
+    "36": 0.0,
+    "38": 0.0,
+    "39": -8.0,
+    "41": -1.0,
+    "43": 0.0
+   }
+  },
+  "bass_drum": {
+   "hit_trim_db": {
+    "35": 0.019
+   },
+   "roll_trim_db": {
+    "35": -0.393
+   },
+   "level_db": {
+    "35": 0.0
+   }
+  },
+  "snare": {
+   "hit_trim_db": {
+    "38": 0.533,
+    "40": 0.233,
+    "37": 0.049
+   },
+   "roll_trim_db": {
+    "38": -0.343,
+    "37": 0.413
+   },
+   "level_db": {
+    "38": 0.0,
+    "40": 0.0,
+    "37": 0.0
+   }
+  }
+ },
+ "samples": {
+  "vsco2ce:VSCO 1 Percussion/drums/other/ethnic/giant/sticks/EthnicLargeSticks_hit_ppp_1.wav (-5.5 st)": {
+   "lufs_m_max": -51.0,
+   "peak_dbfs": -38.75
+  },
+  "vsco2ce:VSCO 1 Percussion/drums/other/ethnic/giant/sticks/EthnicLargeSticks_hit_ppp_2.wav (-5.5 st)": {
+   "lufs_m_max": -54.28,
+   "peak_dbfs": -42.08
+  },
+  "vsco2ce:VSCO 1 Percussion/drums/other/ethnic/giant/sticks/EthnicLargeSticks_hit_pp_1.wav (-5.5 st)": {
+   "lufs_m_max": -49.22,
+   "peak_dbfs": -36.2
+  },
+  "vsco2ce:VSCO 1 Percussion/drums/other/ethnic/giant/sticks/EthnicLargeSticks_hit_p_1.wav (-5.5 st)": {
+   "lufs_m_max": -38.43,
+   "peak_dbfs": -25.2
+  },
+  "vsco2ce:VSCO 1 Percussion/drums/other/ethnic/giant/sticks/EthnicLargeSticks_hit_mp_1.wav (-5.5 st)": {
+   "lufs_m_max": -36.09,
+   "peak_dbfs": -22.76
+  },
+  "vsco2ce:VSCO 1 Percussion/drums/other/ethnic/giant/sticks/EthnicLargeSticks_hit_mf_1.wav (-5.5 st)": {
+   "lufs_m_max": -27.08,
+   "peak_dbfs": -13.36
+  },
+  "vsco2ce:VSCO 1 Percussion/drums/other/ethnic/giant/sticks/EthnicLargeSticks_hit_mf_2.wav (-5.5 st)": {
+   "lufs_m_max": -28.79,
+   "peak_dbfs": -15.43
+  },
+  "vsco2ce:VSCO 1 Percussion/drums/other/ethnic/giant/sticks/EthnicLargeSticks_hit_f_1.wav (-5.5 st)": {
+   "lufs_m_max": -25.46,
+   "peak_dbfs": -11.69
+  },
+  "vsco2ce:VSCO 1 Percussion/drums/other/ethnic/giant/sticks/EthnicLargeSticks_hit_f_2.wav (-5.5 st)": {
+   "lufs_m_max": -22.23,
+   "peak_dbfs": -9.05
+  },
+  "vsco2ce:VSCO 1 Percussion/drums/other/ethnic/giant/sticks/EthnicLargeSticks_hit_fff_1.wav (-5.5 st)": {
+   "lufs_m_max": -24.65,
+   "peak_dbfs": -10.98
+  },
+  "vsco2ce:VSCO 1 Percussion/drums/other/ethnic/giant/sticks/EthnicLargeSticks_hit_ppp_1.wav (+1.5 st)": {
+   "lufs_m_max": -50.04,
+   "peak_dbfs": -36.88
+  },
+  "vsco2ce:VSCO 1 Percussion/drums/other/ethnic/giant/sticks/EthnicLargeSticks_hit_ppp_2.wav (+1.5 st)": {
+   "lufs_m_max": -53.2,
+   "peak_dbfs": -40.04
+  },
+  "vsco2ce:VSCO 1 Percussion/drums/other/ethnic/giant/sticks/EthnicLargeSticks_hit_pp_1.wav (+1.5 st)": {
+   "lufs_m_max": -48.66,
+   "peak_dbfs": -35.33
+  },
+  "vsco2ce:VSCO 1 Percussion/drums/other/ethnic/giant/sticks/EthnicLargeSticks_hit_p_1.wav (+1.5 st)": {
+   "lufs_m_max": -38.32,
+   "peak_dbfs": -24.8
+  },
+  "vsco2ce:VSCO 1 Percussion/drums/other/ethnic/giant/sticks/EthnicLargeSticks_hit_mp_1.wav (+1.5 st)": {
+   "lufs_m_max": -36.9,
+   "peak_dbfs": -22.75
+  },
+  "vsco2ce:VSCO 1 Percussion/drums/other/ethnic/giant/sticks/EthnicLargeSticks_hit_mf_1.wav (+1.5 st)": {
+   "lufs_m_max": -28.71,
+   "peak_dbfs": -14.04
+  },
+  "vsco2ce:VSCO 1 Percussion/drums/other/ethnic/giant/sticks/EthnicLargeSticks_hit_mf_2.wav (+1.5 st)": {
+   "lufs_m_max": -29.35,
+   "peak_dbfs": -15.73
+  },
+  "vsco2ce:VSCO 1 Percussion/drums/other/ethnic/giant/sticks/EthnicLargeSticks_hit_f_1.wav (+1.5 st)": {
+   "lufs_m_max": -27.52,
+   "peak_dbfs": -12.49
+  },
+  "vsco2ce:VSCO 1 Percussion/drums/other/ethnic/giant/sticks/EthnicLargeSticks_hit_f_2.wav (+1.5 st)": {
+   "lufs_m_max": -23.26,
+   "peak_dbfs": -9.71
+  },
+  "vsco2ce:VSCO 1 Percussion/drums/other/ethnic/giant/sticks/EthnicLargeSticks_hit_fff_1.wav (+1.5 st)": {
+   "lufs_m_max": -25.9,
+   "peak_dbfs": -11.58
+  },
+  "vsco2ce:VSCO 1 Percussion/drums/other/ethnic/giant/sticks/EthnicLargeSticks_hit_ppp_1.wav (+0.0 st)": {
+   "lufs_m_max": -49.85,
+   "peak_dbfs": -36.73
+  },
+  "vsco2ce:VSCO 1 Percussion/drums/other/ethnic/giant/sticks/EthnicLargeSticks_hit_ppp_2.wav (+0.0 st)": {
+   "lufs_m_max": -53.01,
+   "peak_dbfs": -39.9
+  },
+  "vsco2ce:VSCO 1 Percussion/drums/other/ethnic/giant/sticks/EthnicLargeSticks_hit_pp_1.wav (+0.0 st)": {
+   "lufs_m_max": -48.42,
+   "peak_dbfs": -35.16
+  },
+  "vsco2ce:VSCO 1 Percussion/drums/other/ethnic/giant/sticks/EthnicLargeSticks_hit_p_1.wav (+0.0 st)": {
+   "lufs_m_max": -38.07,
+   "peak_dbfs": -24.6
+  },
+  "vsco2ce:VSCO 1 Percussion/drums/other/ethnic/giant/sticks/EthnicLargeSticks_hit_mp_1.wav (+0.0 st)": {
+   "lufs_m_max": -36.5,
+   "peak_dbfs": -22.53
+  },
+  "vsco2ce:VSCO 1 Percussion/drums/other/ethnic/giant/sticks/EthnicLargeSticks_hit_mf_1.wav (+0.0 st)": {
+   "lufs_m_max": -28.25,
+   "peak_dbfs": -13.77
+  },
+  "vsco2ce:VSCO 1 Percussion/drums/other/ethnic/giant/sticks/EthnicLargeSticks_hit_mf_2.wav (+0.0 st)": {
+   "lufs_m_max": -28.99,
+   "peak_dbfs": -15.49
+  },
+  "vsco2ce:VSCO 1 Percussion/drums/other/ethnic/giant/sticks/EthnicLargeSticks_hit_f_1.wav (+0.0 st)": {
+   "lufs_m_max": -27.02,
+   "peak_dbfs": -12.22
+  },
+  "vsco2ce:VSCO 1 Percussion/drums/other/ethnic/giant/sticks/EthnicLargeSticks_hit_f_2.wav (+0.0 st)": {
+   "lufs_m_max": -22.9,
+   "peak_dbfs": -9.46
+  },
+  "vsco2ce:VSCO 1 Percussion/drums/other/ethnic/giant/sticks/EthnicLargeSticks_hit_fff_1.wav (+0.0 st)": {
+   "lufs_m_max": -25.55,
+   "peak_dbfs": -11.32
+  },
+  "vsco2ce:VSCO 1 Percussion/drums/other/ethnic/giant/EthnicLargeStick_rimshot_1.wav (+0.0 st)": {
+   "lufs_m_max": -38.65,
+   "peak_dbfs": -18.07
+  },
+  "vsco2ce:VSCO 1 Percussion/drums/other/ethnic/giant/EthnicLargeStick_rimshot_2.wav (+0.0 st)": {
+   "lufs_m_max": -35.97,
+   "peak_dbfs": -15.69
+  },
+  "vsco2ce:VSCO 1 Percussion/drums/other/ethnic/giant/EthnicLargeStick_rimshot_3.wav (+0.0 st)": {
+   "lufs_m_max": -35.21,
+   "peak_dbfs": -14.4
+  },
+  "vsco2ce:VSCO 1 Percussion/drums/other/ethnic/giant/sticks/EthnicLargeSticks_hit_ppp_1.wav (-4.0 st)": {
+   "lufs_m_max": -50.42,
+   "peak_dbfs": -37.72
+  },
+  "vsco2ce:VSCO 1 Percussion/drums/other/ethnic/giant/sticks/EthnicLargeSticks_hit_ppp_2.wav (-4.0 st)": {
+   "lufs_m_max": -53.69,
+   "peak_dbfs": -41.24
+  },
+  "vsco2ce:VSCO 1 Percussion/drums/other/ethnic/giant/sticks/EthnicLargeSticks_hit_pp_1.wav (-4.0 st)": {
+   "lufs_m_max": -48.7,
+   "peak_dbfs": -35.68
+  },
+  "vsco2ce:VSCO 1 Percussion/drums/other/ethnic/giant/sticks/EthnicLargeSticks_hit_p_1.wav (-4.0 st)": {
+   "lufs_m_max": -38.07,
+   "peak_dbfs": -24.83
+  },
+  "vsco2ce:VSCO 1 Percussion/drums/other/ethnic/giant/sticks/EthnicLargeSticks_hit_mp_1.wav (-4.0 st)": {
+   "lufs_m_max": -35.96,
+   "peak_dbfs": -22.53
+  },
+  "vsco2ce:VSCO 1 Percussion/drums/other/ethnic/giant/sticks/EthnicLargeSticks_hit_mf_1.wav (-4.0 st)": {
+   "lufs_m_max": -27.26,
+   "peak_dbfs": -13.37
+  },
+  "vsco2ce:VSCO 1 Percussion/drums/other/ethnic/giant/sticks/EthnicLargeSticks_hit_mf_2.wav (-4.0 st)": {
+   "lufs_m_max": -28.73,
+   "peak_dbfs": -15.28
+  },
+  "vsco2ce:VSCO 1 Percussion/drums/other/ethnic/giant/sticks/EthnicLargeSticks_hit_f_1.wav (-4.0 st)": {
+   "lufs_m_max": -25.76,
+   "peak_dbfs": -11.75
+  },
+  "vsco2ce:VSCO 1 Percussion/drums/other/ethnic/giant/sticks/EthnicLargeSticks_hit_f_2.wav (-4.0 st)": {
+   "lufs_m_max": -22.28,
+   "peak_dbfs": -9.04
+  },
+  "vsco2ce:VSCO 1 Percussion/drums/other/ethnic/giant/sticks/EthnicLargeSticks_hit_fff_1.wav (-4.0 st)": {
+   "lufs_m_max": -24.66,
+   "peak_dbfs": -10.94
+  },
+  "vcsl:Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitNS_v2_rr1_Mid.wav (+8.0 st)": {
+   "lufs_m_max": -40.76,
+   "peak_dbfs": -26.23
+  },
+  "vcsl:Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitNS_v2_rr2_Mid.wav (+8.0 st)": {
+   "lufs_m_max": -39.66,
+   "peak_dbfs": -25.4
+  },
+  "vcsl:Membranophones/Struck Membranophones/Legacy Snares/drum1/snare1_nosnare_ppp_rr1.wav (+10.2 st)": {
+   "lufs_m_max": -51.42,
+   "peak_dbfs": -36.97
+  },
+  "vcsl:Membranophones/Struck Membranophones/Legacy Snares/drum1/snare1_nosnare_ppp_rr2.wav (+10.2 st)": {
+   "lufs_m_max": -49.34,
+   "peak_dbfs": -34.95
+  },
+  "vcsl:Membranophones/Struck Membranophones/Legacy Snares/drum1/snare1_nosnare_ppp_rr3.wav (+10.2 st)": {
+   "lufs_m_max": -47.45,
+   "peak_dbfs": -32.56
+  },
+  "vcsl:Membranophones/Struck Membranophones/Legacy Snares/drum1/snare1_nosnare_pp_rr1.wav (+10.2 st)": {
+   "lufs_m_max": -43.29,
+   "peak_dbfs": -28.87
+  },
+  "vcsl:Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitNS_v4_rr1_Mid.wav (+8.0 st)": {
+   "lufs_m_max": -29.35,
+   "peak_dbfs": -15.23
+  },
+  "vcsl:Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitNS_v4_rr2_Mid.wav (+8.0 st)": {
+   "lufs_m_max": -28.2,
+   "peak_dbfs": -13.84
+  },
+  "vcsl:Membranophones/Struck Membranophones/Legacy Snares/drum1/snare1_nosnare_mp_rr1.wav (+10.2 st)": {
+   "lufs_m_max": -38.58,
+   "peak_dbfs": -24.01
+  },
+  "vcsl:Membranophones/Struck Membranophones/Legacy Snares/drum1/snare1_nosnare_mp_rr2.wav (+10.2 st)": {
+   "lufs_m_max": -37.77,
+   "peak_dbfs": -22.94
+  },
+  "vcsl:Membranophones/Struck Membranophones/Legacy Snares/drum1/snare1_nosnare_mf_rr1.wav (+10.2 st)": {
+   "lufs_m_max": -30.25,
+   "peak_dbfs": -15.77
+  },
+  "vcsl:Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitNS_v5_rr1_Mid.wav (+8.0 st)": {
+   "lufs_m_max": -23.6,
+   "peak_dbfs": -9.41
+  },
+  "vcsl:Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitNS_v5_rr2_Mid.wav (+8.0 st)": {
+   "lufs_m_max": -23.55,
+   "peak_dbfs": -9.31
+  },
+  "vcsl:Membranophones/Struck Membranophones/Legacy Snares/drum1/snare1_nosnare_mf_rr2.wav (+10.2 st)": {
+   "lufs_m_max": -27.62,
+   "peak_dbfs": -12.68
+  },
+  "vcsl:Membranophones/Struck Membranophones/Legacy Snares/drum1/snare1_nosnare_f_rr2.wav (+10.2 st)": {
+   "lufs_m_max": -27.47,
+   "peak_dbfs": -12.39
+  },
+  "vcsl:Membranophones/Struck Membranophones/Legacy Snares/drum1/snare1_nosnare_f_rr3.wav (+10.2 st)": {
+   "lufs_m_max": -27.02,
+   "peak_dbfs": -12.06
+  },
+  "vcsl:Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitNS_v6_rr1_Mid.wav (+8.0 st)": {
+   "lufs_m_max": -21.16,
+   "peak_dbfs": -6.9
+  },
+  "vcsl:Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitNS_v6_rr2_Mid.wav (+8.0 st)": {
+   "lufs_m_max": -20.28,
+   "peak_dbfs": -5.98
+  },
+  "vcsl:Membranophones/Struck Membranophones/Legacy Snares/drum1/snare1_nosnare_ff_rr1.wav (+10.2 st)": {
+   "lufs_m_max": -23.08,
+   "peak_dbfs": -8.26
+  },
+  "vcsl:Membranophones/Struck Membranophones/Legacy Snares/drum1/snare1_nosnare_fff_rr1.wav (+10.2 st)": {
+   "lufs_m_max": -21.52,
+   "peak_dbfs": -6.67
+  },
+  "vcsl:Membranophones/Struck Membranophones/Legacy Snares/drum1/snare1_nosnare_fff_rr2.wav (+10.2 st)": {
+   "lufs_m_max": -28.0,
+   "peak_dbfs": -10.97
+  },
+  "vcsl:Membranophones/Struck Membranophones/Legacy Snares/drum1/snare1_nosnare_fff_rr3.wav (+10.2 st)": {
+   "lufs_m_max": -29.14,
+   "peak_dbfs": -12.32
+  },
+  "vcsl:Membranophones/Struck Membranophones/Bass Drum 2/bassdrum_hit_pp1.wav (+0.0 st)": {
+   "lufs_m_max": -34.6,
+   "peak_dbfs": -23.99
+  },
+  "vcsl:Membranophones/Struck Membranophones/Bass Drum 2/bassdrum_hit_pp2.wav (+0.0 st)": {
+   "lufs_m_max": -35.02,
+   "peak_dbfs": -24.85
+  },
+  "vcsl:Membranophones/Struck Membranophones/Bass Drum 2/bassdrum_hit_mp1.wav (+0.0 st)": {
+   "lufs_m_max": -31.11,
+   "peak_dbfs": -19.64
+  },
+  "vcsl:Membranophones/Struck Membranophones/Bass Drum 2/bassdrum_hit_mp2.wav (+0.0 st)": {
+   "lufs_m_max": -31.47,
+   "peak_dbfs": -20.15
+  },
+  "vcsl:Membranophones/Struck Membranophones/Bass Drum 2/bassdrum_hit_mf1.wav (+0.0 st)": {
+   "lufs_m_max": -24.79,
+   "peak_dbfs": -12.38
+  },
+  "vcsl:Membranophones/Struck Membranophones/Bass Drum 2/bassdrum_hit_mf2.wav (+0.0 st)": {
+   "lufs_m_max": -26.77,
+   "peak_dbfs": -13.78
+  },
+  "vcsl:Membranophones/Struck Membranophones/Bass Drum 2/bassdrum_hit_f.wav (+0.0 st)": {
+   "lufs_m_max": -22.39,
+   "peak_dbfs": -8.85
+  },
+  "vcsl:Membranophones/Struck Membranophones/Bass Drum 2/bassdrum_hit_ff.wav (+0.0 st)": {
+   "lufs_m_max": -20.54,
+   "peak_dbfs": -7.22
+  },
+  "vcsl:Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitNS_v2_rr1_Mid.wav (+0.0 st)": {
+   "lufs_m_max": -36.34,
+   "peak_dbfs": -22.75
+  },
+  "vcsl:Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitNS_v2_rr2_Mid.wav (+0.0 st)": {
+   "lufs_m_max": -35.51,
+   "peak_dbfs": -21.98
+  },
+  "vsco2ce:Percussion/Snare2-HitNS_v1_rr1_Sum.wav (+0.0 st)": {
+   "lufs_m_max": -48.27,
+   "peak_dbfs": -34.77
+  },
+  "vsco2ce:Percussion/Snare2-HitNS_v1_rr2_Sum.wav (+0.0 st)": {
+   "lufs_m_max": -46.56,
+   "peak_dbfs": -33.48
+  },
+  "vcsl:Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitNS_v4_rr1_Mid.wav (+0.0 st)": {
+   "lufs_m_max": -25.26,
+   "peak_dbfs": -12.39
+  },
+  "vcsl:Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitNS_v4_rr2_Mid.wav (+0.0 st)": {
+   "lufs_m_max": -23.9,
+   "peak_dbfs": -10.56
+  },
+  "vsco2ce:Percussion/Snare2-HitNS_v3_rr1_Sum.wav (+0.0 st)": {
+   "lufs_m_max": -27.12,
+   "peak_dbfs": -14.41
+  },
+  "vsco2ce:Percussion/Snare2-HitNS_v3_rr2_Sum.wav (+0.0 st)": {
+   "lufs_m_max": -27.15,
+   "peak_dbfs": -14.44
+  },
+  "vcsl:Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitNS_v5_rr1_Mid.wav (+0.0 st)": {
+   "lufs_m_max": -19.46,
+   "peak_dbfs": -6.28
+  },
+  "vcsl:Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitNS_v5_rr2_Mid.wav (+0.0 st)": {
+   "lufs_m_max": -19.38,
+   "peak_dbfs": -5.87
+  },
+  "vsco2ce:Percussion/Snare2-HitNS_v5_rr1_Sum.wav (+0.0 st)": {
+   "lufs_m_max": -16.41,
+   "peak_dbfs": -3.16
+  },
+  "vsco2ce:Percussion/Snare2-HitNS_v5_rr2_Sum.wav (+0.0 st)": {
+   "lufs_m_max": -16.35,
+   "peak_dbfs": -3.06
+  },
+  "vcsl:Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitNS_v6_rr1_Mid.wav (+0.0 st)": {
+   "lufs_m_max": -17.05,
+   "peak_dbfs": -3.49
+  },
+  "vcsl:Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitNS_v6_rr2_Mid.wav (+0.0 st)": {
+   "lufs_m_max": -16.13,
+   "peak_dbfs": -2.6
+  },
+  "vsco2ce:Percussion/Snare2-HitNS_v6_rr1_Sum.wav (+0.0 st)": {
+   "lufs_m_max": -13.87,
+   "peak_dbfs": -0.95
+  },
+  "vsco2ce:Percussion/Snare2-HitNS_v6_rr2_Sum.wav (+0.0 st)": {
+   "lufs_m_max": -13.0,
+   "peak_dbfs": -0.44
+  },
+  "vcsl:Membranophones/Struck Membranophones/Snare Drum, Modern 3/Snare4_rimshot_v2_rr1_Mid.wav (+0.0 st)": {
+   "lufs_m_max": -46.11,
+   "peak_dbfs": -32.18
+  },
+  "vcsl:Membranophones/Struck Membranophones/Snare Drum, Modern 3/Snare4_rimshot_v2_rr2_Mid.wav (+0.0 st)": {
+   "lufs_m_max": -41.59,
+   "peak_dbfs": -27.96
+  },
+  "vcsl:Membranophones/Struck Membranophones/Snare Drum, Modern 3/Snare4_rimshot_v4_rr1_Mid.wav (+0.0 st)": {
+   "lufs_m_max": -27.84,
+   "peak_dbfs": -13.13
+  },
+  "vcsl:Membranophones/Struck Membranophones/Snare Drum, Modern 3/Snare4_rimshot_v4_rr2_Mid.wav (+0.0 st)": {
+   "lufs_m_max": -26.86,
+   "peak_dbfs": -12.11
+  },
+  "vcsl:Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitSN_v3_rr1_Mid.wav (+0.0 st)": {
+   "lufs_m_max": -49.64,
+   "peak_dbfs": -34.84
+  },
+  "vcsl:Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitSN_v3_rr2_Mid.wav (+0.0 st)": {
+   "lufs_m_max": -48.48,
+   "peak_dbfs": -33.81
+  },
+  "vcsl:Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitSN_v5_rr1_Mid.wav (+0.0 st)": {
+   "lufs_m_max": -38.65,
+   "peak_dbfs": -24.69
+  },
+  "vcsl:Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitSN_v5_rr2_Mid.wav (+0.0 st)": {
+   "lufs_m_max": -39.44,
+   "peak_dbfs": -25.54
+  },
+  "vcsl:Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitSN_v6_rr1_Mid.wav (+0.0 st)": {
+   "lufs_m_max": -31.99,
+   "peak_dbfs": -17.83
+  },
+  "vcsl:Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitSN_v6_rr2_Mid.wav (+0.0 st)": {
+   "lufs_m_max": -31.64,
+   "peak_dbfs": -17.5
+  },
+  "vcsl:Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitSN_v7_rr1_Mid.wav (+0.0 st)": {
+   "lufs_m_max": -24.45,
+   "peak_dbfs": -9.95
+  },
+  "vcsl:Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitSN_v7_rr2_Mid.wav (+0.0 st)": {
+   "lufs_m_max": -26.1,
+   "peak_dbfs": -11.83
+  },
+  "vcsl:Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitSN_v9_rr1_Mid.wav (+0.0 st)": {
+   "lufs_m_max": -19.02,
+   "peak_dbfs": -4.61
+  },
+  "vcsl:Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitSN_v9_rr2_Mid.wav (+0.0 st)": {
+   "lufs_m_max": -20.42,
+   "peak_dbfs": -5.78
+  }
+ }
+}

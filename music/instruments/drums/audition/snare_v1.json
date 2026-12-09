@@ -1,0 +1,91 @@
+{
+ "instrument": "snare",
+ "tag": "v1",
+ "seconds": 52.0765625,
+ "dry": {
+  "lufs_integrated": -20.65336090088696,
+  "lufs_momentary_max": -14.830102457631916,
+  "peak_dbfs": -3.745635986328125,
+  "true_peak_dbtp": -3.738975708633521,
+  "dc": [
+   1.0903900885187015e-05,
+   2.1449687331133992e-05
+  ],
+  "bands_db": {
+   "sub": -38.262189363025776,
+   "low": -2.4676211382434405,
+   "low_mid": -4.710809367711079,
+   "mid": -11.607215612743305,
+   "high": -15.82068781887655
+  },
+  "centroid_hz": 560.5047609228909,
+  "clicks": [
+   [
+    14.64,
+    15.347754353554297
+   ],
+   [
+    18.601,
+    16.55546898872978
+   ],
+   [
+    19.241,
+    15.931633081420426
+   ],
+   [
+    30.121,
+    16.135020153832908
+   ]
+  ]
+ },
+ "wet_trim_db": 0.0,
+ "marks": [
+  [
+   0.3,
+   "38 snare, snares on"
+  ],
+  [
+   7.9,
+   "40 rimshot"
+  ],
+  [
+   10.5,
+   "37 snares off (field-drum"
+  ],
+  [
+   18.6,
+   "38 velocity ramp"
+  ],
+  [
+   24.04,
+   "40 velocity ramp"
+  ],
+  [
+   29.479999999999997,
+   "37 velocity ramp"
+  ],
+  [
+   35.419999999999995,
+   "groove 96 BPM"
+  ]
+ ],
+ "bus_limiter_gain_reduction_db": 0.0,
+ "calibration": {
+  "hit_trim_db": {
+   "38": 0.533,
+   "40": 0.233,
+   "37": -0.008
+  },
+  "roll_trim_db": {
+   "38": -0.343,
+   "37": 0.413
+  },
+  "level_db": {
+   "38": 0.0,
+   "40": 0.0,
+   "37": 0.0
+  }
+ },
+ "clicks_outside_strokes": [],
+ "note": "clicks_outside_strokes added after the v1 render (same metric as make_audition from v2 on); bus_limiter_gain_reduction_db in v1 was mis-reported (limiter edge bug, fixed in v2)"
+}

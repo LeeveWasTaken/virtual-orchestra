@@ -1,0 +1,45 @@
+# Lemon Street: a bright tune for a small band. The first piece composed with the composition kit (music/compose)
+# and the first original mixed by the streaming mixer. One unit ("main"). Read by music/vo.py.
+id = "lemon-street"
+title = "Lemon Street"
+subtitle = "for a small band"
+composer = "Claude (virtual orchestra)"
+kind = "original"            # composed here
+loop = false                 # it ends: a last chord rings out, then silence
+length_seconds = 197.66      # the music (99 bars); the unit is longer by the ring of the last chord and the room
+key = "F major"              # the last head and the tag are in G major
+mixer = "stream"             # music/mix/stream_mix.py, the game profile (see mix_config.json)
+scene = "studio"             # the visualizer's room: a band in a studio
+version = "v1"
+
+# The samples behind the seven tracks (CREDITS.md has every library of the orchestra; the Rhodes' licence asks for
+# its line wherever credits are shown).
+[[credits]]
+what = "Rhodes"
+source = "samples are from jRhodes3d - https://github.com/sfzinstruments/jlearman.jRhodes3d (Jeff Learman)"
+licence = "CC BY 4.0"
+
+[[credits]]
+what = "Tenor saxophone, vibraphone"
+source = "Versilian Community Sample Library (VCSL), Versilian Studios"
+licence = "CC0 1.0"
+
+[[credits]]
+what = "Nylon guitar"
+source = "University of Iowa Electronic Music Studios, Musical Instrument Samples (Lawrence Fritts)"
+licence = "free for any use"
+
+[[credits]]
+what = "Upright bass, drum kit"
+source = "Karoryfer Samples: Meatbass, Big Rusty Drums"
+licence = "CC0 1.0"
+
+[steps]
+score = ["score.py"]             # the score as code (the kit) -> events.json + score.mid
+check = "check.py"               # playability, the form, the dynamics as written -> check_report.json
+mix_config = "mix_config.json"   # merged over music/mix/stream_config.json: a band's seats, stems and room
+
+[[steps.render]]                 # one dry WAV per track in music/out/lemon-street/tracks
+events = "events.json"
+out = "tracks"
+tail = 10.0

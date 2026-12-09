@@ -1,0 +1,2005 @@
+{
+ "passages": [
+  {
+   "id": "A",
+   "what": "Dawn: the call",
+   "bars": [
+    1,
+    8
+   ],
+   "seconds": [
+    0.0,
+    35.9
+   ]
+  },
+  {
+   "id": "B",
+   "what": "First Light: the solo cello",
+   "bars": [
+    9,
+    16
+   ],
+   "seconds": [
+    35.9,
+    66.4
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "Setting Out: violins, a a'",
+   "bars": [
+    17,
+    24
+   ],
+   "seconds": [
+    66.4,
+    95.5
+   ]
+  },
+  {
+   "id": "C2",
+   "what": "... b",
+   "bars": [
+    25,
+    28
+   ],
+   "seconds": [
+    95.5,
+    110.0
+   ]
+  },
+  {
+   "id": "C3",
+   "what": "... a''",
+   "bars": [
+    29,
+    32
+   ],
+   "seconds": [
+    110.0,
+    124.8
+   ]
+  },
+  {
+   "id": "D1",
+   "what": "Under Sail: casting off",
+   "bars": [
+    33,
+    40
+   ],
+   "seconds": [
+    124.8,
+    134.8
+   ]
+  },
+  {
+   "id": "D2",
+   "what": "the gigue in D",
+   "bars": [
+    41,
+    48
+   ],
+   "seconds": [
+    134.8,
+    144.8
+   ]
+  },
+  {
+   "id": "D3",
+   "what": "... in F",
+   "bars": [
+    49,
+    56
+   ],
+   "seconds": [
+    144.8,
+    154.8
+   ]
+  },
+  {
+   "id": "D4",
+   "what": "... in A-flat, the brass",
+   "bars": [
+    57,
+    60
+   ],
+   "seconds": [
+    154.8,
+    159.6
+   ]
+  },
+  {
+   "id": "D5",
+   "what": "the wind drops",
+   "bars": [
+    61,
+    64
+   ],
+   "seconds": [
+    159.6,
+    164.2
+   ]
+  },
+  {
+   "id": "E1",
+   "what": "The Storm: the theme in D minor",
+   "bars": [
+    65,
+    72
+   ],
+   "seconds": [
+    164.2,
+    173.1
+   ]
+  },
+  {
+   "id": "E2",
+   "what": "... torn apart",
+   "bars": [
+    73,
+    80
+   ],
+   "seconds": [
+    173.1,
+    182.0
+   ]
+  },
+  {
+   "id": "E3",
+   "what": "... the hammer blows",
+   "bars": [
+    81,
+    88
+   ],
+   "seconds": [
+    182.0,
+    193.0
+   ]
+  },
+  {
+   "id": "X",
+   "what": "the collapse",
+   "bars": [
+    89,
+    92
+   ],
+   "seconds": [
+    193.0,
+    202.7
+   ]
+  },
+  {
+   "id": "F1",
+   "what": "Stillness: the solo violin",
+   "bars": [
+    93,
+    98
+   ],
+   "seconds": [
+    202.7,
+    231.5
+   ]
+  },
+  {
+   "id": "F2",
+   "what": "... the solo cello answers",
+   "bars": [
+    99,
+    102
+   ],
+   "seconds": [
+    231.5,
+    250.7
+   ]
+  },
+  {
+   "id": "T",
+   "what": "the turn",
+   "bars": [
+    103,
+    106
+   ],
+   "seconds": [
+    250.7,
+    269.5
+   ]
+  },
+  {
+   "id": "G1",
+   "what": "Landfall: a",
+   "bars": [
+    107,
+    110
+   ],
+   "seconds": [
+    269.5,
+    285.5
+   ]
+  },
+  {
+   "id": "G2",
+   "what": "... a', trumpets and choir",
+   "bars": [
+    111,
+    114
+   ],
+   "seconds": [
+    285.5,
+    301.5
+   ]
+  },
+  {
+   "id": "G3",
+   "what": "... b, horns and cellos",
+   "bars": [
+    115,
+    118
+   ],
+   "seconds": [
+    301.5,
+    317.5
+   ]
+  },
+  {
+   "id": "G4",
+   "what": "... the summit",
+   "bars": [
+    119,
+    122
+   ],
+   "seconds": [
+    317.5,
+    334.8
+   ]
+  },
+  {
+   "id": "G5",
+   "what": "... B-flat, C, D",
+   "bars": [
+    123,
+    126
+   ],
+   "seconds": [
+    334.8,
+    353.7
+   ]
+  },
+  {
+   "id": "H",
+   "what": "The Far Shore",
+   "bars": [
+    127,
+    134
+   ],
+   "seconds": [
+    353.7,
+    397.1
+   ]
+  }
+ ],
+ "lufs": {
+  "A": {
+   "master": -29.37,
+   "violins1": -41.47,
+   "violins2": -44.02,
+   "violas": -42.24,
+   "cellos": -38.63,
+   "basses": -39.41,
+   "solo_violin": -120.0,
+   "solo_cello": -43.16,
+   "flutes": -37.91,
+   "oboes": -120.0,
+   "clarinets": -38.79,
+   "bassoons": -120.0,
+   "horns": -36.31,
+   "trumpets": -120.0,
+   "trombones": -120.0,
+   "tuba": -120.0,
+   "timpani": -120.0,
+   "cymbals": -120.0,
+   "bass_drum": -120.0,
+   "harp": -38.82,
+   "celesta": -44.9,
+   "glockenspiel": -120.0,
+   "bells": -120.0,
+   "choir": -120.0
+  },
+  "B": {
+   "master": -26.23,
+   "violins1": -40.13,
+   "violins2": -74.22,
+   "violas": -37.76,
+   "cellos": -38.97,
+   "basses": -42.2,
+   "solo_violin": -120.0,
+   "solo_cello": -27.82,
+   "flutes": -120.0,
+   "oboes": -120.0,
+   "clarinets": -45.6,
+   "bassoons": -120.0,
+   "horns": -120.0,
+   "trumpets": -120.0,
+   "trombones": -120.0,
+   "tuba": -120.0,
+   "timpani": -120.0,
+   "cymbals": -120.0,
+   "bass_drum": -120.0,
+   "harp": -35.34,
+   "celesta": -120.0,
+   "glockenspiel": -120.0,
+   "bells": -120.0,
+   "choir": -120.0
+  },
+  "C1": {
+   "master": -24.5,
+   "violins1": -27.5,
+   "violins2": -34.35,
+   "violas": -35.62,
+   "cellos": -35.68,
+   "basses": -36.12,
+   "solo_violin": -120.0,
+   "solo_cello": -62.39,
+   "flutes": -38.72,
+   "oboes": -120.0,
+   "clarinets": -42.66,
+   "bassoons": -100.38,
+   "horns": -38.06,
+   "trumpets": -120.0,
+   "trombones": -120.0,
+   "tuba": -120.0,
+   "timpani": -120.0,
+   "cymbals": -120.0,
+   "bass_drum": -120.0,
+   "harp": -35.75,
+   "celesta": -120.0,
+   "glockenspiel": -120.0,
+   "bells": -120.0,
+   "choir": -120.0
+  },
+  "C2": {
+   "master": -22.4,
+   "violins1": -26.81,
+   "violins2": -33.07,
+   "violas": -36.27,
+   "cellos": -34.63,
+   "basses": -33.6,
+   "solo_violin": -120.0,
+   "solo_cello": -120.0,
+   "flutes": -42.47,
+   "oboes": -31.67,
+   "clarinets": -39.22,
+   "bassoons": -35.56,
+   "horns": -35.2,
+   "trumpets": -120.0,
+   "trombones": -120.0,
+   "tuba": -120.0,
+   "timpani": -44.74,
+   "cymbals": -120.0,
+   "bass_drum": -120.0,
+   "harp": -32.4,
+   "celesta": -120.0,
+   "glockenspiel": -120.0,
+   "bells": -120.0,
+   "choir": -120.0
+  },
+  "C3": {
+   "master": -18.72,
+   "violins1": -24.61,
+   "violins2": -23.88,
+   "violas": -33.6,
+   "cellos": -33.37,
+   "basses": -32.71,
+   "solo_violin": -120.0,
+   "solo_cello": -120.0,
+   "flutes": -32.09,
+   "oboes": -31.83,
+   "clarinets": -31.38,
+   "bassoons": -33.56,
+   "horns": -31.46,
+   "trumpets": -120.0,
+   "trombones": -120.0,
+   "tuba": -120.0,
+   "timpani": -36.59,
+   "cymbals": -120.0,
+   "bass_drum": -120.0,
+   "harp": -32.31,
+   "celesta": -120.0,
+   "glockenspiel": -120.0,
+   "bells": -120.0,
+   "choir": -120.0
+  },
+  "D1": {
+   "master": -28.64,
+   "violins1": -54.91,
+   "violins2": -51.74,
+   "violas": -36.34,
+   "cellos": -37.14,
+   "basses": -38.93,
+   "solo_violin": -120.0,
+   "solo_cello": -120.0,
+   "flutes": -44.93,
+   "oboes": -39.29,
+   "clarinets": -46.54,
+   "bassoons": -57.83,
+   "horns": -34.98,
+   "trumpets": -120.0,
+   "trombones": -120.0,
+   "tuba": -120.0,
+   "timpani": -90.57,
+   "cymbals": -120.0,
+   "bass_drum": -120.0,
+   "harp": -35.22,
+   "celesta": -120.0,
+   "glockenspiel": -120.0,
+   "bells": -120.0,
+   "choir": -120.0
+  },
+  "D2": {
+   "master": -24.84,
+   "violins1": -43.81,
+   "violins2": -35.37,
+   "violas": -35.66,
+   "cellos": -36.62,
+   "basses": -38.3,
+   "solo_violin": -120.0,
+   "solo_cello": -120.0,
+   "flutes": -30.39,
+   "oboes": -44.45,
+   "clarinets": -30.41,
+   "bassoons": -112.44,
+   "horns": -37.77,
+   "trumpets": -120.0,
+   "trombones": -120.0,
+   "tuba": -120.0,
+   "timpani": -81.06,
+   "cymbals": -120.0,
+   "bass_drum": -120.0,
+   "harp": -35.32,
+   "celesta": -120.0,
+   "glockenspiel": -120.0,
+   "bells": -120.0,
+   "choir": -120.0
+  },
+  "D3": {
+   "master": -20.17,
+   "violins1": -26.82,
+   "violins2": -28.12,
+   "violas": -34.13,
+   "cellos": -34.9,
+   "basses": -33.61,
+   "solo_violin": -120.0,
+   "solo_cello": -120.0,
+   "flutes": -31.33,
+   "oboes": -30.6,
+   "clarinets": -29.74,
+   "bassoons": -36.71,
+   "horns": -32.04,
+   "trumpets": -32.62,
+   "trombones": -120.0,
+   "tuba": -120.0,
+   "timpani": -33.19,
+   "cymbals": -120.0,
+   "bass_drum": -120.0,
+   "harp": -33.17,
+   "celesta": -120.0,
+   "glockenspiel": -120.0,
+   "bells": -120.0,
+   "choir": -120.0
+  },
+  "D4": {
+   "master": -15.81,
+   "violins1": -28.99,
+   "violins2": -28.04,
+   "violas": -31.61,
+   "cellos": -32.66,
+   "basses": -31.44,
+   "solo_violin": -120.0,
+   "solo_cello": -120.0,
+   "flutes": -28.8,
+   "oboes": -27.67,
+   "clarinets": -26.69,
+   "bassoons": -34.0,
+   "horns": -22.28,
+   "trumpets": -22.43,
+   "trombones": -27.82,
+   "tuba": -29.74,
+   "timpani": -29.71,
+   "cymbals": -31.3,
+   "bass_drum": -31.99,
+   "harp": -69.62,
+   "celesta": -120.0,
+   "glockenspiel": -120.0,
+   "bells": -120.0,
+   "choir": -120.0
+  },
+  "D5": {
+   "master": -17.78,
+   "violins1": -30.74,
+   "violins2": -30.08,
+   "violas": -28.63,
+   "cellos": -29.51,
+   "basses": -29.58,
+   "solo_violin": -120.0,
+   "solo_cello": -120.0,
+   "flutes": -35.55,
+   "oboes": -33.16,
+   "clarinets": -33.43,
+   "bassoons": -60.05,
+   "horns": -27.42,
+   "trumpets": -25.4,
+   "trombones": -29.15,
+   "tuba": -35.55,
+   "timpani": -26.53,
+   "cymbals": -34.48,
+   "bass_drum": -29.68,
+   "harp": -120.0,
+   "celesta": -120.0,
+   "glockenspiel": -120.0,
+   "bells": -120.0,
+   "choir": -120.0
+  },
+  "E1": {
+   "master": -13.39,
+   "violins1": -23.25,
+   "violins2": -23.04,
+   "violas": -26.88,
+   "cellos": -26.57,
+   "basses": -28.73,
+   "solo_violin": -120.0,
+   "solo_cello": -120.0,
+   "flutes": -28.6,
+   "oboes": -26.87,
+   "clarinets": -26.4,
+   "bassoons": -27.76,
+   "horns": -22.57,
+   "trumpets": -24.95,
+   "trombones": -20.37,
+   "tuba": -27.49,
+   "timpani": -26.87,
+   "cymbals": -29.62,
+   "bass_drum": -28.66,
+   "harp": -120.0,
+   "celesta": -120.0,
+   "glockenspiel": -120.0,
+   "bells": -120.0,
+   "choir": -120.0
+  },
+  "E2": {
+   "master": -13.83,
+   "violins1": -23.07,
+   "violins2": -23.53,
+   "violas": -26.9,
+   "cellos": -26.39,
+   "basses": -28.59,
+   "solo_violin": -120.0,
+   "solo_cello": -120.0,
+   "flutes": -28.9,
+   "oboes": -27.45,
+   "clarinets": -26.49,
+   "bassoons": -28.35,
+   "horns": -23.83,
+   "trumpets": -21.96,
+   "trombones": -27.17,
+   "tuba": -28.27,
+   "timpani": -25.41,
+   "cymbals": -29.64,
+   "bass_drum": -30.95,
+   "harp": -120.0,
+   "celesta": -120.0,
+   "glockenspiel": -120.0,
+   "bells": -120.0,
+   "choir": -120.0
+  },
+  "E3": {
+   "master": -12.54,
+   "violins1": -23.21,
+   "violins2": -23.43,
+   "violas": -26.42,
+   "cellos": -26.42,
+   "basses": -26.88,
+   "solo_violin": -120.0,
+   "solo_cello": -120.0,
+   "flutes": -26.53,
+   "oboes": -24.87,
+   "clarinets": -24.49,
+   "bassoons": -27.76,
+   "horns": -20.74,
+   "trumpets": -21.89,
+   "trombones": -23.79,
+   "tuba": -26.3,
+   "timpani": -23.47,
+   "cymbals": -28.7,
+   "bass_drum": -25.55,
+   "harp": -120.0,
+   "celesta": -120.0,
+   "glockenspiel": -120.0,
+   "bells": -120.0,
+   "choir": -120.0
+  },
+  "X": {
+   "master": -24.33,
+   "violins1": -44.74,
+   "violins2": -45.45,
+   "violas": -42.76,
+   "cellos": -37.14,
+   "basses": -35.81,
+   "solo_violin": -35.67,
+   "solo_cello": -120.0,
+   "flutes": -52.35,
+   "oboes": -50.61,
+   "clarinets": -51.08,
+   "bassoons": -43.52,
+   "horns": -45.35,
+   "trumpets": -46.05,
+   "trombones": -46.22,
+   "tuba": -47.72,
+   "timpani": -37.9,
+   "cymbals": -26.67,
+   "bass_drum": -33.62,
+   "harp": -120.0,
+   "celesta": -120.0,
+   "glockenspiel": -120.0,
+   "bells": -120.0,
+   "choir": -108.44
+  },
+  "F1": {
+   "master": -27.6,
+   "violins1": -120.0,
+   "violins2": -120.0,
+   "violas": -41.56,
+   "cellos": -39.24,
+   "basses": -37.97,
+   "solo_violin": -30.41,
+   "solo_cello": -42.72,
+   "flutes": -120.0,
+   "oboes": -120.0,
+   "clarinets": -120.0,
+   "bassoons": -120.0,
+   "horns": -120.0,
+   "trumpets": -120.0,
+   "trombones": -120.0,
+   "tuba": -120.0,
+   "timpani": -120.0,
+   "cymbals": -65.0,
+   "bass_drum": -120.0,
+   "harp": -40.39,
+   "celesta": -41.04,
+   "glockenspiel": -120.0,
+   "bells": -120.0,
+   "choir": -35.81
+  },
+  "F2": {
+   "master": -25.92,
+   "violins1": -101.59,
+   "violins2": -120.0,
+   "violas": -38.68,
+   "cellos": -40.84,
+   "basses": -38.87,
+   "solo_violin": -33.69,
+   "solo_cello": -29.31,
+   "flutes": -120.0,
+   "oboes": -120.0,
+   "clarinets": -120.0,
+   "bassoons": -120.0,
+   "horns": -120.0,
+   "trumpets": -120.0,
+   "trombones": -120.0,
+   "tuba": -120.0,
+   "timpani": -120.0,
+   "cymbals": -120.0,
+   "bass_drum": -120.0,
+   "harp": -39.01,
+   "celesta": -38.94,
+   "glockenspiel": -120.0,
+   "bells": -120.0,
+   "choir": -35.26
+  },
+  "T": {
+   "master": -16.26,
+   "violins1": -27.68,
+   "violins2": -27.17,
+   "violas": -27.17,
+   "cellos": -27.94,
+   "basses": -33.82,
+   "solo_violin": -68.1,
+   "solo_cello": -62.72,
+   "flutes": -33.13,
+   "oboes": -31.26,
+   "clarinets": -32.22,
+   "bassoons": -35.03,
+   "horns": -26.37,
+   "trumpets": -25.58,
+   "trombones": -24.33,
+   "tuba": -36.69,
+   "timpani": -27.53,
+   "cymbals": -35.57,
+   "bass_drum": -31.78,
+   "harp": -32.78,
+   "celesta": -79.84,
+   "glockenspiel": -120.0,
+   "bells": -120.0,
+   "choir": -35.43
+  },
+  "G1": {
+   "master": -13.78,
+   "violins1": -21.66,
+   "violins2": -21.43,
+   "violas": -27.86,
+   "cellos": -26.85,
+   "basses": -26.6,
+   "solo_violin": -120.0,
+   "solo_cello": -120.0,
+   "flutes": -28.1,
+   "oboes": -26.61,
+   "clarinets": -27.65,
+   "bassoons": -26.89,
+   "horns": -24.59,
+   "trumpets": -25.7,
+   "trombones": -26.05,
+   "tuba": -30.62,
+   "timpani": -29.92,
+   "cymbals": -31.03,
+   "bass_drum": -32.82,
+   "harp": -28.01,
+   "celesta": -120.0,
+   "glockenspiel": -120.0,
+   "bells": -120.0,
+   "choir": -74.45
+  },
+  "G2": {
+   "master": -13.71,
+   "violins1": -21.58,
+   "violins2": -21.64,
+   "violas": -27.02,
+   "cellos": -26.62,
+   "basses": -26.85,
+   "solo_violin": -120.0,
+   "solo_cello": -120.0,
+   "flutes": -28.53,
+   "oboes": -26.67,
+   "clarinets": -27.79,
+   "bassoons": -28.63,
+   "horns": -24.45,
+   "trumpets": -22.52,
+   "trombones": -27.05,
+   "tuba": -30.3,
+   "timpani": -29.37,
+   "cymbals": -35.53,
+   "bass_drum": -120.0,
+   "harp": -28.26,
+   "celesta": -120.0,
+   "glockenspiel": -120.0,
+   "bells": -120.0,
+   "choir": -26.86
+  },
+  "G3": {
+   "master": -16.23,
+   "violins1": -27.0,
+   "violins2": -27.27,
+   "violas": -28.56,
+   "cellos": -26.03,
+   "basses": -27.53,
+   "solo_violin": -120.0,
+   "solo_cello": -120.0,
+   "flutes": -34.34,
+   "oboes": -33.21,
+   "clarinets": -27.44,
+   "bassoons": -29.17,
+   "horns": -24.81,
+   "trumpets": -32.09,
+   "trombones": -29.39,
+   "tuba": -32.89,
+   "timpani": -28.87,
+   "cymbals": -35.82,
+   "bass_drum": -120.0,
+   "harp": -29.31,
+   "celesta": -120.0,
+   "glockenspiel": -120.0,
+   "bells": -120.0,
+   "choir": -28.09
+  },
+  "G4": {
+   "master": -11.6,
+   "violins1": -21.29,
+   "violins2": -22.3,
+   "violas": -24.02,
+   "cellos": -22.78,
+   "basses": -24.1,
+   "solo_violin": -120.0,
+   "solo_cello": -120.0,
+   "flutes": -26.69,
+   "oboes": -25.33,
+   "clarinets": -26.17,
+   "bassoons": -25.44,
+   "horns": -22.01,
+   "trumpets": -21.89,
+   "trombones": -23.51,
+   "tuba": -24.41,
+   "timpani": -25.8,
+   "cymbals": -32.21,
+   "bass_drum": -35.92,
+   "harp": -30.73,
+   "celesta": -120.0,
+   "glockenspiel": -30.78,
+   "bells": -120.0,
+   "choir": -22.54
+  },
+  "G5": {
+   "master": -13.15,
+   "violins1": -24.19,
+   "violins2": -23.19,
+   "violas": -25.25,
+   "cellos": -25.23,
+   "basses": -25.03,
+   "solo_violin": -120.0,
+   "solo_cello": -120.0,
+   "flutes": -32.3,
+   "oboes": -27.28,
+   "clarinets": -29.58,
+   "bassoons": -28.58,
+   "horns": -21.51,
+   "trumpets": -23.94,
+   "trombones": -26.97,
+   "tuba": -29.64,
+   "timpani": -22.04,
+   "cymbals": -29.51,
+   "bass_drum": -36.47,
+   "harp": -34.08,
+   "celesta": -120.0,
+   "glockenspiel": -37.74,
+   "bells": -34.45,
+   "choir": -23.64
+  },
+  "H": {
+   "master": -27.91,
+   "violins1": -40.7,
+   "violins2": -41.84,
+   "violas": -39.46,
+   "cellos": -38.04,
+   "basses": -38.41,
+   "solo_violin": -38.33,
+   "solo_cello": -33.38,
+   "flutes": -120.0,
+   "oboes": -120.0,
+   "clarinets": -120.0,
+   "bassoons": -120.0,
+   "horns": -39.38,
+   "trumpets": -120.0,
+   "trombones": -120.0,
+   "tuba": -120.0,
+   "timpani": -53.73,
+   "cymbals": -120.0,
+   "bass_drum": -120.0,
+   "harp": -37.97,
+   "celesta": -45.58,
+   "glockenspiel": -120.0,
+   "bells": -51.84,
+   "choir": -39.69
+  }
+ },
+ "families_lufs": {
+  "A": {
+   "strings": -33.88,
+   "soloists": -43.16,
+   "woodwinds": -35.31,
+   "brass": -36.31,
+   "percussion": -120.0,
+   "colour": -37.86,
+   "choir": -120.0
+  },
+  "B": {
+   "strings": -33.43,
+   "soloists": -27.82,
+   "woodwinds": -45.6,
+   "brass": -120.0,
+   "percussion": -120.0,
+   "colour": -35.34,
+   "choir": -120.0
+  },
+  "C1": {
+   "strings": -25.32,
+   "soloists": -62.39,
+   "woodwinds": -37.26,
+   "brass": -38.06,
+   "percussion": -120.0,
+   "colour": -35.75,
+   "choir": -120.0
+  },
+  "C2": {
+   "strings": -24.48,
+   "soloists": -120.0,
+   "woodwinds": -29.45,
+   "brass": -35.2,
+   "percussion": -44.74,
+   "colour": -32.4,
+   "choir": -120.0
+  },
+  "C3": {
+   "strings": -20.38,
+   "soloists": -120.0,
+   "woodwinds": -26.1,
+   "brass": -31.46,
+   "percussion": -36.59,
+   "colour": -32.31,
+   "choir": -120.0
+  },
+  "D1": {
+   "strings": -32.52,
+   "soloists": -120.0,
+   "woodwinds": -37.54,
+   "brass": -34.98,
+   "percussion": -90.57,
+   "colour": -35.22,
+   "choir": -120.0
+  },
+  "D2": {
+   "strings": -30.21,
+   "soloists": -120.0,
+   "woodwinds": -27.31,
+   "brass": -37.77,
+   "percussion": -81.06,
+   "colour": -35.32,
+   "choir": -120.0
+  },
+  "D3": {
+   "strings": -23.18,
+   "soloists": -120.0,
+   "woodwinds": -25.55,
+   "brass": -29.28,
+   "percussion": -33.19,
+   "colour": -33.17,
+   "choir": -120.0
+  },
+  "D4": {
+   "strings": -23.13,
+   "soloists": -120.0,
+   "woodwinds": -22.97,
+   "brass": -18.65,
+   "percussion": -25.91,
+   "colour": -69.62,
+   "choir": -120.0
+  },
+  "D5": {
+   "strings": -22.68,
+   "soloists": -120.0,
+   "woodwinds": -28.85,
+   "brass": -22.25,
+   "percussion": -24.28,
+   "colour": -120.0,
+   "choir": -120.0
+  },
+  "E1": {
+   "strings": -18.08,
+   "soloists": -120.0,
+   "woodwinds": -21.17,
+   "brass": -17.33,
+   "percussion": -23.45,
+   "colour": -120.0,
+   "choir": -120.0
+  },
+  "E2": {
+   "strings": -18.27,
+   "soloists": -120.0,
+   "woodwinds": -21.82,
+   "brass": -18.57,
+   "percussion": -23.16,
+   "colour": -120.0,
+   "choir": -120.0
+  },
+  "E3": {
+   "strings": -18.01,
+   "soloists": -120.0,
+   "woodwinds": -19.73,
+   "brass": -16.69,
+   "percussion": -20.82,
+   "colour": -120.0,
+   "choir": -120.0
+  },
+  "X": {
+   "strings": -32.38,
+   "soloists": -35.67,
+   "woodwinds": -41.76,
+   "brass": -40.15,
+   "percussion": -25.64,
+   "colour": -120.0,
+   "choir": -108.44
+  },
+  "F1": {
+   "strings": -34.61,
+   "soloists": -30.16,
+   "woodwinds": -120.0,
+   "brass": -120.0,
+   "percussion": -65.0,
+   "colour": -37.69,
+   "choir": -35.81
+  },
+  "F2": {
+   "strings": -34.65,
+   "soloists": -27.98,
+   "woodwinds": -120.0,
+   "brass": -120.0,
+   "percussion": -120.0,
+   "colour": -35.96,
+   "choir": -35.26
+  },
+  "T": {
+   "strings": -21.32,
+   "soloists": -61.6,
+   "woodwinds": -26.45,
+   "brass": -20.48,
+   "percussion": -25.62,
+   "colour": -32.78,
+   "choir": -35.43
+  },
+  "G1": {
+   "strings": -16.86,
+   "soloists": -120.0,
+   "woodwinds": -21.29,
+   "brass": -19.87,
+   "percussion": -26.45,
+   "colour": -28.01,
+   "choir": -74.45
+  },
+  "G2": {
+   "strings": -17.11,
+   "soloists": -120.0,
+   "woodwinds": -21.76,
+   "brass": -19.19,
+   "percussion": -28.37,
+   "colour": -28.26,
+   "choir": -26.86
+  },
+  "G3": {
+   "strings": -20.13,
+   "soloists": -120.0,
+   "woodwinds": -24.12,
+   "brass": -22.39,
+   "percussion": -28.07,
+   "colour": -29.31,
+   "choir": -28.09
+  },
+  "G4": {
+   "strings": -16.08,
+   "soloists": -120.0,
+   "woodwinds": -19.81,
+   "brass": -16.82,
+   "percussion": -24.6,
+   "colour": -27.75,
+   "choir": -22.54
+  },
+  "G5": {
+   "strings": -17.46,
+   "soloists": -120.0,
+   "woodwinds": -23.12,
+   "brass": -18.51,
+   "percussion": -21.22,
+   "colour": -30.36,
+   "choir": -23.64
+  },
+  "H": {
+   "strings": -32.48,
+   "soloists": -32.17,
+   "woodwinds": -120.0,
+   "brass": -39.38,
+   "percussion": -53.73,
+   "colour": -37.12,
+   "choir": -39.69
+  }
+ },
+ "arc_steps_db": {
+  "A<B": 3.14,
+  "B<C1": 1.73,
+  "C1<C2": 2.1,
+  "C2<C3": 3.68,
+  "D1<D2": 3.8,
+  "D2<D3": 4.67,
+  "D3<D4": 4.36,
+  "D5<D4": 1.97,
+  "D4<E1": 2.42,
+  "C3<E1": 5.33,
+  "X<E3": 11.79,
+  "F1<X": 3.27,
+  "F1<C1": 3.1,
+  "F2<T": 9.66,
+  "T<G1": 2.48,
+  "G3<G2": 2.52,
+  "G3<G4": 4.63,
+  "G1<G4": 2.18,
+  "E3<G4": 0.94,
+  "H<F2": 1.99,
+  "H<G5": 14.76,
+  "A<D1": 0.73
+ },
+ "checks": [
+  {
+   "check": "the loudness arc: 22 intended steps, each at least 0.5 dB",
+   "pass": true,
+   "value": {
+    "A<B": 3.14,
+    "B<C1": 1.73,
+    "C1<C2": 2.1,
+    "C2<C3": 3.68,
+    "D1<D2": 3.8,
+    "D2<D3": 4.67,
+    "D3<D4": 4.36,
+    "D5<D4": 1.97,
+    "D4<E1": 2.42,
+    "C3<E1": 5.33,
+    "X<E3": 11.79,
+    "F1<X": 3.27,
+    "F1<C1": 3.1,
+    "F2<T": 9.66,
+    "T<G1": 2.48,
+    "G3<G2": 2.52,
+    "G3<G4": 4.63,
+    "G1<G4": 2.18,
+    "E3<G4": 0.94,
+    "H<F2": 1.99,
+    "H<G5": 14.76,
+    "A<D1": 0.73
+   }
+  },
+  {
+   "check": "the loudest three seconds lie at the summit or in the last chord (bars 119-126)",
+   "pass": true,
+   "value": {
+    "max_lufs": -10.79,
+    "loudest_at_s": 347.5
+   }
+  },
+  {
+   "check": "the softest passage lies 12 to 20 dB under the loudest (soft, and still there on small speakers)",
+   "pass": true,
+   "value": {
+    "softest": "A",
+    "loudest": "G4",
+    "db": 17.8
+   }
+  },
+  {
+   "check": "the storm does not outweigh the landfall: its loudest passage under the summit",
+   "pass": true,
+   "value": {
+    "E1": -13.39,
+    "E2": -13.83,
+    "E3": -12.54,
+    "G4": -11.6
+   }
+  },
+  {
+   "check": "A: horns + flutes + harp lead (nothing else more than 1 dB over them; the background under them)",
+   "pass": true,
+   "value": {
+    "lead_re_master": -3.4,
+    "next": {
+     "cellos": -5.8,
+     "clarinets": -6.0,
+     "basses": -6.6
+    }
+   }
+  },
+  {
+   "check": "B: solo_cello lead (nothing else more than 1 dB over them; the background under them)",
+   "pass": true,
+   "value": {
+    "lead_re_master": -1.6,
+    "next": {
+     "harp": -7.5,
+     "violas": -9.9,
+     "cellos": -11.2
+    }
+   }
+  },
+  {
+   "check": "C1: violins1 + flutes lead (nothing else more than 1 dB over them; the background under them)",
+   "pass": true,
+   "value": {
+    "lead_re_master": -2.7,
+    "next": {
+     "violins2": -7.1,
+     "violas": -8.4,
+     "cellos": -8.5
+    }
+   }
+  },
+  {
+   "check": "C2: violins1 + oboes lead (nothing else more than 1 dB over them; the background under them)",
+   "pass": true,
+   "value": {
+    "lead_re_master": -3.2,
+    "next": {
+     "harp": -6.8,
+     "violins2": -7.5,
+     "basses": -8.0
+    }
+   }
+  },
+  {
+   "check": "C3: violins1 + violins2 + flutes + oboes + clarinets lead (nothing else more than 1 dB over them; the background under them)",
+   "pass": true,
+   "value": {
+    "lead_re_master": -1.4,
+    "next": {
+     "horns": -11.4,
+     "harp": -12.2,
+     "basses": -12.6
+    }
+   }
+  },
+  {
+   "check": "D2: flutes + clarinets lead (nothing else more than 1 dB over them; the background under them)",
+   "pass": true,
+   "value": {
+    "lead_re_master": -2.5,
+    "next": {
+     "harp": -7.9,
+     "violins2": -8.0,
+     "violas": -8.3
+    }
+   }
+  },
+  {
+   "check": "D3: violins1 + violins2 + oboes + flutes + clarinets lead (nothing else more than 1 dB over them; the background under them)",
+   "pass": true,
+   "value": {
+    "lead_re_master": -1.9,
+    "next": {
+     "horns": -9.9,
+     "trumpets": -10.5,
+     "timpani": -11.1
+    }
+   }
+  },
+  {
+   "check": "D4: trumpets + horns + flutes + oboes + clarinets lead (nothing else more than 1 dB over them; the background under them)",
+   "pass": true,
+   "value": {
+    "lead_re_master": -2.1,
+    "next": {
+     "trombones": -9.9,
+     "violins2": -10.1,
+     "violins1": -11.1
+    }
+   }
+  },
+  {
+   "check": "E1: trombones + horns lead (nothing else more than 1 dB over them; the background under them)",
+   "pass": true,
+   "value": {
+    "lead_re_master": -5.3,
+    "next": {
+     "violins2": -4.4,
+     "violins1": -4.6,
+     "trumpets": -6.3
+    }
+   }
+  },
+  {
+   "check": "E2: trumpets + horns + flutes + oboes + clarinets lead (nothing else more than 1 dB over them; the background under them)",
+   "pass": true,
+   "value": {
+    "lead_re_master": -4.2,
+    "next": {
+     "violins1": -5.0,
+     "violins2": -5.5,
+     "timpani": -7.4
+    }
+   }
+  },
+  {
+   "check": "F1: solo_violin lead (nothing else more than 1 dB over them; the background under them)",
+   "pass": true,
+   "value": {
+    "lead_re_master": -2.8,
+    "next": {
+     "choir": -5.4,
+     "basses": -7.6,
+     "cellos": -8.8
+    }
+   }
+  },
+  {
+   "check": "F2: solo_cello lead (nothing else more than 1 dB over them; the background under them)",
+   "pass": true,
+   "value": {
+    "lead_re_master": -3.4,
+    "next": {
+     "solo_violin": -4.4,
+     "choir": -6.0,
+     "violas": -9.4
+    }
+   }
+  },
+  {
+   "check": "G1: violins1 + violins2 + flutes + oboes + clarinets lead (nothing else more than 1 dB over them; the background under them)",
+   "pass": true,
+   "value": {
+    "lead_re_master": -3.2,
+    "next": {
+     "horns": -7.6,
+     "trumpets": -8.7,
+     "trombones": -9.0
+    }
+   }
+  },
+  {
+   "check": "G2: violins1 + violins2 + trumpets + flutes + oboes + clarinets lead (nothing else more than 1 dB over them; the background under them)",
+   "pass": true,
+   "value": {
+    "lead_re_master": -2.4,
+    "next": {
+     "horns": -8.3,
+     "cellos": -10.5,
+     "basses": -10.7
+    }
+   }
+  },
+  {
+   "check": "G3: horns + cellos + clarinets lead (nothing else more than 1 dB over them; the background under them)",
+   "pass": true,
+   "value": {
+    "lead_re_master": -4.9,
+    "next": {
+     "violins1": -5.9,
+     "violins2": -6.2,
+     "basses": -6.4
+    }
+   }
+  },
+  {
+   "check": "G4: violins1 + violins2 + trumpets + flutes + oboes + horns + violas + clarinets + glockenspiel lead (nothing else more than 1 dB over them; the background under them)",
+   "pass": true,
+   "value": {
+    "lead_re_master": -2.5,
+    "next": {
+     "choir": -8.5,
+     "cellos": -8.7,
+     "trombones": -9.4
+    }
+   }
+  },
+  {
+   "check": "H: solo_cello + horns + solo_violin lead (nothing else more than 1 dB over them; the background under them)",
+   "pass": true,
+   "value": {
+    "lead_re_master": -3.5,
+    "next": {
+     "cellos": -6.6,
+     "harp": -6.6,
+     "basses": -7.0
+    }
+   }
+  },
+  {
+   "check": "E3: brass, strings and woodwinds share the tutti (strings and woodwinds together within 6 dB of the brass)",
+   "pass": true,
+   "value": {
+    "brass": -16.69,
+    "strings": -18.01,
+    "woodwinds": -19.73,
+    "choir": -120.0,
+    "percussion": -20.82
+   }
+  },
+  {
+   "check": "G1: brass, strings and woodwinds share the tutti (strings and woodwinds together within 6 dB of the brass)",
+   "pass": true,
+   "value": {
+    "brass": -19.87,
+    "strings": -16.86,
+    "woodwinds": -21.29,
+    "choir": -74.45,
+    "percussion": -26.45
+   }
+  },
+  {
+   "check": "G4: brass, strings and woodwinds share the tutti (strings and woodwinds together within 6 dB of the brass)",
+   "pass": true,
+   "value": {
+    "brass": -16.82,
+    "strings": -16.08,
+    "woodwinds": -19.81,
+    "choir": -22.54,
+    "percussion": -24.6
+   }
+  },
+  {
+   "check": "G5: brass, strings and woodwinds share the tutti (strings and woodwinds together within 6 dB of the brass)",
+   "pass": true,
+   "value": {
+    "brass": -18.51,
+    "strings": -17.46,
+    "woodwinds": -23.12,
+    "choir": -23.64,
+    "percussion": -21.22
+   }
+  },
+  {
+   "check": "the spectrum is not lopsided: every octave from 60 Hz to 8 kHz within 4 dB of Beethoven 5's range",
+   "pass": true,
+   "value": 813
+  },
+  {
+   "check": "the notes that sound are the notes written: every single held note of the theme's carriers within 10 cents",
+   "pass": true,
+   "value": {
+    "solo_cello": [
+     61,
+     2.4
+    ],
+    "solo_violin": [
+     28,
+     2.2
+    ],
+    "violins1": [
+     120,
+     3.6
+    ],
+    "flutes": [
+     110,
+     2.6
+    ],
+    "oboes": [
+     99,
+     6.3
+    ],
+    "horns": [
+     89,
+     5.2
+    ],
+    "trumpets": [
+     58,
+     2.4
+    ]
+   }
+  },
+  {
+   "check": "isolated clicks in the master (the mixer's count; clicks at note onsets are attacks)",
+   "pass": true,
+   "value": {
+    "isolated": 0,
+    "at_note_onsets": 0
+   }
+  },
+  {
+   "check": "isolated clicks in the stems",
+   "pass": true,
+   "value": {
+    "strings": 0,
+    "soloists": 0,
+    "woodwinds": 0,
+    "brass": 0,
+    "percussion": 0,
+    "colour": 0,
+    "choir": 0
+   }
+  },
+  {
+   "check": "the limiter stays a safety net: at most 3 dB, over 1.5 dB for less than 1 % of the time",
+   "pass": true,
+   "value": {
+    "max_db": 1.56,
+    "over_1.5_dB_pct": 0.0
+   }
+  },
+  {
+   "check": "the last bar dies away: 4 s or more to fall 20 dB, no cut",
+   "pass": true,
+   "value": {
+    "-20 dB": 8.24,
+    "-40 dB": 9.24
+   }
+  },
+  {
+   "check": "the unit ends in silence (last 50 ms under -80 dBFS)",
+   "pass": true,
+   "value": -240.0
+  }
+ ],
+ "short_term": {
+  "max_lufs": -10.79,
+  "loudest_at_s": 347.5
+ },
+ "softest_to_loudest_db": {
+  "softest": "A",
+  "loudest": "G4",
+  "db": 17.8
+ },
+ "leads": {
+  "A": {
+   "lead": [
+    "horns",
+    "flutes",
+    "harp"
+   ],
+   "lead_lufs": -32.8,
+   "lead_re_master": -3.4,
+   "others_re_lead": {
+    "cellos": -5.8,
+    "clarinets": -6.0,
+    "basses": -6.6,
+    "violins1": -8.7,
+    "violas": -9.4,
+    "solo_cello": -10.4,
+    "violins2": -11.2,
+    "celesta": -12.1
+   }
+  },
+  "B": {
+   "lead": [
+    "solo_cello"
+   ],
+   "lead_lufs": -27.8,
+   "lead_re_master": -1.6,
+   "others_re_lead": {
+    "harp": -7.5,
+    "violas": -9.9,
+    "cellos": -11.2,
+    "violins1": -12.3,
+    "basses": -14.4,
+    "clarinets": -17.8
+   }
+  },
+  "C1": {
+   "lead": [
+    "violins1",
+    "flutes"
+   ],
+   "lead_lufs": -27.2,
+   "lead_re_master": -2.7,
+   "others_re_lead": {
+    "violins2": -7.1,
+    "violas": -8.4,
+    "cellos": -8.5,
+    "harp": -8.5,
+    "basses": -8.9,
+    "horns": -10.8,
+    "clarinets": -15.4,
+    "solo_cello": -35.2
+   }
+  },
+  "C2": {
+   "lead": [
+    "violins1",
+    "oboes"
+   ],
+   "lead_lufs": -25.6,
+   "lead_re_master": -3.2,
+   "others_re_lead": {
+    "harp": -6.8,
+    "violins2": -7.5,
+    "basses": -8.0,
+    "cellos": -9.1,
+    "horns": -9.6,
+    "bassoons": -10.0,
+    "violas": -10.7,
+    "clarinets": -13.7,
+    "flutes": -16.9,
+    "timpani": -19.2
+   }
+  },
+  "C3": {
+   "lead": [
+    "violins1",
+    "violins2",
+    "flutes",
+    "oboes",
+    "clarinets"
+   ],
+   "lead_lufs": -20.1,
+   "lead_re_master": -1.4,
+   "others_re_lead": {
+    "horns": -11.4,
+    "harp": -12.2,
+    "basses": -12.6,
+    "cellos": -13.3,
+    "violas": -13.5,
+    "bassoons": -13.5,
+    "timpani": -16.5
+   }
+  },
+  "D2": {
+   "lead": [
+    "flutes",
+    "clarinets"
+   ],
+   "lead_lufs": -27.4,
+   "lead_re_master": -2.5,
+   "others_re_lead": {
+    "harp": -7.9,
+    "violins2": -8.0,
+    "violas": -8.3,
+    "cellos": -9.2,
+    "horns": -10.4,
+    "basses": -10.9,
+    "violins1": -16.4,
+    "oboes": -17.1
+   }
+  },
+  "D3": {
+   "lead": [
+    "violins1",
+    "violins2",
+    "oboes",
+    "flutes",
+    "clarinets"
+   ],
+   "lead_lufs": -22.1,
+   "lead_re_master": -1.9,
+   "others_re_lead": {
+    "horns": -9.9,
+    "trumpets": -10.5,
+    "timpani": -11.1,
+    "harp": -11.1,
+    "basses": -11.5,
+    "violas": -12.0,
+    "cellos": -12.8,
+    "bassoons": -14.6
+   }
+  },
+  "D4": {
+   "lead": [
+    "trumpets",
+    "horns",
+    "flutes",
+    "oboes",
+    "clarinets"
+   ],
+   "lead_lufs": -17.9,
+   "lead_re_master": -2.1,
+   "others_re_lead": {
+    "trombones": -9.9,
+    "violins2": -10.1,
+    "violins1": -11.1,
+    "tuba": -11.8,
+    "timpani": -11.8,
+    "cymbals": -13.4,
+    "basses": -13.5,
+    "violas": -13.7,
+    "bass_drum": -14.1,
+    "cellos": -14.7,
+    "bassoons": -16.1,
+    "harp": -51.7
+   }
+  },
+  "E1": {
+   "lead": [
+    "trombones",
+    "horns"
+   ],
+   "lead_lufs": -18.6,
+   "lead_re_master": -5.3,
+   "others_re_lead": {
+    "violins2": -4.4,
+    "violins1": -4.6,
+    "trumpets": -6.3,
+    "clarinets": -7.8,
+    "cellos": -7.9,
+    "violas": -8.2,
+    "oboes": -8.2,
+    "timpani": -8.2,
+    "tuba": -8.8,
+    "bassoons": -9.1,
+    "flutes": -10.0,
+    "bass_drum": -10.0,
+    "basses": -10.1,
+    "cymbals": -11.0
+   }
+  },
+  "E2": {
+   "lead": [
+    "trumpets",
+    "horns",
+    "flutes",
+    "oboes",
+    "clarinets"
+   ],
+   "lead_lufs": -18.0,
+   "lead_re_master": -4.2,
+   "others_re_lead": {
+    "violins1": -5.0,
+    "violins2": -5.5,
+    "timpani": -7.4,
+    "cellos": -8.3,
+    "violas": -8.9,
+    "trombones": -9.1,
+    "tuba": -10.2,
+    "bassoons": -10.3,
+    "basses": -10.5,
+    "cymbals": -11.6,
+    "bass_drum": -12.9
+   }
+  },
+  "F1": {
+   "lead": [
+    "solo_violin"
+   ],
+   "lead_lufs": -30.4,
+   "lead_re_master": -2.8,
+   "others_re_lead": {
+    "choir": -5.4,
+    "basses": -7.6,
+    "cellos": -8.8,
+    "harp": -10.0,
+    "celesta": -10.6,
+    "violas": -11.2,
+    "solo_cello": -12.3,
+    "cymbals": -34.6
+   }
+  },
+  "F2": {
+   "lead": [
+    "solo_cello"
+   ],
+   "lead_lufs": -29.3,
+   "lead_re_master": -3.4,
+   "others_re_lead": {
+    "solo_violin": -4.4,
+    "choir": -6.0,
+    "violas": -9.4,
+    "basses": -9.6,
+    "celesta": -9.6,
+    "harp": -9.7,
+    "cellos": -11.5
+   }
+  },
+  "G1": {
+   "lead": [
+    "violins1",
+    "violins2",
+    "flutes",
+    "oboes",
+    "clarinets"
+   ],
+   "lead_lufs": -17.0,
+   "lead_re_master": -3.2,
+   "others_re_lead": {
+    "horns": -7.6,
+    "trumpets": -8.7,
+    "trombones": -9.0,
+    "basses": -9.6,
+    "cellos": -9.8,
+    "bassoons": -9.9,
+    "violas": -10.8,
+    "harp": -11.0,
+    "timpani": -12.9,
+    "tuba": -13.6,
+    "cymbals": -14.0,
+    "bass_drum": -15.8
+   }
+  },
+  "G2": {
+   "lead": [
+    "violins1",
+    "violins2",
+    "trumpets",
+    "flutes",
+    "oboes",
+    "clarinets"
+   ],
+   "lead_lufs": -16.1,
+   "lead_re_master": -2.4,
+   "others_re_lead": {
+    "horns": -8.3,
+    "cellos": -10.5,
+    "basses": -10.7,
+    "choir": -10.7,
+    "violas": -10.9,
+    "trombones": -10.9,
+    "harp": -12.1,
+    "bassoons": -12.5,
+    "timpani": -13.3,
+    "tuba": -14.2,
+    "cymbals": -19.4
+   }
+  },
+  "G3": {
+   "lead": [
+    "horns",
+    "cellos",
+    "clarinets"
+   ],
+   "lead_lufs": -21.1,
+   "lead_re_master": -4.9,
+   "others_re_lead": {
+    "violins1": -5.9,
+    "violins2": -6.2,
+    "basses": -6.4,
+    "choir": -7.0,
+    "violas": -7.4,
+    "timpani": -7.8,
+    "bassoons": -8.1,
+    "harp": -8.2,
+    "trombones": -8.3,
+    "trumpets": -11.0,
+    "tuba": -11.8,
+    "oboes": -12.1,
+    "flutes": -13.2,
+    "cymbals": -14.7
+   }
+  },
+  "G4": {
+   "lead": [
+    "violins1",
+    "violins2",
+    "trumpets",
+    "flutes",
+    "oboes",
+    "horns",
+    "violas",
+    "clarinets",
+    "glockenspiel"
+   ],
+   "lead_lufs": -14.1,
+   "lead_re_master": -2.5,
+   "others_re_lead": {
+    "choir": -8.5,
+    "cellos": -8.7,
+    "trombones": -9.4,
+    "basses": -10.0,
+    "tuba": -10.3,
+    "bassoons": -11.4,
+    "timpani": -11.7,
+    "harp": -16.6,
+    "cymbals": -18.1,
+    "bass_drum": -21.8
+   }
+  },
+  "H": {
+   "lead": [
+    "solo_cello",
+    "horns",
+    "solo_violin"
+   ],
+   "lead_lufs": -31.4,
+   "lead_re_master": -3.5,
+   "others_re_lead": {
+    "cellos": -6.6,
+    "harp": -6.6,
+    "basses": -7.0,
+    "violas": -8.1,
+    "choir": -8.3,
+    "violins1": -9.3,
+    "violins2": -10.4,
+    "celesta": -14.2,
+    "bells": -20.4,
+    "timpani": -22.3
+   }
+  }
+ },
+ "spectrum": {
+  "bands_db_re_total": {
+   "20-60": -15.0,
+   "60-120": -9.7,
+   "120-250": -9.3,
+   "250-500": -6.1,
+   "500-1000": -5.7,
+   "1000-2000": -8.4,
+   "2000-4000": -11.5,
+   "4000-8000": -18.8,
+   "8000-20000": -30.8
+  },
+  "centroid_hz": 813,
+  "reference_bands": {
+   "60-120": [
+    -11.2,
+    -7.9
+   ],
+   "120-250": [
+    -9.2,
+    -8.1
+   ],
+   "250-500": [
+    -6.7,
+    -5.9
+   ],
+   "500-1000": [
+    -5.2,
+    -4.7
+   ],
+   "1000-2000": [
+    -10.3,
+    -7.7
+   ],
+   "2000-4000": [
+    -14.3,
+    -12.6
+   ],
+   "4000-8000": [
+    -24.6,
+    -20.9
+   ]
+  }
+ },
+ "pitch_of_the_carriers": {
+  "solo_cello": {
+   "notes": 61,
+   "median_cents": 0.1,
+   "worst_cents": 2.4
+  },
+  "solo_violin": {
+   "notes": 28,
+   "median_cents": 0.2,
+   "worst_cents": 2.2
+  },
+  "violins1": {
+   "notes": 120,
+   "median_cents": -0.0,
+   "worst_cents": 3.6
+  },
+  "flutes": {
+   "notes": 110,
+   "median_cents": 0.3,
+   "worst_cents": 2.6
+  },
+  "oboes": {
+   "notes": 99,
+   "median_cents": 2.1,
+   "worst_cents": 6.3
+  },
+  "horns": {
+   "notes": 89,
+   "median_cents": -0.8,
+   "worst_cents": 5.2
+  },
+  "trumpets": {
+   "notes": 58,
+   "median_cents": 0.4,
+   "worst_cents": 2.4
+  }
+ },
+ "master": {
+  "lufs_integrated": -16.5165,
+  "true_peak_dbtp": -1.35,
+  "peak_dbfs": -1.3555,
+  "short_term_max_lufs": -10.793,
+  "momentary_max_lufs": -9.7206,
+  "end_level_dbfs": -200.0
+ },
+ "dynamics": {
+  "glue_gr_max_db": 0.9556,
+  "limiter_gr_max_db": 1.5589,
+  "limiter_time_share_pct": {
+   "gr>0.1dB": 0.6989,
+   "gr>0.5dB": 0.1122,
+   "gr>1.5dB": 0.0018,
+   "gr>3dB": 0.0
+  }
+ },
+ "tracks_lufs_integrated": {
+  "violins1": -24.0181,
+  "violins2": -24.2645,
+  "violas": -29.3928,
+  "cellos": -28.96,
+  "basses": -29.3452,
+  "solo_violin": -32.007,
+  "solo_cello": -28.9202,
+  "flutes": -29.4048,
+  "oboes": -27.4403,
+  "clarinets": -27.723,
+  "bassoons": -28.8441,
+  "horns": -24.2934,
+  "trumpets": -23.0158,
+  "trombones": -24.6007,
+  "tuba": -28.1873,
+  "timpani": -24.0106,
+  "cymbals": -24.2498,
+  "bass_drum": -25.6951,
+  "harp": -31.9648,
+  "celesta": -34.5252,
+  "glockenspiel": -30.1766,
+  "bells": -33.1974,
+  "choir": -27.0629
+ },
+ "ending": {
+  "last_bar_at_s": 389.01,
+  "its_level_lufs": -27.3,
+  "falls": {
+   "-20 dB": 8.24,
+   "-40 dB": 9.24
+  },
+  "unit_seconds": 413.67,
+  "last_50_ms_peak_dbfs": -240.0
+ },
+ "ok": true
+}

@@ -1,0 +1,114 @@
+{
+ "instrument": "piano_felt",
+ "tag": "v3",
+ "seconds": 58.165,
+ "dry": {
+  "lufs_integrated": -22.615182660073884,
+  "lufs_momentary_max": -11.95766393013868,
+  "peak_dbfs": -1.3999998569488525,
+  "true_peak_dbtp": -1.394472450236584,
+  "dc": [
+   -1.1260413289919273e-05,
+   8.511418190073376e-07
+  ],
+  "bands_db": {
+   "sub": -34.77963501326861,
+   "low": -7.771496547021915,
+   "low_mid": -1.1650192371158028,
+   "mid": -11.720482822131665,
+   "high": -60.03513825623713
+  },
+  "centroid_hz": 420.5693112189686,
+  "clicks": []
+ },
+ "wet_trim_db": 0.0,
+ "marks": [
+  [
+   0.3,
+   "scale"
+  ],
+  [
+   6.4875,
+   "staccato"
+  ],
+  [
+   12.675,
+   "chord"
+  ],
+  [
+   17.675,
+   "crescendo"
+  ],
+  [
+   24.015,
+   "leitmotif"
+  ],
+  [
+   33.015,
+   "intro pp"
+  ],
+  [
+   42.515,
+   "resolution"
+  ]
+ ],
+ "piano": {
+  "limiter_gain_reduction_db": 0.4255236744721751,
+  "notes": {
+   "36_v40": {
+    "centroid_hz": 217.3,
+    "brightness_db": -69.22,
+    "knock_db": -33.85,
+    "rise_10_50_ms": 6.5
+   },
+   "36_v96": {
+    "centroid_hz": 249.4,
+    "brightness_db": -56.97,
+    "knock_db": -25.35,
+    "rise_10_50_ms": 1.75
+   },
+   "36_v120": {
+    "centroid_hz": 266.3,
+    "brightness_db": -54.46,
+    "knock_db": -23.28,
+    "rise_10_50_ms": 2.0
+   },
+   "62_v40": {
+    "centroid_hz": 324.3,
+    "brightness_db": -54.33,
+    "knock_db": -31.51,
+    "rise_10_50_ms": 3.25
+   },
+   "62_v96": {
+    "centroid_hz": 337.9,
+    "brightness_db": -43.23,
+    "knock_db": -25.55,
+    "rise_10_50_ms": 1.75
+   },
+   "62_v120": {
+    "centroid_hz": 343.1,
+    "brightness_db": -40.95,
+    "knock_db": -24.07,
+    "rise_10_50_ms": 1.75
+   },
+   "86_v40": {
+    "centroid_hz": 1086.4,
+    "brightness_db": -51.84,
+    "knock_db": -64.91,
+    "rise_10_50_ms": 1.5
+   },
+   "86_v96": {
+    "centroid_hz": 1123.3,
+    "brightness_db": -44.69,
+    "knock_db": -49.02,
+    "rise_10_50_ms": 1.75
+   },
+   "86_v120": {
+    "centroid_hz": 1131.6,
+    "brightness_db": -42.86,
+    "knock_db": -46.99,
+    "rise_10_50_ms": 1.25
+   }
+  }
+ }
+}

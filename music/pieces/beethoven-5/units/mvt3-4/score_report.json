@@ -1,0 +1,2657 @@
+{
+ "unit": "mvt3-4",
+ "score_notes": 34408,
+ "events": 38694,
+ "length_qn": "3242",
+ "length_seconds": 887.933,
+ "lead_in_s": 0.5,
+ "errata": [
+  {
+   "note": "flutes:P2:1169:3/p1",
+   "pitch": "C#6=85",
+   "why": "IV bar 43, flute 1, second beat: the file has B sharp 5 (it sounds C natural). Oboe 1 and bassoon 1 play the same figure D - D - C sharp - G - F sharp in octaves with it, and the flute itself has C sharp 6 a bar earlier. Read as a slip for C sharp 6.",
+   "was": "B#5=84",
+   "at": "IV bar 43, pass 1 (unit bar 438) +1"
+  },
+  {
+   "note": "flutes:P2:1169:3/p2",
+   "pitch": "C#6=85",
+   "why": "IV bar 43: the same note the second time through the exposition.",
+   "was": "B#5=84",
+   "at": "IV bar 43, pass 2 (unit bar 523) +1"
+  },
+  {
+   "note": "violins1:P19:1008:1",
+   "pitch": "B3=59",
+   "why": "III bar 258, violin I, first grace note: the file has B sharp 3 and then C4, one pitch twice. In bars 259-261 the two grace notes are the note of violas and cellos and the note of violin II (C - E flat, D - F, E flat - G); here those are B3 and D4, the G major chord under the G4. Read as B3.",
+   "was": "B#3=60",
+   "at": "III bar 258 (unit bar 277)"
+  },
+  {
+   "note": "violins1:P19:1008:2",
+   "pitch": "D4=62",
+   "why": "III bar 258, violin I, second grace note: C4 in the file; violin II's D4 by the pattern of bars 259-261 (see the first grace note).",
+   "was": "C4=60",
+   "at": "III bar 258 (unit bar 277)"
+  }
+ ],
+ "time": {
+  "tempo": [
+   {
+    "at": "III bar 1 (unit bar 0)",
+    "qn": 0.0,
+    "qpm": 288.0,
+    "ramp": false,
+    "why": "Beethoven's metronome mark, as the file prints it: dotted half note = 96"
+   },
+   {
+    "at": "III bar 8 (unit bar 7)",
+    "qn": 19.0,
+    "qpm": 288.0,
+    "ramp_to_qpm": 253.44,
+    "until": "III bar 9 (unit bar 8) +2",
+    "until_qn": 24.0,
+    "why": "poco ritard"
+   },
+   {
+    "at": "III bar 9 (unit bar 8) +2",
+    "qn": 24.0,
+    "qpm": 288.0,
+    "ramp": false,
+    "why": "a tempo"
+   },
+   {
+    "at": "III bar 18 (unit bar 17)",
+    "qn": 49.0,
+    "qpm": 288.0,
+    "ramp_to_qpm": 253.44,
+    "until": "III bar 20 (unit bar 19)",
+    "until_qn": 55.0,
+    "why": "poco ritard"
+   },
+   {
+    "at": "III bar 20 (unit bar 19)",
+    "qn": 55.0,
+    "qpm": 288.0,
+    "ramp": false,
+    "why": "a tempo"
+   },
+   {
+    "at": "III bar 52 (unit bar 51)",
+    "qn": 151.0,
+    "qpm": 288.0,
+    "ramp_to_qpm": 253.44,
+    "until": "III bar 53 (unit bar 52) +2",
+    "until_qn": 156.0,
+    "why": "poco rit."
+   },
+   {
+    "at": "III bar 53 (unit bar 52) +2",
+    "qn": 156.0,
+    "qpm": 288.0,
+    "ramp": false,
+    "why": "a tempo"
+   },
+   {
+    "at": "III bar 246 (unit bar 265)",
+    "qn": 787.0,
+    "qpm": 288.0,
+    "ramp_to_qpm": 253.44,
+    "until": "III bar 247 (unit bar 266) +2",
+    "until_qn": 792.0,
+    "why": "poco ritard."
+   },
+   {
+    "at": "III bar 247 (unit bar 266) +2",
+    "qn": 792.0,
+    "qpm": 288.0,
+    "ramp": false,
+    "why": "a tempo"
+   },
+   {
+    "at": "III bar 256 (unit bar 275)",
+    "qn": 817.0,
+    "qpm": 288.0,
+    "ramp_to_qpm": 253.44,
+    "until": "III bar 258 (unit bar 277)",
+    "until_qn": 823.0,
+    "why": "poco ritard."
+   },
+   {
+    "at": "III bar 258 (unit bar 277)",
+    "qn": 823.0,
+    "qpm": 288.0,
+    "ramp": false,
+    "why": "a tempo"
+   },
+   {
+    "at": "III bar 268 (unit bar 287)",
+    "qn": 853.0,
+    "qpm": 288.0,
+    "ramp_to_qpm": 253.44,
+    "until": "III bar 269 (unit bar 288) +1",
+    "until_qn": 857.0,
+    "why": "poco ritard."
+   },
+   {
+    "at": "III bar 269 (unit bar 288) +1",
+    "qn": 857.0,
+    "qpm": 288.0,
+    "ramp": false,
+    "why": "a tempo"
+   },
+   {
+    "at": "IV bar 1 (unit bar 396)",
+    "qn": 1180.0,
+    "qpm": 168.0,
+    "ramp": false,
+    "why": "Beethoven's metronome mark: half note = 84"
+   },
+   {
+    "at": "IV bar 155 (unit bar 633)",
+    "qn": 2128.0,
+    "qpm": 288.0,
+    "ramp": false,
+    "why": "the scherzo returns inside the finale (3/4): dotted half note = 96, as the file prints it"
+   },
+   {
+    "at": "IV bar 209 (unit bar 687)",
+    "qn": 2290.0,
+    "qpm": 168.0,
+    "ramp": false,
+    "why": "the recapitulation: half note = 84"
+   },
+   {
+    "at": "IV bar 355 (unit bar 833)",
+    "qn": 2874.0,
+    "qpm": 168.0,
+    "ramp": true,
+    "why": "'sempre più Allegro': an accelerando over nine bars, straight into the Presto's tempo"
+   },
+   {
+    "at": "IV bar 364 (unit bar 842)",
+    "qn": 2910.0,
+    "qpm": 448.0,
+    "ramp": false,
+    "why": "Beethoven's metronome mark: whole note = 112"
+   }
+  ],
+  "tempo_texts": [
+   {
+    "text": "Allegro",
+    "at": "III bar 1 (unit bar 0)",
+    "scope": "global",
+    "handled_by": "interpretation entry"
+   },
+   {
+    "text": "poco ritard",
+    "at": "III bar 8 (unit bar 7)",
+    "scope": "global",
+    "handled_by": "rule: ramp to x0.88 over its dashes"
+   },
+   {
+    "text": "a tempo",
+    "at": "III bar 9 (unit bar 8) +2",
+    "scope": "global",
+    "handled_by": "rule: back to the tempo before the ritardando"
+   },
+   {
+    "text": "poco ritard",
+    "at": "III bar 18 (unit bar 17)",
+    "scope": "global",
+    "handled_by": "rule: ramp to x0.88 over its dashes"
+   },
+   {
+    "text": "a tempo",
+    "at": "III bar 20 (unit bar 19)",
+    "scope": "global",
+    "handled_by": "rule: back to the tempo before the ritardando"
+   },
+   {
+    "text": "poco rit.",
+    "at": "III bar 52 (unit bar 51)",
+    "scope": "global",
+    "handled_by": "rule: ramp to x0.88 over its dashes"
+   },
+   {
+    "text": "a tempo",
+    "at": "III bar 53 (unit bar 52) +2",
+    "scope": "global",
+    "handled_by": "rule: back to the tempo before the ritardando"
+   },
+   {
+    "text": "poco ritard.",
+    "at": "III bar 246 (unit bar 265)",
+    "scope": "global",
+    "handled_by": "rule: ramp to x0.88 over its dashes"
+   },
+   {
+    "text": "a tempo",
+    "at": "III bar 247 (unit bar 266) +2",
+    "scope": "global",
+    "handled_by": "rule: back to the tempo before the ritardando"
+   },
+   {
+    "text": "poco ritard.",
+    "at": "III bar 256 (unit bar 275)",
+    "scope": "global",
+    "handled_by": "rule: ramp to x0.88 over its dashes"
+   },
+   {
+    "text": "a tempo",
+    "at": "III bar 258 (unit bar 277)",
+    "scope": "global",
+    "handled_by": "rule: back to the tempo before the ritardando"
+   },
+   {
+    "text": "poco ritard.",
+    "at": "III bar 268 (unit bar 287)",
+    "scope": "global",
+    "handled_by": "rule: ramp to x0.88 over its dashes"
+   },
+   {
+    "text": "a tempo",
+    "at": "III bar 269 (unit bar 288) +1",
+    "scope": "global",
+    "handled_by": "rule: back to the tempo before the ritardando"
+   },
+   {
+    "text": "Allegro",
+    "at": "IV bar 1 (unit bar 396)",
+    "scope": "global",
+    "handled_by": "interpretation entry"
+   },
+   {
+    "text": "Tempo I",
+    "at": "IV bar 155 (unit bar 633)",
+    "scope": "global",
+    "handled_by": "interpretation entry"
+   },
+   {
+    "text": "Allegro",
+    "at": "IV bar 209 (unit bar 687)",
+    "scope": "global",
+    "handled_by": "interpretation entry"
+   },
+   {
+    "text": "sempre più Allegro",
+    "at": "IV bar 355 (unit bar 833)",
+    "scope": "global",
+    "handled_by": "interpretation entry"
+   },
+   {
+    "text": "Presto",
+    "at": "IV bar 364 (unit bar 842)",
+    "scope": "global",
+    "handled_by": "interpretation entry"
+   }
+  ],
+  "unhandled_tempo_texts": [],
+  "ritardandi": [
+   {
+    "text": "poco ritard",
+    "from": "III bar 8 (unit bar 7)",
+    "to": "III bar 9 (unit bar 8) +2",
+    "qn": 5.0,
+    "qpm_from": 288.0,
+    "qpm_to": 253.44
+   },
+   {
+    "text": "poco ritard",
+    "from": "III bar 18 (unit bar 17)",
+    "to": "III bar 20 (unit bar 19)",
+    "qn": 6.0,
+    "qpm_from": 288.0,
+    "qpm_to": 253.44
+   },
+   {
+    "text": "poco rit.",
+    "from": "III bar 52 (unit bar 51)",
+    "to": "III bar 53 (unit bar 52) +2",
+    "qn": 5.0,
+    "qpm_from": 288.0,
+    "qpm_to": 253.44
+   },
+   {
+    "text": "poco ritard.",
+    "from": "III bar 246 (unit bar 265)",
+    "to": "III bar 247 (unit bar 266) +2",
+    "qn": 5.0,
+    "qpm_from": 288.0,
+    "qpm_to": 253.44
+   },
+   {
+    "text": "poco ritard.",
+    "from": "III bar 256 (unit bar 275)",
+    "to": "III bar 258 (unit bar 277)",
+    "qn": 6.0,
+    "qpm_from": 288.0,
+    "qpm_to": 253.44
+   },
+   {
+    "text": "poco ritard.",
+    "from": "III bar 268 (unit bar 287)",
+    "to": "III bar 269 (unit bar 288) +1",
+    "qn": 4.0,
+    "qpm_from": 288.0,
+    "qpm_to": 253.44
+   },
+   {
+    "text": "'sempre più Allegro': an accelerando over nine bars, straight into the Presto's tempo",
+    "from": "IV bar 355 (unit bar 833)",
+    "to": "IV bar 364 (unit bar 842)",
+    "qpm_from": 168.0,
+    "qpm_to": 448.0
+   }
+  ],
+  "fermatas": [
+   {
+    "at": "III bar 9 (unit bar 8)",
+    "bar": 8,
+    "source_bar": 9,
+    "pass": null,
+    "parts": 12,
+    "held_from_qn": 22.0,
+    "end_qn": 24.0,
+    "written_qn": 2.0,
+    "factor": 3.0,
+    "pause_s": 0.3,
+    "stretched_from_qn": 22.0,
+    "stretch": 3.0,
+    "override": {
+     "why": "at dotted half = 96 a half note lasts 0.42 s; twice that is too short a hold"
+    }
+   },
+   {
+    "at": "III bar 19 (unit bar 18)",
+    "bar": 18,
+    "source_bar": 19,
+    "pass": null,
+    "parts": 10,
+    "held_from_qn": 52.0,
+    "end_qn": 55.0,
+    "written_qn": 3.0,
+    "factor": 3.0,
+    "pause_s": 0.3,
+    "stretched_from_qn": 52.0,
+    "stretch": 3.0,
+    "override": {
+     "why": "as bar 9"
+    }
+   },
+   {
+    "at": "III bar 53 (unit bar 52)",
+    "bar": 52,
+    "source_bar": 53,
+    "pass": null,
+    "parts": 10,
+    "held_from_qn": 154.0,
+    "end_qn": 156.0,
+    "written_qn": 2.0,
+    "factor": 3.0,
+    "pause_s": 0.3,
+    "stretched_from_qn": 154.0,
+    "stretch": 3.0,
+    "override": {
+     "why": "as bar 9"
+    }
+   },
+   {
+    "at": "III bar 247 (unit bar 266)",
+    "bar": 266,
+    "source_bar": 247,
+    "pass": null,
+    "parts": 8,
+    "held_from_qn": 790.0,
+    "end_qn": 792.0,
+    "written_qn": 2.0,
+    "factor": 3.0,
+    "pause_s": 0.3,
+    "stretched_from_qn": 790.0,
+    "stretch": 3.0,
+    "override": {
+     "why": "as bar 9 (the reprise)"
+    }
+   },
+   {
+    "at": "III bar 257 (unit bar 276) +2",
+    "bar": 276,
+    "source_bar": 257,
+    "pass": null,
+    "parts": 8,
+    "held_from_qn": 822.0,
+    "end_qn": 823.0,
+    "written_qn": 1.0,
+    "factor": 3.0,
+    "pause_s": 0.3,
+    "stretched_from_qn": 822.0,
+    "stretch": 3.0,
+    "override": {
+     "why": "a hold over a rest"
+    }
+   },
+   {
+    "at": "IV bar 446 (unit bar 924)",
+    "bar": 924,
+    "source_bar": 446,
+    "pass": null,
+    "parts": 17,
+    "held_from_qn": 3238.0,
+    "end_qn": 3242.0,
+    "written_qn": 4.0,
+    "factor": 5.0,
+    "pause_s": 0.0,
+    "stretched_from_qn": 3240.0,
+    "stretch": 9.0,
+    "override": {
+     "why": "the last chord: 5 x the whole note = 2.7 s"
+    }
+   }
+  ],
+  "skipped": []
+ },
+ "parts": {
+  "piccolo": {
+   "instrument": "piccolo",
+   "track": "piccolo",
+   "available": true,
+   "family": "woodwinds",
+   "score_notes": 878,
+   "substitutions": {},
+   "listed": {
+    "level_from_the_ensemble": [
+     "IV bar 270 (unit bar 748) +5/2: no dynamic at this entry after 35.5 qn of rest; its last mark gives -1.0 dB, 16 other parts play +3.0 dB"
+    ],
+    "trill": [
+     "piccolo:P1:1466:1 F5 IV bar 340 (unit bar 818): 93 notes, auxiliary +2 semitones"
+    ]
+   },
+   "errors": [],
+   "texts_not_interpreted": {
+    "dolce": 1
+   },
+   "counts": {
+    "accents": 57,
+    "events": 942,
+    "expression_curves": 21,
+    "grace_notes": 9,
+    "legato": 232,
+    "level_from_the_ensemble": 1,
+    "pizzicato": 0,
+    "shortened_for_an_early_note": 5,
+    "staccato": 171,
+    "strokes_written_out": 8,
+    "trill": 1,
+    "trills_written_out": 1
+   },
+   "dynamic_marks": 23,
+   "ramps": 4,
+   "ramp_targets": [
+    "cresc (text) IV bar 327 (unit bar 805) +3 -> IV bar 329 (unit bar 807): -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 340 (unit bar 818) -> IV bar 346 (unit bar 824): -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 353 (unit bar 831) +1/2 -> IV bar 355 (unit bar 833) +1/2: -11.0 -> -7.0 dB, one step (4 dB): no mark in that direction follows",
+    "cresc (text) IV bar 387 (unit bar 865) +2 -> IV bar 388 (unit bar 866): -11.0 -> -1.0 dB, to the next mark"
+   ],
+   "sounding_notes": 844,
+   "short_sustained_notes_raised": {
+    "events": 494,
+    "mean_db": 1.79,
+    "max_db": 2.3
+   },
+   "loud_short_strokes_played_marcato": {
+    "events": 0,
+    "of_short_strokes": 171
+   },
+   "dynamics_clamped": {
+    "events": 149,
+    "of": 942,
+    "louder_than_the_instrument": {
+     "events": 149,
+     "worst_db": 6.3
+    },
+    "softer_than_the_instrument": {
+     "events": 0,
+     "worst_db": 0.0
+    },
+    "by_accent": {
+     "marcato": 52,
+     "none": 93,
+     "sf": 4
+    },
+    "first": [
+     "piccolo:P1:1138:8/p1 IV bar 12, pass 1 (unit bar 407) +15/4 level +9.1 dB, short by +5.0 dB",
+     "piccolo:P1:1139:1/p1 IV bar 13, pass 1 (unit bar 408) level +9.6 dB, short by +5.6 dB",
+     "piccolo:P1:1139:4/p1 IV bar 13, pass 1 (unit bar 408) +7/4 level +9.7 dB, short by +5.7 dB",
+     "piccolo:P1:1139:5/p1 IV bar 13, pass 1 (unit bar 408) +2 level +8.1 dB, short by +4.1 dB",
+     "piccolo:P1:1139:7/p1 IV bar 13, pass 1 (unit bar 408) +3 level +5.4 dB, short by +1.3 dB",
+     "piccolo:P1:1139:8/p1 IV bar 13, pass 1 (unit bar 408) +15/4 level +10.3 dB, short by +6.3 dB",
+     "piccolo:P1:1140:1/p1 IV bar 14, pass 1 (unit bar 409) level +8.5 dB, short by +4.5 dB",
+     "piccolo:P1:1140:3/p1 IV bar 14, pass 1 (unit bar 409) +1 level +7.2 dB, short by +3.2 dB"
+    ]
+   },
+   "max_simultaneous": 1,
+   "polyphony": 1,
+   "pitch_range": {
+    "score": [
+     76,
+     103
+    ],
+    "events": [
+     76,
+     103
+    ],
+    "instrument": [
+     74,
+     108
+    ],
+    "instrument_is_provisional": false
+   },
+   "velocity": {
+    "min": 44.1,
+    "max": 127.0
+   },
+   "omitted": []
+  },
+  "flutes": {
+   "instrument": "flute",
+   "track": "flutes",
+   "available": true,
+   "family": "woodwinds",
+   "score_notes": 2842,
+   "substitutions": {
+    "sustain -> staccato (sounds for less than 0.14 s: the sustain samples do not speak in time)": 521
+   },
+   "listed": {},
+   "errors": [],
+   "texts_not_interpreted": {
+    "dolce": 2,
+    "dol.": 2
+   },
+   "counts": {
+    "a2_notes": 0,
+    "accents": 214,
+    "events": 2796,
+    "expression_curves": 133,
+    "grace_notes": 50,
+    "legato": 443,
+    "pizzicato": 0,
+    "shortened_for_an_early_note": 10,
+    "staccato": 984,
+    "strokes_written_out": 104
+   },
+   "dynamic_marks": 114,
+   "ramps": 19,
+   "ramp_targets": [
+    "dim (text) III bar 45 (unit bar 44) -> III bar 46 (unit bar 45): -1.0 -> -14.5 dB, to the next mark",
+    "dim (text) III bar 45 (unit bar 44) -> III bar 46 (unit bar 45): -1.0 -> -14.5 dB, to the next mark",
+    "dim (text) III bar 97 (unit bar 96) -> III bar 98 (unit bar 97): +3.0 -> -14.5 dB, to the next mark",
+    "dim (text) III bar 97 (unit bar 96) -> III bar 98 (unit bar 97): +3.0 -> -14.5 dB, to the next mark",
+    "cresc (text) III bar 123 (unit bar 122) +2 -> III bar 131 (unit bar 130) +2: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) III bar 123 (unit bar 122) +2 -> III bar 131 (unit bar 130) +2: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) III bar 373 (unit bar 392) -> IV bar 1 (unit bar 396): -11.0 -> +3.0 dB, to the next mark",
+    "cresc (text) III bar 373 (unit bar 392) -> IV bar 1 (unit bar 396): -11.0 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 107 (unit bar 585) +3 -> IV bar 108 (unit bar 586) +3: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 107 (unit bar 585) +3 -> IV bar 108 (unit bar 586) +3: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 207 (unit bar 685) -> IV bar 209 (unit bar 687): -11.0 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 267 (unit bar 745) -> IV bar 269 (unit bar 747): -14.5 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 323 (unit bar 801) +3 -> IV bar 329 (unit bar 807): -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 341 (unit bar 819) +1 -> IV bar 343 (unit bar 821) +1: -11.0 -> -7.0 dB, one step (4 dB): no mark in that direction follows",
+    "cresc (text) IV bar 343 (unit bar 821) +1 -> IV bar 346 (unit bar 824): -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 353 (unit bar 831) +1/2 -> IV bar 364 (unit bar 842): -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 354 (unit bar 832) +1/2 -> IV bar 364 (unit bar 842): -10.1 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 380 (unit bar 858) -> IV bar 388 (unit bar 866): -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 380 (unit bar 858) -> IV bar 388 (unit bar 866): -11.0 -> -1.0 dB, to the next mark"
+   ],
+   "sounding_notes": 2718,
+   "short_sustained_notes_raised": {
+    "events": 1170,
+    "mean_db": 1.58,
+    "max_db": 3.8
+   },
+   "loud_short_strokes_played_marcato": {
+    "events": 0,
+    "of_short_strokes": 984
+   },
+   "dynamics_clamped": {
+    "events": 401,
+    "of": 2796,
+    "louder_than_the_instrument": {
+     "events": 401,
+     "worst_db": 6.9
+    },
+    "softer_than_the_instrument": {
+     "events": 0,
+     "worst_db": 0.0
+    },
+    "by_accent": {
+     "sf": 35,
+     "marcato": 136,
+     "none": 230
+    },
+    "first": [
+     "flutes:P3:791:1 III bar 41 (unit bar 40) level +4.8 dB, short by +1.0 dB",
+     "flutes:P2:793:1 III bar 43 (unit bar 42) level +5.1 dB, short by +1.1 dB",
+     "flutes:P3:793:1 III bar 43 (unit bar 42) level +5.1 dB, short by +1.3 dB",
+     "flutes:P2:794:1 III bar 44 (unit bar 43) level +5.2 dB, short by +1.3 dB",
+     "flutes:P3:794:1 III bar 44 (unit bar 43) level +5.2 dB, short by +1.5 dB",
+     "flutes:P2:830:1 III bar 80 (unit bar 79) level +9.0 dB, short by +5.1 dB",
+     "flutes:P3:830:1 III bar 80 (unit bar 79) level +9.0 dB, short by +5.1 dB",
+     "flutes:P2:830:2 III bar 80 (unit bar 79) +1 level +9.3 dB, short by +5.3 dB"
+    ]
+   },
+   "max_simultaneous": 2,
+   "polyphony": 2,
+   "pitch_range": {
+    "score": [
+     67,
+     93
+    ],
+    "events": [
+     67,
+     93
+    ],
+    "instrument": [
+     60,
+     96
+    ],
+    "instrument_is_provisional": false
+   },
+   "velocity": {
+    "min": 20.0,
+    "max": 127.0
+   },
+   "omitted": []
+  },
+  "oboes": {
+   "instrument": "oboe",
+   "track": "oboes",
+   "available": true,
+   "family": "woodwinds",
+   "score_notes": 2995,
+   "substitutions": {
+    "sustain -> staccato (sounds for less than 0.14 s: the sustain samples do not speak in time)": 470
+   },
+   "listed": {},
+   "errors": [],
+   "texts_not_interpreted": {
+    "dolce": 4,
+    "dol.": 2
+   },
+   "counts": {
+    "a2_notes": 0,
+    "accents": 241,
+    "events": 2935,
+    "expression_curves": 137,
+    "grace_notes": 12,
+    "legato": 465,
+    "pizzicato": 0,
+    "shortened_for_an_early_note": 10,
+    "staccato": 949,
+    "strokes_written_out": 112
+   },
+   "dynamic_marks": 125,
+   "ramps": 24,
+   "ramp_targets": [
+    "dim (text) III bar 45 (unit bar 44) -> III bar 46 (unit bar 45): -1.0 -> -14.5 dB, to the next mark",
+    "dim (text) III bar 45 (unit bar 44) -> III bar 46 (unit bar 45): -1.0 -> -14.5 dB, to the next mark",
+    "cresc (text) III bar 68 (unit bar 67) -> III bar 72 (unit bar 71): -14.5 -> -1.0 dB, to the next mark",
+    "dim (text) III bar 97 (unit bar 96) -> III bar 98 (unit bar 97): +3.0 -> -14.5 dB, to the next mark",
+    "dim (text) III bar 97 (unit bar 96) -> III bar 98 (unit bar 97): +3.0 -> -14.5 dB, to the next mark",
+    "cresc (text) III bar 123 (unit bar 122) +2 -> III bar 131 (unit bar 130) +2: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) III bar 123 (unit bar 122) +2 -> III bar 131 (unit bar 130) +2: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) III bar 370 (unit bar 389) -> IV bar 1 (unit bar 396): -14.5 -> +3.0 dB, to the next mark",
+    "cresc (text) III bar 370 (unit bar 389) -> IV bar 1 (unit bar 396): -14.5 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 56, pass 1 (unit bar 451) -> IV bar 58, pass 1 (unit bar 453): -14.5 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 56, pass 1 (unit bar 451) -> IV bar 58, pass 1 (unit bar 453): -14.5 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 56, pass 2 (unit bar 536) -> IV bar 58, pass 2 (unit bar 538): -14.5 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 56, pass 2 (unit bar 536) -> IV bar 58, pass 2 (unit bar 538): -14.5 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 107 (unit bar 585) +3 -> IV bar 108 (unit bar 586) +3: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 107 (unit bar 585) +3 -> IV bar 108 (unit bar 586) +3: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 207 (unit bar 685) -> IV bar 209 (unit bar 687): -11.0 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 267 (unit bar 745) -> IV bar 269 (unit bar 747): -11.0 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 326 (unit bar 804) +3 -> IV bar 329 (unit bar 807): -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 341 (unit bar 819) -> IV bar 346 (unit bar 824): -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 341 (unit bar 819) -> IV bar 346 (unit bar 824): -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 353 (unit bar 831) +1/2 -> IV bar 364 (unit bar 842): -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 353 (unit bar 831) +1/2 -> IV bar 364 (unit bar 842): -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 380 (unit bar 858) -> IV bar 388 (unit bar 866): -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 380 (unit bar 858) -> IV bar 388 (unit bar 866): -11.0 -> -1.0 dB, to the next mark"
+   ],
+   "sounding_notes": 2851,
+   "short_sustained_notes_raised": {
+    "events": 1274,
+    "mean_db": 1.55,
+    "max_db": 3.8
+   },
+   "loud_short_strokes_played_marcato": {
+    "events": 0,
+    "of_short_strokes": 949
+   },
+   "dynamics_clamped": {
+    "events": 530,
+    "of": 2935,
+    "louder_than_the_instrument": {
+     "events": 530,
+     "worst_db": 6.9
+    },
+    "softer_than_the_instrument": {
+     "events": 0,
+     "worst_db": 0.0
+    },
+    "by_accent": {
+     "sf": 42,
+     "marcato": 174,
+     "none": 314
+    },
+    "first": [
+     "oboes:P4:794:1 III bar 44 (unit bar 43) level +5.3 dB, short by +1.4 dB",
+     "oboes:P5:794:1 III bar 44 (unit bar 43) level +5.3 dB, short by +1.2 dB",
+     "oboes:P4:830:1 III bar 80 (unit bar 79) level +9.7 dB, short by +6.1 dB",
+     "oboes:P5:830:1 III bar 80 (unit bar 79) level +9.7 dB, short by +5.6 dB",
+     "oboes:P4:830:2 III bar 80 (unit bar 79) +1 level +9.1 dB, short by +5.5 dB",
+     "oboes:P5:830:2 III bar 80 (unit bar 79) +1 level +9.1 dB, short by +5.1 dB",
+     "oboes:P4:830:3 III bar 80 (unit bar 79) +2 level +9.9 dB, short by +6.3 dB",
+     "oboes:P5:830:3 III bar 80 (unit bar 79) +2 level +9.9 dB, short by +5.8 dB"
+    ]
+   },
+   "max_simultaneous": 2,
+   "polyphony": 2,
+   "pitch_range": {
+    "score": [
+     60,
+     86
+    ],
+    "events": [
+     60,
+     86
+    ],
+    "instrument": [
+     58,
+     89
+    ],
+    "instrument_is_provisional": false
+   },
+   "velocity": {
+    "min": 20.9,
+    "max": 127.0
+   },
+   "omitted": []
+  },
+  "clarinets": {
+   "instrument": "clarinet",
+   "track": "clarinets",
+   "available": true,
+   "family": "woodwinds",
+   "score_notes": 2536,
+   "substitutions": {
+    "sustain -> staccato (sounds for less than 0.25 s: the sustain samples do not speak in time)": 1017
+   },
+   "listed": {
+    "level_from_the_ensemble": [
+     "III bar 70 (unit bar 69): no dynamic at this entry after 49 qn of rest; its last mark gives -11.0 dB, 7 other parts play -6.4 dB",
+     "IV bar 345 (unit bar 823) +1: no dynamic at this entry after 34 qn of rest; its last mark gives -11.0 dB, 12 other parts play -2.5 dB"
+    ]
+   },
+   "errors": [],
+   "texts_not_interpreted": {
+    "dol.": 3
+   },
+   "counts": {
+    "a2_notes": 0,
+    "accents": 226,
+    "events": 2528,
+    "expression_curves": 138,
+    "legato": 301,
+    "level_from_the_ensemble": 2,
+    "pizzicato": 0,
+    "staccato": 1253,
+    "strokes_written_out": 112
+   },
+   "dynamic_marks": 133,
+   "ramps": 19,
+   "ramp_targets": [
+    "dim (text) III bar 45 (unit bar 44) -> III bar 46 (unit bar 45): -1.0 -> -14.5 dB, to the next mark",
+    "dim (text) III bar 45 (unit bar 44) -> III bar 46 (unit bar 45): -1.0 -> -14.5 dB, to the next mark",
+    "cresc (text) III bar 70 (unit bar 69) -> III bar 72 (unit bar 71): -6.4 -> -1.0 dB, to the next mark",
+    "cresc (text) III bar 70 (unit bar 69) -> III bar 72 (unit bar 71): -6.4 -> -1.0 dB, to the next mark",
+    "dim (text) III bar 97 (unit bar 96) -> III bar 98 (unit bar 97): +3.0 -> -14.5 dB, to the next mark",
+    "dim (text) III bar 97 (unit bar 96) -> III bar 98 (unit bar 97): +3.0 -> -14.5 dB, to the next mark",
+    "cresc (text) III bar 123 (unit bar 122) +2 -> III bar 131 (unit bar 130): -14.5 -> -1.0 dB, to the next mark",
+    "cresc (text) III bar 123 (unit bar 122) +2 -> III bar 131 (unit bar 130): -14.5 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 107 (unit bar 585) +3 -> IV bar 108 (unit bar 586) +3: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 207 (unit bar 685) -> IV bar 209 (unit bar 687): -11.0 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 207 (unit bar 685) -> IV bar 209 (unit bar 687): -11.0 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 267 (unit bar 745) -> IV bar 269 (unit bar 747): -11.0 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 324 (unit bar 802) +3 -> IV bar 329 (unit bar 807): -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 345 (unit bar 823) +1 -> IV bar 346 (unit bar 824): -2.5 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 345 (unit bar 823) +1 -> IV bar 346 (unit bar 824): -2.5 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 353 (unit bar 831) +1/2 -> IV bar 364 (unit bar 842): -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 353 (unit bar 831) +1/2 -> IV bar 364 (unit bar 842): -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 380 (unit bar 858) -> IV bar 388 (unit bar 866): -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 380 (unit bar 858) -> IV bar 388 (unit bar 866): -11.0 -> -1.0 dB, to the next mark"
+   ],
+   "sounding_notes": 2444,
+   "short_sustained_notes_raised": {
+    "events": 599,
+    "mean_db": 1.33,
+    "max_db": 6.0
+   },
+   "loud_short_strokes_played_marcato": {
+    "events": 0,
+    "of_short_strokes": 1253
+   },
+   "dynamics_clamped": {
+    "events": 123,
+    "of": 2528,
+    "louder_than_the_instrument": {
+     "events": 123,
+     "worst_db": 5.1
+    },
+    "softer_than_the_instrument": {
+     "events": 0,
+     "worst_db": 0.0
+    },
+    "by_accent": {
+     "marcato": 79,
+     "sf": 44
+    },
+    "first": [
+     "clarinets:P7:830:1 III bar 80 (unit bar 79) level +8.0 dB, short by +1.4 dB",
+     "clarinets:P6:830:2 III bar 80 (unit bar 79) +1 level +8.3 dB, short by +1.0 dB",
+     "clarinets:P7:830:2 III bar 80 (unit bar 79) +1 level +8.3 dB, short by +1.7 dB",
+     "clarinets:P7:830:3 III bar 80 (unit bar 79) +2 level +7.6 dB, short by +1.0 dB",
+     "clarinets:P6:831:1 III bar 81 (unit bar 80) level +7.9 dB, short by +2.6 dB",
+     "clarinets:P7:831:1 III bar 81 (unit bar 80) level +7.9 dB, short by +1.7 dB",
+     "clarinets:P6:832:1 III bar 82 (unit bar 81) level +8.3 dB, short by +1.0 dB",
+     "clarinets:P7:832:1 III bar 82 (unit bar 81) level +8.3 dB, short by +1.7 dB"
+    ]
+   },
+   "max_simultaneous": 2,
+   "polyphony": 2,
+   "pitch_range": {
+    "score": [
+     55,
+     84
+    ],
+    "events": [
+     55,
+     84
+    ],
+    "instrument": [
+     50,
+     91
+    ],
+    "instrument_is_provisional": false
+   },
+   "velocity": {
+    "min": 21.1,
+    "max": 127.0
+   },
+   "omitted": []
+  },
+  "bassoons": {
+   "instrument": "bassoon",
+   "track": "bassoons",
+   "available": true,
+   "family": "woodwinds",
+   "score_notes": 3213,
+   "substitutions": {
+    "sustain -> staccato (sounds for less than 0.25 s: the sustain samples do not speak in time)": 1292
+   },
+   "listed": {},
+   "errors": [],
+   "texts_not_interpreted": {
+    "dol.": 5
+   },
+   "counts": {
+    "a2_notes": 0,
+    "accents": 265,
+    "events": 3154,
+    "expression_curves": 179,
+    "legato": 470,
+    "pizzicato": 0,
+    "staccato": 1597,
+    "strokes_written_out": 102
+   },
+   "dynamic_marks": 167,
+   "ramps": 23,
+   "ramp_targets": [
+    "dim (text) III bar 45 (unit bar 44) -> III bar 46 (unit bar 45): -1.0 -> -14.5 dB, to the next mark",
+    "dim (text) III bar 45 (unit bar 44) -> III bar 46 (unit bar 45): -1.0 -> -14.5 dB, to the next mark",
+    "dim (text) III bar 97 (unit bar 96) -> III bar 98 (unit bar 97): +3.0 -> -14.5 dB, to the next mark",
+    "dim (text) III bar 97 (unit bar 96) -> III bar 98 (unit bar 97): +3.0 -> -14.5 dB, to the next mark",
+    "cresc (text) III bar 123 (unit bar 122) +2 -> III bar 131 (unit bar 130): -14.5 -> -1.0 dB, to the next mark",
+    "cresc (text) III bar 123 (unit bar 122) +2 -> III bar 131 (unit bar 130): -14.5 -> -1.0 dB, to the next mark",
+    "cresc (text) III bar 369 (unit bar 388) -> IV bar 1 (unit bar 396): -14.5 -> +3.0 dB, to the next mark",
+    "cresc (text) III bar 369 (unit bar 388) -> IV bar 1 (unit bar 396): -14.5 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 56, pass 1 (unit bar 451) -> IV bar 58, pass 1 (unit bar 453): -14.5 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 56, pass 1 (unit bar 451) -> IV bar 58, pass 1 (unit bar 453): -14.5 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 56, pass 2 (unit bar 536) -> IV bar 58, pass 2 (unit bar 538): -14.5 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 56, pass 2 (unit bar 536) -> IV bar 58, pass 2 (unit bar 538): -14.5 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 107 (unit bar 585) +3 -> IV bar 108 (unit bar 586) +3: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 107 (unit bar 585) +3 -> IV bar 108 (unit bar 586) +3: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 207 (unit bar 685) -> IV bar 209 (unit bar 687): -11.0 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 267 (unit bar 745) -> IV bar 269 (unit bar 747): -11.0 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 325 (unit bar 803) +3 -> IV bar 329 (unit bar 807): -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 343 (unit bar 821) +1 -> IV bar 346 (unit bar 824): -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 343 (unit bar 821) +1 -> IV bar 346 (unit bar 824): -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 353 (unit bar 831) +1/2 -> IV bar 364 (unit bar 842): -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 353 (unit bar 831) +1/2 -> IV bar 364 (unit bar 842): -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 380 (unit bar 858) -> IV bar 388 (unit bar 866): -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 380 (unit bar 858) -> IV bar 388 (unit bar 866): -11.0 -> -1.0 dB, to the next mark"
+   ],
+   "sounding_notes": 3078,
+   "short_sustained_notes_raised": {
+    "events": 677,
+    "mean_db": 0.84,
+    "max_db": 6.0
+   },
+   "loud_short_strokes_played_marcato": {
+    "events": 0,
+    "of_short_strokes": 1597
+   },
+   "dynamics_clamped": {
+    "events": 123,
+    "of": 3154,
+    "louder_than_the_instrument": {
+     "events": 123,
+     "worst_db": 4.0
+    },
+    "softer_than_the_instrument": {
+     "events": 0,
+     "worst_db": 0.0
+    },
+    "by_accent": {
+     "marcato": 75,
+     "sf": 48
+    },
+    "first": [
+     "bassoons:P8:830:1 III bar 80 (unit bar 79) level +7.9 dB, short by +2.7 dB",
+     "bassoons:P8:830:2 III bar 80 (unit bar 79) +1 level +7.6 dB, short by +2.3 dB",
+     "bassoons:P8:830:3 III bar 80 (unit bar 79) +2 level +7.2 dB, short by +1.9 dB",
+     "bassoons:P8:831:1 III bar 81 (unit bar 80) level +7.7 dB, short by +1.5 dB",
+     "bassoons:P8:832:1 III bar 82 (unit bar 81) level +7.9 dB, short by +2.6 dB",
+     "bassoons:P8:832:2 III bar 82 (unit bar 81) +1 level +7.5 dB, short by +2.2 dB",
+     "bassoons:P8:832:3 III bar 82 (unit bar 81) +2 level +7.8 dB, short by +2.6 dB",
+     "bassoons:P8:833:1 III bar 83 (unit bar 82) level +7.7 dB, short by +1.5 dB"
+    ]
+   },
+   "max_simultaneous": 2,
+   "polyphony": 2,
+   "pitch_range": {
+    "score": [
+     36,
+     69
+    ],
+    "events": [
+     36,
+     69
+    ],
+    "instrument": [
+     34,
+     76
+    ],
+    "instrument_is_provisional": false
+   },
+   "velocity": {
+    "min": 21.9,
+    "max": 127.0
+   },
+   "omitted": []
+  },
+  "contrabassoon": {
+   "instrument": "contrabassoon",
+   "track": "contrabassoon",
+   "available": true,
+   "family": "woodwinds",
+   "score_notes": 1253,
+   "substitutions": {
+    "sustain -> staccato (sounds for less than 0.2 s: the sustain samples do not speak in time)": 630
+   },
+   "listed": {},
+   "errors": [],
+   "texts_not_interpreted": {},
+   "counts": {
+    "accents": 98,
+    "events": 1301,
+    "expression_curves": 48,
+    "legato": 77,
+    "pizzicato": 0,
+    "staccato": 820,
+    "strokes_written_out": 128
+   },
+   "dynamic_marks": 50,
+   "ramps": 5,
+   "ramp_targets": [
+    "cresc (text) IV bar 48, pass 1 (unit bar 443) +1 -> IV bar 48, pass 1 (unit bar 443) +3: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 48, pass 2 (unit bar 528) +1 -> IV bar 48, pass 2 (unit bar 528) +3: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 259 (unit bar 737) +1 -> IV bar 259 (unit bar 737) +3: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 360 (unit bar 838) -> IV bar 364 (unit bar 842): -11.0 -> -7.0 dB, one step (4 dB): no mark in that direction follows",
+    "cresc (text) IV bar 380 (unit bar 858) -> IV bar 388 (unit bar 866): -11.0 -> -1.0 dB, to the next mark"
+   ],
+   "sounding_notes": 1199,
+   "short_sustained_notes_raised": {
+    "events": 261,
+    "mean_db": 1.78,
+    "max_db": 4.75
+   },
+   "loud_short_strokes_played_marcato": {
+    "events": 0,
+    "of_short_strokes": 820
+   },
+   "dynamics_clamped": {
+    "events": 120,
+    "of": 1301,
+    "louder_than_the_instrument": {
+     "events": 120,
+     "worst_db": 7.8
+    },
+    "softer_than_the_instrument": {
+     "events": 0,
+     "worst_db": 0.0
+    },
+    "by_accent": {
+     "none": 36,
+     "marcato": 75,
+     "sf": 9
+    },
+    "first": [
+     "contrabassoon:P10:1130:2/p1 IV bar 4, pass 1 (unit bar 399) +3 level +5.5 dB, short by +1.1 dB",
+     "contrabassoon:P10:1142:2/p1 IV bar 16, pass 1 (unit bar 411) +1 level +7.0 dB, short by +3.0 dB",
+     "contrabassoon:P10:1142:4/p1 IV bar 16, pass 1 (unit bar 411) +15/4 level +7.4 dB, short by +2.4 dB",
+     "contrabassoon:P10:1143:2/p1 IV bar 17, pass 1 (unit bar 412) +3/4 level +7.7 dB, short by +2.7 dB",
+     "contrabassoon:P10:1143:3/p1 IV bar 17, pass 1 (unit bar 412) +1 level +5.7 dB, short by +1.6 dB",
+     "contrabassoon:P10:1143:4/p1 IV bar 17, pass 1 (unit bar 412) +7/4 level +6.5 dB, short by +1.4 dB",
+     "contrabassoon:P10:1143:6/p1 IV bar 17, pass 1 (unit bar 412) +11/4 level +7.3 dB, short by +2.3 dB",
+     "contrabassoon:P10:1143:8/p1 IV bar 17, pass 1 (unit bar 412) +15/4 level +7.4 dB, short by +2.5 dB"
+    ]
+   },
+   "max_simultaneous": 1,
+   "polyphony": 1,
+   "pitch_range": {
+    "score": [
+     24,
+     55
+    ],
+    "events": [
+     24,
+     55
+    ],
+    "instrument": [
+     22,
+     58
+    ],
+    "instrument_is_provisional": false
+   },
+   "velocity": {
+    "min": 36.6,
+    "max": 127.0
+   },
+   "omitted": []
+  },
+  "horns": {
+   "instrument": "horns",
+   "track": "horns",
+   "available": true,
+   "family": "brass",
+   "score_notes": 2568,
+   "substitutions": {
+    "sustain -> staccato (sounds for less than 0.14 s: the sustain samples do not speak in time)": 457
+   },
+   "listed": {},
+   "errors": [],
+   "texts_not_interpreted": {
+    "dolce": 8,
+    "dol.": 2
+   },
+   "counts": {
+    "a2_notes": 0,
+    "accents": 309,
+    "events": 2184,
+    "expression_curves": 216,
+    "legato": 72,
+    "pizzicato": 0,
+    "staccato": 501,
+    "strokes_written_out": 72,
+    "unison_merged": 248
+   },
+   "dynamic_marks": 144,
+   "ramps": 22,
+   "ramp_targets": [
+    "dim (text) III bar 45 (unit bar 44) -> III bar 46 (unit bar 45): +3.0 -> -14.5 dB, to the next mark",
+    "dim (text) III bar 45 (unit bar 44) -> III bar 46 (unit bar 45): +3.0 -> -14.5 dB, to the next mark",
+    "cresc (text) III bar 68 (unit bar 67) -> III bar 72 (unit bar 71): -14.5 -> -1.0 dB, to the next mark",
+    "cresc (text) III bar 68 (unit bar 67) -> III bar 72 (unit bar 71): -14.5 -> -1.0 dB, to the next mark",
+    "cresc (text) III bar 373 (unit bar 392) -> IV bar 1 (unit bar 396): -11.0 -> +3.0 dB, to the next mark",
+    "cresc (text) III bar 373 (unit bar 392) -> IV bar 1 (unit bar 396): -11.0 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 56, pass 1 (unit bar 451) -> IV bar 58, pass 1 (unit bar 453): -14.5 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 56, pass 1 (unit bar 451) -> IV bar 58, pass 1 (unit bar 453): -14.5 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 56, pass 2 (unit bar 536) -> IV bar 58, pass 2 (unit bar 538): -14.5 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 56, pass 2 (unit bar 536) -> IV bar 58, pass 2 (unit bar 538): -14.5 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 207 (unit bar 685) -> IV bar 209 (unit bar 687): -14.5 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 207 (unit bar 685) -> IV bar 209 (unit bar 687): -14.5 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 267 (unit bar 745) -> IV bar 269 (unit bar 747): -14.5 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 267 (unit bar 745) -> IV bar 269 (unit bar 747): -14.5 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 324 (unit bar 802) -> IV bar 329 (unit bar 807): -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 324 (unit bar 802) -> IV bar 329 (unit bar 807): -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 340 (unit bar 818) +3 -> IV bar 346 (unit bar 824): -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 340 (unit bar 818) +3 -> IV bar 346 (unit bar 824): -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 353 (unit bar 831) +1/2 -> IV bar 364 (unit bar 842): -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 353 (unit bar 831) +1/2 -> IV bar 364 (unit bar 842): -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 380 (unit bar 858) -> IV bar 388 (unit bar 866): -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 380 (unit bar 858) -> IV bar 388 (unit bar 866): -11.0 -> -1.0 dB, to the next mark"
+   ],
+   "sounding_notes": 2378,
+   "short_sustained_notes_raised": {
+    "events": 1296,
+    "mean_db": 1.0,
+    "max_db": 2.44
+   },
+   "loud_short_strokes_played_marcato": {
+    "events": 0,
+    "of_short_strokes": 501
+   },
+   "dynamics_clamped": {
+    "events": 169,
+    "of": 2184,
+    "louder_than_the_instrument": {
+     "events": 169,
+     "worst_db": 3.3
+    },
+    "softer_than_the_instrument": {
+     "events": 0,
+     "worst_db": 0.0
+    },
+    "by_accent": {
+     "sf": 15,
+     "marcato": 154
+    },
+    "first": [
+     "horns:P12:789:1 III bar 39 (unit bar 38) level +7.2 dB, short by +1.7 dB",
+     "horns:P11:791:1 III bar 41 (unit bar 40) level +8.3 dB, short by +1.9 dB",
+     "horns:P12:791:1 III bar 41 (unit bar 40) level +8.3 dB, short by +2.8 dB",
+     "horns:P11:793:1 III bar 43 (unit bar 42) level +7.5 dB, short by +1.1 dB",
+     "horns:P12:793:1 III bar 43 (unit bar 42) level +7.5 dB, short by +2.0 dB",
+     "horns:P11:794:1 III bar 44 (unit bar 43) level +7.6 dB, short by +1.2 dB",
+     "horns:P12:794:1 III bar 44 (unit bar 43) level +7.6 dB, short by +2.1 dB",
+     "horns:P11:1158:1/p1 IV bar 32, pass 1 (unit bar 427) level +7.9 dB, short by +1.6 dB"
+    ]
+   },
+   "max_simultaneous": 2,
+   "polyphony": 4,
+   "pitch_range": {
+    "score": [
+     43,
+     72
+    ],
+    "events": [
+     43,
+     72
+    ],
+    "instrument": [
+     41,
+     77
+    ],
+    "instrument_is_provisional": false
+   },
+   "velocity": {
+    "min": 25.5,
+    "max": 127.0
+   },
+   "omitted": []
+  },
+  "trumpets": {
+   "instrument": "trumpets",
+   "track": "trumpets",
+   "available": true,
+   "family": "brass",
+   "score_notes": 1980,
+   "substitutions": {},
+   "listed": {
+    "level_from_the_ensemble": [
+     "III bar 91 (unit bar 90): no dynamic at this entry after 8 qn of rest; its last mark gives -1.0 dB, 11 other parts play +3.0 dB"
+    ]
+   },
+   "errors": [],
+   "texts_not_interpreted": {},
+   "counts": {
+    "a2_notes": 0,
+    "accents": 274,
+    "events": 1775,
+    "expression_curves": 186,
+    "legato": 2,
+    "level_from_the_ensemble": 1,
+    "pizzicato": 0,
+    "staccato": 42,
+    "strokes_written_out": 56,
+    "unison_merged": 141
+   },
+   "dynamic_marks": 112,
+   "ramps": 14,
+   "ramp_targets": [
+    "dim (text) III bar 97 (unit bar 96) -> III bar 98 (unit bar 97): +3.0 -> -14.5 dB, to the next mark",
+    "dim (text) III bar 97 (unit bar 96) -> III bar 98 (unit bar 97): +3.0 -> -14.5 dB, to the next mark",
+    "cresc (text) III bar 125 (unit bar 124) +2 -> III bar 131 (unit bar 130) +2: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) III bar 125 (unit bar 124) +2 -> III bar 131 (unit bar 130) +2: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) III bar 373 (unit bar 392) -> IV bar 1 (unit bar 396): -11.0 -> +3.0 dB, to the next mark",
+    "cresc (text) III bar 373 (unit bar 392) -> IV bar 1 (unit bar 396): -11.0 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 328 (unit bar 806) -> IV bar 329 (unit bar 807): -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 328 (unit bar 806) -> IV bar 329 (unit bar 807): -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 345 (unit bar 823) +1 -> IV bar 346 (unit bar 824): -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 345 (unit bar 823) +1 -> IV bar 346 (unit bar 824): -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 360 (unit bar 838) +2 -> IV bar 364 (unit bar 842): -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 360 (unit bar 838) +2 -> IV bar 364 (unit bar 842): -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 380 (unit bar 858) -> IV bar 388 (unit bar 866): -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 380 (unit bar 858) -> IV bar 388 (unit bar 866): -11.0 -> -1.0 dB, to the next mark"
+   ],
+   "sounding_notes": 1874,
+   "short_sustained_notes_raised": {
+    "events": 1352,
+    "mean_db": 0.51,
+    "max_db": 0.89
+   },
+   "loud_short_strokes_played_marcato": {
+    "events": 3,
+    "of_short_strokes": 45
+   },
+   "dynamics_clamped": {
+    "events": 170,
+    "of": 1775,
+    "louder_than_the_instrument": {
+     "events": 170,
+     "worst_db": 5.0
+    },
+    "softer_than_the_instrument": {
+     "events": 0,
+     "worst_db": 0.0
+    },
+    "by_accent": {
+     "sf": 16,
+     "marcato": 154
+    },
+    "first": [
+     "trumpets:P13:841:1 III bar 91 (unit bar 90) level +8.2 dB, short by +3.6 dB",
+     "trumpets:P14:841:1 III bar 91 (unit bar 90) level +8.2 dB, short by +3.6 dB",
+     "trumpets:P13:843:1 III bar 93 (unit bar 92) level +7.9 dB, short by +3.2 dB",
+     "trumpets:P14:843:1 III bar 93 (unit bar 92) level +7.9 dB, short by +3.2 dB",
+     "trumpets:P13:845:1 III bar 95 (unit bar 94) level +7.1 dB, short by +2.4 dB",
+     "trumpets:P14:845:1 III bar 95 (unit bar 94) level +7.1 dB, short by +2.4 dB",
+     "trumpets:P13:846:1 III bar 96 (unit bar 95) level +7.9 dB, short by +3.2 dB",
+     "trumpets:P14:846:1 III bar 96 (unit bar 95) level +7.9 dB, short by +3.2 dB"
+    ]
+   },
+   "max_simultaneous": 2,
+   "polyphony": 3,
+   "pitch_range": {
+    "score": [
+     55,
+     79
+    ],
+    "events": [
+     55,
+     79
+    ],
+    "instrument": [
+     54,
+     86
+    ],
+    "instrument_is_provisional": false
+   },
+   "velocity": {
+    "min": 54.3,
+    "max": 127.0
+   },
+   "omitted": []
+  },
+  "alto_trombone": {
+   "instrument": "trombone_alto",
+   "track": "alto_trombone",
+   "available": true,
+   "family": "brass",
+   "score_notes": 423,
+   "substitutions": {
+    "sustain -> staccato (sounds for less than 0.2 s: the sustain samples do not speak in time)": 35
+   },
+   "listed": {},
+   "errors": [],
+   "texts_not_interpreted": {},
+   "counts": {
+    "accents": 19,
+    "events": 388,
+    "expression_curves": 18,
+    "legato": 0,
+    "pizzicato": 0,
+    "staccato": 46,
+    "strokes_written_out": 0
+   },
+   "dynamic_marks": 30,
+   "ramps": 0,
+   "ramp_targets": [],
+   "sounding_notes": 388,
+   "short_sustained_notes_raised": {
+    "events": 278,
+    "mean_db": 0.73,
+    "max_db": 1.98
+   },
+   "loud_short_strokes_played_marcato": {
+    "events": 0,
+    "of_short_strokes": 46
+   },
+   "dynamics_clamped": {
+    "events": 33,
+    "of": 388,
+    "louder_than_the_instrument": {
+     "events": 33,
+     "worst_db": 5.6
+    },
+    "softer_than_the_instrument": {
+     "events": 0,
+     "worst_db": 0.0
+    },
+    "by_accent": {
+     "none": 18,
+     "sf": 3,
+     "marcato": 12
+    },
+    "first": [
+     "alto_trombone:P15:1142:2/p1 IV bar 16, pass 1 (unit bar 411) +1 level +4.4 dB, short by +1.0 dB",
+     "alto_trombone:P15:1148:1/p1 IV bar 22, pass 1 (unit bar 417) level +4.5 dB, short by +1.1 dB",
+     "alto_trombone:P15:1154:1/p1 IV bar 28, pass 1 (unit bar 423) level +4.5 dB, short by +1.0 dB",
+     "alto_trombone:P15:1159:1/p1 IV bar 33, pass 1 (unit bar 428) level +4.6 dB, short by +1.2 dB",
+     "alto_trombone:P15:1164:1/p1 IV bar 38, pass 1 (unit bar 433) level +4.8 dB, short by +1.4 dB",
+     "alto_trombone:P15:1166:1/p1 IV bar 40, pass 1 (unit bar 435) level +4.7 dB, short by +1.3 dB",
+     "alto_trombone:P15:1139:2/p2 IV bar 13, pass 2 (unit bar 493) +2 level +4.6 dB, short by +1.2 dB",
+     "alto_trombone:P15:1140:2/p2 IV bar 14, pass 2 (unit bar 494) +1 level +4.7 dB, short by +1.2 dB"
+    ]
+   },
+   "max_simultaneous": 1,
+   "polyphony": 1,
+   "pitch_range": {
+    "score": [
+     56,
+     77
+    ],
+    "events": [
+     56,
+     77
+    ],
+    "instrument": [
+     45,
+     77
+    ],
+    "instrument_is_provisional": false
+   },
+   "velocity": {
+    "min": 48.0,
+    "max": 127.0
+   },
+   "omitted": []
+  },
+  "tenor_trombone": {
+   "instrument": "trombone_tenor",
+   "track": "tenor_trombone",
+   "available": true,
+   "family": "brass",
+   "score_notes": 424,
+   "substitutions": {
+    "sustain -> staccato (sounds for less than 0.2 s: the sustain samples do not speak in time)": 35
+   },
+   "listed": {},
+   "errors": [],
+   "texts_not_interpreted": {},
+   "counts": {
+    "accents": 19,
+    "events": 388,
+    "expression_curves": 18,
+    "legato": 0,
+    "pizzicato": 0,
+    "staccato": 46,
+    "strokes_written_out": 0
+   },
+   "dynamic_marks": 30,
+   "ramps": 0,
+   "ramp_targets": [],
+   "sounding_notes": 388,
+   "short_sustained_notes_raised": {
+    "events": 277,
+    "mean_db": 0.82,
+    "max_db": 2.11
+   },
+   "loud_short_strokes_played_marcato": {
+    "events": 0,
+    "of_short_strokes": 46
+   },
+   "dynamics_clamped": {
+    "events": 41,
+    "of": 388,
+    "louder_than_the_instrument": {
+     "events": 41,
+     "worst_db": 6.2
+    },
+    "softer_than_the_instrument": {
+     "events": 0,
+     "worst_db": 0.0
+    },
+    "by_accent": {
+     "none": 25,
+     "sf": 4,
+     "marcato": 12
+    },
+    "first": [
+     "tenor_trombone:P16:1143:2/p1 IV bar 17, pass 1 (unit bar 412) +1 level +4.6 dB, short by +1.1 dB",
+     "tenor_trombone:P16:1144:1/p1 IV bar 18, pass 1 (unit bar 413) level +4.5 dB, short by +1.1 dB",
+     "tenor_trombone:P16:1145:1/p1 IV bar 19, pass 1 (unit bar 414) level +4.9 dB, short by +1.4 dB",
+     "tenor_trombone:P16:1148:1/p1 IV bar 22, pass 1 (unit bar 417) level +4.7 dB, short by +1.2 dB",
+     "tenor_trombone:P16:1159:1/p1 IV bar 33, pass 1 (unit bar 428) level +4.7 dB, short by +1.3 dB",
+     "tenor_trombone:P16:1200:1/p1 IV bar 74, pass 1 (unit bar 469) level +4.5 dB, short by +1.1 dB",
+     "tenor_trombone:P16:1208:1/p1 IV bar 82, pass 1 (unit bar 477) level +4.5 dB, short by +1.0 dB",
+     "tenor_trombone:P16:1211:1 IV bar 85 (unit bar 480) level +4.9 dB, short by +1.4 dB"
+    ]
+   },
+   "max_simultaneous": 1,
+   "polyphony": 1,
+   "pitch_range": {
+    "score": [
+     48,
+     69
+    ],
+    "events": [
+     48,
+     69
+    ],
+    "instrument": [
+     40,
+     74
+    ],
+    "instrument_is_provisional": false
+   },
+   "velocity": {
+    "min": 50.8,
+    "max": 127.0
+   },
+   "omitted": []
+  },
+  "bass_trombone": {
+   "instrument": "trombone_bass",
+   "track": "bass_trombone",
+   "available": true,
+   "family": "brass",
+   "score_notes": 414,
+   "substitutions": {
+    "sustain -> staccato (sounds for less than 0.25 s: the sustain samples do not speak in time)": 38
+   },
+   "listed": {},
+   "errors": [],
+   "texts_not_interpreted": {},
+   "counts": {
+    "accents": 19,
+    "events": 385,
+    "expression_curves": 18,
+    "legato": 0,
+    "pizzicato": 0,
+    "staccato": 49,
+    "strokes_written_out": 0
+   },
+   "dynamic_marks": 29,
+   "ramps": 0,
+   "ramp_targets": [],
+   "sounding_notes": 385,
+   "short_sustained_notes_raised": {
+    "events": 285,
+    "mean_db": 0.84,
+    "max_db": 2.27
+   },
+   "loud_short_strokes_played_marcato": {
+    "events": 0,
+    "of_short_strokes": 49
+   },
+   "dynamics_clamped": {
+    "events": 39,
+    "of": 385,
+    "louder_than_the_instrument": {
+     "events": 39,
+     "worst_db": 5.7
+    },
+    "softer_than_the_instrument": {
+     "events": 0,
+     "worst_db": 0.0
+    },
+    "by_accent": {
+     "none": 25,
+     "sf": 2,
+     "marcato": 12
+    },
+    "first": [
+     "bass_trombone:P17:1133:2/p1 IV bar 7, pass 1 (unit bar 402) +2 level +4.5 dB, short by +1.0 dB",
+     "bass_trombone:P17:1138:3/p1 IV bar 12, pass 1 (unit bar 407) +3 level +4.6 dB, short by +1.2 dB",
+     "bass_trombone:P17:1142:2/p1 IV bar 16, pass 1 (unit bar 411) +1 level +4.6 dB, short by +1.1 dB",
+     "bass_trombone:P17:1143:1/p1 IV bar 17, pass 1 (unit bar 412) level +4.7 dB, short by +1.3 dB",
+     "bass_trombone:P17:1143:2/p1 IV bar 17, pass 1 (unit bar 412) +1 level +4.9 dB, short by +1.5 dB",
+     "bass_trombone:P17:1147:2/p1 IV bar 21, pass 1 (unit bar 416) +2 level +4.7 dB, short by +1.3 dB",
+     "bass_trombone:P17:1158:1/p1 IV bar 32, pass 1 (unit bar 427) level +4.4 dB, short by +1.0 dB",
+     "bass_trombone:P17:1210:1/p1 IV bar 84, pass 1 (unit bar 479) level +4.9 dB, short by +1.5 dB"
+    ]
+   },
+   "max_simultaneous": 1,
+   "polyphony": 1,
+   "pitch_range": {
+    "score": [
+     41,
+     60
+    ],
+    "events": [
+     41,
+     60
+    ],
+    "instrument": [
+     34,
+     67
+    ],
+    "instrument_is_provisional": false
+   },
+   "velocity": {
+    "min": 53.1,
+    "max": 127.0
+   },
+   "omitted": []
+  },
+  "timpani": {
+   "instrument": "timpani",
+   "track": "timpani",
+   "available": true,
+   "family": "percussion",
+   "score_notes": 1023,
+   "substitutions": {},
+   "listed": {
+    "level_from_the_ensemble": [
+     "III bar 88 (unit bar 87): no dynamic at this entry after 8 qn of rest; its last mark gives -1.0 dB, 11 other parts play +3.0 dB",
+     "III bar 91 (unit bar 90): no dynamic at this entry after 8 qn of rest; its last mark gives -1.0 dB, 11 other parts play +3.0 dB"
+    ]
+   },
+   "errors": [],
+   "texts_not_interpreted": {},
+   "counts": {
+    "accents": 2,
+    "events": 1512,
+    "expression_curves": 1,
+    "legato": 0,
+    "level_from_the_ensemble": 2,
+    "pizzicato": 0,
+    "staccato": 0,
+    "strokes_written_out": 576
+   },
+   "dynamic_marks": 57,
+   "ramps": 8,
+   "ramp_targets": [
+    "cresc (text) III bar 125 (unit bar 124) +2 -> III bar 131 (unit bar 130) +2: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (hairpin) III bar 369 (unit bar 388) -> III bar 370 (unit bar 389): -14.5 -> -11.0 dB, to the next mark",
+    "cresc (text) III bar 370 (unit bar 389) -> IV bar 1 (unit bar 396): -11.0 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 207 (unit bar 685) -> IV bar 209 (unit bar 687): -14.5 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 328 (unit bar 806) -> IV bar 329 (unit bar 807): -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 345 (unit bar 823) +1 -> IV bar 346 (unit bar 824): -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 360 (unit bar 838) +2 -> IV bar 364 (unit bar 842): -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 380 (unit bar 858) -> IV bar 388 (unit bar 866): -11.0 -> -1.0 dB, to the next mark"
+   ],
+   "sounding_notes": 1018,
+   "short_sustained_notes_raised": {
+    "events": 0,
+    "mean_db": 0.0,
+    "max_db": 0.0
+   },
+   "loud_short_strokes_played_marcato": {
+    "events": 0,
+    "of_short_strokes": 0
+   },
+   "dynamics_clamped": {
+    "events": 1001,
+    "of": 1512,
+    "louder_than_the_instrument": {
+     "events": 1001,
+     "worst_db": 7.5
+    },
+    "softer_than_the_instrument": {
+     "events": 0,
+     "worst_db": 0.0
+    },
+    "by_accent": {
+     "none": 999,
+     "sf": 2
+    },
+    "first": [
+     "timpani:P18:838:1 III bar 88 (unit bar 87) level +3.0 dB, short by +1.9 dB",
+     "timpani:P18:841:1 III bar 91 (unit bar 90) level +3.4 dB, short by +2.2 dB",
+     "timpani:P18:842:1 III bar 92 (unit bar 91) +2 level +3.3 dB, short by +2.2 dB",
+     "timpani:P18:844:1 III bar 94 (unit bar 93) +2 level +2.2 dB, short by +1.1 dB",
+     "timpani:P18:845:1 III bar 95 (unit bar 94) level +3.1 dB, short by +2.0 dB",
+     "timpani:P18:846:1 III bar 96 (unit bar 95) level +3.1 dB, short by +2.0 dB",
+     "timpani:P18:847:1 III bar 97 (unit bar 96) level +3.0 dB, short by +1.8 dB",
+     "timpani:P18:884:1 III bar 134 (unit bar 133) level +3.4 dB, short by +2.1 dB"
+    ]
+   },
+   "max_simultaneous": 1,
+   "polyphony": 2,
+   "pitch_range": {
+    "score": [
+     43,
+     48
+    ],
+    "events": [
+     43,
+     48
+    ],
+    "instrument": [
+     38,
+     57
+    ],
+    "instrument_is_provisional": false
+   },
+   "velocity": {
+    "min": 35.9,
+    "max": 127.0
+   },
+   "omitted": []
+  },
+  "violins1": {
+   "instrument": "violins",
+   "track": "violins1",
+   "available": true,
+   "family": "strings",
+   "score_notes": 2990,
+   "substitutions": {
+    "sustain -> staccato (sounds for less than 0.25 s: the sustain samples do not speak in time)": 1775,
+    "staccato -> sustain (outside the staccato range 55..88)": 3
+   },
+   "listed": {
+    "chord_broken": [
+     "4 notes IV bar 1 (unit bar 396) +2: [55, 64, 72, 76], the low 2 just before the beat",
+     "4 notes IV bar 2, pass 1 (unit bar 397): [55, 64, 72, 79], the low 2 just before the beat",
+     "4 notes IV bar 2, pass 1 (unit bar 397) +3: [55, 62, 71, 77], the low 2 just before the beat",
+     "4 notes IV bar 3, pass 1 (unit bar 398): [55, 64, 72, 76], the low 2 just before the beat",
+     "4 notes IV bar 6, pass 1 (unit bar 401): [60, 67, 72, 76], the low 2 just before the beat",
+     "4 notes IV bar 32, pass 1 (unit bar 427): [55, 64, 72, 76], the low 2 just before the beat",
+     "4 notes IV bar 32, pass 1 (unit bar 427) +2: [55, 64, 72, 76], the low 2 just before the beat",
+     "4 notes IV bar 33, pass 1 (unit bar 428): [55, 64, 72, 76], the low 2 just before the beat",
+     "4 notes IV bar 33, pass 1 (unit bar 428) +2: [55, 64, 72, 76], the low 2 just before the beat",
+     "4 notes IV bar 49, pass 1 (unit bar 444): [55, 62, 71, 79], the low 2 just before the beat",
+     "4 notes IV bar 49, pass 1 (unit bar 444) +2: [55, 64, 72, 79], the low 2 just before the beat",
+     "4 notes IV bar 50, pass 1 (unit bar 445): [55, 62, 71, 79], the low 2 just before the beat",
+     "4 notes IV bar 86 (unit bar 481) +2: [55, 64, 72, 76], the low 2 just before the beat",
+     "4 notes IV bar 2, pass 2 (unit bar 482): [55, 64, 72, 79], the low 2 just before the beat",
+     "4 notes IV bar 2, pass 2 (unit bar 482) +3: [55, 62, 71, 77], the low 2 just before the beat",
+     "4 notes IV bar 3, pass 2 (unit bar 483): [55, 64, 72, 76], the low 2 just before the beat",
+     "4 notes IV bar 6, pass 2 (unit bar 486): [60, 67, 72, 76], the low 2 just before the beat",
+     "4 notes IV bar 32, pass 2 (unit bar 512): [55, 64, 72, 76], the low 2 just before the beat",
+     "4 notes IV bar 32, pass 2 (unit bar 512) +2: [55, 64, 72, 76], the low 2 just before the beat",
+     "4 notes IV bar 33, pass 2 (unit bar 513): [55, 64, 72, 76], the low 2 just before the beat",
+     "4 notes IV bar 33, pass 2 (unit bar 513) +2: [55, 64, 72, 76], the low 2 just before the beat",
+     "4 notes IV bar 49, pass 2 (unit bar 529): [55, 62, 71, 79], the low 2 just before the beat",
+     "4 notes IV bar 49, pass 2 (unit bar 529) +2: [55, 64, 72, 79], the low 2 just before the beat",
+     "4 notes IV bar 50, pass 2 (unit bar 530): [55, 62, 71, 79], the low 2 just before the beat",
+     "4 notes IV bar 155 (unit bar 633): [55, 62, 71, 79], the low 2 just before the beat",
+     "4 notes IV bar 209 (unit bar 687) +2: [55, 64, 72, 76], the low 2 just before the beat",
+     "4 notes IV bar 210 (unit bar 688): [55, 64, 72, 79], the low 2 just before the beat",
+     "4 notes IV bar 210 (unit bar 688) +3: [55, 62, 71, 77], the low 2 just before the beat",
+     "4 notes IV bar 211 (unit bar 689): [55, 64, 72, 76], the low 2 just before the beat",
+     "4 notes IV bar 214 (unit bar 692): [60, 67, 72, 76], the low 2 just before the beat",
+     "4 notes IV bar 240 (unit bar 718): [55, 67, 70, 76], the low 2 just before the beat",
+     "4 notes IV bar 240 (unit bar 718) +2: [55, 67, 70, 76], the low 2 just before the beat",
+     "4 notes IV bar 241 (unit bar 719): [55, 67, 70, 76], the low 2 just before the beat",
+     "4 notes IV bar 241 (unit bar 719) +2: [55, 67, 70, 76], the low 2 just before the beat",
+     "4 notes IV bar 315 (unit bar 793): [55, 62, 71, 79], the low 2 just before the beat",
+     "4 notes IV bar 316 (unit bar 794): [55, 64, 72, 76], the low 2 just before the beat",
+     "4 notes IV bar 317 (unit bar 795): [55, 62, 71, 79], the low 2 just before the beat",
+     "4 notes IV bar 318 (unit bar 796): [55, 64, 72, 76], the low 2 just before the beat",
+     "4 notes IV bar 319 (unit bar 797): [55, 62, 71, 79], the low 2 just before the beat",
+     "4 notes IV bar 409 (unit bar 887): [55, 62, 71, 79], the low 2 just before the beat"
+    ],
+    "octave_moved": [
+     "violins1:P19:1439:1 93 -> 81 IV bar 313 (unit bar 791)",
+     "violins1:P19:1439:3 93 -> 81 IV bar 313 (unit bar 791) +1/2",
+     "violins1:P19:1439:4 93 -> 81 IV bar 313 (unit bar 791) +3/4",
+     "violins1:P19:1439:5 93 -> 81 IV bar 313 (unit bar 791) +1"
+    ]
+   },
+   "errors": [],
+   "texts_not_interpreted": {},
+   "counts": {
+    "accents": 107,
+    "chord_broken": 51,
+    "events": 3893,
+    "expression_curves": 45,
+    "grace_notes": 49,
+    "legato": 668,
+    "octave_moved": 4,
+    "pizzicato": 149,
+    "shortened_for_an_early_note": 13,
+    "staccato": 847,
+    "strokes_written_out": 1150
+   },
+   "dynamic_marks": 93,
+   "ramps": 19,
+   "ramp_targets": [
+    "dim (text) III bar 45 (unit bar 44) -> III bar 46 (unit bar 45): -1.0 -> -14.5 dB, to the next mark",
+    "cresc (text) III bar 67 (unit bar 66) -> III bar 72 (unit bar 71): -14.5 -> -1.0 dB, to the next mark",
+    "dim (text) III bar 97 (unit bar 96) -> III bar 98 (unit bar 97): +3.0 -> -14.5 dB, to the next mark",
+    "cresc (text) III bar 123 (unit bar 122) +2 -> III bar 131 (unit bar 130) +1/2: -14.5 -> -1.0 dB, to the next mark",
+    "cresc (hairpin) III bar 338 (unit bar 357) -> III bar 339 (unit bar 358): -17.0 -> -14.5 dB, to the next mark",
+    "cresc (text) III bar 369 (unit bar 388) -> IV bar 1 (unit bar 396): -14.5 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 48, pass 1 (unit bar 443) +1 -> IV bar 48, pass 1 (unit bar 443) +3: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 56, pass 1 (unit bar 451) -> IV bar 58, pass 1 (unit bar 453): -14.5 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 48, pass 2 (unit bar 528) +1 -> IV bar 48, pass 2 (unit bar 528) +3: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 56, pass 2 (unit bar 536) -> IV bar 58, pass 2 (unit bar 538): -14.5 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 107 (unit bar 585) +3 -> IV bar 108 (unit bar 586) +3: -11.0 -> -1.0 dB, to the next mark",
+    "dim (text) IV bar 156 (unit bar 634) -> IV bar 162 (unit bar 640): +3.0 -> -14.5 dB, to the next mark",
+    "cresc (text) IV bar 207 (unit bar 685) -> IV bar 209 (unit bar 687): -14.5 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 259 (unit bar 737) +1 -> IV bar 259 (unit bar 737) +3: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 267 (unit bar 745) -> IV bar 269 (unit bar 747): -14.5 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 324 (unit bar 802) +1 -> IV bar 329 (unit bar 807): -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 341 (unit bar 819) -> IV bar 346 (unit bar 824): -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 353 (unit bar 831) -> IV bar 364 (unit bar 842): -11.0 -> -7.0 dB, one step (4 dB): no mark in that direction follows",
+    "cresc (text) IV bar 380 (unit bar 858) -> IV bar 388 (unit bar 866): -11.0 -> -1.0 dB, to the next mark"
+   ],
+   "sounding_notes": 2953,
+   "short_sustained_notes_raised": {
+    "events": 746,
+    "mean_db": 4.7,
+    "max_db": 6.0
+   },
+   "loud_short_strokes_played_marcato": {
+    "events": 1267,
+    "of_short_strokes": 2108
+   },
+   "dynamics_clamped": {
+    "events": 435,
+    "of": 3893,
+    "louder_than_the_instrument": {
+     "events": 435,
+     "worst_db": 9.4
+    },
+    "softer_than_the_instrument": {
+     "events": 0,
+     "worst_db": 0.0
+    },
+    "by_accent": {
+     "sf": 40,
+     "marcato": 38,
+     "none": 356,
+     "fp": 1
+    },
+    "first": [
+     "violins1:P19:793:1 III bar 43 (unit bar 42) level +7.2 dB, short by +2.0 dB",
+     "violins1:P19:794:1 III bar 44 (unit bar 43) level +6.7 dB, short by +1.6 dB",
+     "violins1:P19:822:1 III bar 72 (unit bar 71) level +8.7 dB, short by +3.7 dB",
+     "violins1:P19:822:2 III bar 72 (unit bar 71) +1 level +8.8 dB, short by +3.8 dB",
+     "violins1:P19:822:3 III bar 72 (unit bar 71) +2 level +8.7 dB, short by +3.6 dB",
+     "violins1:P19:824:1 III bar 74 (unit bar 73) level +8.6 dB, short by +3.6 dB",
+     "violins1:P19:824:2 III bar 74 (unit bar 73) +1 level +8.7 dB, short by +3.6 dB",
+     "violins1:P19:824:3 III bar 74 (unit bar 73) +2 level +9.2 dB, short by +4.1 dB"
+    ]
+   },
+   "max_simultaneous": 3,
+   "polyphony": 3,
+   "pitch_range": {
+    "score": [
+     55,
+     93
+    ],
+    "events": [
+     55,
+     91
+    ],
+    "instrument": [
+     55,
+     91
+    ],
+    "instrument_is_provisional": false
+   },
+   "velocity": {
+    "min": 34.4,
+    "max": 127.0
+   },
+   "omitted": []
+  },
+  "violins2": {
+   "instrument": "violins",
+   "track": "violins2",
+   "available": true,
+   "family": "strings",
+   "score_notes": 2912,
+   "substitutions": {
+    "sustain -> staccato (sounds for less than 0.25 s: the sustain samples do not speak in time)": 3320
+   },
+   "listed": {
+    "chord_broken": [
+     "4 notes III bar 163 (unit bar 182): [55, 62, 71, 79], the low 2 just before the beat",
+     "4 notes IV bar 1 (unit bar 396) +2: [55, 64, 72, 76], the low 2 just before the beat",
+     "4 notes IV bar 2, pass 1 (unit bar 397): [55, 64, 72, 79], the low 2 just before the beat",
+     "4 notes IV bar 2, pass 1 (unit bar 397) +3: [55, 62, 71, 77], the low 2 just before the beat",
+     "4 notes IV bar 3, pass 1 (unit bar 398): [55, 64, 72, 76], the low 2 just before the beat",
+     "4 notes IV bar 34, pass 1 (unit bar 429): [55, 64, 72, 76], the low 2 just before the beat",
+     "4 notes IV bar 86 (unit bar 481) +2: [55, 64, 72, 76], the low 2 just before the beat",
+     "4 notes IV bar 2, pass 2 (unit bar 482): [55, 64, 72, 79], the low 2 just before the beat",
+     "4 notes IV bar 2, pass 2 (unit bar 482) +3: [55, 62, 71, 77], the low 2 just before the beat",
+     "4 notes IV bar 3, pass 2 (unit bar 483): [55, 64, 72, 76], the low 2 just before the beat",
+     "4 notes IV bar 34, pass 2 (unit bar 514): [55, 64, 72, 76], the low 2 just before the beat",
+     "4 notes IV bar 155 (unit bar 633): [55, 62, 71, 79], the low 2 just before the beat",
+     "4 notes IV bar 209 (unit bar 687) +2: [55, 64, 72, 76], the low 2 just before the beat",
+     "4 notes IV bar 210 (unit bar 688): [55, 64, 72, 79], the low 2 just before the beat",
+     "4 notes IV bar 210 (unit bar 688) +3: [55, 62, 71, 77], the low 2 just before the beat",
+     "4 notes IV bar 211 (unit bar 689): [55, 64, 72, 76], the low 2 just before the beat",
+     "4 notes IV bar 315 (unit bar 793): [55, 62, 71, 79], the low 2 just before the beat",
+     "4 notes IV bar 316 (unit bar 794): [55, 64, 72, 76], the low 2 just before the beat",
+     "4 notes IV bar 317 (unit bar 795): [55, 62, 71, 79], the low 2 just before the beat",
+     "4 notes IV bar 318 (unit bar 796): [55, 64, 72, 76], the low 2 just before the beat",
+     "4 notes IV bar 319 (unit bar 797): [55, 62, 71, 79], the low 2 just before the beat",
+     "4 notes IV bar 409 (unit bar 887): [55, 62, 71, 79], the low 2 just before the beat",
+     "4 notes IV bar 410 (unit bar 888): [55, 64, 72, 76], the low 2 just before the beat",
+     "4 notes IV bar 413 (unit bar 891): [55, 62, 71, 79], the low 2 just before the beat",
+     "4 notes IV bar 414 (unit bar 892): [55, 64, 72, 76], the low 2 just before the beat",
+     "4 notes IV bar 415 (unit bar 893): [55, 62, 71, 79], the low 2 just before the beat",
+     "4 notes IV bar 416 (unit bar 894): [55, 64, 72, 76], the low 2 just before the beat",
+     "4 notes IV bar 417 (unit bar 895): [55, 62, 71, 79], the low 2 just before the beat",
+     "4 notes IV bar 436 (unit bar 914): [60, 67, 76, 84], the low 2 just before the beat",
+     "4 notes IV bar 440 (unit bar 918): [60, 67, 76, 84], the low 2 just before the beat",
+     "4 notes IV bar 441 (unit bar 919): [60, 67, 76, 84], the low 2 just before the beat",
+     "4 notes IV bar 442 (unit bar 920): [60, 67, 76, 84], the low 2 just before the beat",
+     "4 notes IV bar 444 (unit bar 922): [60, 67, 76, 84], the low 2 just before the beat"
+    ]
+   },
+   "errors": [],
+   "texts_not_interpreted": {},
+   "counts": {
+    "accents": 125,
+    "chord_broken": 33,
+    "events": 4620,
+    "expression_curves": 46,
+    "grace_notes": 12,
+    "legato": 413,
+    "pizzicato": 26,
+    "shortened_for_an_early_note": 3,
+    "staccato": 1084,
+    "strokes_written_out": 2096
+   },
+   "dynamic_marks": 97,
+   "ramps": 17,
+   "ramp_targets": [
+    "dim (text) III bar 45 (unit bar 44) -> III bar 46 (unit bar 45): -1.0 -> -14.5 dB, to the next mark",
+    "cresc (text) III bar 67 (unit bar 66) -> III bar 72 (unit bar 71): -14.5 -> -1.0 dB, to the next mark",
+    "dim (text) III bar 97 (unit bar 96) -> III bar 98 (unit bar 97): +3.0 -> -14.5 dB, to the next mark",
+    "cresc (text) III bar 123 (unit bar 122) +2 -> III bar 131 (unit bar 130) +1/2: -14.5 -> -1.0 dB, to the next mark",
+    "cresc (text) III bar 369 (unit bar 388) -> IV bar 1 (unit bar 396): -14.5 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 48, pass 1 (unit bar 443) +1 -> IV bar 48, pass 1 (unit bar 443) +3: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 56, pass 1 (unit bar 451) -> IV bar 58, pass 1 (unit bar 453): -14.5 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 48, pass 2 (unit bar 528) +1 -> IV bar 48, pass 2 (unit bar 528) +3: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 56, pass 2 (unit bar 536) -> IV bar 58, pass 2 (unit bar 538): -14.5 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 107 (unit bar 585) +3 -> IV bar 108 (unit bar 586) +3: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 207 (unit bar 685) -> IV bar 209 (unit bar 687): -14.5 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 259 (unit bar 737) +1 -> IV bar 259 (unit bar 737) +3: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 267 (unit bar 745) -> IV bar 269 (unit bar 747): -14.5 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 326 (unit bar 804) +1 -> IV bar 329 (unit bar 807): -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 341 (unit bar 819) -> IV bar 346 (unit bar 824): -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 353 (unit bar 831) -> IV bar 364 (unit bar 842): -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 380 (unit bar 858) -> IV bar 388 (unit bar 866): -11.0 -> -1.0 dB, to the next mark"
+   ],
+   "sounding_notes": 2862,
+   "short_sustained_notes_raised": {
+    "events": 515,
+    "mean_db": 3.48,
+    "max_db": 6.0
+   },
+   "loud_short_strokes_played_marcato": {
+    "events": 2414,
+    "of_short_strokes": 3492
+   },
+   "dynamics_clamped": {
+    "events": 231,
+    "of": 4620,
+    "louder_than_the_instrument": {
+     "events": 231,
+     "worst_db": 9.9
+    },
+    "softer_than_the_instrument": {
+     "events": 0,
+     "worst_db": 0.0
+    },
+    "by_accent": {
+     "sf": 35,
+     "marcato": 56,
+     "none": 139,
+     "fp": 1
+    },
+    "first": [
+     "violins2:P20:793:1 III bar 43 (unit bar 42) level +7.8 dB, short by +2.4 dB",
+     "violins2:P20:794:1 III bar 44 (unit bar 43) level +6.8 dB, short by +1.5 dB",
+     "violins2:P20:822:1 III bar 72 (unit bar 71) level +8.5 dB, short by +3.2 dB",
+     "violins2:P20:822:2 III bar 72 (unit bar 71) +1 level +9.0 dB, short by +3.6 dB",
+     "violins2:P20:822:3 III bar 72 (unit bar 71) +2 level +8.9 dB, short by +3.5 dB",
+     "violins2:P20:824:1 III bar 74 (unit bar 73) level +8.9 dB, short by +3.6 dB",
+     "violins2:P20:824:2 III bar 74 (unit bar 73) +1 level +8.5 dB, short by +3.2 dB",
+     "violins2:P20:824:3 III bar 74 (unit bar 73) +2 level +8.7 dB, short by +3.3 dB"
+    ]
+   },
+   "max_simultaneous": 3,
+   "polyphony": 3,
+   "pitch_range": {
+    "score": [
+     55,
+     86
+    ],
+    "events": [
+     55,
+     86
+    ],
+    "instrument": [
+     55,
+     91
+    ],
+    "instrument_is_provisional": false
+   },
+   "velocity": {
+    "min": 36.7,
+    "max": 127.0
+   },
+   "omitted": []
+  },
+  "violas": {
+   "instrument": "violas",
+   "track": "violas",
+   "available": true,
+   "family": "strings",
+   "score_notes": 3330,
+   "substitutions": {
+    "sustain -> staccato (sounds for less than 0.25 s: the sustain samples do not speak in time)": 3632
+   },
+   "listed": {
+    "level_from_the_ensemble": [
+     "III bar 111 (unit bar 110): no dynamic at this entry after 38 qn of rest; its last mark gives -14.5 dB, 4 other parts play -11.0 dB"
+    ],
+    "chord_broken": [
+     "4 notes IV bar 316 (unit bar 794): [48, 55, 64, 72], the low 2 just before the beat",
+     "4 notes IV bar 318 (unit bar 796): [48, 55, 64, 72], the low 2 just before the beat",
+     "4 notes IV bar 440 (unit bar 918): [48, 55, 64, 72], the low 2 just before the beat",
+     "4 notes IV bar 441 (unit bar 919): [48, 55, 64, 72], the low 2 just before the beat",
+     "4 notes IV bar 442 (unit bar 920): [48, 55, 64, 72], the low 2 just before the beat",
+     "4 notes IV bar 444 (unit bar 922): [48, 55, 64, 72], the low 2 just before the beat"
+    ]
+   },
+   "errors": [],
+   "texts_not_interpreted": {},
+   "counts": {
+    "accents": 151,
+    "chord_broken": 6,
+    "events": 5069,
+    "expression_curves": 58,
+    "grace_notes": 108,
+    "legato": 440,
+    "level_from_the_ensemble": 1,
+    "pizzicato": 34,
+    "shortened_for_an_early_note": 3,
+    "staccato": 3797,
+    "strokes_written_out": 2184
+   },
+   "dynamic_marks": 99,
+   "ramps": 18,
+   "ramp_targets": [
+    "dim (text) III bar 45 (unit bar 44) -> III bar 46 (unit bar 45): -1.0 -> -14.5 dB, to the next mark",
+    "cresc (text) III bar 67 (unit bar 66) -> III bar 72 (unit bar 71): -14.5 -> -1.0 dB, to the next mark",
+    "dim (text) III bar 97 (unit bar 96) -> III bar 98 (unit bar 97): +3.0 -> -14.5 dB, to the next mark",
+    "cresc (text) III bar 123 (unit bar 122) +2 -> III bar 131 (unit bar 130) +1/2: -14.5 -> -1.0 dB, to the next mark",
+    "cresc (hairpin) III bar 338 (unit bar 357) -> III bar 339 (unit bar 358): -17.0 -> -14.5 dB, to the next mark",
+    "cresc (text) III bar 369 (unit bar 388) -> IV bar 1 (unit bar 396): -14.5 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 48, pass 1 (unit bar 443) +1 -> IV bar 48, pass 1 (unit bar 443) +3: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 56, pass 1 (unit bar 451) -> IV bar 58, pass 1 (unit bar 453): -14.5 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 48, pass 2 (unit bar 528) +1 -> IV bar 48, pass 2 (unit bar 528) +3: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 56, pass 2 (unit bar 536) -> IV bar 58, pass 2 (unit bar 538): -14.5 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 107 (unit bar 585) +3 -> IV bar 108 (unit bar 586) +3: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 207 (unit bar 685) -> IV bar 209 (unit bar 687): -14.5 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 259 (unit bar 737) +1 -> IV bar 259 (unit bar 737) +3: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 267 (unit bar 745) -> IV bar 269 (unit bar 747): -14.5 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 324 (unit bar 802) -> IV bar 329 (unit bar 807): -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 341 (unit bar 819) -> IV bar 346 (unit bar 824): -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 353 (unit bar 831) -> IV bar 364 (unit bar 842): -11.0 -> -7.0 dB, one step (4 dB): no mark in that direction follows",
+    "cresc (text) IV bar 380 (unit bar 858) -> IV bar 388 (unit bar 866): -11.0 -> -1.0 dB, to the next mark"
+   ],
+   "sounding_notes": 3233,
+   "short_sustained_notes_raised": {
+    "events": 580,
+    "mean_db": 2.3,
+    "max_db": 6.0
+   },
+   "loud_short_strokes_played_marcato": {
+    "events": 0,
+    "of_short_strokes": 3795
+   },
+   "dynamics_clamped": {
+    "events": 125,
+    "of": 5069,
+    "louder_than_the_instrument": {
+     "events": 125,
+     "worst_db": 8.1
+    },
+    "softer_than_the_instrument": {
+     "events": 0,
+     "worst_db": 0.0
+    },
+    "by_accent": {
+     "marcato": 55,
+     "none": 38,
+     "sf": 32
+    },
+    "first": [
+     "violas:P21:822:1 III bar 72 (unit bar 71) level +7.2 dB, short by +2.1 dB",
+     "violas:P21:822:2 III bar 72 (unit bar 71) +1 level +7.4 dB, short by +2.3 dB",
+     "violas:P21:822:3 III bar 72 (unit bar 71) +2 level +7.0 dB, short by +2.0 dB",
+     "violas:P21:824:1 III bar 74 (unit bar 73) level +7.1 dB, short by +1.8 dB",
+     "violas:P21:824:2 III bar 74 (unit bar 73) +1 level +7.0 dB, short by +1.7 dB",
+     "violas:P21:824:3 III bar 74 (unit bar 73) +2 level +7.7 dB, short by +2.4 dB",
+     "violas:P21:826:1 III bar 76 (unit bar 75) level +7.6 dB, short by +2.6 dB",
+     "violas:P21:826:3 III bar 76 (unit bar 75) +1 level +7.1 dB, short by +2.0 dB"
+    ]
+   },
+   "max_simultaneous": 3,
+   "polyphony": 3,
+   "pitch_range": {
+    "score": [
+     48,
+     79
+    ],
+    "events": [
+     48,
+     79
+    ],
+    "instrument": [
+     48,
+     88
+    ],
+    "instrument_is_provisional": false
+   },
+   "velocity": {
+    "min": 27.7,
+    "max": 127.0
+   },
+   "omitted": []
+  },
+  "cellos": {
+   "instrument": "cellos",
+   "track": "cellos",
+   "available": true,
+   "family": "strings",
+   "score_notes": 2611,
+   "substitutions": {
+    "sustain -> staccato (sounds for less than 0.25 s: the sustain samples do not speak in time)": 1368
+   },
+   "listed": {},
+   "errors": [],
+   "texts_not_interpreted": {},
+   "counts": {
+    "accents": 129,
+    "events": 2711,
+    "expression_curves": 61,
+    "legato": 386,
+    "pizzicato": 167,
+    "staccato": 1610,
+    "strokes_written_out": 224
+   },
+   "dynamic_marks": 103,
+   "ramps": 21,
+   "ramp_targets": [
+    "dim (text) III bar 45 (unit bar 44) -> III bar 46 (unit bar 45): -1.0 -> -14.5 dB, to the next mark",
+    "cresc (text) III bar 67 (unit bar 66) -> III bar 72 (unit bar 71): -14.5 -> -1.0 dB, to the next mark",
+    "dim (text) III bar 97 (unit bar 96) -> III bar 98 (unit bar 97): +3.0 -> -14.5 dB, to the next mark",
+    "dim (hairpin) III bar 106 (unit bar 105) -> III bar 106 (unit bar 105) +2: -1.0 -> -11.0 dB, to the next mark",
+    "dim (hairpin) III bar 110 (unit bar 109) -> III bar 110 (unit bar 109) +2: -1.0 -> -11.0 dB, to the next mark",
+    "cresc (text) III bar 123 (unit bar 122) +2 -> III bar 131 (unit bar 130): -14.5 -> -1.0 dB, to the next mark",
+    "dim (text) III bar 202 (unit bar 221) +2 -> III bar 204 (unit bar 223): -1.0 -> -11.0 dB, to the next mark",
+    "cresc (hairpin) III bar 338 (unit bar 357) -> III bar 339 (unit bar 358): -17.0 -> -14.5 dB, to the next mark",
+    "cresc (text) III bar 369 (unit bar 388) -> IV bar 1 (unit bar 396): -14.5 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 48, pass 1 (unit bar 443) +1 -> IV bar 48, pass 1 (unit bar 443) +3: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 56, pass 1 (unit bar 451) -> IV bar 58, pass 1 (unit bar 453): -14.5 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 48, pass 2 (unit bar 528) +1 -> IV bar 48, pass 2 (unit bar 528) +3: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 56, pass 2 (unit bar 536) -> IV bar 58, pass 2 (unit bar 538): -14.5 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 107 (unit bar 585) +3 -> IV bar 108 (unit bar 586) +3: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 207 (unit bar 685) -> IV bar 209 (unit bar 687): -14.5 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 259 (unit bar 737) +1 -> IV bar 259 (unit bar 737) +3: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 267 (unit bar 745) -> IV bar 269 (unit bar 747): -14.5 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 326 (unit bar 804) -> IV bar 329 (unit bar 807): -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 341 (unit bar 819) -> IV bar 346 (unit bar 824): -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 353 (unit bar 831) -> IV bar 364 (unit bar 842): -11.0 -> -7.0 dB, one step (4 dB): no mark in that direction follows",
+    "cresc (text) IV bar 380 (unit bar 858) -> IV bar 388 (unit bar 866): -11.0 -> -1.0 dB, to the next mark"
+   ],
+   "sounding_notes": 2532,
+   "short_sustained_notes_raised": {
+    "events": 463,
+    "mean_db": 2.89,
+    "max_db": 6.0
+   },
+   "loud_short_strokes_played_marcato": {
+    "events": 0,
+    "of_short_strokes": 1610
+   },
+   "dynamics_clamped": {
+    "events": 162,
+    "of": 2711,
+    "louder_than_the_instrument": {
+     "events": 101,
+     "worst_db": 5.5
+    },
+    "softer_than_the_instrument": {
+     "events": 61,
+     "worst_db": -2.3
+    },
+    "by_accent": {
+     "sf": 26,
+     "marcato": 71,
+     "none": 65
+    },
+    "first": [
+     "cellos:P22:793:1 III bar 43 (unit bar 42) level +6.7 dB, short by +1.6 dB",
+     "cellos:P22:836:2 III bar 86 (unit bar 85) +2 level +8.0 dB, short by +4.2 dB",
+     "cellos:P22:840:2 III bar 90 (unit bar 89) +2 level +7.3 dB, short by +3.6 dB",
+     "cellos:P22:841:1 III bar 91 (unit bar 90) level +7.9 dB, short by +2.8 dB",
+     "cellos:P22:843:1 III bar 93 (unit bar 92) level +8.7 dB, short by +3.5 dB",
+     "cellos:P22:845:1 III bar 95 (unit bar 94) level +10.2 dB, short by +5.1 dB",
+     "cellos:P22:846:1 III bar 96 (unit bar 95) level +10.4 dB, short by +5.3 dB",
+     "cellos:P22:855:2 III bar 105 (unit bar 104) +2 level -14.4 dB, short by -1.1 dB"
+    ]
+   },
+   "max_simultaneous": 2,
+   "polyphony": 3,
+   "pitch_range": {
+    "score": [
+     36,
+     69
+    ],
+    "events": [
+     36,
+     69
+    ],
+    "instrument": [
+     36,
+     79
+    ],
+    "instrument_is_provisional": false
+   },
+   "velocity": {
+    "min": 20.0,
+    "max": 127.0
+   },
+   "omitted": []
+  },
+  "basses": {
+   "instrument": "basses",
+   "track": "basses",
+   "available": true,
+   "family": "strings",
+   "score_notes": 2016,
+   "substitutions": {
+    "sustain -> staccato (sounds for less than 0.25 s: the sustain samples do not speak in time)": 951
+   },
+   "listed": {
+    "level_from_the_ensemble": [
+     "III bar 105 (unit bar 104) +2: no dynamic at this entry after 13 qn of rest; its last mark gives -14.5 dB, 8 other parts play -11.0 dB"
+    ],
+    "octave_moved": [
+     "basses:P23:790:2 27 -> 39 III bar 40 (unit bar 39) +2",
+     "basses:P23:792:2 27 -> 39 III bar 42 (unit bar 41) +2",
+     "basses:P23:793:2 27 -> 39 III bar 43 (unit bar 42) +2",
+     "basses:P23:794:2 27 -> 39 III bar 44 (unit bar 43) +2",
+     "basses:P23:1134:4/p1 26 -> 38 IV bar 8, pass 1 (unit bar 403) +3/2",
+     "basses:P23:1134:5/p1 24 -> 36 IV bar 8, pass 1 (unit bar 403) +2",
+     "basses:P23:1136:4/p1 26 -> 38 IV bar 10, pass 1 (unit bar 405) +3/2",
+     "basses:P23:1136:5/p1 24 -> 36 IV bar 10, pass 1 (unit bar 405) +2",
+     "basses:P23:1138:4/p1 26 -> 38 IV bar 12, pass 1 (unit bar 407) +3/2",
+     "basses:P23:1138:5/p1 24 -> 36 IV bar 12, pass 1 (unit bar 407) +2",
+     "basses:P23:1206:2/p1 24 -> 36 IV bar 80, pass 1 (unit bar 475) +1/2",
+     "basses:P23:1134:4/p2 26 -> 38 IV bar 8, pass 2 (unit bar 488) +3/2",
+     "basses:P23:1134:5/p2 24 -> 36 IV bar 8, pass 2 (unit bar 488) +2",
+     "basses:P23:1136:4/p2 26 -> 38 IV bar 10, pass 2 (unit bar 490) +3/2",
+     "basses:P23:1136:5/p2 24 -> 36 IV bar 10, pass 2 (unit bar 490) +2",
+     "basses:P23:1138:4/p2 26 -> 38 IV bar 12, pass 2 (unit bar 492) +3/2",
+     "basses:P23:1138:5/p2 24 -> 36 IV bar 12, pass 2 (unit bar 492) +2",
+     "basses:P23:1206:2/p2 24 -> 36 IV bar 80, pass 2 (unit bar 560) +1/2",
+     "basses:P23:1342:4 26 -> 38 IV bar 216 (unit bar 694) +3/2",
+     "basses:P23:1342:5 24 -> 36 IV bar 216 (unit bar 694) +2",
+     "basses:P23:1344:4 26 -> 38 IV bar 218 (unit bar 696) +3/2",
+     "basses:P23:1344:5 24 -> 36 IV bar 218 (unit bar 696) +2",
+     "basses:P23:1346:4 26 -> 38 IV bar 220 (unit bar 698) +3/2",
+     "basses:P23:1346:5 24 -> 36 IV bar 220 (unit bar 698) +2",
+     "basses:P23:1366:1 24 -> 36 IV bar 240 (unit bar 718)",
+     "basses:P23:1366:3 24 -> 36 IV bar 240 (unit bar 718) +5/2",
+     "basses:P23:1559:2 24 -> 36 IV bar 433 (unit bar 911) +1"
+    ]
+   },
+   "errors": [],
+   "texts_not_interpreted": {},
+   "counts": {
+    "accents": 107,
+    "events": 2113,
+    "expression_curves": 43,
+    "legato": 183,
+    "level_from_the_ensemble": 1,
+    "octave_moved": 27,
+    "pizzicato": 360,
+    "staccato": 1143,
+    "strokes_written_out": 230
+   },
+   "dynamic_marks": 82,
+   "ramps": 18,
+   "ramp_targets": [
+    "dim (text) III bar 45 (unit bar 44) -> III bar 46 (unit bar 45): -1.0 -> -14.5 dB, to the next mark",
+    "cresc (text) III bar 67 (unit bar 66) -> III bar 72 (unit bar 71): -14.5 -> -1.0 dB, to the next mark",
+    "dim (text) III bar 97 (unit bar 96) -> III bar 98 (unit bar 97): +3.0 -> -14.5 dB, to the next mark",
+    "cresc (text) III bar 129 (unit bar 128) -> III bar 131 (unit bar 130): -14.5 -> -1.0 dB, to the next mark",
+    "dim (text) III bar 202 (unit bar 221) +2 -> III bar 204 (unit bar 223): -1.0 -> -11.0 dB, to the next mark",
+    "cresc (hairpin) III bar 338 (unit bar 357) -> III bar 339 (unit bar 358): -17.0 -> -14.5 dB, to the next mark",
+    "cresc (text) III bar 369 (unit bar 388) -> IV bar 1 (unit bar 396): -14.5 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 48, pass 1 (unit bar 443) +1 -> IV bar 48, pass 1 (unit bar 443) +3: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 56, pass 1 (unit bar 451) -> IV bar 58, pass 1 (unit bar 453): -14.5 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 48, pass 2 (unit bar 528) +1 -> IV bar 48, pass 2 (unit bar 528) +3: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 56, pass 2 (unit bar 536) -> IV bar 58, pass 2 (unit bar 538): -14.5 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 207 (unit bar 685) -> IV bar 209 (unit bar 687): -14.5 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 259 (unit bar 737) +1 -> IV bar 259 (unit bar 737) +3: -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 267 (unit bar 745) -> IV bar 269 (unit bar 747): -14.5 -> +3.0 dB, to the next mark",
+    "cresc (text) IV bar 328 (unit bar 806) -> IV bar 329 (unit bar 807): -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 343 (unit bar 821) -> IV bar 346 (unit bar 824): -11.0 -> -1.0 dB, to the next mark",
+    "cresc (text) IV bar 353 (unit bar 831) -> IV bar 364 (unit bar 842): -11.0 -> -7.0 dB, one step (4 dB): no mark in that direction follows",
+    "cresc (text) IV bar 380 (unit bar 858) -> IV bar 388 (unit bar 866): -11.0 -> -1.0 dB, to the next mark"
+   ],
+   "sounding_notes": 1929,
+   "short_sustained_notes_raised": {
+    "events": 343,
+    "mean_db": 2.5,
+    "max_db": 6.0
+   },
+   "loud_short_strokes_played_marcato": {
+    "events": 0,
+    "of_short_strokes": 1143
+   },
+   "dynamics_clamped": {
+    "events": 162,
+    "of": 2113,
+    "louder_than_the_instrument": {
+     "events": 82,
+     "worst_db": 5.6
+    },
+    "softer_than_the_instrument": {
+     "events": 80,
+     "worst_db": -3.9
+    },
+    "by_accent": {
+     "sf": 13,
+     "none": 98,
+     "marcato": 51
+    },
+    "first": [
+     "basses:P23:841:1 III bar 91 (unit bar 90) level +7.9 dB, short by +1.5 dB",
+     "basses:P23:843:1 III bar 93 (unit bar 92) level +8.1 dB, short by +1.7 dB",
+     "basses:P23:845:1 III bar 95 (unit bar 94) level +10.7 dB, short by +4.3 dB",
+     "basses:P23:846:1 III bar 96 (unit bar 95) level +11.1 dB, short by +4.7 dB",
+     "basses:P23:879:1 III bar 129 (unit bar 128) level -15.0 dB, short by -3.9 dB",
+     "basses:P23:988:2 III bar 238 (unit bar 257) +2 level -14.9 dB, short by -3.3 dB",
+     "basses:P23:992:2 III bar 242 (unit bar 261) +2 level -15.1 dB, short by -1.9 dB",
+     "basses:P23:1076:1 III bar 326 (unit bar 345) level -14.9 dB, short by -3.9 dB"
+    ]
+   },
+   "max_simultaneous": 1,
+   "polyphony": 2,
+   "pitch_range": {
+    "score": [
+     24,
+     56
+    ],
+    "events": [
+     28,
+     56
+    ],
+    "instrument": [
+     28,
+     60
+    ],
+    "instrument_is_provisional": false
+   },
+   "velocity": {
+    "min": 20.0,
+    "max": 127.0
+   },
+   "omitted": []
+  }
+ },
+ "playability_errors": 0,
+ "checks": {
+  "events_vs_score": {
+   "sounding_notes": 33074,
+   "matched": 33074,
+   "of_which_merged_unisons": 389,
+   "omitted_on_purpose": 0,
+   "unaccounted": 0,
+   "ok": true,
+   "problems": [],
+   "parts": {
+    "piccolo": {
+     "sounding_notes": 844,
+     "matched": 844
+    },
+    "flutes": {
+     "sounding_notes": 2718,
+     "matched": 2718
+    },
+    "oboes": {
+     "sounding_notes": 2851,
+     "matched": 2851
+    },
+    "clarinets": {
+     "sounding_notes": 2444,
+     "matched": 2444
+    },
+    "bassoons": {
+     "sounding_notes": 3078,
+     "matched": 3078
+    },
+    "contrabassoon": {
+     "sounding_notes": 1199,
+     "matched": 1199
+    },
+    "horns": {
+     "sounding_notes": 2378,
+     "matched": 2378
+    },
+    "trumpets": {
+     "sounding_notes": 1874,
+     "matched": 1874
+    },
+    "alto_trombone": {
+     "sounding_notes": 388,
+     "matched": 388
+    },
+    "tenor_trombone": {
+     "sounding_notes": 388,
+     "matched": 388
+    },
+    "bass_trombone": {
+     "sounding_notes": 385,
+     "matched": 385
+    },
+    "timpani": {
+     "sounding_notes": 1018,
+     "matched": 1018
+    },
+    "violins1": {
+     "sounding_notes": 2953,
+     "matched": 2953
+    },
+    "violins2": {
+     "sounding_notes": 2862,
+     "matched": 2862
+    },
+    "violas": {
+     "sounding_notes": 3233,
+     "matched": 3233
+    },
+    "cellos": {
+     "sounding_notes": 2532,
+     "matched": 2532
+    },
+    "basses": {
+     "sounding_notes": 1929,
+     "matched": 1929
+    }
+   }
+  },
+  "tempo": {
+   "tolerance": 0.02,
+   "marks": [
+    {
+     "at": "III bar 1 (unit bar 0)",
+     "mark_qpm": 288.0,
+     "measured_qpm": 287.544,
+     "error": -0.00158,
+     "measured_over_qn": 18.0,
+     "stretches": 1,
+     "worst_stretch": {
+      "from_qn": 0.0,
+      "span_qn": 18.0,
+      "qpm": 287.544,
+      "error": -0.00158
+     },
+     "ok": true
+    },
+    {
+     "at": "III bar 9 (unit bar 8) +2",
+     "mark_qpm": 288.0,
+     "measured_qpm": 287.702,
+     "error": -0.00104,
+     "measured_over_qn": 24.0,
+     "stretches": 1,
+     "worst_stretch": {
+      "from_qn": 24.0,
+      "span_qn": 24.0,
+      "qpm": 287.702,
+      "error": -0.00104
+     },
+     "ok": true
+    },
+    {
+     "at": "III bar 20 (unit bar 19)",
+     "mark_qpm": 288.0,
+     "measured_qpm": 288.053,
+     "error": 0.00019,
+     "measured_over_qn": 95.0,
+     "stretches": 1,
+     "worst_stretch": {
+      "from_qn": 55.0,
+      "span_qn": 95.0,
+      "qpm": 288.053,
+      "error": 0.00019
+     },
+     "ok": true
+    },
+    {
+     "at": "III bar 53 (unit bar 52) +2",
+     "mark_qpm": 288.0,
+     "measured_qpm": 288.0,
+     "error": 0.0,
+     "measured_over_qn": 630.0,
+     "stretches": 1,
+     "worst_stretch": {
+      "from_qn": 156.0,
+      "span_qn": 630.0,
+      "qpm": 288.0,
+      "error": 0.0
+     },
+     "ok": true
+    },
+    {
+     "at": "III bar 247 (unit bar 266) +2",
+     "mark_qpm": 288.0,
+     "measured_qpm": 288.139,
+     "error": 0.00048,
+     "measured_over_qn": 24.0,
+     "stretches": 1,
+     "worst_stretch": {
+      "from_qn": 792.0,
+      "span_qn": 24.0,
+      "qpm": 288.139,
+      "error": 0.00048
+     },
+     "ok": true
+    },
+    {
+     "at": "III bar 258 (unit bar 277)",
+     "mark_qpm": 288.0,
+     "measured_qpm": 287.878,
+     "error": -0.00042,
+     "measured_over_qn": 27.0,
+     "stretches": 1,
+     "worst_stretch": {
+      "from_qn": 823.0,
+      "span_qn": 27.0,
+      "qpm": 287.878,
+      "error": -0.00042
+     },
+     "ok": true
+    },
+    {
+     "at": "III bar 269 (unit bar 288) +1",
+     "mark_qpm": 288.0,
+     "measured_qpm": 287.995,
+     "error": -2e-05,
+     "measured_over_qn": 320.5,
+     "stretches": 1,
+     "worst_stretch": {
+      "from_qn": 859.0,
+      "span_qn": 320.5,
+      "qpm": 287.995,
+      "error": -2e-05
+     },
+     "ok": true
+    },
+    {
+     "at": "IV bar 1 (unit bar 396)",
+     "mark_qpm": 168.0,
+     "measured_qpm": 168.0,
+     "error": 0.0,
+     "measured_over_qn": 947.75,
+     "stretches": 1,
+     "worst_stretch": {
+      "from_qn": 1180.0,
+      "span_qn": 947.75,
+      "qpm": 168.0,
+      "error": 0.0
+     },
+     "ok": true
+    },
+    {
+     "at": "IV bar 155 (unit bar 633)",
+     "mark_qpm": 288.0,
+     "measured_qpm": 287.992,
+     "error": -3e-05,
+     "measured_over_qn": 161.5,
+     "stretches": 1,
+     "worst_stretch": {
+      "from_qn": 2128.0,
+      "span_qn": 161.5,
+      "qpm": 287.992,
+      "error": -3e-05
+     },
+     "ok": true
+    },
+    {
+     "at": "IV bar 209 (unit bar 687)",
+     "mark_qpm": 168.0,
+     "measured_qpm": 168.0,
+     "error": -0.0,
+     "measured_over_qn": 583.5,
+     "stretches": 1,
+     "worst_stretch": {
+      "from_qn": 2290.0,
+      "span_qn": 583.5,
+      "qpm": 168.0,
+      "error": -0.0
+     },
+     "ok": true
+    },
+    {
+     "at": "IV bar 364 (unit bar 842)",
+     "mark_qpm": 448.0,
+     "measured_qpm": 447.996,
+     "error": -1e-05,
+     "measured_over_qn": 328.0,
+     "stretches": 1,
+     "worst_stretch": {
+      "from_qn": 2910.0,
+      "span_qn": 328.0,
+      "qpm": 447.996,
+      "error": -1e-05
+     },
+     "ok": true
+    }
+   ],
+   "worst_error": 0.00158,
+   "ok": true
+  },
+  "fermatas": {
+   "fermatas": [
+    {
+     "at": "III bar 9 (unit bar 8)",
+     "written_qn": 2.0,
+     "factor": 3.0,
+     "expected_hold_s": 1.3835,
+     "expected_pause_s": 0.3,
+     "held_notes": 10,
+     "measured_hold_s": 1.3835,
+     "hold_error_s": 0.0,
+     "measured_gap_s": 0.2862,
+     "ok": true
+    },
+    {
+     "at": "III bar 19 (unit bar 18)",
+     "written_qn": 3.0,
+     "factor": 3.0,
+     "expected_hold_s": 2.0617,
+     "expected_pause_s": 0.3,
+     "held_notes": 10,
+     "measured_hold_s": 2.0617,
+     "hold_error_s": -0.0,
+     "measured_gap_s": 0.2921,
+     "ok": true
+    },
+    {
+     "at": "III bar 53 (unit bar 52)",
+     "written_qn": 2.0,
+     "factor": 3.0,
+     "expected_hold_s": 1.3835,
+     "expected_pause_s": 0.3,
+     "held_notes": 11,
+     "measured_hold_s": 1.3835,
+     "hold_error_s": 0.0,
+     "measured_gap_s": 0.2895,
+     "ok": true
+    },
+    {
+     "at": "III bar 247 (unit bar 266)",
+     "written_qn": 2.0,
+     "factor": 3.0,
+     "expected_hold_s": 1.3835,
+     "expected_pause_s": 0.3,
+     "held_notes": 8,
+     "measured_hold_s": 1.3835,
+     "hold_error_s": 0.0,
+     "measured_gap_s": 0.2993,
+     "ok": true
+    },
+    {
+     "at": "III bar 257 (unit bar 276) +2",
+     "written_qn": 1.0,
+     "factor": 3.0,
+     "expected_hold_s": 0.7025,
+     "expected_pause_s": 0.3,
+     "held_notes": 0,
+     "silent": true,
+     "measured_from": "III bar 257 (unit bar 276)",
+     "measured_to": "III bar 258 (unit bar 277)",
+     "expected_span_s": 1.4556,
+     "measured_span_s": 1.4559,
+     "hold_error_s": 0.0004,
+     "ok": true
+    },
+    {
+     "at": "IV bar 446 (unit bar 924)",
+     "written_qn": 4.0,
+     "factor": 5.0,
+     "expected_hold_s": 2.6786,
+     "expected_pause_s": 0.0,
+     "held_notes": 18,
+     "measured_hold_s": 2.6786,
+     "hold_error_s": -0.0,
+     "measured_gap_s": null,
+     "ok": true
+    }
+   ],
+   "count": 6,
+   "ok": true,
+   "worst_hold_error_s": 0.0004
+  }
+ },
+ "events_sha256": "da8808bc6155532c68459d1b85e17bb86ed596abeaed8047fc33125392ae8eee",
+ "ok": true
+}

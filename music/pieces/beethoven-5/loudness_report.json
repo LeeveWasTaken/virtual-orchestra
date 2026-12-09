@@ -1,0 +1,2709 @@
+{
+ "about": "integrated loudness of rendered excerpts with a steady marked dynamic, per part",
+ "events_sha256": {
+  "mvt1": "675d568cb7f0900e7033022a1e01623ee43cb014c5f9c10eaf0f41804ebd8997",
+  "mvt2": "3acf19b62f48a7fc202e4a3ff6f2d1e072cfba4258913569ddd285c5ad71ebb5"
+ },
+ "excerpts": 167,
+ "min_spearman": 0.8,
+ "min_span_db": 8.0,
+ "spearman_all_parts": 0.902,
+ "parts": {
+  "basses": {
+   "excerpts": 15,
+   "marks": 4,
+   "span_db": 17.5,
+   "spearman": 0.892,
+   "mean_lufs_by_mark": {
+    "pp": -34.07,
+    "p": -34.62,
+    "f": -22.8,
+    "ff": -18.45
+   },
+   "means_rise_with_the_marks": false,
+   "judged_by": "spearman",
+   "ok": true
+  },
+  "bassoons": {
+   "excerpts": 17,
+   "marks": 5,
+   "span_db": 17.5,
+   "spearman": 0.975,
+   "mean_lufs_by_mark": {
+    "pp": -33.29,
+    "p": -28.52,
+    "mp": -26.67,
+    "f": -18.55,
+    "ff": -15.02
+   },
+   "means_rise_with_the_marks": true,
+   "judged_by": "spearman",
+   "ok": true
+  },
+  "cellos": {
+   "excerpts": 15,
+   "marks": 4,
+   "span_db": 17.5,
+   "spearman": 0.93,
+   "mean_lufs_by_mark": {
+    "pp": -36.37,
+    "p": -33.42,
+    "f": -22.31,
+    "ff": -18.65
+   },
+   "means_rise_with_the_marks": true,
+   "judged_by": "spearman",
+   "ok": true
+  },
+  "clarinets": {
+   "excerpts": 16,
+   "marks": 4,
+   "span_db": 17.5,
+   "spearman": 0.922,
+   "mean_lufs_by_mark": {
+    "pp": -32.69,
+    "p": -31.2,
+    "f": -19.43,
+    "ff": -16.24
+   },
+   "means_rise_with_the_marks": true,
+   "judged_by": "spearman",
+   "ok": true
+  },
+  "flutes": {
+   "excerpts": 16,
+   "marks": 4,
+   "span_db": 17.5,
+   "spearman": 0.934,
+   "mean_lufs_by_mark": {
+    "pp": -36.55,
+    "p": -32.16,
+    "f": -19.04,
+    "ff": -16.84
+   },
+   "means_rise_with_the_marks": true,
+   "judged_by": "spearman",
+   "ok": true
+  },
+  "horns": {
+   "excerpts": 11,
+   "marks": 4,
+   "span_db": 17.5,
+   "spearman": 0.951,
+   "mean_lufs_by_mark": {
+    "pp": -37.27,
+    "p": -31.64,
+    "f": -23.29,
+    "ff": -19.34
+   },
+   "means_rise_with_the_marks": true,
+   "judged_by": "spearman",
+   "ok": true
+  },
+  "oboes": {
+   "excerpts": 16,
+   "marks": 5,
+   "span_db": 17.5,
+   "spearman": 0.976,
+   "mean_lufs_by_mark": {
+    "pp": -37.01,
+    "p": -32.08,
+    "mf": -24.89,
+    "f": -19.13,
+    "ff": -15.76
+   },
+   "means_rise_with_the_marks": true,
+   "judged_by": "spearman",
+   "ok": true
+  },
+  "timpani": {
+   "excerpts": 8,
+   "marks": 2,
+   "span_db": 4.0,
+   "spearman": 0.546,
+   "mean_lufs_by_mark": {
+    "f": -19.71,
+    "ff": -17.73
+   },
+   "means_rise_with_the_marks": true,
+   "judged_by": "means",
+   "ok": true
+  },
+  "trumpets": {
+   "excerpts": 8,
+   "marks": 2,
+   "span_db": 4.0,
+   "spearman": 0.873,
+   "mean_lufs_by_mark": {
+    "f": -24.69,
+    "ff": -20.55
+   },
+   "means_rise_with_the_marks": true,
+   "judged_by": "means",
+   "ok": true
+  },
+  "violas": {
+   "excerpts": 15,
+   "marks": 4,
+   "span_db": 17.5,
+   "spearman": 0.925,
+   "mean_lufs_by_mark": {
+    "pp": -35.97,
+    "p": -32.19,
+    "f": -19.84,
+    "ff": -17.84
+   },
+   "means_rise_with_the_marks": true,
+   "judged_by": "spearman",
+   "ok": true
+  },
+  "violins1": {
+   "excerpts": 14,
+   "marks": 4,
+   "span_db": 17.5,
+   "spearman": 0.965,
+   "mean_lufs_by_mark": {
+    "pp": -38.24,
+    "p": -33.13,
+    "f": -21.52,
+    "ff": -17.61
+   },
+   "means_rise_with_the_marks": true,
+   "judged_by": "spearman",
+   "ok": true
+  },
+  "violins2": {
+   "excerpts": 16,
+   "marks": 4,
+   "span_db": 17.5,
+   "spearman": 0.861,
+   "mean_lufs_by_mark": {
+    "pp": -37.39,
+    "p": -33.19,
+    "f": -19.07,
+    "ff": -17.73
+   },
+   "means_rise_with_the_marks": true,
+   "judged_by": "spearman",
+   "ok": true
+  }
+ },
+ "balance_by_mark": {
+  "pp": {
+   "target_lufs_held_note": -34.5,
+   "parts": 10,
+   "mean_lufs": -35.89,
+   "spread_db": 5.55,
+   "by_part": {
+    "basses": -34.07,
+    "bassoons": -33.29,
+    "cellos": -36.37,
+    "clarinets": -32.69,
+    "flutes": -36.55,
+    "horns": -37.27,
+    "oboes": -37.01,
+    "violas": -35.97,
+    "violins1": -38.24,
+    "violins2": -37.39
+   }
+  },
+  "p": {
+   "target_lufs_held_note": -31.0,
+   "parts": 10,
+   "mean_lufs": -32.21,
+   "spread_db": 6.1,
+   "by_part": {
+    "basses": -34.62,
+    "bassoons": -28.52,
+    "cellos": -33.42,
+    "clarinets": -31.2,
+    "flutes": -32.16,
+    "horns": -31.64,
+    "oboes": -32.08,
+    "violas": -32.19,
+    "violins1": -33.13,
+    "violins2": -33.19
+   }
+  },
+  "mp": {
+   "target_lufs_held_note": -28.0,
+   "parts": 1,
+   "mean_lufs": -26.67,
+   "spread_db": 0.0,
+   "by_part": {
+    "bassoons": -26.67
+   }
+  },
+  "mf": {
+   "target_lufs_held_note": -25.0,
+   "parts": 1,
+   "mean_lufs": -24.89,
+   "spread_db": 0.0,
+   "by_part": {
+    "oboes": -24.89
+   }
+  },
+  "f": {
+   "target_lufs_held_note": -21.0,
+   "parts": 12,
+   "mean_lufs": -20.78,
+   "spread_db": 6.14,
+   "by_part": {
+    "basses": -22.8,
+    "bassoons": -18.55,
+    "cellos": -22.31,
+    "clarinets": -19.43,
+    "flutes": -19.04,
+    "horns": -23.29,
+    "oboes": -19.13,
+    "timpani": -19.71,
+    "trumpets": -24.69,
+    "violas": -19.84,
+    "violins1": -21.52,
+    "violins2": -19.07
+   }
+  },
+  "ff": {
+   "target_lufs_held_note": -17.0,
+   "parts": 12,
+   "mean_lufs": -17.65,
+   "spread_db": 5.53,
+   "by_part": {
+    "basses": -18.45,
+    "bassoons": -15.02,
+    "cellos": -18.65,
+    "clarinets": -16.24,
+    "flutes": -16.84,
+    "horns": -19.34,
+    "oboes": -15.76,
+    "timpani": -17.73,
+    "trumpets": -20.55,
+    "violas": -17.84,
+    "violins1": -17.61,
+    "violins2": -17.73
+   }
+  }
+ },
+ "ok": true,
+ "rows": [
+  {
+   "unit": "mvt1",
+   "part": "basses",
+   "mark": "ff",
+   "level_db": 3.0,
+   "bar": 1,
+   "events": 8,
+   "articulations": [
+    "staccato",
+    "sustain"
+   ],
+   "lufs": -18.45,
+   "lufs_momentary_max": -15.09,
+   "seconds": 6.62
+  },
+  {
+   "unit": "mvt1",
+   "part": "basses",
+   "mark": "p",
+   "level_db": -11.0,
+   "bar": 69,
+   "events": 8,
+   "articulations": [
+    "staccato"
+   ],
+   "lufs": -34.65,
+   "lufs_momentary_max": -32.09,
+   "seconds": 4.29
+  },
+  {
+   "unit": "mvt1",
+   "part": "basses",
+   "mark": "f",
+   "level_db": -1.0,
+   "bar": 171,
+   "events": 4,
+   "articulations": [
+    "staccato",
+    "sustain"
+   ],
+   "lufs": -23.18,
+   "lufs_momentary_max": -20.77,
+   "seconds": 3.5
+  },
+  {
+   "unit": "mvt1",
+   "part": "basses",
+   "mark": "p",
+   "level_db": -11.0,
+   "bar": 281,
+   "events": 9,
+   "articulations": [
+    "pizzicato",
+    "staccato",
+    "sustain"
+   ],
+   "lufs": -32.78,
+   "lufs_momentary_max": -29.45,
+   "seconds": 4.16
+  },
+  {
+   "unit": "mvt1",
+   "part": "basses",
+   "mark": "pp",
+   "level_db": -14.5,
+   "bar": 346,
+   "events": 3,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -31.92,
+   "lufs_momentary_max": -29.45,
+   "seconds": 4.12
+  },
+  {
+   "unit": "mvt1",
+   "part": "basses",
+   "mark": "f",
+   "level_db": -1.0,
+   "bar": 415,
+   "events": 4,
+   "articulations": [
+    "staccato",
+    "sustain"
+   ],
+   "lufs": -23.43,
+   "lufs_momentary_max": -22.05,
+   "seconds": 3.51
+  },
+  {
+   "unit": "mvt1",
+   "part": "basses",
+   "mark": "ff",
+   "level_db": 3.0,
+   "bar": 618,
+   "events": 11,
+   "articulations": [
+    "staccato"
+   ],
+   "lufs": -18.44,
+   "lufs_momentary_max": -16.08,
+   "seconds": 4.43
+  },
+  {
+   "unit": "mvt2",
+   "part": "basses",
+   "mark": "p",
+   "level_db": -11.0,
+   "bar": 1,
+   "events": 2,
+   "articulations": [
+    "pizzicato"
+   ],
+   "lufs": -39.48,
+   "lufs_momentary_max": -35.72,
+   "seconds": 4.65
+  },
+  {
+   "unit": "mvt2",
+   "part": "basses",
+   "mark": "ff",
+   "level_db": 3.0,
+   "bar": 29,
+   "events": 2,
+   "articulations": [
+    "staccato",
+    "sustain"
+   ],
+   "lufs": -19.6,
+   "lufs_momentary_max": -17.12,
+   "seconds": 3.68
+  },
+  {
+   "unit": "mvt2",
+   "part": "basses",
+   "mark": "pp",
+   "level_db": -14.5,
+   "bar": 105,
+   "events": 3,
+   "articulations": [
+    "pizzicato"
+   ],
+   "lufs": -37.19,
+   "lufs_momentary_max": -35.08,
+   "seconds": 3.36
+  },
+  {
+   "unit": "mvt2",
+   "part": "basses",
+   "mark": "f",
+   "level_db": -1.0,
+   "bar": 116,
+   "events": 18,
+   "articulations": [
+    "legato",
+    "sustain"
+   ],
+   "lufs": -22.02,
+   "lufs_momentary_max": -18.69,
+   "seconds": 4.33
+  },
+  {
+   "unit": "mvt2",
+   "part": "basses",
+   "mark": "ff",
+   "level_db": 3.0,
+   "bar": 194,
+   "events": 12,
+   "articulations": [
+    "staccato"
+   ],
+   "lufs": -17.33,
+   "lufs_momentary_max": -14.67,
+   "seconds": 3.33
+  },
+  {
+   "unit": "mvt2",
+   "part": "basses",
+   "mark": "p",
+   "level_db": -11.0,
+   "bar": 202,
+   "events": 4,
+   "articulations": [
+    "legato",
+    "sustain"
+   ],
+   "lufs": -31.55,
+   "lufs_momentary_max": -29.63,
+   "seconds": 4.59
+  },
+  {
+   "unit": "mvt2",
+   "part": "basses",
+   "mark": "pp",
+   "level_db": -14.5,
+   "bar": 230,
+   "events": 3,
+   "articulations": [
+    "staccato",
+    "sustain"
+   ],
+   "lufs": -33.09,
+   "lufs_momentary_max": -31.34,
+   "seconds": 5.2
+  },
+  {
+   "unit": "mvt2",
+   "part": "basses",
+   "mark": "f",
+   "level_db": -1.0,
+   "bar": 239,
+   "events": 14,
+   "articulations": [
+    "staccato"
+   ],
+   "lufs": -22.57,
+   "lufs_momentary_max": -21.22,
+   "seconds": 4.42
+  },
+  {
+   "unit": "mvt1",
+   "part": "bassoons",
+   "mark": "p",
+   "level_db": -11.0,
+   "bar": 7,
+   "events": 4,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -28.2,
+   "lufs_momentary_max": -25.9,
+   "seconds": 5.42
+  },
+  {
+   "unit": "mvt1",
+   "part": "bassoons",
+   "mark": "ff",
+   "level_db": 3.0,
+   "bar": 22,
+   "events": 8,
+   "articulations": [
+    "staccato",
+    "sustain"
+   ],
+   "lufs": -14.12,
+   "lufs_momentary_max": -10.84,
+   "seconds": 3.18
+  },
+  {
+   "unit": "mvt1",
+   "part": "bassoons",
+   "mark": "mp",
+   "level_db": -9.21,
+   "bar": 36,
+   "events": 2,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -26.67,
+   "lufs_momentary_max": -25.05,
+   "seconds": 1.83
+  },
+  {
+   "unit": "mvt1",
+   "part": "bassoons",
+   "mark": "f",
+   "level_db": -1.0,
+   "bar": 172,
+   "events": 2,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -18.53,
+   "lufs_momentary_max": -17.4,
+   "seconds": 2.92
+  },
+  {
+   "unit": "mvt1",
+   "part": "bassoons",
+   "mark": "pp",
+   "level_db": -14.5,
+   "bar": 347,
+   "events": 4,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -32.67,
+   "lufs_momentary_max": -29.56,
+   "seconds": 2.7
+  },
+  {
+   "unit": "mvt1",
+   "part": "bassoons",
+   "mark": "pp",
+   "level_db": -14.5,
+   "bar": 357,
+   "events": 6,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -34.09,
+   "lufs_momentary_max": -30.59,
+   "seconds": 3.8
+  },
+  {
+   "unit": "mvt1",
+   "part": "bassoons",
+   "mark": "f",
+   "level_db": -1.0,
+   "bar": 554,
+   "events": 10,
+   "articulations": [
+    "staccato",
+    "sustain"
+   ],
+   "lufs": -18.54,
+   "lufs_momentary_max": -15.96,
+   "seconds": 3.45
+  },
+  {
+   "unit": "mvt1",
+   "part": "bassoons",
+   "mark": "ff",
+   "level_db": 3.0,
+   "bar": 604,
+   "events": 4,
+   "articulations": [
+    "staccato",
+    "sustain"
+   ],
+   "lufs": -15.16,
+   "lufs_momentary_max": -14.39,
+   "seconds": 3.46
+  },
+  {
+   "unit": "mvt1",
+   "part": "bassoons",
+   "mark": "p",
+   "level_db": -11.0,
+   "bar": 623,
+   "events": 8,
+   "articulations": [
+    "staccato"
+   ],
+   "lufs": -28.31,
+   "lufs_momentary_max": -25.78,
+   "seconds": 2.73
+  },
+  {
+   "unit": "mvt2",
+   "part": "bassoons",
+   "mark": "p",
+   "level_db": -11.0,
+   "bar": 12,
+   "events": 4,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -28.72,
+   "lufs_momentary_max": -26.62,
+   "seconds": 4.89
+  },
+  {
+   "unit": "mvt2",
+   "part": "bassoons",
+   "mark": "ff",
+   "level_db": 3.0,
+   "bar": 30,
+   "events": 8,
+   "articulations": [
+    "legato",
+    "staccato",
+    "sustain"
+   ],
+   "lufs": -16.4,
+   "lufs_momentary_max": -13.57,
+   "seconds": 3.15
+  },
+  {
+   "unit": "mvt2",
+   "part": "bassoons",
+   "mark": "pp",
+   "level_db": -14.5,
+   "bar": 88,
+   "events": 2,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -33.28,
+   "lufs_momentary_max": -32.04,
+   "seconds": 8.92
+  },
+  {
+   "unit": "mvt2",
+   "part": "bassoons",
+   "mark": "f",
+   "level_db": -1.0,
+   "bar": 114,
+   "events": 20,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -20.04,
+   "lufs_momentary_max": -18.92,
+   "seconds": 4.32
+  },
+  {
+   "unit": "mvt2",
+   "part": "bassoons",
+   "mark": "ff",
+   "level_db": 3.0,
+   "bar": 193,
+   "events": 16,
+   "articulations": [
+    "legato",
+    "staccato",
+    "sustain"
+   ],
+   "lufs": -14.39,
+   "lufs_momentary_max": -11.21,
+   "seconds": 4.18
+  },
+  {
+   "unit": "mvt2",
+   "part": "bassoons",
+   "mark": "pp",
+   "level_db": -14.5,
+   "bar": 211,
+   "events": 11,
+   "articulations": [
+    "staccato",
+    "sustain"
+   ],
+   "lufs": -33.11,
+   "lufs_momentary_max": -30.81,
+   "seconds": 3.62
+  },
+  {
+   "unit": "mvt2",
+   "part": "bassoons",
+   "mark": "p",
+   "level_db": -11.0,
+   "bar": 222,
+   "events": 6,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -28.86,
+   "lufs_momentary_max": -26.93,
+   "seconds": 2.97
+  },
+  {
+   "unit": "mvt2",
+   "part": "bassoons",
+   "mark": "f",
+   "level_db": -1.0,
+   "bar": 240,
+   "events": 26,
+   "articulations": [
+    "staccato",
+    "sustain"
+   ],
+   "lufs": -17.09,
+   "lufs_momentary_max": -15.21,
+   "seconds": 4.28
+  },
+  {
+   "unit": "mvt1",
+   "part": "cellos",
+   "mark": "ff",
+   "level_db": 3.0,
+   "bar": 1,
+   "events": 8,
+   "articulations": [
+    "staccato",
+    "sustain"
+   ],
+   "lufs": -17.95,
+   "lufs_momentary_max": -16.57,
+   "seconds": 8.3
+  },
+  {
+   "unit": "mvt1",
+   "part": "cellos",
+   "mark": "p",
+   "level_db": -11.0,
+   "bar": 7,
+   "events": 2,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -32.44,
+   "lufs_momentary_max": -30.09,
+   "seconds": 7.41
+  },
+  {
+   "unit": "mvt1",
+   "part": "cellos",
+   "mark": "f",
+   "level_db": -1.0,
+   "bar": 171,
+   "events": 4,
+   "articulations": [
+    "staccato",
+    "sustain"
+   ],
+   "lufs": -22.54,
+   "lufs_momentary_max": -21.41,
+   "seconds": 5.21
+  },
+  {
+   "unit": "mvt1",
+   "part": "cellos",
+   "mark": "p",
+   "level_db": -11.0,
+   "bar": 280,
+   "events": 22,
+   "articulations": [
+    "staccato"
+   ],
+   "lufs": -31.31,
+   "lufs_momentary_max": -30.35,
+   "seconds": 6.14
+  },
+  {
+   "unit": "mvt1",
+   "part": "cellos",
+   "mark": "f",
+   "level_db": -1.0,
+   "bar": 553,
+   "events": 6,
+   "articulations": [
+    "staccato",
+    "sustain"
+   ],
+   "lufs": -21.26,
+   "lufs_momentary_max": -18.69,
+   "seconds": 6.02
+  },
+  {
+   "unit": "mvt1",
+   "part": "cellos",
+   "mark": "pp",
+   "level_db": -14.5,
+   "bar": 608,
+   "events": 2,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -32.42,
+   "lufs_momentary_max": -29.64,
+   "seconds": 7.01
+  },
+  {
+   "unit": "mvt1",
+   "part": "cellos",
+   "mark": "ff",
+   "level_db": 3.0,
+   "bar": 618,
+   "events": 11,
+   "articulations": [
+    "staccato"
+   ],
+   "lufs": -19.11,
+   "lufs_momentary_max": -16.52,
+   "seconds": 6.12
+  },
+  {
+   "unit": "mvt2",
+   "part": "cellos",
+   "mark": "p",
+   "level_db": -11.0,
+   "bar": 0,
+   "events": 8,
+   "articulations": [
+    "legato",
+    "staccato",
+    "sustain"
+   ],
+   "lufs": -33.93,
+   "lufs_momentary_max": -30.21,
+   "seconds": 6.84
+  },
+  {
+   "unit": "mvt2",
+   "part": "cellos",
+   "mark": "ff",
+   "level_db": 3.0,
+   "bar": 30,
+   "events": 5,
+   "articulations": [
+    "staccato",
+    "sustain"
+   ],
+   "lufs": -19.64,
+   "lufs_momentary_max": -14.95,
+   "seconds": 6.28
+  },
+  {
+   "unit": "mvt2",
+   "part": "cellos",
+   "mark": "pp",
+   "level_db": -14.5,
+   "bar": 107,
+   "events": 7,
+   "articulations": [
+    "pizzicato"
+   ],
+   "lufs": -39.59,
+   "lufs_momentary_max": -37.63,
+   "seconds": 5.38
+  },
+  {
+   "unit": "mvt2",
+   "part": "cellos",
+   "mark": "f",
+   "level_db": -1.0,
+   "bar": 115,
+   "events": 18,
+   "articulations": [
+    "legato",
+    "sustain"
+   ],
+   "lufs": -22.81,
+   "lufs_momentary_max": -20.08,
+   "seconds": 6.04
+  },
+  {
+   "unit": "mvt2",
+   "part": "cellos",
+   "mark": "ff",
+   "level_db": 3.0,
+   "bar": 190,
+   "events": 18,
+   "articulations": [
+    "staccato"
+   ],
+   "lufs": -17.89,
+   "lufs_momentary_max": -16.68,
+   "seconds": 6.01
+  },
+  {
+   "unit": "mvt2",
+   "part": "cellos",
+   "mark": "p",
+   "level_db": -11.0,
+   "bar": 202,
+   "events": 4,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -35.99,
+   "lufs_momentary_max": -34.03,
+   "seconds": 6.36
+  },
+  {
+   "unit": "mvt2",
+   "part": "cellos",
+   "mark": "pp",
+   "level_db": -14.5,
+   "bar": 230,
+   "events": 3,
+   "articulations": [
+    "staccato",
+    "sustain"
+   ],
+   "lufs": -37.09,
+   "lufs_momentary_max": -34.8,
+   "seconds": 6.9
+  },
+  {
+   "unit": "mvt2",
+   "part": "cellos",
+   "mark": "f",
+   "level_db": -1.0,
+   "bar": 240,
+   "events": 14,
+   "articulations": [
+    "staccato"
+   ],
+   "lufs": -22.62,
+   "lufs_momentary_max": -20.88,
+   "seconds": 6.12
+  },
+  {
+   "unit": "mvt1",
+   "part": "clarinets",
+   "mark": "ff",
+   "level_db": 3.0,
+   "bar": 1,
+   "events": 16,
+   "articulations": [
+    "staccato",
+    "sustain"
+   ],
+   "lufs": -13.92,
+   "lufs_momentary_max": -11.1,
+   "seconds": 6.32
+  },
+  {
+   "unit": "mvt1",
+   "part": "clarinets",
+   "mark": "f",
+   "level_db": -1.0,
+   "bar": 172,
+   "events": 2,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -19.31,
+   "lufs_momentary_max": -18.45,
+   "seconds": 2.92
+  },
+  {
+   "unit": "mvt1",
+   "part": "clarinets",
+   "mark": "p",
+   "level_db": -11.0,
+   "bar": 191,
+   "events": 8,
+   "articulations": [
+    "legato",
+    "sustain"
+   ],
+   "lufs": -31.38,
+   "lufs_momentary_max": -29.58,
+   "seconds": 3.28
+  },
+  {
+   "unit": "mvt1",
+   "part": "clarinets",
+   "mark": "pp",
+   "level_db": -14.5,
+   "bar": 347,
+   "events": 4,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -33.24,
+   "lufs_momentary_max": -30.9,
+   "seconds": 2.69
+  },
+  {
+   "unit": "mvt1",
+   "part": "clarinets",
+   "mark": "pp",
+   "level_db": -14.5,
+   "bar": 357,
+   "events": 6,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -34.85,
+   "lufs_momentary_max": -32.16,
+   "seconds": 3.81
+  },
+  {
+   "unit": "mvt1",
+   "part": "clarinets",
+   "mark": "f",
+   "level_db": -1.0,
+   "bar": 416,
+   "events": 2,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -19.88,
+   "lufs_momentary_max": -19.03,
+   "seconds": 2.92
+  },
+  {
+   "unit": "mvt1",
+   "part": "clarinets",
+   "mark": "p",
+   "level_db": -11.0,
+   "bar": 608,
+   "events": 4,
+   "articulations": [
+    "legato",
+    "sustain"
+   ],
+   "lufs": -32.09,
+   "lufs_momentary_max": -31.18,
+   "seconds": 2.67
+  },
+  {
+   "unit": "mvt1",
+   "part": "clarinets",
+   "mark": "ff",
+   "level_db": 3.0,
+   "bar": 623,
+   "events": 8,
+   "articulations": [
+    "staccato"
+   ],
+   "lufs": -16.2,
+   "lufs_momentary_max": -13.81,
+   "seconds": 2.73
+  },
+  {
+   "unit": "mvt2",
+   "part": "clarinets",
+   "mark": "p",
+   "level_db": -11.0,
+   "bar": 12,
+   "events": 4,
+   "articulations": [
+    "legato",
+    "sustain"
+   ],
+   "lufs": -30.39,
+   "lufs_momentary_max": -29.17,
+   "seconds": 4.25
+  },
+  {
+   "unit": "mvt2",
+   "part": "clarinets",
+   "mark": "pp",
+   "level_db": -14.5,
+   "bar": 26,
+   "events": 2,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -31.65,
+   "lufs_momentary_max": -30.96,
+   "seconds": 2.94
+  },
+  {
+   "unit": "mvt2",
+   "part": "clarinets",
+   "mark": "pp",
+   "level_db": -14.5,
+   "bar": 75,
+   "events": 2,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -31.01,
+   "lufs_momentary_max": -30.31,
+   "seconds": 2.94
+  },
+  {
+   "unit": "mvt2",
+   "part": "clarinets",
+   "mark": "ff",
+   "level_db": 3.0,
+   "bar": 79,
+   "events": 6,
+   "articulations": [
+    "staccato"
+   ],
+   "lufs": -19.23,
+   "lufs_momentary_max": -16.87,
+   "seconds": 2.74
+  },
+  {
+   "unit": "mvt2",
+   "part": "clarinets",
+   "mark": "f",
+   "level_db": -1.0,
+   "bar": 115,
+   "events": 18,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -19.7,
+   "lufs_momentary_max": -18.11,
+   "seconds": 4.01
+  },
+  {
+   "unit": "mvt2",
+   "part": "clarinets",
+   "mark": "ff",
+   "level_db": 3.0,
+   "bar": 218,
+   "events": 9,
+   "articulations": [
+    "legato",
+    "staccato",
+    "sustain"
+   ],
+   "lufs": -15.62,
+   "lufs_momentary_max": -13.55,
+   "seconds": 4.59
+  },
+  {
+   "unit": "mvt2",
+   "part": "clarinets",
+   "mark": "p",
+   "level_db": -11.0,
+   "bar": 222,
+   "events": 3,
+   "articulations": [
+    "legato",
+    "sustain"
+   ],
+   "lufs": -30.94,
+   "lufs_momentary_max": -28.26,
+   "seconds": 1.85
+  },
+  {
+   "unit": "mvt2",
+   "part": "clarinets",
+   "mark": "f",
+   "level_db": -1.0,
+   "bar": 241,
+   "events": 18,
+   "articulations": [
+    "staccato",
+    "sustain"
+   ],
+   "lufs": -18.83,
+   "lufs_momentary_max": -16.34,
+   "seconds": 3.42
+  },
+  {
+   "unit": "mvt1",
+   "part": "flutes",
+   "mark": "ff",
+   "level_db": 3.0,
+   "bar": 22,
+   "events": 8,
+   "articulations": [
+    "staccato",
+    "sustain"
+   ],
+   "lufs": -14.85,
+   "lufs_momentary_max": -12.26,
+   "seconds": 3.17
+  },
+  {
+   "unit": "mvt1",
+   "part": "flutes",
+   "mark": "p",
+   "level_db": -11.0,
+   "bar": 71,
+   "events": 8,
+   "articulations": [
+    "legato",
+    "sustain"
+   ],
+   "lufs": -31.97,
+   "lufs_momentary_max": -30.85,
+   "seconds": 3.3
+  },
+  {
+   "unit": "mvt1",
+   "part": "flutes",
+   "mark": "f",
+   "level_db": -1.0,
+   "bar": 172,
+   "events": 2,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -18.04,
+   "lufs_momentary_max": -17.09,
+   "seconds": 2.92
+  },
+  {
+   "unit": "mvt1",
+   "part": "flutes",
+   "mark": "pp",
+   "level_db": -14.5,
+   "bar": 347,
+   "events": 3,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -37.23,
+   "lufs_momentary_max": -34.22,
+   "seconds": 3.81
+  },
+  {
+   "unit": "mvt1",
+   "part": "flutes",
+   "mark": "pp",
+   "level_db": -14.5,
+   "bar": 357,
+   "events": 3,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -37.29,
+   "lufs_momentary_max": -34.73,
+   "seconds": 3.82
+  },
+  {
+   "unit": "mvt1",
+   "part": "flutes",
+   "mark": "f",
+   "level_db": -1.0,
+   "bar": 416,
+   "events": 2,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -19.22,
+   "lufs_momentary_max": -18.35,
+   "seconds": 2.92
+  },
+  {
+   "unit": "mvt1",
+   "part": "flutes",
+   "mark": "p",
+   "level_db": -11.0,
+   "bar": 446,
+   "events": 6,
+   "articulations": [
+    "legato",
+    "sustain"
+   ],
+   "lufs": -32.56,
+   "lufs_momentary_max": -30.23,
+   "seconds": 3.84
+  },
+  {
+   "unit": "mvt1",
+   "part": "flutes",
+   "mark": "ff",
+   "level_db": 3.0,
+   "bar": 624,
+   "events": 6,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -17.84,
+   "lufs_momentary_max": -16.41,
+   "seconds": 2.45
+  },
+  {
+   "unit": "mvt2",
+   "part": "flutes",
+   "mark": "p",
+   "level_db": -11.0,
+   "bar": 12,
+   "events": 3,
+   "articulations": [
+    "legato",
+    "sustain"
+   ],
+   "lufs": -32.39,
+   "lufs_momentary_max": -31.21,
+   "seconds": 4.23
+  },
+  {
+   "unit": "mvt2",
+   "part": "flutes",
+   "mark": "ff",
+   "level_db": 3.0,
+   "bar": 30,
+   "events": 6,
+   "articulations": [
+    "staccato",
+    "sustain"
+   ],
+   "lufs": -15.43,
+   "lufs_momentary_max": -14.01,
+   "seconds": 2.08
+  },
+  {
+   "unit": "mvt2",
+   "part": "flutes",
+   "mark": "f",
+   "level_db": -1.0,
+   "bar": 114,
+   "events": 10,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -19.25,
+   "lufs_momentary_max": -18.17,
+   "seconds": 2.69
+  },
+  {
+   "unit": "mvt2",
+   "part": "flutes",
+   "mark": "pp",
+   "level_db": -14.5,
+   "bar": 131,
+   "events": 5,
+   "articulations": [
+    "legato",
+    "sustain"
+   ],
+   "lufs": -35.73,
+   "lufs_momentary_max": -33.71,
+   "seconds": 3.07
+  },
+  {
+   "unit": "mvt2",
+   "part": "flutes",
+   "mark": "pp",
+   "level_db": -14.5,
+   "bar": 141,
+   "events": 9,
+   "articulations": [
+    "legato",
+    "staccato"
+   ],
+   "lufs": -35.95,
+   "lufs_momentary_max": -34.0,
+   "seconds": 3.87
+  },
+  {
+   "unit": "mvt2",
+   "part": "flutes",
+   "mark": "ff",
+   "level_db": 3.0,
+   "bar": 193,
+   "events": 7,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -19.26,
+   "lufs_momentary_max": -15.54,
+   "seconds": 2.88
+  },
+  {
+   "unit": "mvt2",
+   "part": "flutes",
+   "mark": "p",
+   "level_db": -11.0,
+   "bar": 221,
+   "events": 3,
+   "articulations": [
+    "legato",
+    "sustain"
+   ],
+   "lufs": -31.71,
+   "lufs_momentary_max": -30.7,
+   "seconds": 3.92
+  },
+  {
+   "unit": "mvt2",
+   "part": "flutes",
+   "mark": "f",
+   "level_db": -1.0,
+   "bar": 240,
+   "events": 8,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -19.65,
+   "lufs_momentary_max": -17.93,
+   "seconds": 1.94
+  },
+  {
+   "unit": "mvt1",
+   "part": "horns",
+   "mark": "ff",
+   "level_db": 3.0,
+   "bar": 22,
+   "events": 4,
+   "articulations": [
+    "staccato",
+    "sustain"
+   ],
+   "lufs": -19.63,
+   "lufs_momentary_max": -16.74,
+   "seconds": 4.19
+  },
+  {
+   "unit": "mvt1",
+   "part": "horns",
+   "mark": "p",
+   "level_db": -11.0,
+   "bar": 32,
+   "events": 10,
+   "articulations": [
+    "staccato",
+    "sustain"
+   ],
+   "lufs": -31.96,
+   "lufs_momentary_max": -28.38,
+   "seconds": 3.8
+  },
+  {
+   "unit": "mvt1",
+   "part": "horns",
+   "mark": "f",
+   "level_db": -1.0,
+   "bar": 172,
+   "events": 2,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -22.88,
+   "lufs_momentary_max": -21.84,
+   "seconds": 3.92
+  },
+  {
+   "unit": "mvt1",
+   "part": "horns",
+   "mark": "p",
+   "level_db": -11.0,
+   "bar": 282,
+   "events": 20,
+   "articulations": [
+    "staccato",
+    "sustain"
+   ],
+   "lufs": -31.33,
+   "lufs_momentary_max": -28.52,
+   "seconds": 4.58
+  },
+  {
+   "unit": "mvt1",
+   "part": "horns",
+   "mark": "pp",
+   "level_db": -14.5,
+   "bar": 358,
+   "events": 6,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -37.27,
+   "lufs_momentary_max": -34.43,
+   "seconds": 4.8
+  },
+  {
+   "unit": "mvt1",
+   "part": "horns",
+   "mark": "f",
+   "level_db": -1.0,
+   "bar": 416,
+   "events": 2,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -23.25,
+   "lufs_momentary_max": -22.21,
+   "seconds": 3.92
+  },
+  {
+   "unit": "mvt1",
+   "part": "horns",
+   "mark": "ff",
+   "level_db": 3.0,
+   "bar": 619,
+   "events": 11,
+   "articulations": [
+    "staccato",
+    "sustain"
+   ],
+   "lufs": -19.1,
+   "lufs_momentary_max": -17.95,
+   "seconds": 4.7
+  },
+  {
+   "unit": "mvt2",
+   "part": "horns",
+   "mark": "ff",
+   "level_db": 3.0,
+   "bar": 29,
+   "events": 6,
+   "articulations": [
+    "staccato",
+    "sustain"
+   ],
+   "lufs": -19.46,
+   "lufs_momentary_max": -17.96,
+   "seconds": 5.04
+  },
+  {
+   "unit": "mvt2",
+   "part": "horns",
+   "mark": "f",
+   "level_db": -1.0,
+   "bar": 114,
+   "events": 5,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -23.55,
+   "lufs_momentary_max": -22.46,
+   "seconds": 3.68
+  },
+  {
+   "unit": "mvt2",
+   "part": "horns",
+   "mark": "ff",
+   "level_db": 3.0,
+   "bar": 191,
+   "events": 3,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -19.18,
+   "lufs_momentary_max": -17.51,
+   "seconds": 5.9
+  },
+  {
+   "unit": "mvt2",
+   "part": "horns",
+   "mark": "f",
+   "level_db": -1.0,
+   "bar": 241,
+   "events": 9,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -23.5,
+   "lufs_momentary_max": -22.19,
+   "seconds": 4.4
+  },
+  {
+   "unit": "mvt1",
+   "part": "oboes",
+   "mark": "ff",
+   "level_db": 3.0,
+   "bar": 22,
+   "events": 8,
+   "articulations": [
+    "staccato",
+    "sustain"
+   ],
+   "lufs": -14.77,
+   "lufs_momentary_max": -13.63,
+   "seconds": 3.18
+  },
+  {
+   "unit": "mvt1",
+   "part": "oboes",
+   "mark": "f",
+   "level_db": -1.0,
+   "bar": 172,
+   "events": 2,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -19.65,
+   "lufs_momentary_max": -18.67,
+   "seconds": 2.92
+  },
+  {
+   "unit": "mvt1",
+   "part": "oboes",
+   "mark": "p",
+   "level_db": -11.0,
+   "bar": 277,
+   "events": 10,
+   "articulations": [
+    "staccato",
+    "sustain"
+   ],
+   "lufs": -31.34,
+   "lufs_momentary_max": -28.95,
+   "seconds": 3.69
+  },
+  {
+   "unit": "mvt1",
+   "part": "oboes",
+   "mark": "pp",
+   "level_db": -14.5,
+   "bar": 347,
+   "events": 3,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -37.16,
+   "lufs_momentary_max": -34.38,
+   "seconds": 3.81
+  },
+  {
+   "unit": "mvt1",
+   "part": "oboes",
+   "mark": "pp",
+   "level_db": -14.5,
+   "bar": 357,
+   "events": 3,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -36.86,
+   "lufs_momentary_max": -34.36,
+   "seconds": 3.81
+  },
+  {
+   "unit": "mvt1",
+   "part": "oboes",
+   "mark": "mf",
+   "level_db": -4.0,
+   "bar": 392,
+   "events": 2,
+   "articulations": [
+    "legato"
+   ],
+   "lufs": -25.47,
+   "lufs_momentary_max": -24.26,
+   "seconds": 4.31
+  },
+  {
+   "unit": "mvt1",
+   "part": "oboes",
+   "mark": "mf",
+   "level_db": -4.0,
+   "bar": 392,
+   "events": 2,
+   "articulations": [
+    "legato"
+   ],
+   "lufs": -24.32,
+   "lufs_momentary_max": -23.19,
+   "seconds": 4.31
+  },
+  {
+   "unit": "mvt1",
+   "part": "oboes",
+   "mark": "f",
+   "level_db": -1.0,
+   "bar": 416,
+   "events": 2,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -18.53,
+   "lufs_momentary_max": -17.52,
+   "seconds": 2.92
+  },
+  {
+   "unit": "mvt1",
+   "part": "oboes",
+   "mark": "ff",
+   "level_db": 3.0,
+   "bar": 602,
+   "events": 16,
+   "articulations": [
+    "staccato",
+    "sustain"
+   ],
+   "lufs": -14.6,
+   "lufs_momentary_max": -12.94,
+   "seconds": 6.31
+  },
+  {
+   "unit": "mvt1",
+   "part": "oboes",
+   "mark": "p",
+   "level_db": -11.0,
+   "bar": 624,
+   "events": 6,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -32.1,
+   "lufs_momentary_max": -30.18,
+   "seconds": 2.47
+  },
+  {
+   "unit": "mvt2",
+   "part": "oboes",
+   "mark": "p",
+   "level_db": -11.0,
+   "bar": 14,
+   "events": 4,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -32.58,
+   "lufs_momentary_max": -30.83,
+   "seconds": 3.63
+  },
+  {
+   "unit": "mvt2",
+   "part": "oboes",
+   "mark": "ff",
+   "level_db": 3.0,
+   "bar": 30,
+   "events": 6,
+   "articulations": [
+    "staccato",
+    "sustain"
+   ],
+   "lufs": -16.17,
+   "lufs_momentary_max": -14.33,
+   "seconds": 2.09
+  },
+  {
+   "unit": "mvt2",
+   "part": "oboes",
+   "mark": "f",
+   "level_db": -1.0,
+   "bar": 56,
+   "events": 4,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -18.6,
+   "lufs_momentary_max": -16.89,
+   "seconds": 2.33
+  },
+  {
+   "unit": "mvt2",
+   "part": "oboes",
+   "mark": "ff",
+   "level_db": 3.0,
+   "bar": 218,
+   "events": 3,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -17.5,
+   "lufs_momentary_max": -13.63,
+   "seconds": 3.72
+  },
+  {
+   "unit": "mvt2",
+   "part": "oboes",
+   "mark": "p",
+   "level_db": -11.0,
+   "bar": 222,
+   "events": 3,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -32.3,
+   "lufs_momentary_max": -30.53,
+   "seconds": 2.98
+  },
+  {
+   "unit": "mvt2",
+   "part": "oboes",
+   "mark": "f",
+   "level_db": -1.0,
+   "bar": 240,
+   "events": 8,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -19.75,
+   "lufs_momentary_max": -18.16,
+   "seconds": 1.94
+  },
+  {
+   "unit": "mvt1",
+   "part": "timpani",
+   "mark": "ff",
+   "level_db": 3.0,
+   "bar": 53,
+   "events": 12,
+   "articulations": [
+    "hit"
+   ],
+   "lufs": -15.76,
+   "lufs_momentary_max": -14.71,
+   "seconds": 4.41
+  },
+  {
+   "unit": "mvt1",
+   "part": "timpani",
+   "mark": "f",
+   "level_db": -1.0,
+   "bar": 292,
+   "events": 18,
+   "articulations": [
+    "hit"
+   ],
+   "lufs": -17.68,
+   "lufs_momentary_max": -15.75,
+   "seconds": 5.65
+  },
+  {
+   "unit": "mvt1",
+   "part": "timpani",
+   "mark": "f",
+   "level_db": -1.0,
+   "bar": 419,
+   "events": 19,
+   "articulations": [
+    "hit"
+   ],
+   "lufs": -17.6,
+   "lufs_momentary_max": -16.33,
+   "seconds": 5.38
+  },
+  {
+   "unit": "mvt1",
+   "part": "timpani",
+   "mark": "ff",
+   "level_db": 3.0,
+   "bar": 619,
+   "events": 11,
+   "articulations": [
+    "hit"
+   ],
+   "lufs": -17.51,
+   "lufs_momentary_max": -14.45,
+   "seconds": 5.23
+  },
+  {
+   "unit": "mvt2",
+   "part": "timpani",
+   "mark": "ff",
+   "level_db": 3.0,
+   "bar": 29,
+   "events": 3,
+   "articulations": [
+    "hit",
+    "roll"
+   ],
+   "lufs": -15.98,
+   "lufs_momentary_max": -13.53,
+   "seconds": 5.54
+  },
+  {
+   "unit": "mvt2",
+   "part": "timpani",
+   "mark": "f",
+   "level_db": -1.0,
+   "bar": 114,
+   "events": 5,
+   "articulations": [
+    "hit"
+   ],
+   "lufs": -20.75,
+   "lufs_momentary_max": -18.66,
+   "seconds": 4.23
+  },
+  {
+   "unit": "mvt2",
+   "part": "timpani",
+   "mark": "ff",
+   "level_db": 3.0,
+   "bar": 191,
+   "events": 2,
+   "articulations": [
+    "hit"
+   ],
+   "lufs": -21.66,
+   "lufs_momentary_max": -18.82,
+   "seconds": 5.21
+  },
+  {
+   "unit": "mvt2",
+   "part": "timpani",
+   "mark": "f",
+   "level_db": -1.0,
+   "bar": 241,
+   "events": 3,
+   "articulations": [
+    "hit"
+   ],
+   "lufs": -22.81,
+   "lufs_momentary_max": -20.33,
+   "seconds": 4.56
+  },
+  {
+   "unit": "mvt1",
+   "part": "trumpets",
+   "mark": "f",
+   "level_db": -1.0,
+   "bar": 43,
+   "events": 6,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -27.9,
+   "lufs_momentary_max": -25.27,
+   "seconds": 3.22
+  },
+  {
+   "unit": "mvt1",
+   "part": "trumpets",
+   "mark": "ff",
+   "level_db": 3.0,
+   "bar": 102,
+   "events": 6,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -19.98,
+   "lufs_momentary_max": -18.07,
+   "seconds": 3.35
+  },
+  {
+   "unit": "mvt1",
+   "part": "trumpets",
+   "mark": "f",
+   "level_db": -1.0,
+   "bar": 292,
+   "events": 12,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -24.06,
+   "lufs_momentary_max": -22.39,
+   "seconds": 3.82
+  },
+  {
+   "unit": "mvt1",
+   "part": "trumpets",
+   "mark": "ff",
+   "level_db": 3.0,
+   "bar": 624,
+   "events": 5,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -21.49,
+   "lufs_momentary_max": -19.87,
+   "seconds": 1.95
+  },
+  {
+   "unit": "mvt2",
+   "part": "trumpets",
+   "mark": "ff",
+   "level_db": 3.0,
+   "bar": 29,
+   "events": 6,
+   "articulations": [
+    "staccato",
+    "sustain"
+   ],
+   "lufs": -19.72,
+   "lufs_momentary_max": -18.55,
+   "seconds": 3.54
+  },
+  {
+   "unit": "mvt2",
+   "part": "trumpets",
+   "mark": "f",
+   "level_db": -1.0,
+   "bar": 114,
+   "events": 10,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -23.55,
+   "lufs_momentary_max": -21.91,
+   "seconds": 2.19
+  },
+  {
+   "unit": "mvt2",
+   "part": "trumpets",
+   "mark": "ff",
+   "level_db": 3.0,
+   "bar": 191,
+   "events": 4,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -21.02,
+   "lufs_momentary_max": -18.44,
+   "seconds": 3.12
+  },
+  {
+   "unit": "mvt2",
+   "part": "trumpets",
+   "mark": "f",
+   "level_db": -1.0,
+   "bar": 241,
+   "events": 6,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -23.25,
+   "lufs_momentary_max": -22.25,
+   "seconds": 2.47
+  },
+  {
+   "unit": "mvt1",
+   "part": "violas",
+   "mark": "ff",
+   "level_db": 3.0,
+   "bar": 1,
+   "events": 8,
+   "articulations": [
+    "staccato",
+    "sustain"
+   ],
+   "lufs": -18.84,
+   "lufs_momentary_max": -16.35,
+   "seconds": 7.31
+  },
+  {
+   "unit": "mvt1",
+   "part": "violas",
+   "mark": "p",
+   "level_db": -11.0,
+   "bar": 7,
+   "events": 8,
+   "articulations": [
+    "staccato",
+    "sustain"
+   ],
+   "lufs": -32.19,
+   "lufs_momentary_max": -29.2,
+   "seconds": 5.22
+  },
+  {
+   "unit": "mvt1",
+   "part": "violas",
+   "mark": "f",
+   "level_db": -1.0,
+   "bar": 168,
+   "events": 42,
+   "articulations": [
+    "staccato"
+   ],
+   "lufs": -16.69,
+   "lufs_momentary_max": -15.15,
+   "seconds": 5.0
+  },
+  {
+   "unit": "mvt1",
+   "part": "violas",
+   "mark": "pp",
+   "level_db": -14.5,
+   "bar": 346,
+   "events": 3,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -37.06,
+   "lufs_momentary_max": -34.09,
+   "seconds": 4.8
+  },
+  {
+   "unit": "mvt1",
+   "part": "violas",
+   "mark": "p",
+   "level_db": -11.0,
+   "bar": 451,
+   "events": 4,
+   "articulations": [
+    "legato",
+    "sustain"
+   ],
+   "lufs": -32.61,
+   "lufs_momentary_max": -30.26,
+   "seconds": 4.26
+  },
+  {
+   "unit": "mvt1",
+   "part": "violas",
+   "mark": "f",
+   "level_db": -1.0,
+   "bar": 558,
+   "events": 10,
+   "articulations": [
+    "staccato"
+   ],
+   "lufs": -23.29,
+   "lufs_momentary_max": -21.5,
+   "seconds": 4.73
+  },
+  {
+   "unit": "mvt1",
+   "part": "violas",
+   "mark": "ff",
+   "level_db": 3.0,
+   "bar": 618,
+   "events": 11,
+   "articulations": [
+    "staccato"
+   ],
+   "lufs": -19.32,
+   "lufs_momentary_max": -16.09,
+   "seconds": 5.14
+  },
+  {
+   "unit": "mvt2",
+   "part": "violas",
+   "mark": "p",
+   "level_db": -11.0,
+   "bar": 0,
+   "events": 8,
+   "articulations": [
+    "legato",
+    "staccato",
+    "sustain"
+   ],
+   "lufs": -31.99,
+   "lufs_momentary_max": -29.12,
+   "seconds": 5.86
+  },
+  {
+   "unit": "mvt2",
+   "part": "violas",
+   "mark": "ff",
+   "level_db": 3.0,
+   "bar": 30,
+   "events": 8,
+   "articulations": [
+    "staccato",
+    "sustain"
+   ],
+   "lufs": -18.31,
+   "lufs_momentary_max": -13.37,
+   "seconds": 4.64
+  },
+  {
+   "unit": "mvt2",
+   "part": "violas",
+   "mark": "f",
+   "level_db": -1.0,
+   "bar": 67,
+   "events": 9,
+   "articulations": [
+    "legato",
+    "sustain"
+   ],
+   "lufs": -19.77,
+   "lufs_momentary_max": -18.07,
+   "seconds": 4.63
+  },
+  {
+   "unit": "mvt2",
+   "part": "violas",
+   "mark": "pp",
+   "level_db": -14.5,
+   "bar": 89,
+   "events": 2,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -35.19,
+   "lufs_momentary_max": -33.43,
+   "seconds": 8.5
+  },
+  {
+   "unit": "mvt2",
+   "part": "violas",
+   "mark": "ff",
+   "level_db": 3.0,
+   "bar": 193,
+   "events": 30,
+   "articulations": [
+    "staccato"
+   ],
+   "lufs": -14.91,
+   "lufs_momentary_max": -13.03,
+   "seconds": 5.19
+  },
+  {
+   "unit": "mvt2",
+   "part": "violas",
+   "mark": "p",
+   "level_db": -11.0,
+   "bar": 202,
+   "events": 5,
+   "articulations": [
+    "legato",
+    "sustain"
+   ],
+   "lufs": -31.96,
+   "lufs_momentary_max": -29.42,
+   "seconds": 5.19
+  },
+  {
+   "unit": "mvt2",
+   "part": "violas",
+   "mark": "pp",
+   "level_db": -14.5,
+   "bar": 211,
+   "events": 13,
+   "articulations": [
+    "staccato"
+   ],
+   "lufs": -35.66,
+   "lufs_momentary_max": -33.08,
+   "seconds": 4.92
+  },
+  {
+   "unit": "mvt2",
+   "part": "violas",
+   "mark": "f",
+   "level_db": -1.0,
+   "bar": 240,
+   "events": 24,
+   "articulations": [
+    "staccato"
+   ],
+   "lufs": -19.63,
+   "lufs_momentary_max": -17.66,
+   "seconds": 5.12
+  },
+  {
+   "unit": "mvt1",
+   "part": "violins1",
+   "mark": "ff",
+   "level_db": 3.0,
+   "bar": 1,
+   "events": 7,
+   "articulations": [
+    "staccato",
+    "sustain"
+   ],
+   "lufs": -18.83,
+   "lufs_momentary_max": -16.19,
+   "seconds": 5.09
+  },
+  {
+   "unit": "mvt1",
+   "part": "violins1",
+   "mark": "p",
+   "level_db": -11.0,
+   "bar": 12,
+   "events": 13,
+   "articulations": [
+    "legato",
+    "staccato",
+    "sustain"
+   ],
+   "lufs": -32.43,
+   "lufs_momentary_max": -29.98,
+   "seconds": 5.28
+  },
+  {
+   "unit": "mvt1",
+   "part": "violins1",
+   "mark": "pp",
+   "level_db": -14.5,
+   "bar": 346,
+   "events": 3,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -38.54,
+   "lufs_momentary_max": -34.97,
+   "seconds": 4.82
+  },
+  {
+   "unit": "mvt1",
+   "part": "violins1",
+   "mark": "p",
+   "level_db": -11.0,
+   "bar": 393,
+   "events": 4,
+   "articulations": [
+    "staccato",
+    "sustain"
+   ],
+   "lufs": -33.27,
+   "lufs_momentary_max": -30.37,
+   "seconds": 4.05
+  },
+  {
+   "unit": "mvt1",
+   "part": "violins1",
+   "mark": "pp",
+   "level_db": -14.5,
+   "bar": 608,
+   "events": 9,
+   "articulations": [
+    "staccato",
+    "sustain"
+   ],
+   "lufs": -35.87,
+   "lufs_momentary_max": -33.4,
+   "seconds": 4.43
+  },
+  {
+   "unit": "mvt1",
+   "part": "violins1",
+   "mark": "ff",
+   "level_db": 3.0,
+   "bar": 623,
+   "events": 12,
+   "articulations": [
+    "staccato"
+   ],
+   "lufs": -19.45,
+   "lufs_momentary_max": -16.11,
+   "seconds": 3.73
+  },
+  {
+   "unit": "mvt2",
+   "part": "violins1",
+   "mark": "p",
+   "level_db": -11.0,
+   "bar": 23,
+   "events": 2,
+   "articulations": [
+    "legato",
+    "sustain"
+   ],
+   "lufs": -33.63,
+   "lufs_momentary_max": -31.51,
+   "seconds": 3.4
+  },
+  {
+   "unit": "mvt2",
+   "part": "violins1",
+   "mark": "pp",
+   "level_db": -14.5,
+   "bar": 27,
+   "events": 3,
+   "articulations": [
+    "legato",
+    "sustain"
+   ],
+   "lufs": -39.91,
+   "lufs_momentary_max": -35.94,
+   "seconds": 3.94
+  },
+  {
+   "unit": "mvt2",
+   "part": "violins1",
+   "mark": "ff",
+   "level_db": 3.0,
+   "bar": 30,
+   "events": 10,
+   "articulations": [
+    "staccato",
+    "sustain"
+   ],
+   "lufs": -16.41,
+   "lufs_momentary_max": -12.03,
+   "seconds": 4.13
+  },
+  {
+   "unit": "mvt2",
+   "part": "violins1",
+   "mark": "f",
+   "level_db": -1.0,
+   "bar": 119,
+   "events": 9,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -20.11,
+   "lufs_momentary_max": -18.81,
+   "seconds": 4.98
+  },
+  {
+   "unit": "mvt2",
+   "part": "violins1",
+   "mark": "f",
+   "level_db": -1.0,
+   "bar": 122,
+   "events": 7,
+   "articulations": [
+    "legato",
+    "sustain"
+   ],
+   "lufs": -22.92,
+   "lufs_momentary_max": -21.52,
+   "seconds": 5.71
+  },
+  {
+   "unit": "mvt2",
+   "part": "violins1",
+   "mark": "p",
+   "level_db": -11.0,
+   "bar": 158,
+   "events": 4,
+   "articulations": [
+    "legato",
+    "sustain"
+   ],
+   "lufs": -33.19,
+   "lufs_momentary_max": -30.6,
+   "seconds": 4.56
+  },
+  {
+   "unit": "mvt2",
+   "part": "violins1",
+   "mark": "pp",
+   "level_db": -14.5,
+   "bar": 233,
+   "events": 4,
+   "articulations": [
+    "legato",
+    "sustain"
+   ],
+   "lufs": -38.66,
+   "lufs_momentary_max": -34.23,
+   "seconds": 5.25
+  },
+  {
+   "unit": "mvt2",
+   "part": "violins1",
+   "mark": "ff",
+   "level_db": 3.0,
+   "bar": 246,
+   "events": 3,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -15.76,
+   "lufs_momentary_max": -13.38,
+   "seconds": 2.67
+  },
+  {
+   "unit": "mvt1",
+   "part": "violins2",
+   "mark": "ff",
+   "level_db": 3.0,
+   "bar": 1,
+   "events": 8,
+   "articulations": [
+    "staccato",
+    "sustain"
+   ],
+   "lufs": -18.43,
+   "lufs_momentary_max": -16.36,
+   "seconds": 7.31
+  },
+  {
+   "unit": "mvt1",
+   "part": "violins2",
+   "mark": "p",
+   "level_db": -11.0,
+   "bar": 7,
+   "events": 5,
+   "articulations": [
+    "staccato",
+    "sustain"
+   ],
+   "lufs": -33.71,
+   "lufs_momentary_max": -30.65,
+   "seconds": 5.29
+  },
+  {
+   "unit": "mvt1",
+   "part": "violins2",
+   "mark": "f",
+   "level_db": -1.0,
+   "bar": 168,
+   "events": 35,
+   "articulations": [
+    "staccato"
+   ],
+   "lufs": -18.04,
+   "lufs_momentary_max": -16.1,
+   "seconds": 5.0
+  },
+  {
+   "unit": "mvt1",
+   "part": "violins2",
+   "mark": "pp",
+   "level_db": -14.5,
+   "bar": 346,
+   "events": 3,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -38.56,
+   "lufs_momentary_max": -34.6,
+   "seconds": 4.82
+  },
+  {
+   "unit": "mvt1",
+   "part": "violins2",
+   "mark": "f",
+   "level_db": -1.0,
+   "bar": 412,
+   "events": 35,
+   "articulations": [
+    "staccato"
+   ],
+   "lufs": -17.98,
+   "lufs_momentary_max": -16.45,
+   "seconds": 5.0
+  },
+  {
+   "unit": "mvt1",
+   "part": "violins2",
+   "mark": "p",
+   "level_db": -11.0,
+   "bar": 447,
+   "events": 4,
+   "articulations": [
+    "legato",
+    "sustain"
+   ],
+   "lufs": -33.77,
+   "lufs_momentary_max": -30.58,
+   "seconds": 4.26
+  },
+  {
+   "unit": "mvt1",
+   "part": "violins2",
+   "mark": "pp",
+   "level_db": -14.5,
+   "bar": 607,
+   "events": 8,
+   "articulations": [
+    "staccato",
+    "sustain"
+   ],
+   "lufs": -36.98,
+   "lufs_momentary_max": -33.67,
+   "seconds": 6.42
+  },
+  {
+   "unit": "mvt1",
+   "part": "violins2",
+   "mark": "ff",
+   "level_db": 3.0,
+   "bar": 623,
+   "events": 12,
+   "articulations": [
+    "staccato"
+   ],
+   "lufs": -19.35,
+   "lufs_momentary_max": -16.17,
+   "seconds": 3.75
+  },
+  {
+   "unit": "mvt2",
+   "part": "violins2",
+   "mark": "p",
+   "level_db": -11.0,
+   "bar": 23,
+   "events": 3,
+   "articulations": [
+    "legato",
+    "sustain"
+   ],
+   "lufs": -33.94,
+   "lufs_momentary_max": -31.49,
+   "seconds": 3.98
+  },
+  {
+   "unit": "mvt2",
+   "part": "violins2",
+   "mark": "pp",
+   "level_db": -14.5,
+   "bar": 27,
+   "events": 2,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -37.25,
+   "lufs_momentary_max": -34.61,
+   "seconds": 5.23
+  },
+  {
+   "unit": "mvt2",
+   "part": "violins2",
+   "mark": "ff",
+   "level_db": 3.0,
+   "bar": 29,
+   "events": 2,
+   "articulations": [
+    "staccato",
+    "sustain"
+   ],
+   "lufs": -18.68,
+   "lufs_momentary_max": -16.66,
+   "seconds": 4.3
+  },
+  {
+   "unit": "mvt2",
+   "part": "violins2",
+   "mark": "f",
+   "level_db": -1.0,
+   "bar": 114,
+   "events": 20,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -18.27,
+   "lufs_momentary_max": -17.04,
+   "seconds": 5.31
+  },
+  {
+   "unit": "mvt2",
+   "part": "violins2",
+   "mark": "f",
+   "level_db": -1.0,
+   "bar": 122,
+   "events": 7,
+   "articulations": [
+    "legato",
+    "sustain"
+   ],
+   "lufs": -22.0,
+   "lufs_momentary_max": -20.51,
+   "seconds": 5.69
+  },
+  {
+   "unit": "mvt2",
+   "part": "violins2",
+   "mark": "p",
+   "level_db": -11.0,
+   "bar": 202,
+   "events": 6,
+   "articulations": [
+    "legato",
+    "sustain"
+   ],
+   "lufs": -31.35,
+   "lufs_momentary_max": -27.8,
+   "seconds": 5.28
+  },
+  {
+   "unit": "mvt2",
+   "part": "violins2",
+   "mark": "pp",
+   "level_db": -14.5,
+   "bar": 234,
+   "events": 3,
+   "articulations": [
+    "legato",
+    "sustain"
+   ],
+   "lufs": -36.77,
+   "lufs_momentary_max": -34.98,
+   "seconds": 3.93
+  },
+  {
+   "unit": "mvt2",
+   "part": "violins2",
+   "mark": "ff",
+   "level_db": 3.0,
+   "bar": 246,
+   "events": 3,
+   "articulations": [
+    "sustain"
+   ],
+   "lufs": -14.47,
+   "lufs_momentary_max": -12.05,
+   "seconds": 2.67
+  }
+ ]
+}

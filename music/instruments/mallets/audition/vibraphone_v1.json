@@ -1,0 +1,59 @@
+{
+ "instrument": "vibraphone",
+ "tag": "v1",
+ "seconds": 56.575,
+ "dry": {
+  "lufs_integrated": -22.889244837599417,
+  "lufs_momentary_max": -15.062088910382798,
+  "peak_dbfs": -8.669439315795898,
+  "true_peak_dbtp": -8.660210674073664,
+  "dc": [
+   -1.3440718124431492e-07,
+   -8.827322464466454e-08
+  ],
+  "bands_db": {
+   "sub": -89.40959403759537,
+   "low": -16.32546464661695,
+   "low_mid": -0.41909217791165465,
+   "mid": -11.717011346416793,
+   "high": -28.76018565005998
+  },
+  "centroid_hz": 488.40882445344715,
+  "clicks": []
+ },
+ "wet_trim_db": 0.0,
+ "marks": [
+  [
+   0.3,
+   "scale soft"
+  ],
+  [
+   6.1875,
+   "scale hard"
+  ],
+  [
+   12.075,
+   "chord (pedal)"
+  ],
+  [
+   16.075,
+   "rising strokes (let ring)"
+  ],
+  [
+   22.075,
+   "motor 4.5 Hz chord"
+  ],
+  [
+   27.575,
+   "bowed swells"
+  ],
+  [
+   34.075,
+   "leitmotif (motor)"
+  ],
+  [
+   43.075,
+   "leitmotif bowed"
+  ]
+ ]
+}

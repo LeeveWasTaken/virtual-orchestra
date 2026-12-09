@@ -1,0 +1,49 @@
+{
+ "instrument": "organ+organ_pedal",
+ "tag": "v1",
+ "seconds": 78.4,
+ "dry": {
+  "lufs_integrated": -14.157913181600113,
+  "lufs_momentary_max": -7.0238711072415105,
+  "peak_dbfs": 1.8740608924178528,
+  "true_peak_dbtp": 1.8795882674489215,
+  "dc": [
+   1.3374744124621855e-07,
+   -9.585713900144353e-07
+  ],
+  "bands_db": {
+   "sub": -12.301116598727024,
+   "low": -4.365568750263338,
+   "low_mid": -3.6711952297104156,
+   "mid": -8.475812336110714,
+   "high": -24.512021221157305
+  },
+  "centroid_hz": 456.6083368138898,
+  "clicks": [],
+  "manuals_leveller_gain_reduction_db": 7.809379207984702
+ },
+ "wet_trim_db": -5.583415583341938,
+ "wet_send_db": -5.0,
+ "marks": [
+  [
+   0.3,
+   "soft chords over 16' D"
+  ],
+  [
+   17.3,
+   "leitmotif soft"
+  ],
+  [
+   26.3,
+   "leitmotif full + harmony + pedal"
+  ],
+  [
+   35.8,
+   "climax: full organ"
+  ],
+  [
+   44.8,
+   "30 s soft chord + 16' D"
+  ]
+ ]
+}

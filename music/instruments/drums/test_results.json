@@ -1,0 +1,2799 @@
+{
+ "name": "drums",
+ "failures": 0,
+ "rows": [
+  {
+   "check": "taiko calibration time (s)",
+   "value": 2.06,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "bass_drum calibration time (s)",
+   "value": 0.91,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "snare calibration time (s)",
+   "value": 0.79,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "taiko[36] loudness spread hit",
+   "value": 0.0,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min C2 -20.7 / max C2 -20.7"
+  },
+  {
+   "check": "taiko[36] reference level hit vel96",
+   "value": -20.67,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": ""
+  },
+  {
+   "check": "taiko[36] reference level hit vel96",
+   "value": -20.67,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": ""
+  },
+  {
+   "check": "taiko[36] dynamic range vel30->vel120",
+   "value": 18.03,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": ""
+  },
+  {
+   "check": "taiko[36] peak ff (max polyphony)",
+   "value": -3.22,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "taiko[36] true peak ff",
+   "value": -3.22,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "taiko[36] peak ff single note",
+   "value": -3.22,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "taiko[36] DC offset",
+   "value": 9.487167600260233e-05,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": ""
+  },
+  {
+   "check": "taiko[36] click at note-off roll",
+   "value": -5.85,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "taiko[36] release hit: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "taiko[36] release hit: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "taiko[36] release hit: t60 (s)",
+   "value": 1.98,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "taiko[38] loudness spread hit",
+   "value": 0.0,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min D2 -19.7 / max D2 -19.7"
+  },
+  {
+   "check": "taiko[38] reference level hit vel96",
+   "value": -19.65,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": ""
+  },
+  {
+   "check": "taiko[38] reference level hit vel96",
+   "value": -19.65,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": ""
+  },
+  {
+   "check": "taiko[38] dynamic range vel30->vel120",
+   "value": 20.37,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": ""
+  },
+  {
+   "check": "taiko[38] peak ff (max polyphony)",
+   "value": -3.36,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "taiko[38] true peak ff",
+   "value": -3.35,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "taiko[38] peak ff single note",
+   "value": -3.36,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "taiko[38] DC offset",
+   "value": 8.817146892317272e-06,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": ""
+  },
+  {
+   "check": "taiko[38] click at note-off roll",
+   "value": -6.21,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "taiko[38] release hit: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "taiko[38] release hit: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "taiko[38] release hit: t60 (s)",
+   "value": 0.96,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "taiko[39] dynamic range vel30->vel120",
+   "value": 24.01,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": ""
+  },
+  {
+   "check": "taiko[39] peak ff (max polyphony)",
+   "value": -1.94,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "taiko[39] true peak ff",
+   "value": -1.65,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "taiko[39] peak ff single note",
+   "value": -3.25,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "taiko[39] DC offset",
+   "value": 1.12811596596975e-06,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": ""
+  },
+  {
+   "check": "taiko[39] release hit: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "taiko[39] release hit: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "taiko[39] release hit: t60 (s)",
+   "value": null,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "taiko[41] loudness spread hit",
+   "value": 0.0,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min F2 -21.4 / max F2 -21.4"
+  },
+  {
+   "check": "taiko[41] reference level hit vel96",
+   "value": -21.38,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": ""
+  },
+  {
+   "check": "taiko[41] reference level hit vel96",
+   "value": -21.38,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": ""
+  },
+  {
+   "check": "taiko[41] dynamic range vel30->vel120",
+   "value": 18.33,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": ""
+  },
+  {
+   "check": "taiko[41] peak ff (max polyphony)",
+   "value": -3.25,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "taiko[41] true peak ff",
+   "value": -3.03,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "taiko[41] peak ff single note",
+   "value": -3.25,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "taiko[41] DC offset",
+   "value": 2.6163429145437692e-05,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": ""
+  },
+  {
+   "check": "taiko[41] click at note-off roll",
+   "value": -14.15,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "taiko[41] release hit: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "taiko[41] release hit: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "taiko[41] release hit: t60 (s)",
+   "value": null,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "taiko[43] loudness spread hit",
+   "value": 0.0,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min G2 -20.9 / max G2 -20.9"
+  },
+  {
+   "check": "taiko[43] reference level hit vel96",
+   "value": -20.87,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": ""
+  },
+  {
+   "check": "taiko[43] reference level hit vel96",
+   "value": -20.87,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": ""
+  },
+  {
+   "check": "taiko[43] dynamic range vel30->vel120",
+   "value": 18.57,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": ""
+  },
+  {
+   "check": "taiko[43] peak ff (max polyphony)",
+   "value": -3.97,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "taiko[43] true peak ff",
+   "value": -3.97,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "taiko[43] peak ff single note",
+   "value": -5.23,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "taiko[43] DC offset",
+   "value": 0.00011125720088400754,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": ""
+  },
+  {
+   "check": "taiko[43] release hit: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "taiko[43] release hit: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "taiko[43] release hit: t60 (s)",
+   "value": 1.97,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "bass_drum[35] loudness spread hit",
+   "value": 0.0,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min B1 -20.2 / max B1 -20.2"
+  },
+  {
+   "check": "bass_drum[35] reference level hit vel96",
+   "value": -20.18,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": ""
+  },
+  {
+   "check": "bass_drum[35] reference level hit vel96",
+   "value": -20.18,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": ""
+  },
+  {
+   "check": "bass_drum[35] dynamic range vel30->vel120",
+   "value": 18.37,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": ""
+  },
+  {
+   "check": "bass_drum[35] peak ff (max polyphony)",
+   "value": -3.5,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "bass_drum[35] true peak ff",
+   "value": -3.5,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "bass_drum[35] peak ff single note",
+   "value": -3.5,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "bass_drum[35] DC offset",
+   "value": 7.952895387205761e-07,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": ""
+  },
+  {
+   "check": "bass_drum[35] click at note-off roll",
+   "value": 0.65,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "bass_drum[35] click at note-off choke",
+   "value": -0.02,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "bass_drum[35] release hit: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "bass_drum[35] release hit: no re-swell",
+   "value": 0.94,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "bass_drum[35] release hit: t60 (s)",
+   "value": 3.8,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "snare[38] loudness spread hit",
+   "value": 0.0,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min D2 -19.9 / max D2 -19.9"
+  },
+  {
+   "check": "snare[38] reference level hit vel96",
+   "value": -19.95,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": ""
+  },
+  {
+   "check": "snare[38] reference level hit vel96",
+   "value": -19.95,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": ""
+  },
+  {
+   "check": "snare[38] dynamic range vel30->vel120",
+   "value": 19.06,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": ""
+  },
+  {
+   "check": "snare[38] peak ff (max polyphony)",
+   "value": -3.35,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "snare[38] true peak ff",
+   "value": -3.21,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "snare[38] peak ff single note",
+   "value": -3.7,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "snare[38] DC offset",
+   "value": 3.680677226455114e-05,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": ""
+  },
+  {
+   "check": "snare[38] click at note-off roll",
+   "value": -4.62,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "snare[38] release hit: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "snare[38] release hit: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "snare[38] release hit: t60 (s)",
+   "value": null,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "snare[40] loudness spread hit",
+   "value": 0.0,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min E2 -20.3 / max E2 -20.3"
+  },
+  {
+   "check": "snare[40] reference level hit vel96",
+   "value": -20.29,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": ""
+  },
+  {
+   "check": "snare[40] reference level hit vel96",
+   "value": -20.29,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": ""
+  },
+  {
+   "check": "snare[40] dynamic range vel30->vel120",
+   "value": 18.02,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": ""
+  },
+  {
+   "check": "snare[40] peak ff (max polyphony)",
+   "value": -2.76,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "snare[40] true peak ff",
+   "value": -2.75,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "snare[40] peak ff single note",
+   "value": -4.0,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "snare[40] DC offset",
+   "value": 3.0840602395907328e-06,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": ""
+  },
+  {
+   "check": "snare[40] release hit: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "snare[40] release hit: no re-swell",
+   "value": 0.79,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "snare[40] release hit: t60 (s)",
+   "value": 0.49,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "snare[37] loudness spread hit",
+   "value": 0.0,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min C#2 -20.2 / max C#2 -20.2"
+  },
+  {
+   "check": "snare[37] reference level hit vel96",
+   "value": -20.23,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": ""
+  },
+  {
+   "check": "snare[37] reference level hit vel96",
+   "value": -20.23,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": ""
+  },
+  {
+   "check": "snare[37] dynamic range vel30->vel120",
+   "value": 18.39,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": ""
+  },
+  {
+   "check": "snare[37] peak ff (max polyphony)",
+   "value": -4.01,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "snare[37] true peak ff",
+   "value": -3.98,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "snare[37] peak ff single note",
+   "value": -4.17,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "snare[37] DC offset",
+   "value": 4.871789144102394e-06,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": ""
+  },
+  {
+   "check": "snare[37] click at note-off roll",
+   "value": -9.19,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "snare[37] release hit: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "snare[37] release hit: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "snare[37] release hit: t60 (s)",
+   "value": null,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "bass_drum[35] release v40: no re-swell (50 ms RMS)",
+   "value": 1.03,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "bass_drum[35] release v40: tail reaches silence",
+   "value": -240.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "bass_drum[35] release v100: no re-swell (50 ms RMS)",
+   "value": 0.94,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "bass_drum[35] release v100: tail reaches silence",
+   "value": -240.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "bass_drum[35] release v127: no re-swell (50 ms RMS)",
+   "value": 1.03,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "bass_drum[35] release v127: tail reaches silence",
+   "value": -240.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "taiko[39] ka reference level vel96 (exception -28)",
+   "value": -29.24,
+   "ok": true,
+   "limit": "-28+-2 LUFS(M max)",
+   "info": ""
+  },
+  {
+   "check": "taiko[39] ka peak vel96 (dBFS)",
+   "value": -8.15,
+   "ok": null,
+   "limit": "",
+   "info": "peak-matched to the drums (~ -6.5)"
+  },
+  {
+   "check": "taiko rejects key 40 'hit'",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "taiko rejects key 39 'roll'",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "taiko rejects key 43 'roll'",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "taiko rejects key 36.5 'hit'",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "bass_drum rejects key 36 'hit'",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "bass_drum rejects key 35 'sustain'",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "snare rejects key 39 'hit'",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "snare rejects key 40 'roll'",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "snare rejects key 41 'hit'",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "taiko[36] hit v30 onset (ms)",
+   "value": 0.73,
+   "ok": true,
+   "limit": "0..3 ms after event",
+   "info": ""
+  },
+  {
+   "check": "taiko[36] hit v96 onset (ms)",
+   "value": 0.75,
+   "ok": true,
+   "limit": "0..3 ms after event",
+   "info": ""
+  },
+  {
+   "check": "taiko[36] hit v127 onset (ms)",
+   "value": 0.75,
+   "ok": true,
+   "limit": "0..3 ms after event",
+   "info": ""
+  },
+  {
+   "check": "taiko[36] hit v127 tail ends silent (dBFS)",
+   "value": -240.0,
+   "ok": true,
+   "limit": "< -70",
+   "info": ""
+  },
+  {
+   "check": "taiko[36] hit v127 clicks in decay",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "[]"
+  },
+  {
+   "check": "taiko[36] roll v30 onset (ms)",
+   "value": 1.19,
+   "ok": true,
+   "limit": "0..3 ms after event",
+   "info": ""
+  },
+  {
+   "check": "taiko[36] roll v96 onset (ms)",
+   "value": 0.82,
+   "ok": true,
+   "limit": "0..3 ms after event",
+   "info": ""
+  },
+  {
+   "check": "taiko[36] roll v127 onset (ms)",
+   "value": 0.88,
+   "ok": true,
+   "limit": "0..3 ms after event",
+   "info": ""
+  },
+  {
+   "check": "taiko[36] roll v127 tail ends silent (dBFS)",
+   "value": -240.0,
+   "ok": true,
+   "limit": "< -70",
+   "info": ""
+  },
+  {
+   "check": "taiko[36] roll v127 clicks in decay",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "[]"
+  },
+  {
+   "check": "taiko[38] hit v30 onset (ms)",
+   "value": 0.92,
+   "ok": true,
+   "limit": "0..3 ms after event",
+   "info": ""
+  },
+  {
+   "check": "taiko[38] hit v96 onset (ms)",
+   "value": 0.73,
+   "ok": true,
+   "limit": "0..3 ms after event",
+   "info": ""
+  },
+  {
+   "check": "taiko[38] hit v127 onset (ms)",
+   "value": 0.73,
+   "ok": true,
+   "limit": "0..3 ms after event",
+   "info": ""
+  },
+  {
+   "check": "taiko[38] hit v127 tail ends silent (dBFS)",
+   "value": -240.0,
+   "ok": true,
+   "limit": "< -70",
+   "info": ""
+  },
+  {
+   "check": "taiko[38] hit v127 clicks in decay",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "[]"
+  },
+  {
+   "check": "taiko[38] roll v30 onset (ms)",
+   "value": 0.98,
+   "ok": true,
+   "limit": "0..3 ms after event",
+   "info": ""
+  },
+  {
+   "check": "taiko[38] roll v96 onset (ms)",
+   "value": 0.71,
+   "ok": true,
+   "limit": "0..3 ms after event",
+   "info": ""
+  },
+  {
+   "check": "taiko[38] roll v127 onset (ms)",
+   "value": 0.73,
+   "ok": true,
+   "limit": "0..3 ms after event",
+   "info": ""
+  },
+  {
+   "check": "taiko[38] roll v127 tail ends silent (dBFS)",
+   "value": -240.0,
+   "ok": true,
+   "limit": "< -70",
+   "info": ""
+  },
+  {
+   "check": "taiko[38] roll v127 clicks in decay",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "[]"
+  },
+  {
+   "check": "taiko[39] hit v30 onset (ms)",
+   "value": 0.78,
+   "ok": true,
+   "limit": "0..3 ms after event",
+   "info": ""
+  },
+  {
+   "check": "taiko[39] hit v96 onset (ms)",
+   "value": 0.75,
+   "ok": true,
+   "limit": "0..3 ms after event",
+   "info": ""
+  },
+  {
+   "check": "taiko[39] hit v127 onset (ms)",
+   "value": 0.75,
+   "ok": true,
+   "limit": "0..3 ms after event",
+   "info": ""
+  },
+  {
+   "check": "taiko[39] hit v127 tail ends silent (dBFS)",
+   "value": -240.0,
+   "ok": true,
+   "limit": "< -70",
+   "info": ""
+  },
+  {
+   "check": "taiko[39] hit v127 clicks in decay",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "[]"
+  },
+  {
+   "check": "taiko[41] hit v30 onset (ms)",
+   "value": 1.0,
+   "ok": true,
+   "limit": "0..3 ms after event",
+   "info": ""
+  },
+  {
+   "check": "taiko[41] hit v96 onset (ms)",
+   "value": 1.0,
+   "ok": true,
+   "limit": "0..3 ms after event",
+   "info": ""
+  },
+  {
+   "check": "taiko[41] hit v127 onset (ms)",
+   "value": 1.0,
+   "ok": true,
+   "limit": "0..3 ms after event",
+   "info": ""
+  },
+  {
+   "check": "taiko[41] hit v127 tail ends silent (dBFS)",
+   "value": -240.0,
+   "ok": true,
+   "limit": "< -70",
+   "info": ""
+  },
+  {
+   "check": "taiko[41] hit v127 clicks in decay",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "[]"
+  },
+  {
+   "check": "taiko[41] roll v30 onset (ms)",
+   "value": 1.0,
+   "ok": true,
+   "limit": "0..3 ms after event",
+   "info": ""
+  },
+  {
+   "check": "taiko[41] roll v96 onset (ms)",
+   "value": 0.94,
+   "ok": true,
+   "limit": "0..3 ms after event",
+   "info": ""
+  },
+  {
+   "check": "taiko[41] roll v127 onset (ms)",
+   "value": 0.94,
+   "ok": true,
+   "limit": "0..3 ms after event",
+   "info": ""
+  },
+  {
+   "check": "taiko[41] roll v127 tail ends silent (dBFS)",
+   "value": -240.0,
+   "ok": true,
+   "limit": "< -70",
+   "info": ""
+  },
+  {
+   "check": "taiko[41] roll v127 clicks in decay",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "[]"
+  },
+  {
+   "check": "taiko[43] hit v30 onset (ms)",
+   "value": 0.73,
+   "ok": true,
+   "limit": "0..3 ms after event",
+   "info": ""
+  },
+  {
+   "check": "taiko[43] hit v96 onset (ms)",
+   "value": 0.78,
+   "ok": true,
+   "limit": "0..3 ms after event",
+   "info": ""
+  },
+  {
+   "check": "taiko[43] hit v127 onset (ms)",
+   "value": 0.86,
+   "ok": true,
+   "limit": "0..3 ms after event",
+   "info": ""
+  },
+  {
+   "check": "taiko[43] hit v127 tail ends silent (dBFS)",
+   "value": -240.0,
+   "ok": true,
+   "limit": "< -70",
+   "info": ""
+  },
+  {
+   "check": "taiko[43] hit v127 clicks in decay",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "[]"
+  },
+  {
+   "check": "taiko worst onset deviation from 1 ms (ms)",
+   "value": 0.29,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "bass_drum[35] hit v30 onset (ms)",
+   "value": 1.05,
+   "ok": true,
+   "limit": "0..3 ms after event",
+   "info": ""
+  },
+  {
+   "check": "bass_drum[35] hit v96 onset (ms)",
+   "value": 1.0,
+   "ok": true,
+   "limit": "0..3 ms after event",
+   "info": ""
+  },
+  {
+   "check": "bass_drum[35] hit v127 onset (ms)",
+   "value": 0.98,
+   "ok": true,
+   "limit": "0..3 ms after event",
+   "info": ""
+  },
+  {
+   "check": "bass_drum[35] hit v127 tail ends silent (dBFS)",
+   "value": -240.0,
+   "ok": true,
+   "limit": "< -70",
+   "info": ""
+  },
+  {
+   "check": "bass_drum[35] hit v127 clicks in decay",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "[]"
+  },
+  {
+   "check": "bass_drum[35] roll v30 onset (ms)",
+   "value": 0.46,
+   "ok": true,
+   "limit": "0..3 ms after event",
+   "info": ""
+  },
+  {
+   "check": "bass_drum[35] roll v96 onset (ms)",
+   "value": 0.4,
+   "ok": true,
+   "limit": "0..3 ms after event",
+   "info": ""
+  },
+  {
+   "check": "bass_drum[35] roll v127 onset (ms)",
+   "value": 0.53,
+   "ok": true,
+   "limit": "0..3 ms after event",
+   "info": ""
+  },
+  {
+   "check": "bass_drum[35] roll v127 tail ends silent (dBFS)",
+   "value": -240.0,
+   "ok": true,
+   "limit": "< -70",
+   "info": ""
+  },
+  {
+   "check": "bass_drum[35] roll v127 clicks in decay",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "[]"
+  },
+  {
+   "check": "bass_drum[35] choke v30 onset (ms)",
+   "value": 1.05,
+   "ok": true,
+   "limit": "0..3 ms after event",
+   "info": ""
+  },
+  {
+   "check": "bass_drum[35] choke v96 onset (ms)",
+   "value": 1.0,
+   "ok": true,
+   "limit": "0..3 ms after event",
+   "info": ""
+  },
+  {
+   "check": "bass_drum[35] choke v127 onset (ms)",
+   "value": 0.98,
+   "ok": true,
+   "limit": "0..3 ms after event",
+   "info": ""
+  },
+  {
+   "check": "bass_drum[35] choke v127 tail ends silent (dBFS)",
+   "value": -240.0,
+   "ok": true,
+   "limit": "< -70",
+   "info": ""
+  },
+  {
+   "check": "bass_drum[35] choke v127 clicks in decay",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "[]"
+  },
+  {
+   "check": "bass_drum worst onset deviation from 1 ms (ms)",
+   "value": 0.6,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "snare[38] hit v30 onset (ms)",
+   "value": 1.0,
+   "ok": true,
+   "limit": "0..3 ms after event",
+   "info": ""
+  },
+  {
+   "check": "snare[38] hit v96 onset (ms)",
+   "value": 1.0,
+   "ok": true,
+   "limit": "0..3 ms after event",
+   "info": ""
+  },
+  {
+   "check": "snare[38] hit v127 onset (ms)",
+   "value": 1.0,
+   "ok": true,
+   "limit": "0..3 ms after event",
+   "info": ""
+  },
+  {
+   "check": "snare[38] hit v127 tail ends silent (dBFS)",
+   "value": -240.0,
+   "ok": true,
+   "limit": "< -70",
+   "info": ""
+  },
+  {
+   "check": "snare[38] hit v127 clicks in decay",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "[]"
+  },
+  {
+   "check": "snare[38] roll v30 onset (ms)",
+   "value": 0.92,
+   "ok": true,
+   "limit": "0..3 ms after event",
+   "info": ""
+  },
+  {
+   "check": "snare[38] roll v96 onset (ms)",
+   "value": 0.73,
+   "ok": true,
+   "limit": "0..3 ms after event",
+   "info": ""
+  },
+  {
+   "check": "snare[38] roll v127 onset (ms)",
+   "value": 0.71,
+   "ok": true,
+   "limit": "0..3 ms after event",
+   "info": ""
+  },
+  {
+   "check": "snare[38] roll v127 tail ends silent (dBFS)",
+   "value": -240.0,
+   "ok": true,
+   "limit": "< -70",
+   "info": ""
+  },
+  {
+   "check": "snare[38] roll v127 clicks in decay",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "[]"
+  },
+  {
+   "check": "snare[40] hit v30 onset (ms)",
+   "value": 1.03,
+   "ok": true,
+   "limit": "0..3 ms after event",
+   "info": ""
+  },
+  {
+   "check": "snare[40] hit v96 onset (ms)",
+   "value": 1.03,
+   "ok": true,
+   "limit": "0..3 ms after event",
+   "info": ""
+  },
+  {
+   "check": "snare[40] hit v127 onset (ms)",
+   "value": 1.03,
+   "ok": true,
+   "limit": "0..3 ms after event",
+   "info": ""
+  },
+  {
+   "check": "snare[40] hit v127 tail ends silent (dBFS)",
+   "value": -240.0,
+   "ok": true,
+   "limit": "< -70",
+   "info": ""
+  },
+  {
+   "check": "snare[40] hit v127 clicks in decay",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "[]"
+  },
+  {
+   "check": "snare[37] hit v30 onset (ms)",
+   "value": 1.0,
+   "ok": true,
+   "limit": "0..3 ms after event",
+   "info": ""
+  },
+  {
+   "check": "snare[37] hit v96 onset (ms)",
+   "value": 1.03,
+   "ok": true,
+   "limit": "0..3 ms after event",
+   "info": ""
+  },
+  {
+   "check": "snare[37] hit v127 onset (ms)",
+   "value": 1.0,
+   "ok": true,
+   "limit": "0..3 ms after event",
+   "info": ""
+  },
+  {
+   "check": "snare[37] hit v127 tail ends silent (dBFS)",
+   "value": -240.0,
+   "ok": true,
+   "limit": "< -70",
+   "info": ""
+  },
+  {
+   "check": "snare[37] hit v127 clicks in decay",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "[]"
+  },
+  {
+   "check": "snare[37] roll v30 onset (ms)",
+   "value": 0.8,
+   "ok": true,
+   "limit": "0..3 ms after event",
+   "info": ""
+  },
+  {
+   "check": "snare[37] roll v96 onset (ms)",
+   "value": 0.53,
+   "ok": true,
+   "limit": "0..3 ms after event",
+   "info": ""
+  },
+  {
+   "check": "snare[37] roll v127 onset (ms)",
+   "value": 1.0,
+   "ok": true,
+   "limit": "0..3 ms after event",
+   "info": ""
+  },
+  {
+   "check": "snare[37] roll v127 tail ends silent (dBFS)",
+   "value": -240.0,
+   "ok": true,
+   "limit": "< -70",
+   "info": ""
+  },
+  {
+   "check": "snare[37] roll v127 clicks in decay",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "[]"
+  },
+  {
+   "check": "snare worst onset deviation from 1 ms (ms)",
+   "value": 0.47,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "taiko[36] RR level spread v50 (8 hits, worst of 3 seeds)",
+   "value": 0.9,
+   "ok": true,
+   "limit": "<= 3 dB (+-1.5)",
+   "info": "std 0.23 dB"
+  },
+  {
+   "check": "taiko[36] RR level spread v96 (8 hits, worst of 3 seeds)",
+   "value": 1.27,
+   "ok": true,
+   "limit": "<= 3 dB (+-1.5)",
+   "info": "std 0.40 dB"
+  },
+  {
+   "check": "taiko[36] successive hits differ",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "taiko[36] RR level spread v120 (8 hits, worst of 3 seeds)",
+   "value": 1.09,
+   "ok": true,
+   "limit": "<= 3 dB (+-1.5)",
+   "info": "std 0.35 dB"
+  },
+  {
+   "check": "taiko[38] RR level spread v50 (8 hits, worst of 3 seeds)",
+   "value": 1.61,
+   "ok": true,
+   "limit": "<= 3 dB (+-1.5)",
+   "info": "std 0.50 dB"
+  },
+  {
+   "check": "taiko[38] RR level spread v96 (8 hits, worst of 3 seeds)",
+   "value": 1.01,
+   "ok": true,
+   "limit": "<= 3 dB (+-1.5)",
+   "info": "std 0.33 dB"
+  },
+  {
+   "check": "taiko[38] successive hits differ",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "taiko[38] RR level spread v120 (8 hits, worst of 3 seeds)",
+   "value": 1.16,
+   "ok": true,
+   "limit": "<= 3 dB (+-1.5)",
+   "info": "std 0.35 dB"
+  },
+  {
+   "check": "taiko[39] RR level spread v50 (8 hits, worst of 3 seeds)",
+   "value": 1.59,
+   "ok": true,
+   "limit": "<= 3 dB (+-1.5)",
+   "info": "std 0.40 dB"
+  },
+  {
+   "check": "taiko[39] RR level spread v96 (8 hits, worst of 3 seeds)",
+   "value": 1.69,
+   "ok": true,
+   "limit": "<= 3 dB (+-1.5)",
+   "info": "std 0.36 dB"
+  },
+  {
+   "check": "taiko[39] successive hits differ",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "taiko[39] RR level spread v120 (8 hits, worst of 3 seeds)",
+   "value": 1.72,
+   "ok": true,
+   "limit": "<= 3 dB (+-1.5)",
+   "info": "std 0.35 dB"
+  },
+  {
+   "check": "taiko[41] RR level spread v50 (8 hits, worst of 3 seeds)",
+   "value": 0.96,
+   "ok": true,
+   "limit": "<= 3 dB (+-1.5)",
+   "info": "std 0.27 dB"
+  },
+  {
+   "check": "taiko[41] RR level spread v96 (8 hits, worst of 3 seeds)",
+   "value": 1.83,
+   "ok": true,
+   "limit": "<= 3 dB (+-1.5)",
+   "info": "std 0.56 dB"
+  },
+  {
+   "check": "taiko[41] successive hits differ",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "taiko[41] RR level spread v120 (8 hits, worst of 3 seeds)",
+   "value": 1.89,
+   "ok": true,
+   "limit": "<= 3 dB (+-1.5)",
+   "info": "std 0.50 dB"
+  },
+  {
+   "check": "taiko[43] RR level spread v50 (8 hits, worst of 3 seeds)",
+   "value": 0.99,
+   "ok": true,
+   "limit": "<= 3 dB (+-1.5)",
+   "info": "std 0.29 dB"
+  },
+  {
+   "check": "taiko[43] RR level spread v96 (8 hits, worst of 3 seeds)",
+   "value": 1.24,
+   "ok": true,
+   "limit": "<= 3 dB (+-1.5)",
+   "info": "std 0.36 dB"
+  },
+  {
+   "check": "taiko[43] successive hits differ",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "taiko[43] RR level spread v120 (8 hits, worst of 3 seeds)",
+   "value": 2.02,
+   "ok": true,
+   "limit": "<= 3 dB (+-1.5)",
+   "info": "std 0.46 dB"
+  },
+  {
+   "check": "bass_drum[35] RR level spread v50 (8 hits, worst of 3 seeds)",
+   "value": 0.52,
+   "ok": true,
+   "limit": "<= 3 dB (+-1.5)",
+   "info": "std 0.15 dB"
+  },
+  {
+   "check": "bass_drum[35] RR level spread v96 (8 hits, worst of 3 seeds)",
+   "value": 0.51,
+   "ok": true,
+   "limit": "<= 3 dB (+-1.5)",
+   "info": "std 0.14 dB"
+  },
+  {
+   "check": "bass_drum[35] successive hits differ",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "bass_drum[35] RR level spread v120 (8 hits, worst of 3 seeds)",
+   "value": 0.4,
+   "ok": true,
+   "limit": "<= 3 dB (+-1.5)",
+   "info": "std 0.12 dB"
+  },
+  {
+   "check": "snare[38] RR level spread v50 (8 hits, worst of 3 seeds)",
+   "value": 0.82,
+   "ok": true,
+   "limit": "<= 3 dB (+-1.5)",
+   "info": "std 0.22 dB"
+  },
+  {
+   "check": "snare[38] RR level spread v96 (8 hits, worst of 3 seeds)",
+   "value": 0.58,
+   "ok": true,
+   "limit": "<= 3 dB (+-1.5)",
+   "info": "std 0.16 dB"
+  },
+  {
+   "check": "snare[38] successive hits differ",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "snare[38] RR level spread v120 (8 hits, worst of 3 seeds)",
+   "value": 0.55,
+   "ok": true,
+   "limit": "<= 3 dB (+-1.5)",
+   "info": "std 0.16 dB"
+  },
+  {
+   "check": "snare[40] RR level spread v50 (8 hits, worst of 3 seeds)",
+   "value": 0.84,
+   "ok": true,
+   "limit": "<= 3 dB (+-1.5)",
+   "info": "std 0.22 dB"
+  },
+  {
+   "check": "snare[40] RR level spread v96 (8 hits, worst of 3 seeds)",
+   "value": 1.52,
+   "ok": true,
+   "limit": "<= 3 dB (+-1.5)",
+   "info": "std 0.42 dB"
+  },
+  {
+   "check": "snare[40] successive hits differ",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "snare[40] RR level spread v120 (8 hits, worst of 3 seeds)",
+   "value": 0.75,
+   "ok": true,
+   "limit": "<= 3 dB (+-1.5)",
+   "info": "std 0.19 dB"
+  },
+  {
+   "check": "snare[37] RR level spread v50 (8 hits, worst of 3 seeds)",
+   "value": 0.49,
+   "ok": true,
+   "limit": "<= 3 dB (+-1.5)",
+   "info": "std 0.14 dB"
+  },
+  {
+   "check": "snare[37] RR level spread v96 (8 hits, worst of 3 seeds)",
+   "value": 0.5,
+   "ok": true,
+   "limit": "<= 3 dB (+-1.5)",
+   "info": "std 0.15 dB"
+  },
+  {
+   "check": "snare[37] successive hits differ",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "snare[37] RR level spread v120 (8 hits, worst of 3 seeds)",
+   "value": 0.5,
+   "ok": true,
+   "limit": "<= 3 dB (+-1.5)",
+   "info": "std 0.13 dB"
+  },
+  {
+   "check": "taiko[36] machine gun: successive attacks correlation (worst of v50/96/120)",
+   "value": 0.28,
+   "ok": true,
+   "limit": "<= 0.6 (real takes 0.26-0.53)",
+   "info": ""
+  },
+  {
+   "check": "taiko[36] machine gun: near-identical attack pairs in 16 hits",
+   "value": 13.3,
+   "ok": true,
+   "limit": "<= 25 % of pairs > 0.9",
+   "info": ""
+  },
+  {
+   "check": "taiko[38] machine gun: successive attacks correlation (worst of v50/96/120)",
+   "value": 0.37,
+   "ok": true,
+   "limit": "<= 0.6 (real takes 0.26-0.53)",
+   "info": ""
+  },
+  {
+   "check": "taiko[38] machine gun: near-identical attack pairs in 16 hits",
+   "value": 15.8,
+   "ok": true,
+   "limit": "<= 25 % of pairs > 0.9",
+   "info": ""
+  },
+  {
+   "check": "taiko[39] machine gun: successive attacks correlation (worst of v50/96/120)",
+   "value": 0.29,
+   "ok": true,
+   "limit": "<= 0.6 (real takes 0.26-0.53)",
+   "info": ""
+  },
+  {
+   "check": "taiko[39] machine gun: near-identical attack pairs in 16 hits",
+   "value": 0.8,
+   "ok": true,
+   "limit": "<= 25 % of pairs > 0.9",
+   "info": ""
+  },
+  {
+   "check": "taiko[41] machine gun: successive attacks correlation (worst of v50/96/120)",
+   "value": 0.35,
+   "ok": true,
+   "limit": "<= 0.6 (real takes 0.26-0.53)",
+   "info": ""
+  },
+  {
+   "check": "taiko[41] machine gun: near-identical attack pairs in 16 hits",
+   "value": 11.7,
+   "ok": true,
+   "limit": "<= 25 % of pairs > 0.9",
+   "info": ""
+  },
+  {
+   "check": "taiko[43] machine gun: successive attacks correlation (worst of v50/96/120)",
+   "value": 0.21,
+   "ok": true,
+   "limit": "<= 0.6 (real takes 0.26-0.53)",
+   "info": ""
+  },
+  {
+   "check": "taiko[43] machine gun: near-identical attack pairs in 16 hits",
+   "value": 0.0,
+   "ok": true,
+   "limit": "<= 25 % of pairs > 0.9",
+   "info": ""
+  },
+  {
+   "check": "bass_drum[35] machine gun: successive attacks correlation (worst of v50/96/120)",
+   "value": 0.48,
+   "ok": true,
+   "limit": "<= 0.6 (real takes 0.26-0.53)",
+   "info": ""
+  },
+  {
+   "check": "bass_drum[35] machine gun: near-identical attack pairs in 16 hits",
+   "value": 22.5,
+   "ok": true,
+   "limit": "<= 25 % of pairs > 0.9",
+   "info": ""
+  },
+  {
+   "check": "snare[38] machine gun: successive attacks correlation (worst of v50/96/120)",
+   "value": 0.33,
+   "ok": true,
+   "limit": "<= 0.6 (real takes 0.26-0.53)",
+   "info": ""
+  },
+  {
+   "check": "snare[38] machine gun: near-identical attack pairs in 16 hits",
+   "value": 10.0,
+   "ok": true,
+   "limit": "<= 25 % of pairs > 0.9",
+   "info": ""
+  },
+  {
+   "check": "snare[40] machine gun: successive attacks correlation (worst of v50/96/120)",
+   "value": 0.36,
+   "ok": true,
+   "limit": "<= 0.6 (real takes 0.26-0.53)",
+   "info": ""
+  },
+  {
+   "check": "snare[40] machine gun: near-identical attack pairs in 16 hits",
+   "value": 10.8,
+   "ok": true,
+   "limit": "<= 25 % of pairs > 0.9",
+   "info": ""
+  },
+  {
+   "check": "snare[37] machine gun: successive attacks correlation (worst of v50/96/120)",
+   "value": 0.28,
+   "ok": true,
+   "limit": "<= 0.6 (real takes 0.26-0.53)",
+   "info": ""
+  },
+  {
+   "check": "snare[37] machine gun: near-identical attack pairs in 16 hits",
+   "value": 20.8,
+   "ok": true,
+   "limit": "<= 25 % of pairs > 0.9",
+   "info": ""
+  },
+  {
+   "check": "taiko[36] velocity curve monotonic",
+   "value": 0.09,
+   "ok": true,
+   "limit": "each step rises (>-0.3 dB)",
+   "info": "v8 -54.0 .. v127 -17.0 LUFS"
+  },
+  {
+   "check": "taiko[36] dynamic range v8..v127 (dB)",
+   "value": 37.0,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "taiko[36] centroid v32/v64/v96/v127 (Hz)",
+   "value": "68 / 72 / 76 / 80",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "taiko[36] brighter when harder (attack HF share v32->v127, dB)",
+   "value": 22.95,
+   "ok": true,
+   "limit": ">= +2 dB or centroid >= 1.08x",
+   "info": "-59.3 / -54.3 / -39.2 / -36.4 dB >2 kHz in first 40 ms; centroid x1.16"
+  },
+  {
+   "check": "taiko[38] velocity curve monotonic",
+   "value": 0.1,
+   "ok": true,
+   "limit": "each step rises (>-0.3 dB)",
+   "info": "v8 -56.0 .. v127 -17.6 LUFS"
+  },
+  {
+   "check": "taiko[38] dynamic range v8..v127 (dB)",
+   "value": 38.4,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "taiko[38] centroid v32/v64/v96/v127 (Hz)",
+   "value": "91 / 119 / 133 / 149",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "taiko[38] brighter when harder (attack HF share v32->v127, dB)",
+   "value": 23.61,
+   "ok": true,
+   "limit": ">= +2 dB or centroid >= 1.08x",
+   "info": "-54.1 / -47.6 / -33.0 / -30.5 dB >2 kHz in first 40 ms; centroid x1.64"
+  },
+  {
+   "check": "taiko[39] velocity curve monotonic",
+   "value": 1.03,
+   "ok": true,
+   "limit": "each step rises (>-0.3 dB)",
+   "info": "v8 -67.9 .. v127 -23.2 LUFS"
+  },
+  {
+   "check": "taiko[39] dynamic range v8..v127 (dB)",
+   "value": 44.7,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "taiko[39] centroid v32/v64/v96/v127 (Hz)",
+   "value": "1250 / 1316 / 1400 / 1511",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "taiko[39] brighter when harder (attack HF share v32->v127, dB)",
+   "value": 1.89,
+   "ok": true,
+   "limit": ">= +2 dB or centroid >= 1.08x",
+   "info": "-4.7 / -4.1 / -3.4 / -2.8 dB >2 kHz in first 40 ms; centroid x1.21"
+  },
+  {
+   "check": "taiko[41] velocity curve monotonic",
+   "value": 0.59,
+   "ok": true,
+   "limit": "each step rises (>-0.3 dB)",
+   "info": "v8 -55.5 .. v127 -18.0 LUFS"
+  },
+  {
+   "check": "taiko[41] dynamic range v8..v127 (dB)",
+   "value": 37.6,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "taiko[41] centroid v32/v64/v96/v127 (Hz)",
+   "value": "375 / 363 / 384 / 359",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "taiko[41] brighter when harder (attack HF share v32->v127, dB)",
+   "value": 2.21,
+   "ok": true,
+   "limit": ">= +2 dB or centroid >= 1.08x",
+   "info": "-24.3 / -25.9 / -19.7 / -22.1 dB >2 kHz in first 40 ms; centroid x0.96"
+  },
+  {
+   "check": "taiko[43] velocity curve monotonic",
+   "value": 0.55,
+   "ok": true,
+   "limit": "each step rises (>-0.3 dB)",
+   "info": "v8 -54.6 .. v127 -16.9 LUFS"
+  },
+  {
+   "check": "taiko[43] dynamic range v8..v127 (dB)",
+   "value": 37.7,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "taiko[43] centroid v32/v64/v96/v127 (Hz)",
+   "value": "78 / 89 / 105 / 114",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "taiko[43] brighter when harder (attack HF share v32->v127, dB)",
+   "value": 14.66,
+   "ok": true,
+   "limit": ">= +2 dB or centroid >= 1.08x",
+   "info": "-38.7 / -37.0 / -32.4 / -24.1 dB >2 kHz in first 40 ms; centroid x1.47"
+  },
+  {
+   "check": "bass_drum[35] velocity curve monotonic",
+   "value": 0.59,
+   "ok": true,
+   "limit": "each step rises (>-0.3 dB)",
+   "info": "v8 -54.5 .. v127 -17.1 LUFS"
+  },
+  {
+   "check": "bass_drum[35] dynamic range v8..v127 (dB)",
+   "value": 37.4,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "bass_drum[35] centroid v32/v64/v96/v127 (Hz)",
+   "value": "50 / 52 / 56 / 66",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "bass_drum[35] brighter when harder (attack HF share v32->v127, dB)",
+   "value": 18.63,
+   "ok": true,
+   "limit": ">= +2 dB or centroid >= 1.08x",
+   "info": "-66.1 / -64.2 / -50.8 / -47.5 dB >2 kHz in first 40 ms; centroid x1.32"
+  },
+  {
+   "check": "snare[38] velocity curve monotonic",
+   "value": 0.71,
+   "ok": true,
+   "limit": "each step rises (>-0.3 dB)",
+   "info": "v8 -55.0 .. v127 -17.0 LUFS"
+  },
+  {
+   "check": "snare[38] dynamic range v8..v127 (dB)",
+   "value": 38.0,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "snare[38] centroid v32/v64/v96/v127 (Hz)",
+   "value": "732 / 1142 / 1188 / 1196",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "snare[38] brighter when harder (attack HF share v32->v127, dB)",
+   "value": -1.68,
+   "ok": true,
+   "limit": ">= +2 dB or centroid >= 1.08x",
+   "info": "-12.6 / -10.9 / -14.8 / -14.2 dB >2 kHz in first 40 ms; centroid x1.63"
+  },
+  {
+   "check": "snare[40] velocity curve monotonic",
+   "value": 0.28,
+   "ok": true,
+   "limit": "each step rises (>-0.3 dB)",
+   "info": "v8 -54.6 .. v127 -17.5 LUFS"
+  },
+  {
+   "check": "snare[40] dynamic range v8..v127 (dB)",
+   "value": 37.1,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "snare[40] centroid v32/v64/v96/v127 (Hz)",
+   "value": "825 / 880 / 1213 / 1324",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "snare[40] brighter when harder (attack HF share v32->v127, dB)",
+   "value": -0.2,
+   "ok": true,
+   "limit": ">= +2 dB or centroid >= 1.08x",
+   "info": "-11.0 / -10.5 / -6.1 / -11.2 dB >2 kHz in first 40 ms; centroid x1.60"
+  },
+  {
+   "check": "snare[37] velocity curve monotonic",
+   "value": 0.59,
+   "ok": true,
+   "limit": "each step rises (>-0.3 dB)",
+   "info": "v8 -54.6 .. v127 -17.2 LUFS"
+  },
+  {
+   "check": "snare[37] dynamic range v8..v127 (dB)",
+   "value": 37.5,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "snare[37] centroid v32/v64/v96/v127 (Hz)",
+   "value": "222 / 223 / 225 / 227",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "snare[37] brighter when harder (attack HF share v32->v127, dB)",
+   "value": 7.1,
+   "ok": true,
+   "limit": ">= +2 dB or centroid >= 1.08x",
+   "info": "-34.9 / -33.9 / -31.7 / -27.8 dB >2 kHz in first 40 ms; centroid x1.02"
+  },
+  {
+   "check": "roll evenness reference: bass_drum[35] raw take bassdrum_roll_mf.wav slow std (dB)",
+   "value": 2.05,
+   "ok": null,
+   "limit": "",
+   "info": "pulse peak 18.5 dB at 1.16 Hz"
+  },
+  {
+   "check": "roll evenness reference: snare[38] raw take Snare2_rollSN_v4_rr1_Mid.wav slow std (dB)",
+   "value": 0.78,
+   "ok": null,
+   "limit": "",
+   "info": "pulse peak 5.8 dB at 3.19 Hz"
+  },
+  {
+   "check": "roll evenness reference: snare[37] raw take Snare2_rollNS_v4_rr1_Mid.wav slow std (dB)",
+   "value": 1.95,
+   "ok": null,
+   "limit": "",
+   "info": "pulse peak 9.6 dB at 0.82 Hz"
+  },
+  {
+   "check": "taiko[36] roll 4s evenness: slow std (dB)",
+   "value": 0.27,
+   "ok": true,
+   "limit": "<= 1.50 dB",
+   "info": "0.3-4 Hz envelope fluctuation, mean of 3 seeds"
+  },
+  {
+   "check": "taiko[36] roll 4s no loop pulse (dB)",
+   "value": 10.2,
+   "ok": true,
+   "limit": "<= 15.0 dB",
+   "info": "strongest 0.3-4 Hz modulation at 0.37 Hz"
+  },
+  {
+   "check": "taiko[36] roll 12s evenness: slow std (dB)",
+   "value": 0.23,
+   "ok": true,
+   "limit": "<= 1.50 dB",
+   "info": "0.3-4 Hz envelope fluctuation, mean of 3 seeds"
+  },
+  {
+   "check": "taiko[36] roll 12s no loop pulse (dB)",
+   "value": 10.0,
+   "ok": true,
+   "limit": "<= 15.0 dB",
+   "info": "strongest 0.3-4 Hz modulation at 2.54 Hz"
+  },
+  {
+   "check": "taiko[36] crescendo roll rise (dB)",
+   "value": 18.8,
+   "ok": true,
+   "limit": ">= 12 dB",
+   "info": ""
+  },
+  {
+   "check": "taiko[36] crescendo roll no dip (dB)",
+   "value": 0.6,
+   "ok": true,
+   "limit": "<= 3 dB below running max",
+   "info": ""
+  },
+  {
+   "check": "taiko[36] roll into hit: no gap before the hit (dB)",
+   "value": 2.81,
+   "ok": true,
+   "limit": "<= 6 dB sag in the last 250 ms",
+   "info": ""
+  },
+  {
+   "check": "taiko[38] roll 4s evenness: slow std (dB)",
+   "value": 0.49,
+   "ok": true,
+   "limit": "<= 1.50 dB",
+   "info": "0.3-4 Hz envelope fluctuation, mean of 3 seeds"
+  },
+  {
+   "check": "taiko[38] roll 4s no loop pulse (dB)",
+   "value": 7.5,
+   "ok": true,
+   "limit": "<= 15.0 dB",
+   "info": "strongest 0.3-4 Hz modulation at 1.94 Hz"
+  },
+  {
+   "check": "taiko[38] roll 12s evenness: slow std (dB)",
+   "value": 0.39,
+   "ok": true,
+   "limit": "<= 1.50 dB",
+   "info": "0.3-4 Hz envelope fluctuation, mean of 3 seeds"
+  },
+  {
+   "check": "taiko[38] roll 12s no loop pulse (dB)",
+   "value": 7.2,
+   "ok": true,
+   "limit": "<= 15.0 dB",
+   "info": "strongest 0.3-4 Hz modulation at 3.99 Hz"
+  },
+  {
+   "check": "taiko[38] crescendo roll rise (dB)",
+   "value": 17.0,
+   "ok": true,
+   "limit": ">= 12 dB",
+   "info": ""
+  },
+  {
+   "check": "taiko[38] crescendo roll no dip (dB)",
+   "value": 0.83,
+   "ok": true,
+   "limit": "<= 3 dB below running max",
+   "info": ""
+  },
+  {
+   "check": "taiko[38] roll into hit: no gap before the hit (dB)",
+   "value": 2.01,
+   "ok": true,
+   "limit": "<= 6 dB sag in the last 250 ms",
+   "info": ""
+  },
+  {
+   "check": "taiko[41] roll 4s evenness: slow std (dB)",
+   "value": 0.52,
+   "ok": true,
+   "limit": "<= 1.50 dB",
+   "info": "0.3-4 Hz envelope fluctuation, mean of 3 seeds"
+  },
+  {
+   "check": "taiko[41] roll 4s no loop pulse (dB)",
+   "value": 8.2,
+   "ok": true,
+   "limit": "<= 15.0 dB",
+   "info": "strongest 0.3-4 Hz modulation at 2.80 Hz"
+  },
+  {
+   "check": "taiko[41] roll 12s evenness: slow std (dB)",
+   "value": 0.46,
+   "ok": true,
+   "limit": "<= 1.50 dB",
+   "info": "0.3-4 Hz envelope fluctuation, mean of 3 seeds"
+  },
+  {
+   "check": "taiko[41] roll 12s no loop pulse (dB)",
+   "value": 9.4,
+   "ok": true,
+   "limit": "<= 15.0 dB",
+   "info": "strongest 0.3-4 Hz modulation at 0.42 Hz"
+  },
+  {
+   "check": "taiko[41] crescendo roll rise (dB)",
+   "value": 18.0,
+   "ok": true,
+   "limit": ">= 12 dB",
+   "info": ""
+  },
+  {
+   "check": "taiko[41] crescendo roll no dip (dB)",
+   "value": 0.37,
+   "ok": true,
+   "limit": "<= 3 dB below running max",
+   "info": ""
+  },
+  {
+   "check": "taiko[41] roll into hit: no gap before the hit (dB)",
+   "value": 2.08,
+   "ok": true,
+   "limit": "<= 6 dB sag in the last 250 ms",
+   "info": ""
+  },
+  {
+   "check": "bass_drum[35] roll 4s evenness: slow std (dB)",
+   "value": 0.34,
+   "ok": true,
+   "limit": "<= 1.50 dB",
+   "info": "0.3-4 Hz envelope fluctuation, mean of 3 seeds"
+  },
+  {
+   "check": "bass_drum[35] roll 4s no loop pulse (dB)",
+   "value": 1.7,
+   "ok": true,
+   "limit": "<= 15.0 dB",
+   "info": "strongest 0.3-4 Hz modulation at 3.99 Hz"
+  },
+  {
+   "check": "bass_drum[35] roll 12s evenness: slow std (dB)",
+   "value": 0.49,
+   "ok": true,
+   "limit": "<= 1.50 dB",
+   "info": "0.3-4 Hz envelope fluctuation, mean of 3 seeds"
+  },
+  {
+   "check": "bass_drum[35] roll 12s no loop pulse (dB)",
+   "value": 4.6,
+   "ok": true,
+   "limit": "<= 15.0 dB",
+   "info": "strongest 0.3-4 Hz modulation at 2.20 Hz"
+  },
+  {
+   "check": "bass_drum[35] crescendo roll rise (dB)",
+   "value": 19.1,
+   "ok": true,
+   "limit": ">= 12 dB",
+   "info": ""
+  },
+  {
+   "check": "bass_drum[35] crescendo roll no dip (dB)",
+   "value": 0.58,
+   "ok": true,
+   "limit": "<= 3 dB below running max",
+   "info": ""
+  },
+  {
+   "check": "bass_drum[35] roll into hit: no gap before the hit (dB)",
+   "value": 3.53,
+   "ok": true,
+   "limit": "<= 6 dB sag in the last 250 ms",
+   "info": ""
+  },
+  {
+   "check": "snare[38] roll 4s evenness: slow std (dB)",
+   "value": 0.43,
+   "ok": true,
+   "limit": "<= 1.50 dB",
+   "info": "0.3-4 Hz envelope fluctuation, mean of 3 seeds"
+  },
+  {
+   "check": "snare[38] roll 4s no loop pulse (dB)",
+   "value": 3.5,
+   "ok": true,
+   "limit": "<= 15.0 dB",
+   "info": "strongest 0.3-4 Hz modulation at 3.15 Hz"
+  },
+  {
+   "check": "snare[38] roll 12s evenness: slow std (dB)",
+   "value": 0.61,
+   "ok": true,
+   "limit": "<= 1.50 dB",
+   "info": "0.3-4 Hz envelope fluctuation, mean of 3 seeds"
+  },
+  {
+   "check": "snare[38] roll 12s no loop pulse (dB)",
+   "value": 7.4,
+   "ok": true,
+   "limit": "<= 15.0 dB",
+   "info": "strongest 0.3-4 Hz modulation at 0.74 Hz"
+  },
+  {
+   "check": "snare[38] crescendo roll rise (dB)",
+   "value": 19.0,
+   "ok": true,
+   "limit": ">= 12 dB",
+   "info": ""
+  },
+  {
+   "check": "snare[38] crescendo roll no dip (dB)",
+   "value": 0.4,
+   "ok": true,
+   "limit": "<= 3 dB below running max",
+   "info": ""
+  },
+  {
+   "check": "snare[38] roll into hit: no gap before the hit (dB)",
+   "value": 1.69,
+   "ok": true,
+   "limit": "<= 6 dB sag in the last 250 ms",
+   "info": ""
+  },
+  {
+   "check": "snare[37] roll 4s evenness: slow std (dB)",
+   "value": 1.28,
+   "ok": true,
+   "limit": "<= 1.50 dB",
+   "info": "0.3-4 Hz envelope fluctuation, mean of 3 seeds"
+  },
+  {
+   "check": "snare[37] roll 4s no loop pulse (dB)",
+   "value": 4.3,
+   "ok": true,
+   "limit": "<= 15.0 dB",
+   "info": "strongest 0.3-4 Hz modulation at 3.99 Hz"
+  },
+  {
+   "check": "snare[37] roll 12s evenness: slow std (dB)",
+   "value": 1.07,
+   "ok": true,
+   "limit": "<= 1.50 dB",
+   "info": "0.3-4 Hz envelope fluctuation, mean of 3 seeds"
+  },
+  {
+   "check": "snare[37] roll 12s no loop pulse (dB)",
+   "value": 7.1,
+   "ok": true,
+   "limit": "<= 15.0 dB",
+   "info": "strongest 0.3-4 Hz modulation at 2.27 Hz"
+  },
+  {
+   "check": "snare[37] crescendo roll rise (dB)",
+   "value": 17.6,
+   "ok": true,
+   "limit": ">= 12 dB",
+   "info": ""
+  },
+  {
+   "check": "snare[37] crescendo roll no dip (dB)",
+   "value": 0.43,
+   "ok": true,
+   "limit": "<= 3 dB below running max",
+   "info": ""
+  },
+  {
+   "check": "snare[37] roll into hit: no gap before the hit (dB)",
+   "value": 0.97,
+   "ok": true,
+   "limit": "<= 6 dB sag in the last 250 ms",
+   "info": ""
+  },
+  {
+   "check": "taiko[36] roll note-off click v40",
+   "value": -0.33,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "taiko[36] roll note-off click v127",
+   "value": -3.47,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "taiko[38] roll note-off click v40",
+   "value": -0.72,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "taiko[38] roll note-off click v127",
+   "value": -6.09,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "taiko[41] roll note-off click v40",
+   "value": -10.24,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "taiko[41] roll note-off click v127",
+   "value": -8.53,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "bass_drum[35] roll note-off click v40",
+   "value": -2.44,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "bass_drum[35] roll note-off click v127",
+   "value": -2.94,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "snare[38] roll note-off click v40",
+   "value": -4.71,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "snare[38] roll note-off click v127",
+   "value": -3.03,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "snare[37] roll note-off click v40",
+   "value": -18.01,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "snare[37] roll note-off click v127",
+   "value": -10.43,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "bass_drum choke: damped 180 ms after note-off (dB)",
+   "value": 217.1,
+   "ok": true,
+   "limit": ">= 40 dB",
+   "info": ""
+  },
+  {
+   "check": "taiko groove deterministic (same seed)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "taiko groove differs with another seed",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "taiko groove peak",
+   "value": -1.8,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "taiko groove true peak",
+   "value": -1.75,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "taiko groove DC",
+   "value": 0.0002936032724817726,
+   "ok": true,
+   "limit": "< 1e-3",
+   "info": ""
+  },
+  {
+   "check": "taiko groove clicks outside strokes",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "[]"
+  },
+  {
+   "check": "taiko groove loudness (M max, LUFS)",
+   "value": -12.5,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "bass_drum groove deterministic (same seed)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "bass_drum groove differs with another seed",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "bass_drum groove peak",
+   "value": -1.8,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "bass_drum groove true peak",
+   "value": -1.79,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "bass_drum groove DC",
+   "value": 8.672453016747463e-06,
+   "ok": true,
+   "limit": "< 1e-3",
+   "info": ""
+  },
+  {
+   "check": "bass_drum groove clicks outside strokes",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "[]"
+  },
+  {
+   "check": "bass_drum groove loudness (M max, LUFS)",
+   "value": -15.3,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "snare groove deterministic (same seed)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "snare groove differs with another seed",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "snare groove peak",
+   "value": -4.22,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "snare groove true peak",
+   "value": -4.14,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "snare groove DC",
+   "value": 2.843489542674676e-05,
+   "ok": true,
+   "limit": "< 1e-3",
+   "info": ""
+  },
+  {
+   "check": "snare groove clicks outside strokes",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "[]"
+  },
+  {
+   "check": "snare groove loudness (M max, LUFS)",
+   "value": -16.5,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "taiko simultaneous strokes [36, 38, 41] v127 peak",
+   "value": -1.8,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "taiko simultaneous strokes [36, 38, 41] v127 true peak",
+   "value": -1.79,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "bass_drum simultaneous strokes [35, 35] v127 peak",
+   "value": -1.8,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "bass_drum simultaneous strokes [35, 35] v127 true peak",
+   "value": -1.79,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "snare simultaneous strokes [38, 40] v127 peak",
+   "value": -1.8,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "snare simultaneous strokes [38, 40] v127 true peak",
+   "value": -1.67,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "taiko[43] ensemble is spread in space (L/R correlation)",
+   "value": 0.758,
+   "ok": true,
+   "limit": "< 0.97",
+   "info": ""
+  },
+  {
+   "check": "taiko[43] ensemble strokes spread in time (attack energy after 4 ms)",
+   "value": 2067.75,
+   "ok": true,
+   "limit": "> energy of the first 4 ms",
+   "info": ""
+  },
+  {
+   "check": "prepared one-shots with HF spikes after the attack (of 103)",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "[]"
+  },
+  {
+   "check": "prepared one-shots starting 0.5-2.5 ms into the sample (of 103)",
+   "value": 103,
+   "ok": true,
+   "limit": "all",
+   "info": "[]"
+  },
+  {
+   "check": "taiko[36] v96 hit: M max LUFS / peak dBFS",
+   "value": "-19.8 / -6.5",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "taiko[38] v96 hit: M max LUFS / peak dBFS",
+   "value": "-20.5 / -7.0",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "taiko[39] v96 hit: M max LUFS / peak dBFS",
+   "value": "-28.1 / -7.3",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "taiko[41] v96 hit: M max LUFS / peak dBFS",
+   "value": "-20.9 / -7.1",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "taiko[43] v96 hit: M max LUFS / peak dBFS",
+   "value": "-19.9 / -7.3",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "bass_drum[35] v96 hit: M max LUFS / peak dBFS",
+   "value": "-20.2 / -7.8",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "snare[38] v96 hit: M max LUFS / peak dBFS",
+   "value": "-20.2 / -6.7",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "snare[40] v96 hit: M max LUFS / peak dBFS",
+   "value": "-19.8 / -7.0",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "snare[37] v96 hit: M max LUFS / peak dBFS",
+   "value": "-20.2 / -7.4",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "taiko[36] v110 attack prominence 200-4k (dB)",
+   "value": 27.1,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "taiko[38] v110 attack prominence 200-4k (dB)",
+   "value": 26.9,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "taiko[43] v110 attack prominence 200-4k (dB)",
+   "value": 26.8,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "bass_drum[35] v110 attack prominence 200-4k (dB)",
+   "value": 21.6,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "test run time (s)",
+   "value": 38.6,
+   "ok": true,
+   "limit": "< 180 s",
+   "info": ""
+  }
+ ]
+}

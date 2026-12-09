@@ -1,0 +1,455 @@
+{
+ "synthetic_classical_32min": {
+  "material": "30 synthetic tracks, tiled",
+  "profile": "classical",
+  "minutes": 32.0761,
+  "tracks": 30,
+  "chunk": 262144,
+  "threads": 16,
+  "wall_s": 329.6261,
+  "cpu_s": 2171.4062,
+  "realtime_factor": 5.8386,
+  "cpu_s_per_s_of_music": 1.1283,
+  "peak_working_set_mb": 1215.6133,
+  "baseline_working_set_mb": 127.1406,
+  "passes": {
+   "P1 loudness and true peak": {
+    "wall_s": 74.0234,
+    "cpu_s": 430.2031,
+    "music_s": 1924.564,
+    "peak_rss_mb_after": 843.5859
+   },
+   "P2 production": {
+    "wall_s": 250.0612,
+    "cpu_s": 1735.8125,
+    "music_s": 1924.564,
+    "peak_rss_mb_after": 1215.6133
+   }
+  },
+  "production_phases": {
+   "strips, rooms, bus EQ": {
+    "wall_s": 139.632,
+    "cpu_s": 1196.1875
+   },
+   "stem compressors, post chain": {
+    "wall_s": 4.4824,
+    "cpu_s": 29.6406
+   },
+   "gain, shares, sums": {
+    "wall_s": 5.3164,
+    "cpu_s": 17.7656
+   },
+   "24-bit, measurements, FLAC": {
+    "wall_s": 83.7733,
+    "cpu_s": 443.4531
+   },
+   "sums again (float64 and written)": {
+    "wall_s": 12.5075,
+    "cpu_s": 44.5938
+   }
+  },
+  "machine_load": {
+   "logical_cpus": 16,
+   "machine_cpu_pct_mean": 79.4129,
+   "this_process_cpu_pct_of_machine_mean": 41.2095,
+   "other_processes_cpu_pct_mean": 38.296
+  },
+  "flac_bytes": 6101659650,
+  "flac_files": 37,
+  "scratch_peak_bytes_per_frame": 0,
+  "master_lufs": -16.3833,
+  "master_true_peak_dbtp": -1.0,
+  "sums": {
+   "shares_sum_residual_db": -400.0,
+   "stems_sum_residual_db": -400.0,
+   "written_shares_sum_residual_db": -116.3425,
+   "written_stems_sum_residual_db": -122.3968,
+   "written_shares_sum_residual_peak_dbfs": -120.412
+  },
+  "dynamics": {
+   "master_lin_lufs": -12.7089,
+   "master_lin_true_peak_dbtp": 2.6744,
+   "gain_db": -3.6744,
+   "bound_by": "true peak",
+   "ceiling_dbtp": -1.0,
+   "target_lufs": null,
+   "units_before_gain": {
+    "bench": {
+     "lufs": -12.7089,
+     "true_peak_dbtp": 2.6744
+    }
+   }
+  },
+  "checks_pass": true,
+  "failed_checks": []
+ },
+ "synthetic_game_2min": {
+  "material": "30 synthetic tracks, tiled",
+  "profile": "game",
+  "minutes": 2.0761,
+  "tracks": 30,
+  "chunk": 262144,
+  "threads": 16,
+  "wall_s": 30.2484,
+  "cpu_s": 171.5469,
+  "realtime_factor": 4.118,
+  "cpu_s_per_s_of_music": 1.3772,
+  "peak_working_set_mb": 1260.7305,
+  "baseline_working_set_mb": 127.3984,
+  "passes": {
+   "P1 stem loudness": {
+    "wall_s": 5.399,
+    "cpu_s": 31.0,
+    "music_s": 124.564,
+    "peak_rss_mb_after": 832.8594
+   },
+   "P2 compressed master": {
+    "wall_s": 0.9218,
+    "cpu_s": 4.0,
+    "music_s": 124.564,
+    "peak_rss_mb_after": 832.8594
+   },
+   "P3 master dynamics": {
+    "wall_s": 1.1628,
+    "cpu_s": 5.9062,
+    "music_s": 124.564,
+    "peak_rss_mb_after": 832.8594
+   },
+   "P4 production": {
+    "wall_s": 19.5917,
+    "cpu_s": 127.5781,
+    "music_s": 124.564,
+    "peak_rss_mb_after": 1260.7305
+   }
+  },
+  "production_phases": {
+   "strips, rooms, bus EQ": {
+    "wall_s": 9.3385,
+    "cpu_s": 75.2344
+   },
+   "stem compressors, post chain": {
+    "wall_s": 2.7209,
+    "cpu_s": 19.0156
+   },
+   "gain, shares, sums": {
+    "wall_s": 0.5986,
+    "cpu_s": 1.5
+   },
+   "24-bit, measurements, FLAC": {
+    "wall_s": 5.4537,
+    "cpu_s": 28.0625
+   },
+   "sums again (float64 and written)": {
+    "wall_s": 0.9758,
+    "cpu_s": 3.3438
+   }
+  },
+  "machine_load": {
+   "logical_cpus": 16,
+   "machine_cpu_pct_mean": 75.3621,
+   "this_process_cpu_pct_of_machine_mean": 36.4347,
+   "other_processes_cpu_pct_mean": 40.0353
+  },
+  "flac_bytes": 400037802,
+  "flac_files": 37,
+  "scratch_peak_bytes_per_frame": 112,
+  "master_lufs": -14.0006,
+  "master_true_peak_dbtp": -1.35,
+  "sums": {
+   "shares_sum_residual_db": -400.0,
+   "stems_sum_residual_db": -400.0,
+   "written_shares_sum_residual_db": -118.5099,
+   "written_stems_sum_residual_db": -124.5284,
+   "written_shares_sum_residual_peak_dbfs": -120.412,
+   "p4_vs_p2_master_residual_db": -275.6398
+  },
+  "dynamics": {
+   "master_lin_lufs": -13.0658,
+   "glue_gr_max_db": 0.432,
+   "glue_gr_mean_db": 0.0578,
+   "normalisation_db": -0.8396,
+   "limiter_gr_max_db": 1.6823,
+   "limiter_gr_mean_db": 0.0118,
+   "limiter_time_share_pct": {
+    "gr>0.1dB": 2.2034,
+    "gr>0.5dB": 0.8399,
+    "gr>1.5dB": 0.0373,
+    "gr>3dB": 0.0
+   },
+   "iterations": 2,
+   "limiter_ceiling_dbtp": -1.35,
+   "iteration_log": [
+    {
+     "G": -0.8626,
+     "ceiling": -1.35,
+     "lufs": -14.023,
+     "true_peak_dbtp": -1.35
+    },
+    {
+     "G": -0.8396,
+     "ceiling": -1.35,
+     "lufs": -14.0006,
+     "true_peak_dbtp": -1.35
+    }
+   ],
+   "target_lufs": -14.0,
+   "ceiling_dbtp": -1.3,
+   "measured_lufs": -14.0006,
+   "measured_true_peak_dbtp": -1.35,
+   "stem_comp_threshold_lufs": {
+    "synth": -17.0325,
+    "keys": -14.9621,
+    "choir": -18.8232,
+    "high": -18.3392,
+    "low": -15.1561,
+    "perc": -12.0244
+   }
+  },
+  "checks_pass": true,
+  "failed_checks": []
+ },
+ "synthetic_game_32min": {
+  "material": "30 synthetic tracks, tiled",
+  "profile": "game",
+  "minutes": 32.0761,
+  "tracks": 30,
+  "chunk": 262144,
+  "threads": 16,
+  "wall_s": 416.134,
+  "cpu_s": 2542.7344,
+  "realtime_factor": 4.6249,
+  "cpu_s_per_s_of_music": 1.3212,
+  "peak_working_set_mb": 1306.2383,
+  "baseline_working_set_mb": 127.5586,
+  "passes": {
+   "P1 stem loudness": {
+    "wall_s": 87.75,
+    "cpu_s": 446.3281,
+    "music_s": 1924.564,
+    "peak_rss_mb_after": 843.1523
+   },
+   "P2 compressed master": {
+    "wall_s": 16.5284,
+    "cpu_s": 73.4688,
+    "music_s": 1924.564,
+    "peak_rss_mb_after": 843.1523
+   },
+   "P3 master dynamics": {
+    "wall_s": 14.7818,
+    "cpu_s": 62.9844,
+    "music_s": 1924.564,
+    "peak_rss_mb_after": 843.1523
+   },
+   "P4 production": {
+    "wall_s": 290.9547,
+    "cpu_s": 1953.9531,
+    "music_s": 1924.564,
+    "peak_rss_mb_after": 1306.2383
+   }
+  },
+  "production_phases": {
+   "strips, rooms, bus EQ": {
+    "wall_s": 138.6052,
+    "cpu_s": 1156.2344
+   },
+   "stem compressors, post chain": {
+    "wall_s": 41.0201,
+    "cpu_s": 283.2344
+   },
+   "gain, shares, sums": {
+    "wall_s": 7.9851,
+    "cpu_s": 28.0312
+   },
+   "24-bit, measurements, FLAC": {
+    "wall_s": 84.8147,
+    "cpu_s": 436.0781
+   },
+   "sums again (float64 and written)": {
+    "wall_s": 13.8543,
+    "cpu_s": 46.3281
+   }
+  },
+  "machine_load": {
+   "logical_cpus": 16,
+   "machine_cpu_pct_mean": 84.4231,
+   "this_process_cpu_pct_of_machine_mean": 38.2796,
+   "other_processes_cpu_pct_mean": 46.2074
+  },
+  "flac_bytes": 6340328406,
+  "flac_files": 37,
+  "scratch_peak_bytes_per_frame": 112,
+  "master_lufs": -14.0199,
+  "master_true_peak_dbtp": -1.35,
+  "sums": {
+   "shares_sum_residual_db": -400.0,
+   "stems_sum_residual_db": -400.0,
+   "written_shares_sum_residual_db": -118.5765,
+   "written_stems_sum_residual_db": -124.6403,
+   "written_shares_sum_residual_peak_dbfs": -120.412,
+   "p4_vs_p2_master_residual_db": -275.5725
+  },
+  "dynamics": {
+   "master_lin_lufs": -13.033,
+   "glue_gr_max_db": 0.4278,
+   "glue_gr_mean_db": 0.0574,
+   "normalisation_db": -0.899,
+   "limiter_gr_max_db": 1.6302,
+   "limiter_gr_mean_db": 0.0104,
+   "limiter_time_share_pct": {
+    "gr>0.1dB": 1.9496,
+    "gr>0.5dB": 0.7357,
+    "gr>1.5dB": 0.0226,
+    "gr>3dB": 0.0
+   },
+   "iterations": 1,
+   "limiter_ceiling_dbtp": -1.35,
+   "iteration_log": [
+    {
+     "G": -0.899,
+     "ceiling": -1.35,
+     "lufs": -14.0199,
+     "true_peak_dbtp": -1.35
+    }
+   ],
+   "target_lufs": -14.0,
+   "ceiling_dbtp": -1.3,
+   "measured_lufs": -14.0199,
+   "measured_true_peak_dbtp": -1.35,
+   "stem_comp_threshold_lufs": {
+    "synth": -16.8734,
+    "keys": -15.0802,
+    "choir": -18.8444,
+    "high": -18.299,
+    "low": -15.1906,
+    "perc": -11.9216
+   }
+  },
+  "checks_pass": true,
+  "failed_checks": []
+ },
+ "renders_game_32min": {
+  "material": "the first piece's renders, tiled",
+  "profile": "game",
+  "minutes": 32.0976,
+  "tracks": 30,
+  "chunk": 262144,
+  "threads": 16,
+  "wall_s": 467.5813,
+  "cpu_s": 2823.5625,
+  "realtime_factor": 4.1188,
+  "cpu_s_per_s_of_music": 1.4661,
+  "peak_working_set_mb": 1377.6562,
+  "baseline_working_set_mb": 127.0586,
+  "passes": {
+   "P1 stem loudness": {
+    "wall_s": 103.2301,
+    "cpu_s": 592.6562,
+    "music_s": 1925.855,
+    "peak_rss_mb_after": 878.4727
+   },
+   "P2 compressed master": {
+    "wall_s": 12.1451,
+    "cpu_s": 60.0469,
+    "music_s": 1925.855,
+    "peak_rss_mb_after": 878.4727
+   },
+   "P3 master dynamics": {
+    "wall_s": 16.0981,
+    "cpu_s": 84.7656,
+    "music_s": 1925.855,
+    "peak_rss_mb_after": 878.4727
+   },
+   "P4 production": {
+    "wall_s": 329.5815,
+    "cpu_s": 2079.5469,
+    "music_s": 1925.855,
+    "peak_rss_mb_after": 1377.6562
+   }
+  },
+  "production_phases": {
+   "strips, rooms, bus EQ": {
+    "wall_s": 170.8862,
+    "cpu_s": 1281.9062
+   },
+   "stem compressors, post chain": {
+    "wall_s": 42.5542,
+    "cpu_s": 273.9844
+   },
+   "gain, shares, sums": {
+    "wall_s": 8.5582,
+    "cpu_s": 29.0312
+   },
+   "24-bit, measurements, FLAC": {
+    "wall_s": 88.1071,
+    "cpu_s": 442.3594
+   },
+   "sums again (float64 and written)": {
+    "wall_s": 14.9345,
+    "cpu_s": 48.1094
+   }
+  },
+  "machine_load": {
+   "logical_cpus": 16,
+   "machine_cpu_pct_mean": 80.6561,
+   "this_process_cpu_pct_of_machine_mean": 37.7931,
+   "other_processes_cpu_pct_mean": 42.9194
+  },
+  "flac_bytes": 6900297439,
+  "flac_files": 37,
+  "scratch_peak_bytes_per_frame": 112,
+  "master_lufs": -14.0073,
+  "master_true_peak_dbtp": -1.35,
+  "sums": {
+   "shares_sum_residual_db": -400.0,
+   "stems_sum_residual_db": -400.0,
+   "written_shares_sum_residual_db": -118.6767,
+   "written_stems_sum_residual_db": -123.9722,
+   "written_shares_sum_residual_peak_dbfs": -121.5718,
+   "p4_vs_p2_master_residual_db": -276.2397
+  },
+  "dynamics": {
+   "master_lin_lufs": -13.009,
+   "glue_gr_max_db": 0.6155,
+   "glue_gr_mean_db": 0.0884,
+   "normalisation_db": -0.6739,
+   "limiter_gr_max_db": 2.1733,
+   "limiter_gr_mean_db": 0.0258,
+   "limiter_time_share_pct": {
+    "gr>0.1dB": 5.8219,
+    "gr>0.5dB": 1.4555,
+    "gr>1.5dB": 0.1311,
+    "gr>3dB": 0.0
+   },
+   "iterations": 2,
+   "limiter_ceiling_dbtp": -1.35,
+   "iteration_log": [
+    {
+     "G": -0.7557,
+     "ceiling": -1.35,
+     "lufs": -14.0818,
+     "true_peak_dbtp": -1.35
+    },
+    {
+     "G": -0.6739,
+     "ceiling": -1.35,
+     "lufs": -14.0073,
+     "true_peak_dbtp": -1.35
+    }
+   ],
+   "target_lufs": -14.0,
+   "ceiling_dbtp": -1.3,
+   "measured_lufs": -14.0073,
+   "measured_true_peak_dbtp": -1.35,
+   "stem_comp_threshold_lufs": {
+    "synth": -25.7149,
+    "keys": -18.2923,
+    "choir": -14.4375,
+    "high": -14.1704,
+    "low": -13.483,
+    "perc": -18.3724
+   }
+  },
+  "checks_pass": true,
+  "failed_checks": []
+ }
+}

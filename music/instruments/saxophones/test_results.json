@@ -1,0 +1,6358 @@
+{
+ "name": "saxophones",
+ "ids": [
+  "soprano_sax",
+  "alto_sax",
+  "tenor_sax",
+  "baritone_sax",
+  "saxello",
+  "section"
+ ],
+ "failures": 0,
+ "rows": [
+  {
+   "check": "pitch sustain G#3",
+   "value": -0.56,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "pitch sustain C#4",
+   "value": -0.64,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "pitch sustain F#4",
+   "value": -0.71,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "pitch sustain B4",
+   "value": -0.64,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "pitch sustain E5",
+   "value": -0.57,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "pitch sustain A5",
+   "value": -0.64,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "pitch sustain D6",
+   "value": -0.02,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "pitch sustain E6",
+   "value": -0.46,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "pitch legato G#3",
+   "value": -0.56,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "pitch legato C#4",
+   "value": -0.64,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "pitch legato F#4",
+   "value": -0.71,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "pitch legato B4",
+   "value": -0.64,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "pitch legato E5",
+   "value": -0.57,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "pitch legato A5",
+   "value": -0.64,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "pitch legato D6",
+   "value": -0.02,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "pitch legato E6",
+   "value": -0.46,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "pitch marcato G#3",
+   "value": -0.56,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "pitch marcato C#4",
+   "value": -0.64,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "pitch marcato F#4",
+   "value": -0.71,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "pitch marcato B4",
+   "value": -0.64,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "pitch marcato E5",
+   "value": -0.57,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "pitch marcato A5",
+   "value": -0.64,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "pitch marcato D6",
+   "value": -0.02,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "pitch marcato E6",
+   "value": -0.46,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "pitch worst |cents|",
+   "value": 0.71,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "loudness spread sustain",
+   "value": 0.33,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min G#4 -20.4 / max E6 -20.1",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "reference level sustain vel96",
+   "value": -20.42,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "loudness spread legato",
+   "value": 0.33,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min G#4 -20.4 / max E6 -20.1",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "loudness spread marcato",
+   "value": 1.33,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min G#3 -20.2 / max D6 -18.9",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "dynamic range vel30->vel120",
+   "value": 19.99,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "peak ff (max polyphony)",
+   "value": -8.28,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "true peak ff",
+   "value": -8.27,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "peak ff single note",
+   "value": -12.13,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "DC offset",
+   "value": 1.6236909737349985e-08,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "click at note-off sustain",
+   "value": -0.97,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "onset HF score sustain",
+   "value": -54.07,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "click at note-off legato",
+   "value": -0.97,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "onset HF score legato",
+   "value": -54.07,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "click at note-off marcato",
+   "value": -1.01,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "onset HF score marcato",
+   "value": -53.01,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "click at note-off staccato",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "click at legato junction t=1.0",
+   "value": -2.72,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "click at legato junction t=1.8",
+   "value": -1.98,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "release sustain: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "release sustain: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "release sustain: t60 (s)",
+   "value": 0.23,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "release legato: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "release legato: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "release legato: t60 (s)",
+   "value": 0.23,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "release marcato: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "release marcato: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "release marcato: t60 (s)",
+   "value": 0.23,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "deterministic (same seed, same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "out-of-range note rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax pitch, sustain: worst note of 297 (every semitone, both layers, every take, 0.45 s and 2 s)",
+   "value": 1.92,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "D6 vel 60 repeat 4",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax pitch, tongued notes of 0.15, 0.2 and 0.3 s: worst note of 1188 (every semitone, velocity 45, 75, 104, every take)",
+   "value": 2.31,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "G#3 vel 45, 0.15 s, repeat 1",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax pitch, staccato: worst note of 264 (every semitone, both layers, every take)",
+   "value": 1.02,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "D#5 vel 110 repeat 3",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax pitch, fast tongued line (sixteenths of 0.105 s through every semitone, 88 notes): worst note",
+   "value": 1.28,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "C5 vel 100",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax pitch, slurred line through every semitone (52 notes of 0.32 s): worst note",
+   "value": 1.59,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "B5; 60 ms after each junction to the end",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax slur: worst junction click",
+   "value": 1.11,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax slur: level dip at a junction (max)",
+   "value": 3.4,
+   "ok": true,
+   "limit": "< 4 dB (no hole)",
+   "info": "the junction +-30 ms against the tone's own troughs around it",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax slur: old pitch left 60-120 ms after a junction (max)",
+   "value": -36.65,
+   "ok": true,
+   "limit": "< -15 dB (no smear)",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax slurred line: isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax tongued notes are separated, slurred ones are not (level between two notes, dB re the tone)",
+   "value": "-14.3 / -0.2",
+   "ok": true,
+   "limit": "tongued < -6, slurred > -3",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax a legato note after a rest is tongued (onset within)",
+   "value": 0.01,
+   "ok": true,
+   "limit": "<= 40 ms",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax sustain: loudness rises with velocity at every semitone (429 notes), smallest step",
+   "value": 0.97,
+   "ok": true,
+   "limit": ">= 0 dB (no step down)",
+   "info": "C#6 vel 84->88",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax sustain: level at velocity 96 over the semitones, spread",
+   "value": 0.57,
+   "ok": true,
+   "limit": "<= 1.5 dB",
+   "info": "median -20.19 LUFS",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax sustain: loudness velocity 20 -> 127 (median)",
+   "value": 23.46,
+   "ok": true,
+   "limit": ">= 20 dB",
+   "info": "min 23.2, max 23.8",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax sustain: colour does not fall back as velocity rises, largest drop of the centroid per 4 velocities",
+   "value": 1.001,
+   "ok": true,
+   "limit": ">= x0.82",
+   "info": "D#5 vel 20->36",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax sustain: colour is continuous (also where recorded dynamics hand over), largest rise of the centroid per 4 velocities",
+   "value": 1.063,
+   "ok": true,
+   "limit": "<= x1.35",
+   "info": "F5 vel 118->127",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax sustain: brighter at ff than at p, centroid vel 118 / vel 36 (lowest semitone / median)",
+   "value": "1.36 / 1.54",
+   "ok": true,
+   "limit": ">= 1.03 / >= 1.25",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax staccato: loudness rises with velocity at every semitone (429 notes), smallest step",
+   "value": 1.0,
+   "ok": true,
+   "limit": ">= 0 dB (no step down)",
+   "info": "E6 vel 84->88",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax staccato: level at velocity 96 over the semitones, spread",
+   "value": 0.6,
+   "ok": true,
+   "limit": "<= 1.5 dB",
+   "info": "median -23.08 LUFS",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax staccato: loudness velocity 20 -> 127 (median)",
+   "value": 23.44,
+   "ok": true,
+   "limit": ">= 20 dB",
+   "info": "min 23.4, max 23.4",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax staccato: colour does not fall back as velocity rises, largest drop of the centroid per 4 velocities",
+   "value": 1.003,
+   "ok": true,
+   "limit": ">= x0.75 (a 100 ms body measures less exactly)",
+   "info": "A5 vel 20->36",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax staccato: colour is continuous (also where recorded dynamics hand over), largest rise of the centroid per 4 velocities",
+   "value": 1.052,
+   "ok": true,
+   "limit": "<= x1.35",
+   "info": "E5 vel 88->92",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax staccato: brighter at ff than at p, centroid vel 118 / vel 36 (lowest semitone / median)",
+   "value": "1.38 / 1.53",
+   "ok": true,
+   "limit": ">= 1.03 / >= 1.25",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax mid C5: harmonics above 1.5 kHz against all, vel 30 / vel 120 (dB)",
+   "value": "-24.8 / -10.6",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax sustain: S7 table (3 registers x 8 velocities, vibrato on) monotonic, smallest step",
+   "value": 2.63,
+   "ok": true,
+   "limit": ">= 0 dB",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax sustain table E4 (LUFS at vel 20 36 50 64 78 92 108 127)",
+   "value": "-39.2 -35.2 -31.6 -28.1 -24.6 -21.0 -18.4 -15.7",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax sustain table C5 (LUFS at vel 20 36 50 64 78 92 108 127)",
+   "value": "-39.0 -35.0 -31.5 -28.0 -24.5 -21.0 -18.4 -15.7",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax sustain table G#5 (LUFS at vel 20 36 50 64 78 92 108 127)",
+   "value": "-39.2 -35.2 -31.6 -28.1 -24.6 -21.0 -18.3 -15.7",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax staccato: S7 table (3 registers x 8 velocities, vibrato on) monotonic, smallest step",
+   "value": 2.63,
+   "ok": true,
+   "limit": ">= 0 dB",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax staccato table E4 (LUFS at vel 20 36 50 64 78 92 108 127)",
+   "value": "-42.2 -38.2 -34.6 -31.1 -27.6 -24.1 -21.4 -18.8",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax staccato table C5 (LUFS at vel 20 36 50 64 78 92 108 127)",
+   "value": "-42.2 -38.2 -34.6 -31.1 -27.6 -24.1 -21.4 -18.8",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax staccato table G#5 (LUFS at vel 20 36 50 64 78 92 108 127)",
+   "value": "-42.2 -38.2 -34.6 -31.1 -27.6 -24.1 -21.4 -18.8",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax runs at p (vel 45) E4: held | staccato 0.14 0.28 | tongued 0.14 0.20 0.28 | marcato 0.14 0.28 (LUFS)",
+   "value": "-32.9 | -31.4 -33.4 | -34.8 -34.0 -33.9 | -33.0 -32.8",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax runs at f (vel 96) E4: held | staccato 0.14 0.28 | tongued 0.14 0.20 0.28 | marcato 0.14 0.28 (LUFS)",
+   "value": "-20.0 | -18.6 -20.6 | -21.8 -21.1 -21.0 | -20.1 -19.8",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax runs at ff (vel 127) E4: held | staccato 0.14 0.28 | tongued 0.14 0.20 0.28 | marcato 0.14 0.28 (LUFS)",
+   "value": "-15.7 | -14.3 -16.3 | -17.6 -16.9 -16.7 | -15.8 -15.5",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax runs at p (vel 45) C5: held | staccato 0.14 0.28 | tongued 0.14 0.20 0.28 | marcato 0.14 0.28 (LUFS)",
+   "value": "-32.8 | -31.5 -33.5 | -33.0 -32.7 -33.2 | -31.2 -32.0",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax runs at f (vel 96) C5: held | staccato 0.14 0.28 | tongued 0.14 0.20 0.28 | marcato 0.14 0.28 (LUFS)",
+   "value": "-20.0 | -18.7 -20.7 | -20.9 -20.4 -20.6 | -19.1 -19.5",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax runs at ff (vel 127) C5: held | staccato 0.14 0.28 | tongued 0.14 0.20 0.28 | marcato 0.14 0.28 (LUFS)",
+   "value": "-15.7 | -14.4 -16.5 | -16.8 -16.3 -16.4 | -15.0 -15.2",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax runs at p (vel 45) G#5: held | staccato 0.14 0.28 | tongued 0.14 0.20 0.28 | marcato 0.14 0.28 (LUFS)",
+   "value": "-32.9 | -31.7 -33.7 | -33.9 -33.5 -33.5 | -31.9 -32.2",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax runs at f (vel 96) G#5: held | staccato 0.14 0.28 | tongued 0.14 0.20 0.28 | marcato 0.14 0.28 (LUFS)",
+   "value": "-20.0 | -18.8 -20.8 | -20.8 -20.5 -20.4 | -18.6 -18.8",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax runs at ff (vel 127) G#5: held | staccato 0.14 0.28 | tongued 0.14 0.20 0.28 | marcato 0.14 0.28 (LUFS)",
+   "value": "-15.7 | -14.5 -16.5 | -16.0 -15.8 -15.8 | -13.9 -14.1",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax a run of staccato notes reads what a held note reads at the same velocity (p, f, ff; 3 registers)",
+   "value": "-0.8 .. +1.5",
+   "ok": true,
+   "limit": "within +-2.5 dB",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax a run of short tongued notes speaks (0.14-0.28 s notes against the held note)",
+   "value": -1.86,
+   "ok": true,
+   "limit": ">= -4 dB",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax the loud end is reachable in short notes: staccato runs at vel 127 (lowest)",
+   "value": -16.48,
+   "ok": true,
+   "limit": ">= -17.5 LUFS (ff = reference + 3 dB = -17)",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax vibrato E4: depth of a long note (cents)",
+   "value": 9.53,
+   "ok": true,
+   "limit": "7.0..13.0 (the library's vibrato takes: 10.0)",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax vibrato E4: rate (Hz)",
+   "value": 5.3,
+   "ok": true,
+   "limit": "5.21 +-0.35",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax vibrato E4: grows on a long note, depth in its first 0.4 s over the note without vibrato",
+   "value": 0.28,
+   "ok": true,
+   "limit": "< 30 % of the full depth",
+   "info": "0.45 cents with, 0.17 without",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax vibrato E4: little on a short note (0.5 s), over the note without vibrato",
+   "value": 0.15,
+   "ok": true,
+   "limit": "< 30 % of the full depth",
+   "info": "0.31 cents with, 0.17 without",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax vibrato E4: params.vib = 0 switches it off",
+   "value": 0.21,
+   "ok": true,
+   "limit": "< 1.5 cents",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax vibrato E4: params.vib = 1.5 deepens it (x)",
+   "value": 1.5,
+   "ok": true,
+   "limit": "1.25..1.75",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax vibrato E4: depth at vel 36 / level modulation at vel 92",
+   "value": "6.1 cents / 0.54 dB",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax vibrato E4: the note stays in tune under it",
+   "value": 0.66,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax vibrato G#5: depth of a long note (cents)",
+   "value": 10.79,
+   "ok": true,
+   "limit": "8.2..15.2 (the library's vibrato takes: 11.7)",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax vibrato G#5: rate (Hz)",
+   "value": 5.3,
+   "ok": true,
+   "limit": "5.21 +-0.35",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax vibrato G#5: grows on a long note, depth in its first 0.4 s over the note without vibrato",
+   "value": 0.13,
+   "ok": true,
+   "limit": "< 30 % of the full depth",
+   "info": "0.44 cents with, 0.30 without",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax vibrato G#5: little on a short note (0.5 s), over the note without vibrato",
+   "value": 0.16,
+   "ok": true,
+   "limit": "< 30 % of the full depth",
+   "info": "0.42 cents with, 0.26 without",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax vibrato G#5: params.vib = 0 switches it off",
+   "value": 0.51,
+   "ok": true,
+   "limit": "< 1.5 cents",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax vibrato G#5: params.vib = 1.5 deepens it (x)",
+   "value": 1.52,
+   "ok": true,
+   "limit": "1.25..1.75",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax vibrato G#5: depth at vel 36 / level modulation at vel 92",
+   "value": "6.9 cents / 0.53 dB",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax vibrato G#5: the note stays in tune under it",
+   "value": 0.77,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax marcato E4: over the sustain in the first 100 ms / after 0.8 s (dB)",
+   "value": "+2.0 / +0.0",
+   "ok": true,
+   "limit": "+1.2..+4.5 / 0",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax marcato C5: over the sustain in the first 100 ms / after 0.8 s (dB)",
+   "value": "+2.0 / +0.0",
+   "ok": true,
+   "limit": "+1.2..+4.5 / 0",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax marcato G#5: over the sustain in the first 100 ms / after 0.8 s (dB)",
+   "value": "+2.0 / +0.0",
+   "ok": true,
+   "limit": "+1.2..+4.5 / 0",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax marcato: the accent is brighter too (centroid 50-200 ms over the sustain's at vel 96, median of the registers, x)",
+   "value": 1.032,
+   "ok": true,
+   "limit": ">= 1.03, no register under 1",
+   "info": "1.036 1.024 1.032",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax marcato at vel 112 (beyond the loudest recorded dynamic): the same ratio per register",
+   "value": "1.041 1.020 1.044",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax crescendo on one note (expr 0.12 -> 1 at vel 127): rise",
+   "value": 22.02,
+   "ok": true,
+   "limit": ">= 18 dB",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax crescendo: smallest step of the loudness curve (100 ms steps)",
+   "value": 0.13,
+   "ok": true,
+   "limit": ">= -0.3 dB (no step back where the colour versions blend)",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax crescendo: the colour brightens all the way (centroid at 0.5 .. 4.4 s, Hz)",
+   "value": "641 745 806 986 991",
+   "ok": true,
+   "limit": "rising, end >= 1.25 x start",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax crescendo: isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax click at note-off (worst, every 5 semitones, sustain and marcato)",
+   "value": 0.68,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax release: no re-swell (worst) / falls 60 dB within (s, worst)",
+   "value": "0.00 / 0.23",
+   "ok": true,
+   "limit": "< 4 dB / <= 0.5 s",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax staccato decays 40 dB within (s)",
+   "value": 0.275,
+   "ok": true,
+   "limit": "<= 0.4 s",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax staccato line: the old note is gone 60-120 ms after the next (dB)",
+   "value": -44.67,
+   "ok": true,
+   "limit": "< -12 dB",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax sustain onset latency (worst, -20 dB point)",
+   "value": 0.01,
+   "ok": true,
+   "limit": "<= 40 ms",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax repeated sustain notes: no recording is replayed, what differs between consecutive attacks (80 ms) over the same line with one take forced (smallest)",
+   "value": 14.2,
+   "ok": true,
+   "limit": ">= 6 dB",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax repeated sustain notes: similarity of consecutive notes (worst; the library's takes of one note are one waveform to 0.95-0.99, one take replayed reads 0.996+)",
+   "value": 0.988,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax repeated sustain notes: colour spread of the takes (median)",
+   "value": 6.5,
+   "ok": true,
+   "limit": "<= 18 % harmonic centroid",
+   "info": "worst 28 %",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax repeated staccato notes: no recording is replayed, what differs between consecutive attacks (80 ms) over the same line with one take forced (smallest)",
+   "value": 43.8,
+   "ok": true,
+   "limit": ">= 6 dB",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax repeated staccato notes: similarity of consecutive notes (worst; the library's takes of one note are one waveform to 0.95-0.99, one take replayed reads 0.996+)",
+   "value": 0.985,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax repeated staccato notes: colour spread of the takes (median)",
+   "value": 4.0,
+   "ok": true,
+   "limit": "<= 18 % harmonic centroid",
+   "info": "worst 7 %",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax 14 s note: clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax 14 s note: loudness swing 1-13.5 s",
+   "value": 0.06,
+   "ok": true,
+   "limit": "< 2 dB (no pumping, no drift)",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax 14 s note: pitch in its second half",
+   "value": 0.27,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax 4 s notes at vel 30 and 110, every 3 semitones: loudness swing (worst)",
+   "value": 0.66,
+   "ok": true,
+   "limit": "< 2 dB",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax energy below 0.6 f0 (worst, every 3 st, vel 35/100)",
+   "value": -75.0,
+   "ok": true,
+   "limit": "< -40 dB",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax centred mono source: both channels identical",
+   "value": true,
+   "ok": true,
+   "limit": "True (README: the recorded pair does not sum)",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax rejected: below the range (G3)",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax rejected: above the range (F6)",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax rejected: two notes at once (one player)",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax rejected: an unknown articulation",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax level table is current: 20 takes at a random pitch and colour against the reference (worst)",
+   "value": 0.01,
+   "ok": true,
+   "limit": "<= 0.25 dB (else run saxophones_levelcal.py)",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax attack table is current: a tongued attack over the held level, 10 takes (largest)",
+   "value": 0.27,
+   "ok": true,
+   "limit": "<= 0.55 dB (the table aims at 0.3)",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax render 120 s of dense solo writing (s)",
+   "value": 3.44,
+   "ok": true,
+   "limit": "< 30 s",
+   "info": "315 notes",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax dense part peak (dBFS)",
+   "value": -6.17,
+   "ok": true,
+   "limit": "< -1",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax dense part: isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "<= 2",
+   "info": "[]",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax same seed, same samples (slurs, staccato, vibrato)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax another seed, another performance",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "soprano_sax test time (s)",
+   "value": 58.2,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "soprano_sax"
+  },
+  {
+   "check": "pitch sustain C#3",
+   "value": -0.46,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "pitch sustain F#3",
+   "value": -0.47,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "pitch sustain B3",
+   "value": -0.52,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "pitch sustain E4",
+   "value": -0.38,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "pitch sustain A4",
+   "value": -0.34,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "pitch sustain D5",
+   "value": -0.34,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "pitch sustain G5",
+   "value": -0.24,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "pitch sustain G#5",
+   "value": -0.29,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "pitch legato C#3",
+   "value": -0.46,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "pitch legato F#3",
+   "value": -0.47,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "pitch legato B3",
+   "value": -0.52,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "pitch legato E4",
+   "value": -0.38,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "pitch legato A4",
+   "value": -0.34,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "pitch legato D5",
+   "value": -0.34,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "pitch legato G5",
+   "value": -0.24,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "pitch legato G#5",
+   "value": -0.29,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "pitch marcato C#3",
+   "value": -0.46,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "pitch marcato F#3",
+   "value": -0.47,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "pitch marcato B3",
+   "value": -0.52,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "pitch marcato E4",
+   "value": -0.38,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "pitch marcato A4",
+   "value": -0.34,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "pitch marcato D5",
+   "value": -0.34,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "pitch marcato G5",
+   "value": -0.24,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "pitch marcato G#5",
+   "value": -0.29,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "pitch worst |cents|",
+   "value": 0.52,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "loudness spread sustain",
+   "value": 0.35,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min E3 -20.4 / max C#3 -20.1",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "reference level sustain vel96",
+   "value": -20.43,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "loudness spread legato",
+   "value": 0.35,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min E3 -20.4 / max C#3 -20.1",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "loudness spread marcato",
+   "value": 0.92,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min E3 -20.3 / max G4 -19.3",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "dynamic range vel30->vel120",
+   "value": 19.92,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "peak ff (max polyphony)",
+   "value": -10.1,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "true peak ff",
+   "value": -10.03,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "peak ff single note",
+   "value": -13.83,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "DC offset",
+   "value": 2.7549135487098046e-08,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "click at note-off sustain",
+   "value": 0.13,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "onset HF score sustain",
+   "value": -34.18,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "click at note-off legato",
+   "value": 0.13,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "onset HF score legato",
+   "value": -34.18,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "click at note-off marcato",
+   "value": 0.13,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "onset HF score marcato",
+   "value": -33.24,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "click at note-off staccato",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "click at legato junction t=1.0",
+   "value": -2.06,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "click at legato junction t=1.8",
+   "value": -4.03,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "release sustain: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "release sustain: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "release sustain: t60 (s)",
+   "value": 0.23,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "release legato: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "release legato: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "release legato: t60 (s)",
+   "value": 0.23,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "release marcato: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "release marcato: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "release marcato: t60 (s)",
+   "value": 0.23,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "deterministic (same seed, same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "out-of-range note rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax pitch, sustain: worst note of 288 (every semitone, both layers, every take, 0.45 s and 2 s)",
+   "value": 1.01,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "A4 vel 104 repeat 2",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax pitch, tongued notes of 0.15, 0.2 and 0.3 s: worst note of 1152 (every semitone, velocity 45, 75, 104, every take)",
+   "value": 1.49,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "A3 vel 75, 0.15 s, repeat 3",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax pitch, staccato: worst note of 256 (every semitone, both layers, every take)",
+   "value": 1.06,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "B3 vel 110 repeat 1",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax pitch, fast tongued line (sixteenths of 0.105 s through every semitone, 84 notes): worst note",
+   "value": 1.31,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "C#4 vel 100",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax pitch, slurred line through every semitone (52 notes of 0.32 s): worst note",
+   "value": 1.01,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "G4; 60 ms after each junction to the end",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax slur: worst junction click",
+   "value": 1.04,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax slur: level dip at a junction (max)",
+   "value": 1.82,
+   "ok": true,
+   "limit": "< 4 dB (no hole)",
+   "info": "the junction +-30 ms against the tone's own troughs around it",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax slur: old pitch left 60-120 ms after a junction (max)",
+   "value": -33.15,
+   "ok": true,
+   "limit": "< -15 dB (no smear)",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax slurred line: isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax tongued notes are separated, slurred ones are not (level between two notes, dB re the tone)",
+   "value": "-14.3 / -0.0",
+   "ok": true,
+   "limit": "tongued < -6, slurred > -3",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax a legato note after a rest is tongued (onset within)",
+   "value": 0.0,
+   "ok": true,
+   "limit": "<= 40 ms",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax sustain: loudness rises with velocity at every semitone (416 notes), smallest step",
+   "value": 0.61,
+   "ok": true,
+   "limit": ">= 0 dB (no step down)",
+   "info": "D5 vel 84->88",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax sustain: level at velocity 96 over the semitones, spread",
+   "value": 0.88,
+   "ok": true,
+   "limit": "<= 1.5 dB",
+   "info": "median -20.21 LUFS",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax sustain: loudness velocity 20 -> 127 (median)",
+   "value": 23.42,
+   "ok": true,
+   "limit": ">= 20 dB",
+   "info": "min 23.3, max 23.6",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax sustain: colour does not fall back as velocity rises, largest drop of the centroid per 4 velocities",
+   "value": 1.001,
+   "ok": true,
+   "limit": ">= x0.82",
+   "info": "G#5 vel 20->36",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax sustain: colour is continuous (also where recorded dynamics hand over), largest rise of the centroid per 4 velocities",
+   "value": 1.079,
+   "ok": true,
+   "limit": "<= x1.35",
+   "info": "B3 vel 84->88",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax sustain: brighter at ff than at p, centroid vel 118 / vel 36 (lowest semitone / median)",
+   "value": "1.23 / 1.81",
+   "ok": true,
+   "limit": ">= 1.03 / >= 1.25",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax staccato: loudness rises with velocity at every semitone (416 notes), smallest step",
+   "value": 1.0,
+   "ok": true,
+   "limit": ">= 0 dB (no step down)",
+   "info": "G5 vel 84->88",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax staccato: level at velocity 96 over the semitones, spread",
+   "value": 0.6,
+   "ok": true,
+   "limit": "<= 1.5 dB",
+   "info": "median -23.02 LUFS",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax staccato: loudness velocity 20 -> 127 (median)",
+   "value": 23.44,
+   "ok": true,
+   "limit": ">= 20 dB",
+   "info": "min 23.4, max 23.4",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax staccato: colour does not fall back as velocity rises, largest drop of the centroid per 4 velocities",
+   "value": 0.998,
+   "ok": true,
+   "limit": ">= x0.75 (a 100 ms body measures less exactly)",
+   "info": "C5 vel 84->88",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax staccato: colour is continuous (also where recorded dynamics hand over), largest rise of the centroid per 4 velocities",
+   "value": 1.213,
+   "ok": true,
+   "limit": "<= x1.35",
+   "info": "F#3 vel 84->88",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax staccato: brighter at ff than at p, centroid vel 118 / vel 36 (lowest semitone / median)",
+   "value": "1.23 / 1.81",
+   "ok": true,
+   "limit": ">= 1.03 / >= 1.25",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax mid E4: harmonics above 1.5 kHz against all, vel 30 / vel 120 (dB)",
+   "value": "-22.9 / -9.3",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax sustain: S7 table (3 registers x 8 velocities, vibrato on) monotonic, smallest step",
+   "value": 2.63,
+   "ok": true,
+   "limit": ">= 0 dB",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax sustain table A3 (LUFS at vel 20 36 50 64 78 92 108 127)",
+   "value": "-39.0 -35.0 -31.4 -27.9 -24.4 -21.0 -18.3 -15.7",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax sustain table E4 (LUFS at vel 20 36 50 64 78 92 108 127)",
+   "value": "-39.1 -35.1 -31.6 -28.0 -24.5 -21.0 -18.4 -15.7",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax sustain table C5 (LUFS at vel 20 36 50 64 78 92 108 127)",
+   "value": "-39.2 -35.2 -31.6 -28.1 -24.5 -21.0 -18.4 -15.7",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax staccato: S7 table (3 registers x 8 velocities, vibrato on) monotonic, smallest step",
+   "value": 2.63,
+   "ok": true,
+   "limit": ">= 0 dB",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax staccato table A3 (LUFS at vel 20 36 50 64 78 92 108 127)",
+   "value": "-42.2 -38.2 -34.6 -31.1 -27.6 -24.1 -21.4 -18.8",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax staccato table E4 (LUFS at vel 20 36 50 64 78 92 108 127)",
+   "value": "-42.2 -38.2 -34.6 -31.1 -27.6 -24.1 -21.4 -18.8",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax staccato table C5 (LUFS at vel 20 36 50 64 78 92 108 127)",
+   "value": "-42.2 -38.2 -34.6 -31.1 -27.6 -24.1 -21.4 -18.8",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax runs at p (vel 45) A3: held | staccato 0.14 0.28 | tongued 0.14 0.20 0.28 | marcato 0.14 0.28 (LUFS)",
+   "value": "-32.7 | -31.3 -33.3 | -33.4 -33.4 -33.3 | -31.8 -32.1",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax runs at f (vel 96) A3: held | staccato 0.14 0.28 | tongued 0.14 0.20 0.28 | marcato 0.14 0.28 (LUFS)",
+   "value": "-20.0 | -18.7 -20.5 | -20.1 -20.1 -20.2 | -18.2 -18.7",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax runs at ff (vel 127) A3: held | staccato 0.14 0.28 | tongued 0.14 0.20 0.28 | marcato 0.14 0.28 (LUFS)",
+   "value": "-15.7 | -14.4 -16.2 | -15.8 -15.8 -15.8 | -13.9 -14.4",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax runs at p (vel 45) E4: held | staccato 0.14 0.28 | tongued 0.14 0.20 0.28 | marcato 0.14 0.28 (LUFS)",
+   "value": "-32.8 | -31.5 -33.5 | -33.8 -33.6 -33.5 | -32.0 -32.2",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax runs at f (vel 96) E4: held | staccato 0.14 0.28 | tongued 0.14 0.20 0.28 | marcato 0.14 0.28 (LUFS)",
+   "value": "-20.0 | -18.7 -20.7 | -20.8 -20.6 -20.6 | -18.9 -19.2",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax runs at ff (vel 127) E4: held | staccato 0.14 0.28 | tongued 0.14 0.20 0.28 | marcato 0.14 0.28 (LUFS)",
+   "value": "-15.7 | -14.4 -16.3 | -16.4 -16.2 -16.3 | -14.6 -14.8",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax runs at p (vel 45) C5: held | staccato 0.14 0.28 | tongued 0.14 0.20 0.28 | marcato 0.14 0.28 (LUFS)",
+   "value": "-32.9 | -31.5 -33.6 | -33.3 -33.2 -33.3 | -31.4 -31.8",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax runs at f (vel 96) C5: held | staccato 0.14 0.28 | tongued 0.14 0.20 0.28 | marcato 0.14 0.28 (LUFS)",
+   "value": "-20.0 | -18.7 -20.7 | -20.8 -20.6 -20.6 | -19.1 -19.3",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax runs at ff (vel 127) C5: held | staccato 0.14 0.28 | tongued 0.14 0.20 0.28 | marcato 0.14 0.28 (LUFS)",
+   "value": "-15.7 | -14.4 -16.4 | -16.7 -16.4 -16.4 | -14.9 -15.1",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax a run of staccato notes reads what a held note reads at the same velocity (p, f, ff; 3 registers)",
+   "value": "-0.7 .. +1.4",
+   "ok": true,
+   "limit": "within +-2.5 dB",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax a run of short tongued notes speaks (0.14-0.28 s notes against the held note)",
+   "value": -0.99,
+   "ok": true,
+   "limit": ">= -4 dB",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax the loud end is reachable in short notes: staccato runs at vel 127 (lowest)",
+   "value": -16.41,
+   "ok": true,
+   "limit": ">= -17.5 LUFS (ff = reference + 3 dB = -17)",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax vibrato A3: depth of a long note (cents)",
+   "value": 8.7,
+   "ok": true,
+   "limit": "6.3..11.7 (the library's vibrato takes: 9.0)",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax vibrato A3: rate (Hz)",
+   "value": 5.18,
+   "ok": true,
+   "limit": "5.1 +-0.35",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax vibrato A3: grows on a long note, depth in its first 0.4 s over the note without vibrato",
+   "value": 0.3,
+   "ok": true,
+   "limit": "< 30 % of the full depth",
+   "info": "0.59 cents with, 0.29 without",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax vibrato A3: little on a short note (0.5 s), over the note without vibrato",
+   "value": 0.05,
+   "ok": true,
+   "limit": "< 30 % of the full depth",
+   "info": "0.26 cents with, 0.21 without",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax vibrato A3: params.vib = 0 switches it off",
+   "value": 0.22,
+   "ok": true,
+   "limit": "< 1.5 cents",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax vibrato A3: params.vib = 1.5 deepens it (x)",
+   "value": 1.49,
+   "ok": true,
+   "limit": "1.25..1.75",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax vibrato A3: depth at vel 36 / level modulation at vel 92",
+   "value": "5.6 cents / 0.65 dB",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax vibrato A3: the note stays in tune under it",
+   "value": 0.92,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax vibrato C5: depth of a long note (cents)",
+   "value": 9.64,
+   "ok": true,
+   "limit": "7.0..13.0 (the library's vibrato takes: 10.0)",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax vibrato C5: rate (Hz)",
+   "value": 5.18,
+   "ok": true,
+   "limit": "5.1 +-0.35",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax vibrato C5: grows on a long note, depth in its first 0.4 s over the note without vibrato",
+   "value": 0.3,
+   "ok": true,
+   "limit": "< 30 % of the full depth",
+   "info": "0.42 cents with, 0.12 without",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax vibrato C5: little on a short note (0.5 s), over the note without vibrato",
+   "value": 0.23,
+   "ok": true,
+   "limit": "< 30 % of the full depth",
+   "info": "0.38 cents with, 0.15 without",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax vibrato C5: params.vib = 0 switches it off",
+   "value": 0.35,
+   "ok": true,
+   "limit": "< 1.5 cents",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax vibrato C5: params.vib = 1.5 deepens it (x)",
+   "value": 1.5,
+   "ok": true,
+   "limit": "1.25..1.75",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax vibrato C5: depth at vel 36 / level modulation at vel 92",
+   "value": "6.0 cents / 0.67 dB",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax vibrato C5: the note stays in tune under it",
+   "value": 1.09,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax marcato A3: over the sustain in the first 100 ms / after 0.8 s (dB)",
+   "value": "+2.1 / +0.0",
+   "ok": true,
+   "limit": "+1.2..+4.5 / 0",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax marcato E4: over the sustain in the first 100 ms / after 0.8 s (dB)",
+   "value": "+2.1 / +0.0",
+   "ok": true,
+   "limit": "+1.2..+4.5 / 0",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax marcato C5: over the sustain in the first 100 ms / after 0.8 s (dB)",
+   "value": "+2.1 / +0.0",
+   "ok": true,
+   "limit": "+1.2..+4.5 / 0",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax marcato: the accent is brighter too (centroid 50-200 ms over the sustain's at vel 96, median of the registers, x)",
+   "value": 1.057,
+   "ok": true,
+   "limit": ">= 1.03, no register under 1",
+   "info": "1.025 1.057 1.071",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax marcato at vel 112 (beyond the loudest recorded dynamic): the same ratio per register",
+   "value": "1.029 1.075 1.083",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax crescendo on one note (expr 0.12 -> 1 at vel 127): rise",
+   "value": 22.03,
+   "ok": true,
+   "limit": ">= 18 dB",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax crescendo: smallest step of the loudness curve (100 ms steps)",
+   "value": 0.12,
+   "ok": true,
+   "limit": ">= -0.3 dB (no step back where the colour versions blend)",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax crescendo: the colour brightens all the way (centroid at 0.5 .. 4.4 s, Hz)",
+   "value": "391 426 487 605 733",
+   "ok": true,
+   "limit": "rising, end >= 1.25 x start",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax crescendo: isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax click at note-off (worst, every 5 semitones, sustain and marcato)",
+   "value": 0.86,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax release: no re-swell (worst) / falls 60 dB within (s, worst)",
+   "value": "0.00 / 0.23",
+   "ok": true,
+   "limit": "< 4 dB / <= 0.5 s",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax staccato decays 40 dB within (s)",
+   "value": 0.277,
+   "ok": true,
+   "limit": "<= 0.4 s",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax staccato line: the old note is gone 60-120 ms after the next (dB)",
+   "value": -31.76,
+   "ok": true,
+   "limit": "< -12 dB",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax sustain onset latency (worst, -20 dB point)",
+   "value": 0.01,
+   "ok": true,
+   "limit": "<= 40 ms",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax repeated sustain notes: no recording is replayed, what differs between consecutive attacks (80 ms) over the same line with one take forced (smallest)",
+   "value": 11.9,
+   "ok": true,
+   "limit": ">= 6 dB",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax repeated sustain notes: similarity of consecutive notes (worst; the library's takes of one note are one waveform to 0.95-0.99, one take replayed reads 0.996+)",
+   "value": 0.989,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax repeated sustain notes: colour spread of the takes (median)",
+   "value": 1.4,
+   "ok": true,
+   "limit": "<= 18 % harmonic centroid",
+   "info": "worst 13 %",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax repeated staccato notes: no recording is replayed, what differs between consecutive attacks (80 ms) over the same line with one take forced (smallest)",
+   "value": 39.9,
+   "ok": true,
+   "limit": ">= 6 dB",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax repeated staccato notes: similarity of consecutive notes (worst; the library's takes of one note are one waveform to 0.95-0.99, one take replayed reads 0.996+)",
+   "value": 0.99,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax repeated staccato notes: colour spread of the takes (median)",
+   "value": 1.0,
+   "ok": true,
+   "limit": "<= 18 % harmonic centroid",
+   "info": "worst 2 %",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax 14 s note: clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax 14 s note: loudness swing 1-13.5 s",
+   "value": 0.09,
+   "ok": true,
+   "limit": "< 2 dB (no pumping, no drift)",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax 14 s note: pitch in its second half",
+   "value": 0.48,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax 4 s notes at vel 30 and 110, every 3 semitones: loudness swing (worst)",
+   "value": 0.14,
+   "ok": true,
+   "limit": "< 2 dB",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax energy below 0.6 f0 (worst, every 3 st, vel 35/100)",
+   "value": -64.1,
+   "ok": true,
+   "limit": "< -40 dB",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax centred mono source: both channels identical",
+   "value": true,
+   "ok": true,
+   "limit": "True (README: the recorded pair does not sum)",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax rejected: below the range (C3)",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax rejected: above the range (A5)",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax rejected: two notes at once (one player)",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax rejected: an unknown articulation",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax level table is current: 20 takes at a random pitch and colour against the reference (worst)",
+   "value": 0.0,
+   "ok": true,
+   "limit": "<= 0.25 dB (else run saxophones_levelcal.py)",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax attack table is current: a tongued attack over the held level, 10 takes (largest)",
+   "value": 0.36,
+   "ok": true,
+   "limit": "<= 0.55 dB (the table aims at 0.3)",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax render 120 s of dense solo writing (s)",
+   "value": 2.91,
+   "ok": true,
+   "limit": "< 30 s",
+   "info": "315 notes",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax dense part peak (dBFS)",
+   "value": -7.64,
+   "ok": true,
+   "limit": "< -1",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax dense part: isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "<= 2",
+   "info": "[]",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax same seed, same samples (slurs, staccato, vibrato)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax another seed, another performance",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "alto_sax test time (s)",
+   "value": 60.2,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "alto_sax"
+  },
+  {
+   "check": "pitch sustain G#2",
+   "value": -0.75,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "pitch sustain C#3",
+   "value": -0.72,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "pitch sustain F#3",
+   "value": -0.74,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "pitch sustain B3",
+   "value": -0.72,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "pitch sustain E4",
+   "value": -0.69,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "pitch sustain A4",
+   "value": -0.78,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "pitch sustain D5",
+   "value": -0.75,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "pitch sustain G5",
+   "value": -0.69,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "pitch sustain C6",
+   "value": -0.8,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "pitch sustain E6",
+   "value": -0.72,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "pitch legato G#2",
+   "value": -0.75,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "pitch legato C#3",
+   "value": -0.72,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "pitch legato F#3",
+   "value": -0.74,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "pitch legato B3",
+   "value": -0.72,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "pitch legato E4",
+   "value": -0.69,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "pitch legato A4",
+   "value": -0.78,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "pitch legato D5",
+   "value": -0.75,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "pitch legato G5",
+   "value": -0.69,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "pitch legato C6",
+   "value": -0.8,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "pitch legato E6",
+   "value": -0.72,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "pitch marcato G#2",
+   "value": -0.75,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "pitch marcato C#3",
+   "value": -0.72,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "pitch marcato F#3",
+   "value": -0.74,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "pitch marcato B3",
+   "value": -0.72,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "pitch marcato E4",
+   "value": -0.69,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "pitch marcato A4",
+   "value": -0.78,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "pitch marcato D5",
+   "value": -0.75,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "pitch marcato G5",
+   "value": -0.69,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "pitch marcato C6",
+   "value": -0.8,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "pitch marcato E6",
+   "value": -0.71,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "pitch worst |cents|",
+   "value": 0.8,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "loudness spread sustain",
+   "value": 0.1,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min B3 -20.2 / max E6 -20.1",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "reference level sustain vel96",
+   "value": -20.15,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "loudness spread legato",
+   "value": 0.1,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min B3 -20.2 / max E6 -20.1",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "loudness spread marcato",
+   "value": 1.04,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min E6 -20.1 / max B3 -19.0",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "dynamic range vel30->vel120",
+   "value": 19.91,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "peak ff (max polyphony)",
+   "value": -6.61,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "true peak ff",
+   "value": -6.6,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "peak ff single note",
+   "value": -11.89,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "DC offset",
+   "value": 5.252093942601469e-08,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "click at note-off sustain",
+   "value": 1.48,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "onset HF score sustain",
+   "value": -40.05,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "click at note-off legato",
+   "value": 1.48,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "onset HF score legato",
+   "value": -40.05,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "click at note-off marcato",
+   "value": 1.28,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "onset HF score marcato",
+   "value": -39.47,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "click at note-off staccato",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "click at legato junction t=1.0",
+   "value": 0.13,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "click at legato junction t=1.8",
+   "value": -7.0,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "release sustain: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "release sustain: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "release sustain: t60 (s)",
+   "value": 0.23,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "release legato: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "release legato: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "release legato: t60 (s)",
+   "value": 0.23,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "release marcato: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "release marcato: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "release marcato: t60 (s)",
+   "value": 0.23,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "deterministic (same seed, same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "out-of-range note rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax pitch, sustain: worst note of 405 (every semitone, both layers, every take, 0.45 s and 2 s)",
+   "value": 1.16,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "D#6 vel 60 repeat 2",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax pitch, tongued notes of 0.15, 0.2 and 0.3 s: worst note of 1620 (every semitone, velocity 45, 75, 104, every take)",
+   "value": 2.21,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "G#2 vel 75, 0.15 s, repeat 2",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax pitch, staccato: worst note of 360 (every semitone, both layers, every take)",
+   "value": 1.02,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "C4 vel 110 repeat 3",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax pitch, fast tongued line (sixteenths of 0.105 s through every semitone, 120 notes): worst note",
+   "value": 1.8,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "C4 vel 60",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax pitch, slurred line through every semitone (72 notes of 0.32 s): worst note",
+   "value": 1.42,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "G5; 60 ms after each junction to the end",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax slur: worst junction click",
+   "value": 0.77,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax slur: level dip at a junction (max)",
+   "value": 2.35,
+   "ok": true,
+   "limit": "< 4 dB (no hole)",
+   "info": "the junction +-30 ms against the tone's own troughs around it",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax slur: old pitch left 60-120 ms after a junction (max)",
+   "value": -20.81,
+   "ok": true,
+   "limit": "< -15 dB (no smear)",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax slurred line: isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax tongued notes are separated, slurred ones are not (level between two notes, dB re the tone)",
+   "value": "-14.2 / -0.0",
+   "ok": true,
+   "limit": "tongued < -6, slurred > -3",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax a legato note after a rest is tongued (onset within)",
+   "value": 0.0,
+   "ok": true,
+   "limit": "<= 40 ms",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax sustain: loudness rises with velocity at every semitone (585 notes), smallest step",
+   "value": 0.97,
+   "ok": true,
+   "limit": ">= 0 dB (no step down)",
+   "info": "E6 vel 84->88",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax sustain: level at velocity 96 over the semitones, spread",
+   "value": 0.49,
+   "ok": true,
+   "limit": "<= 1.5 dB",
+   "info": "median -19.95 LUFS",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax sustain: loudness velocity 20 -> 127 (median)",
+   "value": 23.44,
+   "ok": true,
+   "limit": ">= 20 dB",
+   "info": "min 23.4, max 23.5",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax sustain: colour does not fall back as velocity rises, largest drop of the centroid per 4 velocities",
+   "value": 0.974,
+   "ok": true,
+   "limit": ">= x0.82",
+   "info": "E6 vel 84->88",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax sustain: colour is continuous (also where recorded dynamics hand over), largest rise of the centroid per 4 velocities",
+   "value": 1.262,
+   "ok": true,
+   "limit": "<= x1.35",
+   "info": "F#4 vel 84->88",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax sustain: brighter at ff than at p, centroid vel 118 / vel 36 (lowest semitone / median)",
+   "value": "1.11 / 1.79",
+   "ok": true,
+   "limit": ">= 1.03 / >= 1.25",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax staccato: loudness rises with velocity at every semitone (585 notes), smallest step",
+   "value": 1.0,
+   "ok": true,
+   "limit": ">= 0 dB (no step down)",
+   "info": "G#3 vel 84->88",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax staccato: level at velocity 96 over the semitones, spread",
+   "value": 0.6,
+   "ok": true,
+   "limit": "<= 1.5 dB",
+   "info": "median -23.04 LUFS",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax staccato: loudness velocity 20 -> 127 (median)",
+   "value": 23.44,
+   "ok": true,
+   "limit": ">= 20 dB",
+   "info": "min 23.4, max 23.4",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax staccato: colour does not fall back as velocity rises, largest drop of the centroid per 4 velocities",
+   "value": 0.776,
+   "ok": true,
+   "limit": ">= x0.75 (a 100 ms body measures less exactly)",
+   "info": "C#4 vel 84->88",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax staccato: colour is continuous (also where recorded dynamics hand over), largest rise of the centroid per 4 velocities",
+   "value": 1.334,
+   "ok": true,
+   "limit": "<= x1.35",
+   "info": "F5 vel 84->88",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax staccato: brighter at ff than at p, centroid vel 118 / vel 36 (lowest semitone / median)",
+   "value": "1.32 / 1.81",
+   "ok": true,
+   "limit": ">= 1.03 / >= 1.25",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax mid F#4: harmonics above 1.5 kHz against all, vel 30 / vel 120 (dB)",
+   "value": "-22.8 / -8.2",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax sustain: S7 table (3 registers x 8 velocities, vibrato on) monotonic, smallest step",
+   "value": 2.63,
+   "ok": true,
+   "limit": ">= 0 dB",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax sustain table G3 (LUFS at vel 20 36 50 64 78 92 108 127)",
+   "value": "-38.9 -34.9 -31.3 -27.8 -24.3 -20.7 -18.0 -15.4",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax sustain table F#4 (LUFS at vel 20 36 50 64 78 92 108 127)",
+   "value": "-38.9 -34.9 -31.4 -27.9 -24.3 -20.7 -18.0 -15.4",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax sustain table F5 (LUFS at vel 20 36 50 64 78 92 108 127)",
+   "value": "-38.9 -34.9 -31.4 -27.9 -24.3 -20.7 -18.1 -15.4",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax staccato: S7 table (3 registers x 8 velocities, vibrato on) monotonic, smallest step",
+   "value": 2.63,
+   "ok": true,
+   "limit": ">= 0 dB",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax staccato table G3 (LUFS at vel 20 36 50 64 78 92 108 127)",
+   "value": "-42.2 -38.2 -34.6 -31.1 -27.6 -24.1 -21.4 -18.8",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax staccato table F#4 (LUFS at vel 20 36 50 64 78 92 108 127)",
+   "value": "-42.2 -38.2 -34.6 -31.1 -27.6 -24.1 -21.4 -18.8",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax staccato table F5 (LUFS at vel 20 36 50 64 78 92 108 127)",
+   "value": "-42.2 -38.2 -34.6 -31.1 -27.6 -24.1 -21.4 -18.8",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax runs at p (vel 45) G3: held | staccato 0.14 0.28 | tongued 0.14 0.20 0.28 | marcato 0.14 0.28 (LUFS)",
+   "value": "-32.6 | -31.3 -33.4 | -35.8 -34.5 -34.0 | -34.3 -33.2",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax runs at f (vel 96) G3: held | staccato 0.14 0.28 | tongued 0.14 0.20 0.28 | marcato 0.14 0.28 (LUFS)",
+   "value": "-19.7 | -18.6 -20.8 | -21.0 -20.6 -20.5 | -19.2 -19.3",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax runs at ff (vel 127) G3: held | staccato 0.14 0.28 | tongued 0.14 0.20 0.28 | marcato 0.14 0.28 (LUFS)",
+   "value": "-15.4 | -14.3 -16.4 | -16.8 -16.4 -16.2 | -15.0 -15.0",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax runs at p (vel 45) F#4: held | staccato 0.14 0.28 | tongued 0.14 0.20 0.28 | marcato 0.14 0.28 (LUFS)",
+   "value": "-32.6 | -31.4 -33.4 | -34.0 -33.5 -33.4 | -32.4 -32.2",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax runs at f (vel 96) F#4: held | staccato 0.14 0.28 | tongued 0.14 0.20 0.28 | marcato 0.14 0.28 (LUFS)",
+   "value": "-19.7 | -18.5 -20.4 | -20.4 -20.3 -20.3 | -18.5 -18.9",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax runs at ff (vel 127) F#4: held | staccato 0.14 0.28 | tongued 0.14 0.20 0.28 | marcato 0.14 0.28 (LUFS)",
+   "value": "-15.4 | -14.2 -16.1 | -15.9 -15.8 -15.9 | -14.0 -14.3",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax runs at p (vel 45) F5: held | staccato 0.14 0.28 | tongued 0.14 0.20 0.28 | marcato 0.14 0.28 (LUFS)",
+   "value": "-32.6 | -31.5 -33.4 | -33.7 -33.5 -33.3 | -31.9 -32.1",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax runs at f (vel 96) F5: held | staccato 0.14 0.28 | tongued 0.14 0.20 0.28 | marcato 0.14 0.28 (LUFS)",
+   "value": "-19.7 | -18.6 -20.6 | -20.4 -20.2 -20.1 | -18.1 -18.6",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax runs at ff (vel 127) F5: held | staccato 0.14 0.28 | tongued 0.14 0.20 0.28 | marcato 0.14 0.28 (LUFS)",
+   "value": "-15.4 | -14.3 -16.3 | -16.0 -15.9 -15.8 | -13.7 -14.2",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax a run of staccato notes reads what a held note reads at the same velocity (p, f, ff; 3 registers)",
+   "value": "-1.1 .. +1.3",
+   "ok": true,
+   "limit": "within +-2.5 dB",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax a run of short tongued notes speaks (0.14-0.28 s notes against the held note)",
+   "value": -3.19,
+   "ok": true,
+   "limit": ">= -4 dB",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax the loud end is reachable in short notes: staccato runs at vel 127 (lowest)",
+   "value": -16.45,
+   "ok": true,
+   "limit": ">= -17.5 LUFS (ff = reference + 3 dB = -17)",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax vibrato G3: depth of a long note (cents)",
+   "value": 8.1,
+   "ok": true,
+   "limit": "5.9..11.1 (the library's vibrato takes: 8.5)",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax vibrato G3: rate (Hz)",
+   "value": 5.0,
+   "ok": true,
+   "limit": "4.93 +-0.35",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax vibrato G3: grows on a long note, depth in its first 0.4 s over the note without vibrato",
+   "value": 0.21,
+   "ok": true,
+   "limit": "< 30 % of the full depth",
+   "info": "0.47 cents with, 0.26 without",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax vibrato G3: little on a short note (0.5 s), over the note without vibrato",
+   "value": 0.11,
+   "ok": true,
+   "limit": "< 30 % of the full depth",
+   "info": "0.33 cents with, 0.21 without",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax vibrato G3: params.vib = 0 switches it off",
+   "value": 0.27,
+   "ok": true,
+   "limit": "< 1.5 cents",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax vibrato G3: params.vib = 1.5 deepens it (x)",
+   "value": 1.5,
+   "ok": true,
+   "limit": "1.25..1.75",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax vibrato G3: depth at vel 36 / level modulation at vel 92",
+   "value": "5.3 cents / 0.83 dB",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax vibrato G3: the note stays in tune under it",
+   "value": 0.87,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax vibrato F5: depth of a long note (cents)",
+   "value": 9.37,
+   "ok": true,
+   "limit": "7.0..13.1 (the library's vibrato takes: 10.1)",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax vibrato F5: rate (Hz)",
+   "value": 5.0,
+   "ok": true,
+   "limit": "4.93 +-0.35",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax vibrato F5: grows on a long note, depth in its first 0.4 s over the note without vibrato",
+   "value": 0.29,
+   "ok": true,
+   "limit": "< 30 % of the full depth",
+   "info": "0.54 cents with, 0.25 without",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax vibrato F5: little on a short note (0.5 s), over the note without vibrato",
+   "value": 0.22,
+   "ok": true,
+   "limit": "< 30 % of the full depth",
+   "info": "0.58 cents with, 0.37 without",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax vibrato F5: params.vib = 0 switches it off",
+   "value": 0.58,
+   "ok": true,
+   "limit": "< 1.5 cents",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax vibrato F5: params.vib = 1.5 deepens it (x)",
+   "value": 1.51,
+   "ok": true,
+   "limit": "1.25..1.75",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax vibrato F5: depth at vel 36 / level modulation at vel 92",
+   "value": "5.9 cents / 0.96 dB",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax vibrato F5: the note stays in tune under it",
+   "value": 0.99,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax marcato G3: over the sustain in the first 100 ms / after 0.8 s (dB)",
+   "value": "+2.1 / +0.0",
+   "ok": true,
+   "limit": "+1.2..+4.5 / 0",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax marcato F#4: over the sustain in the first 100 ms / after 0.8 s (dB)",
+   "value": "+2.1 / +0.0",
+   "ok": true,
+   "limit": "+1.2..+4.5 / 0",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax marcato F5: over the sustain in the first 100 ms / after 0.8 s (dB)",
+   "value": "+2.3 / +0.0",
+   "ok": true,
+   "limit": "+1.2..+4.5 / 0",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax marcato: the accent is brighter too (centroid 50-200 ms over the sustain's at vel 96, median of the registers, x)",
+   "value": 1.057,
+   "ok": true,
+   "limit": ">= 1.03, no register under 1",
+   "info": "1.060 1.057 1.038",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax marcato at vel 112 (beyond the loudest recorded dynamic): the same ratio per register",
+   "value": "1.069 1.066 1.033",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax crescendo on one note (expr 0.12 -> 1 at vel 127): rise",
+   "value": 22.01,
+   "ok": true,
+   "limit": ">= 18 dB",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax crescendo: smallest step of the loudness curve (100 ms steps)",
+   "value": 0.12,
+   "ok": true,
+   "limit": ">= -0.3 dB (no step back where the colour versions blend)",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax crescendo: the colour brightens all the way (centroid at 0.5 .. 4.4 s, Hz)",
+   "value": "409 466 556 723 845",
+   "ok": true,
+   "limit": "rising, end >= 1.25 x start",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax crescendo: isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax click at note-off (worst, every 5 semitones, sustain and marcato)",
+   "value": 1.98,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax release: no re-swell (worst) / falls 60 dB within (s, worst)",
+   "value": "0.00 / 0.23",
+   "ok": true,
+   "limit": "< 4 dB / <= 0.5 s",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax staccato decays 40 dB within (s)",
+   "value": 0.21,
+   "ok": true,
+   "limit": "<= 0.4 s",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax staccato line: the old note is gone 60-120 ms after the next (dB)",
+   "value": -35.39,
+   "ok": true,
+   "limit": "< -12 dB",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax sustain onset latency (worst, -20 dB point)",
+   "value": 0.02,
+   "ok": true,
+   "limit": "<= 40 ms",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax repeated sustain notes: no recording is replayed, what differs between consecutive attacks (80 ms) over the same line with one take forced (smallest)",
+   "value": 20.7,
+   "ok": true,
+   "limit": ">= 6 dB",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax repeated sustain notes: similarity of consecutive notes (worst)",
+   "value": 0.884,
+   "ok": true,
+   "limit": "<= 0.97 (one take replayed: 0.99+)",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax repeated sustain notes: colour spread of the takes (median)",
+   "value": 5.3,
+   "ok": true,
+   "limit": "<= 18 % harmonic centroid",
+   "info": "worst 12 %",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax repeated staccato notes: no recording is replayed, what differs between consecutive attacks (80 ms) over the same line with one take forced (smallest)",
+   "value": 53.0,
+   "ok": true,
+   "limit": ">= 6 dB",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax repeated staccato notes: similarity of consecutive notes (worst)",
+   "value": 0.867,
+   "ok": true,
+   "limit": "<= 0.97 (one take replayed: 0.99+)",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax repeated staccato notes: colour spread of the takes (median)",
+   "value": 7.1,
+   "ok": true,
+   "limit": "<= 18 % harmonic centroid",
+   "info": "worst 22 %",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax 14 s note: clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax 14 s note: loudness swing 1-13.5 s",
+   "value": 0.19,
+   "ok": true,
+   "limit": "< 2 dB (no pumping, no drift)",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax 14 s note: pitch in its second half",
+   "value": 0.53,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax 4 s notes at vel 30 and 110, every 3 semitones: loudness swing (worst)",
+   "value": 0.25,
+   "ok": true,
+   "limit": "< 2 dB",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax energy below 0.6 f0 (worst, every 3 st, vel 35/100)",
+   "value": -60.7,
+   "ok": true,
+   "limit": "< -40 dB",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax centred mono source: both channels identical",
+   "value": true,
+   "ok": true,
+   "limit": "True (README: the recorded pair does not sum)",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax rejected: below the range (G2)",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax rejected: above the range (F6)",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax rejected: two notes at once (one player)",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax rejected: an unknown articulation",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax level table is current: 20 takes at a random pitch and colour against the reference (worst)",
+   "value": 0.01,
+   "ok": true,
+   "limit": "<= 0.25 dB (else run saxophones_levelcal.py)",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax render 120 s of dense solo writing (s)",
+   "value": 3.28,
+   "ok": true,
+   "limit": "< 30 s",
+   "info": "315 notes",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax dense part peak (dBFS)",
+   "value": -5.29,
+   "ok": true,
+   "limit": "< -1",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax dense part: isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "<= 2",
+   "info": "[]",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax same seed, same samples (slurs, staccato, vibrato)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax another seed, another performance",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "tenor_sax test time (s)",
+   "value": 72.7,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "tenor_sax"
+  },
+  {
+   "check": "pitch sustain C#2",
+   "value": -0.78,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "pitch sustain F#2",
+   "value": -0.79,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "pitch sustain B2",
+   "value": -0.75,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "pitch sustain E3",
+   "value": -0.67,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "pitch sustain A3",
+   "value": -0.8,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "pitch sustain D4",
+   "value": -0.74,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "pitch sustain G4",
+   "value": -0.68,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "pitch sustain G#4",
+   "value": -0.84,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "pitch legato C#2",
+   "value": -0.78,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "pitch legato F#2",
+   "value": -0.79,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "pitch legato B2",
+   "value": -0.75,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "pitch legato E3",
+   "value": -0.67,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "pitch legato A3",
+   "value": -0.8,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "pitch legato D4",
+   "value": -0.74,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "pitch legato G4",
+   "value": -0.68,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "pitch legato G#4",
+   "value": -0.84,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "pitch marcato C#2",
+   "value": -0.78,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "pitch marcato F#2",
+   "value": -0.79,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "pitch marcato B2",
+   "value": -0.75,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "pitch marcato E3",
+   "value": -0.67,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "pitch marcato A3",
+   "value": -0.8,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "pitch marcato D4",
+   "value": -0.73,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "pitch marcato G4",
+   "value": -0.68,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "pitch marcato G#4",
+   "value": -0.84,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "pitch subtone C#2",
+   "value": -0.72,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "pitch subtone F#2",
+   "value": -0.78,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "pitch subtone B2",
+   "value": -0.7,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "pitch subtone E3",
+   "value": -0.64,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "pitch worst |cents|",
+   "value": 0.84,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "loudness spread sustain",
+   "value": 0.32,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min G#4 -20.4 / max A#3 -20.1",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "reference level sustain vel96",
+   "value": -20.24,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "loudness spread legato",
+   "value": 0.32,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min G#4 -20.4 / max A#3 -20.1",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "loudness spread marcato",
+   "value": 1.22,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min G#4 -20.1 / max G2 -18.9",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "loudness spread subtone",
+   "value": 0.32,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min E2 -20.4 / max E3 -20.1",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "dynamic range vel30->vel120",
+   "value": 20.14,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "peak ff (max polyphony)",
+   "value": -7.85,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "true peak ff",
+   "value": -7.84,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "peak ff single note",
+   "value": -7.4,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "DC offset",
+   "value": 5.341507430976418e-07,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "click at note-off sustain",
+   "value": 0.74,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "onset HF score sustain",
+   "value": -57.7,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "click at note-off legato",
+   "value": 0.74,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "onset HF score legato",
+   "value": -57.7,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "click at note-off marcato",
+   "value": 0.73,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "onset HF score marcato",
+   "value": -53.74,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "click at note-off staccato",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "click at note-off subtone",
+   "value": -1.12,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "onset HF score subtone",
+   "value": -17.71,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "click at legato junction t=1.0",
+   "value": -3.58,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "click at legato junction t=1.8",
+   "value": -0.57,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "release sustain: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "release sustain: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "release sustain: t60 (s)",
+   "value": 0.23,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "release legato: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "release legato: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "release legato: t60 (s)",
+   "value": 0.23,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "release marcato: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "release marcato: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "release marcato: t60 (s)",
+   "value": 0.23,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "release subtone: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "release subtone: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "release subtone: t60 (s)",
+   "value": 0.23,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "deterministic (same seed, same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "out-of-range note rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax pitch, sustain: worst note of 288 (every semitone, both layers, every take, 0.45 s and 2 s)",
+   "value": 1.31,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "G#3 vel 82, 2 s with vibrato",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax pitch, tongued notes of 0.15, 0.2 and 0.3 s: worst note of 1152 (every semitone, velocity 45, 75, 104, every take)",
+   "value": 1.64,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "G#3 vel 104, 0.15 s, repeat 1",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax pitch, staccato: worst note of 256 (every semitone, both layers, every take)",
+   "value": 1.46,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "G#2 vel 110 repeat 4",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax pitch, fast tongued line (sixteenths of 0.105 s through every semitone, 84 notes): worst note",
+   "value": 1.31,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "E4 vel 100",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax pitch, slurred line through every semitone (52 notes of 0.32 s): worst note",
+   "value": 1.59,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "D4; 60 ms after each junction to the end",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax slur: worst junction click",
+   "value": 2.93,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax slur: level dip at a junction (max)",
+   "value": 1.43,
+   "ok": true,
+   "limit": "< 4 dB (no hole)",
+   "info": "the junction +-30 ms against the tone's own troughs around it",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax slur: old pitch left 60-120 ms after a junction (max)",
+   "value": -28.52,
+   "ok": true,
+   "limit": "< -15 dB (no smear)",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax slurred line: isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax tongued notes are separated, slurred ones are not (level between two notes, dB re the tone)",
+   "value": "-14.0 / -0.2",
+   "ok": true,
+   "limit": "tongued < -6, slurred > -3",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax a legato note after a rest is tongued (onset within)",
+   "value": 0.0,
+   "ok": true,
+   "limit": "<= 40 ms",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax sustain: loudness rises with velocity at every semitone (416 notes), smallest step",
+   "value": 0.98,
+   "ok": true,
+   "limit": ">= 0 dB (no step down)",
+   "info": "G2 vel 80->84",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax sustain: level at velocity 96 over the semitones, spread",
+   "value": 0.69,
+   "ok": true,
+   "limit": "<= 1.5 dB",
+   "info": "median -20.01 LUFS",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax sustain: loudness velocity 20 -> 127 (median)",
+   "value": 23.5,
+   "ok": true,
+   "limit": ">= 20 dB",
+   "info": "min 23.1, max 23.8",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax sustain: colour does not fall back as velocity rises, largest drop of the centroid per 4 velocities",
+   "value": 1.012,
+   "ok": true,
+   "limit": ">= x0.82",
+   "info": "F#4 vel 64->74",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax sustain: colour is continuous (also where recorded dynamics hand over), largest rise of the centroid per 4 velocities",
+   "value": 1.222,
+   "ok": true,
+   "limit": "<= x1.35",
+   "info": "C3 vel 74->80",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax sustain: brighter at ff than at p, centroid vel 118 / vel 36 (lowest semitone / median)",
+   "value": "1.58 / 2.50",
+   "ok": true,
+   "limit": ">= 1.03 / >= 1.25",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax staccato: loudness rises with velocity at every semitone (416 notes), smallest step",
+   "value": 1.0,
+   "ok": true,
+   "limit": ">= 0 dB (no step down)",
+   "info": "G3 vel 80->84",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax staccato: level at velocity 96 over the semitones, spread",
+   "value": 0.58,
+   "ok": true,
+   "limit": "<= 1.5 dB",
+   "info": "median -22.98 LUFS",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax staccato: loudness velocity 20 -> 127 (median)",
+   "value": 23.44,
+   "ok": true,
+   "limit": ">= 20 dB",
+   "info": "min 23.4, max 23.5",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax staccato: colour does not fall back as velocity rises, largest drop of the centroid per 4 velocities",
+   "value": 0.959,
+   "ok": true,
+   "limit": ">= x0.75 (a 100 ms body measures less exactly)",
+   "info": "F#2 vel 84->88",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax staccato: colour is continuous (also where recorded dynamics hand over), largest rise of the centroid per 4 velocities",
+   "value": 1.142,
+   "ok": true,
+   "limit": "<= x1.35",
+   "info": "A#3 vel 80->84",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax staccato: brighter at ff than at p, centroid vel 118 / vel 36 (lowest semitone / median)",
+   "value": "1.47 / 2.27",
+   "ok": true,
+   "limit": ">= 1.03 / >= 1.25",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax mid E3: harmonics above 1.5 kHz against all, vel 30 / vel 120 (dB)",
+   "value": "-16.3 / -5.1",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax sustain: S7 table (3 registers x 8 velocities, vibrato on) monotonic, smallest step",
+   "value": 2.59,
+   "ok": true,
+   "limit": ">= 0 dB",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax sustain table A2 (LUFS at vel 20 36 50 64 78 92 108 127)",
+   "value": "-39.0 -34.9 -31.3 -27.8 -24.3 -20.7 -18.0 -15.4",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax sustain table E3 (LUFS at vel 20 36 50 64 78 92 108 127)",
+   "value": "-39.1 -35.0 -31.4 -27.8 -24.5 -20.8 -18.0 -15.4",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax sustain table C4 (LUFS at vel 20 36 50 64 78 92 108 127)",
+   "value": "-38.9 -34.9 -31.4 -27.8 -24.3 -20.7 -18.1 -15.4",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax staccato: S7 table (3 registers x 8 velocities, vibrato on) monotonic, smallest step",
+   "value": 2.63,
+   "ok": true,
+   "limit": ">= 0 dB",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax staccato table A2 (LUFS at vel 20 36 50 64 78 92 108 127)",
+   "value": "-42.2 -38.2 -34.7 -31.1 -27.6 -24.1 -21.4 -18.8",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax staccato table E3 (LUFS at vel 20 36 50 64 78 92 108 127)",
+   "value": "-42.2 -38.2 -34.7 -31.1 -27.6 -24.1 -21.4 -18.8",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax staccato table C4 (LUFS at vel 20 36 50 64 78 92 108 127)",
+   "value": "-42.2 -38.2 -34.7 -31.1 -27.6 -24.1 -21.4 -18.8",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax runs at p (vel 45) A2: held | staccato 0.14 0.28 | tongued 0.14 0.20 0.28 | marcato 0.14 0.28 (LUFS)",
+   "value": "-32.6 | -31.3 -33.4 | -32.3 -32.4 -32.4 | -30.2 -30.7",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax runs at f (vel 96) A2: held | staccato 0.14 0.28 | tongued 0.14 0.20 0.28 | marcato 0.14 0.28 (LUFS)",
+   "value": "-19.7 | -18.6 -20.5 | -19.2 -19.6 -19.6 | -16.9 -17.8",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax runs at ff (vel 127) A2: held | staccato 0.14 0.28 | tongued 0.14 0.20 0.28 | marcato 0.14 0.28 (LUFS)",
+   "value": "-15.4 | -14.3 -16.2 | -14.8 -15.2 -15.3 | -12.6 -13.5",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax runs at p (vel 45) E3: held | staccato 0.14 0.28 | tongued 0.14 0.20 0.28 | marcato 0.14 0.28 (LUFS)",
+   "value": "-32.7 | -31.3 -33.1 | -31.9 -32.4 -32.4 | -29.8 -30.6",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax runs at f (vel 96) E3: held | staccato 0.14 0.28 | tongued 0.14 0.20 0.28 | marcato 0.14 0.28 (LUFS)",
+   "value": "-19.8 | -18.6 -20.6 | -19.5 -19.7 -19.8 | -17.3 -18.0",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax runs at ff (vel 127) E3: held | staccato 0.14 0.28 | tongued 0.14 0.20 0.28 | marcato 0.14 0.28 (LUFS)",
+   "value": "-15.4 | -14.3 -16.2 | -14.8 -15.2 -15.2 | -12.6 -13.4",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax runs at p (vel 45) C4: held | staccato 0.14 0.28 | tongued 0.14 0.20 0.28 | marcato 0.14 0.28 (LUFS)",
+   "value": "-32.6 | -31.2 -33.3 | -32.6 -32.8 -32.8 | -30.1 -30.9",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax runs at f (vel 96) C4: held | staccato 0.14 0.28 | tongued 0.14 0.20 0.28 | marcato 0.14 0.28 (LUFS)",
+   "value": "-19.7 | -18.4 -20.5 | -19.6 -19.8 -19.9 | -17.3 -18.1",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax runs at ff (vel 127) C4: held | staccato 0.14 0.28 | tongued 0.14 0.20 0.28 | marcato 0.14 0.28 (LUFS)",
+   "value": "-15.4 | -14.0 -16.1 | -15.1 -15.3 -15.4 | -12.8 -13.6",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax a run of staccato notes reads what a held note reads at the same velocity (p, f, ff; 3 registers)",
+   "value": "-0.9 .. +1.5",
+   "ok": true,
+   "limit": "within +-2.5 dB",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax a run of short tongued notes speaks (0.14-0.28 s notes against the held note)",
+   "value": -0.22,
+   "ok": true,
+   "limit": ">= -4 dB",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax the loud end is reachable in short notes: staccato runs at vel 127 (lowest)",
+   "value": -16.2,
+   "ok": true,
+   "limit": ">= -17.5 LUFS (ff = reference + 3 dB = -17)",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax vibrato A2: depth of a long note (cents)",
+   "value": 7.95,
+   "ok": true,
+   "limit": "5.8..10.8 (the library's vibrato takes: 8.3)",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax vibrato A2: rate (Hz)",
+   "value": 4.98,
+   "ok": true,
+   "limit": "4.9 +-0.35",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax vibrato A2: grows on a long note, depth in its first 0.4 s over the note without vibrato",
+   "value": -0.15,
+   "ok": true,
+   "limit": "< 30 % of the full depth",
+   "info": "0.37 cents with, 0.52 without",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax vibrato A2: little on a short note (0.5 s), over the note without vibrato",
+   "value": -0.02,
+   "ok": true,
+   "limit": "< 30 % of the full depth",
+   "info": "0.58 cents with, 0.59 without",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax vibrato A2: params.vib = 0 switches it off",
+   "value": 0.33,
+   "ok": true,
+   "limit": "< 1.5 cents",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax vibrato A2: params.vib = 1.5 deepens it (x)",
+   "value": 1.49,
+   "ok": true,
+   "limit": "1.25..1.75",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax vibrato A2: depth at vel 36 / level modulation at vel 92",
+   "value": "4.9 cents / 0.88 dB",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax vibrato A2: the note stays in tune under it",
+   "value": 0.99,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax vibrato C4: depth of a long note (cents)",
+   "value": 8.7,
+   "ok": true,
+   "limit": "6.3..11.6 (the library's vibrato takes: 9.0)",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax vibrato C4: rate (Hz)",
+   "value": 5.0,
+   "ok": true,
+   "limit": "4.9 +-0.35",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax vibrato C4: grows on a long note, depth in its first 0.4 s over the note without vibrato",
+   "value": -0.17,
+   "ok": true,
+   "limit": "< 30 % of the full depth",
+   "info": "0.40 cents with, 0.57 without",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax vibrato C4: little on a short note (0.5 s), over the note without vibrato",
+   "value": 0.18,
+   "ok": true,
+   "limit": "< 30 % of the full depth",
+   "info": "1.13 cents with, 0.95 without",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax vibrato C4: params.vib = 0 switches it off",
+   "value": 1.2,
+   "ok": true,
+   "limit": "< 1.5 cents",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax vibrato C4: params.vib = 1.5 deepens it (x)",
+   "value": 1.49,
+   "ok": true,
+   "limit": "1.25..1.75",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax vibrato C4: depth at vel 36 / level modulation at vel 92",
+   "value": "5.7 cents / 0.86 dB",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax vibrato C4: the note stays in tune under it",
+   "value": 1.1,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax marcato A2: over the sustain in the first 100 ms / after 0.8 s (dB)",
+   "value": "+2.3 / +0.0",
+   "ok": true,
+   "limit": "+1.2..+4.5 / 0",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax marcato E3: over the sustain in the first 100 ms / after 0.8 s (dB)",
+   "value": "+2.4 / +0.0",
+   "ok": true,
+   "limit": "+1.2..+4.5 / 0",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax marcato C4: over the sustain in the first 100 ms / after 0.8 s (dB)",
+   "value": "+2.4 / +0.0",
+   "ok": true,
+   "limit": "+1.2..+4.5 / 0",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax marcato: the accent is brighter too (centroid 50-200 ms over the sustain's at vel 96, median of the registers, x)",
+   "value": 1.12,
+   "ok": true,
+   "limit": ">= 1.03, no register under 1",
+   "info": "1.098 1.165 1.120",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax marcato at vel 112 (beyond the loudest recorded dynamic): the same ratio per register",
+   "value": "1.091 1.143 1.110",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax crescendo on one note (expr 0.12 -> 1 at vel 127): rise",
+   "value": 22.08,
+   "ok": true,
+   "limit": ">= 18 dB",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax crescendo: smallest step of the loudness curve (100 ms steps)",
+   "value": 0.12,
+   "ok": true,
+   "limit": ">= -0.3 dB (no step back where the colour versions blend)",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax crescendo: the colour brightens all the way (centroid at 0.5 .. 4.4 s, Hz)",
+   "value": "278 406 575 921 1247",
+   "ok": true,
+   "limit": "rising, end >= 1.25 x start",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax crescendo: isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax click at note-off (worst, every 5 semitones, sustain and marcato)",
+   "value": 1.19,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax release: no re-swell (worst) / falls 60 dB within (s, worst)",
+   "value": "0.00 / 0.24",
+   "ok": true,
+   "limit": "< 4 dB / <= 0.5 s",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax staccato decays 40 dB within (s)",
+   "value": 0.223,
+   "ok": true,
+   "limit": "<= 0.4 s",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax staccato line: the old note is gone 60-120 ms after the next (dB)",
+   "value": -26.8,
+   "ok": true,
+   "limit": "< -12 dB",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax sustain onset latency (worst, -20 dB point)",
+   "value": 0.0,
+   "ok": true,
+   "limit": "<= 40 ms",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax repeated sustain notes: no recording is replayed, what differs between consecutive attacks (80 ms) over the same line with one take forced (smallest)",
+   "value": 21.0,
+   "ok": true,
+   "limit": ">= 6 dB",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax repeated sustain notes: similarity of consecutive notes (worst)",
+   "value": 0.814,
+   "ok": true,
+   "limit": "<= 0.97 (one take replayed: 0.99+)",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax repeated sustain notes: colour spread of the takes (median)",
+   "value": 11.9,
+   "ok": true,
+   "limit": "<= 18 % harmonic centroid",
+   "info": "worst 45 %",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax repeated staccato notes: no recording is replayed, what differs between consecutive attacks (80 ms) over the same line with one take forced (smallest)",
+   "value": 45.9,
+   "ok": true,
+   "limit": ">= 6 dB",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax repeated staccato notes: similarity of consecutive notes (worst)",
+   "value": 0.958,
+   "ok": true,
+   "limit": "<= 0.97 (one take replayed: 0.99+)",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax repeated staccato notes: colour spread of the takes (median)",
+   "value": 2.8,
+   "ok": true,
+   "limit": "<= 18 % harmonic centroid",
+   "info": "worst 20 %",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax 14 s note: clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax 14 s note: loudness swing 1-13.5 s",
+   "value": 0.09,
+   "ok": true,
+   "limit": "< 2 dB (no pumping, no drift)",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax 14 s note: pitch in its second half",
+   "value": 0.42,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax 4 s notes at vel 30 and 110, every 3 semitones: loudness swing (worst)",
+   "value": 0.25,
+   "ok": true,
+   "limit": "< 2 dB",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax energy below 0.6 f0 (worst, every 3 st, vel 35/100)",
+   "value": -73.3,
+   "ok": true,
+   "limit": "< -40 dB",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax centred mono source: both channels identical",
+   "value": true,
+   "ok": true,
+   "limit": "True (README: the recorded pair does not sum)",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax rejected: below the range (C2)",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax rejected: above the range (A4)",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax rejected: two notes at once (one player)",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax rejected: an unknown articulation",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax level table is current: 30 takes at a random pitch and colour against the reference (worst)",
+   "value": 0.01,
+   "ok": true,
+   "limit": "<= 0.25 dB (else run saxophones_levelcal.py)",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax attack table is current: a tongued attack over the held level, 20 takes (largest)",
+   "value": 0.4,
+   "ok": true,
+   "limit": "<= 0.55 dB (the table aims at 0.3)",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax render 120 s of dense solo writing (s)",
+   "value": 2.95,
+   "ok": true,
+   "limit": "< 30 s",
+   "info": "315 notes",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax dense part peak (dBFS)",
+   "value": -7.21,
+   "ok": true,
+   "limit": "< -1",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax dense part: isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "<= 2",
+   "info": "[]",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax same seed, same samples (slurs, staccato, vibrato)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax another seed, another performance",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax subtone pitch: worst note of 128 (every semitone, both takes)",
+   "value": 1.27,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "D2 vel 80 repeat 1",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax subtone: loudness rises with velocity at every semitone, smallest step",
+   "value": 1.0,
+   "ok": true,
+   "limit": ">= 0 dB",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax subtone: level at velocity 96 over the semitones, spread",
+   "value": 0.78,
+   "ok": true,
+   "limit": "<= 1.5 dB",
+   "info": "median -20.07 LUFS",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax subtone against the sustain at velocity 60: centroid ratio (lowest / median / highest semitone)",
+   "value": "0.44 / 0.55 / 0.67",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax subtone slurred (params.legato): dip (max) / junction click (max) / worst pitch",
+   "value": "0.95 dB / 2.56 / 1.10 c",
+   "ok": true,
+   "limit": "< 4 dB / < 12 / <= 5 cents",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax subtone 9 s note: loudness swing / clicks",
+   "value": "0.22 dB / 0",
+   "ok": true,
+   "limit": "< 2 dB / 0",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax rejected: subtone above its recordings (F3)",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "baritone_sax test time (s)",
+   "value": 70.2,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "baritone_sax"
+  },
+  {
+   "check": "pitch sustain G#3",
+   "value": -0.88,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "saxello"
+  },
+  {
+   "check": "pitch sustain C#4",
+   "value": -0.77,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "saxello"
+  },
+  {
+   "check": "pitch sustain F#4",
+   "value": -0.52,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "saxello"
+  },
+  {
+   "check": "pitch sustain B4",
+   "value": -0.59,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "saxello"
+  },
+  {
+   "check": "pitch sustain E5",
+   "value": -0.37,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "saxello"
+  },
+  {
+   "check": "pitch sustain A5",
+   "value": -0.53,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "saxello"
+  },
+  {
+   "check": "pitch sustain D6",
+   "value": -0.52,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "saxello"
+  },
+  {
+   "check": "pitch sustain E6",
+   "value": -0.11,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "saxello"
+  },
+  {
+   "check": "pitch legato G#3",
+   "value": -0.88,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "saxello"
+  },
+  {
+   "check": "pitch legato C#4",
+   "value": -0.77,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "saxello"
+  },
+  {
+   "check": "pitch legato F#4",
+   "value": -0.52,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "saxello"
+  },
+  {
+   "check": "pitch legato B4",
+   "value": -0.59,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "saxello"
+  },
+  {
+   "check": "pitch legato E5",
+   "value": -0.37,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "saxello"
+  },
+  {
+   "check": "pitch legato A5",
+   "value": -0.53,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "saxello"
+  },
+  {
+   "check": "pitch legato D6",
+   "value": -0.52,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "saxello"
+  },
+  {
+   "check": "pitch legato E6",
+   "value": -0.11,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "saxello"
+  },
+  {
+   "check": "pitch marcato G#3",
+   "value": -0.89,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "saxello"
+  },
+  {
+   "check": "pitch marcato C#4",
+   "value": -0.77,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "saxello"
+  },
+  {
+   "check": "pitch marcato F#4",
+   "value": -0.52,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "saxello"
+  },
+  {
+   "check": "pitch marcato B4",
+   "value": -0.59,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "saxello"
+  },
+  {
+   "check": "pitch marcato E5",
+   "value": -0.37,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "saxello"
+  },
+  {
+   "check": "pitch marcato A5",
+   "value": -0.53,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "saxello"
+  },
+  {
+   "check": "pitch marcato D6",
+   "value": -0.52,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "saxello"
+  },
+  {
+   "check": "pitch marcato E6",
+   "value": -0.11,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "yin",
+   "instrument": "saxello"
+  },
+  {
+   "check": "pitch worst |cents|",
+   "value": 0.89,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "loudness spread sustain",
+   "value": 0.06,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min F4 -20.2 / max E6 -20.2",
+   "instrument": "saxello"
+  },
+  {
+   "check": "reference level sustain vel96",
+   "value": -20.2,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "loudness spread legato",
+   "value": 0.06,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min F4 -20.2 / max E6 -20.2",
+   "instrument": "saxello"
+  },
+  {
+   "check": "loudness spread marcato",
+   "value": 1.27,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min D6 -20.1 / max B4 -18.8",
+   "instrument": "saxello"
+  },
+  {
+   "check": "dynamic range vel30->vel120",
+   "value": 19.98,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "peak ff (max polyphony)",
+   "value": -10.19,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "true peak ff",
+   "value": -10.18,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "peak ff single note",
+   "value": -7.43,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "DC offset",
+   "value": 4.498635849360512e-07,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "click at note-off sustain",
+   "value": -0.51,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "onset HF score sustain",
+   "value": -45.24,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike",
+   "instrument": "saxello"
+  },
+  {
+   "check": "click at note-off legato",
+   "value": -0.51,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "onset HF score legato",
+   "value": -45.24,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike",
+   "instrument": "saxello"
+  },
+  {
+   "check": "click at note-off marcato",
+   "value": -0.51,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "onset HF score marcato",
+   "value": -44.8,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike",
+   "instrument": "saxello"
+  },
+  {
+   "check": "click at note-off staccato",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "click at legato junction t=1.0",
+   "value": -0.65,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "click at legato junction t=1.8",
+   "value": 0.75,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "release sustain: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "release sustain: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "release sustain: t60 (s)",
+   "value": 0.23,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "release legato: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "release legato: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "release legato: t60 (s)",
+   "value": 0.23,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "release marcato: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "release marcato: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "release marcato: t60 (s)",
+   "value": 0.23,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "deterministic (same seed, same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "out-of-range note rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello pitch, sustain: worst note of 297 (every semitone, both layers, every take, 0.45 s and 2 s)",
+   "value": 1.2,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "A4 vel 104 repeat 2",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello pitch, tongued notes of 0.15, 0.2 and 0.3 s: worst note of 1188 (every semitone, velocity 45, 75, 104, every take)",
+   "value": 2.16,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "D5 vel 104, 0.15 s, repeat 4",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello pitch, staccato: worst note of 264 (every semitone, both layers, every take)",
+   "value": 1.06,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "D#5 vel 110 repeat 3",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello pitch, fast tongued line (sixteenths of 0.105 s through every semitone, 88 notes): worst note",
+   "value": 1.55,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "D#5 vel 60",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello pitch, slurred line through every semitone (52 notes of 0.32 s): worst note",
+   "value": 1.35,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "B4; 60 ms after each junction to the end",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello slur: worst junction click",
+   "value": 1.45,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello slur: level dip at a junction (max)",
+   "value": 3.41,
+   "ok": true,
+   "limit": "< 4 dB (no hole)",
+   "info": "the junction +-30 ms against the tone's own troughs around it",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello slur: old pitch left 60-120 ms after a junction (max)",
+   "value": -30.91,
+   "ok": true,
+   "limit": "< -15 dB (no smear)",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello slurred line: isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello tongued notes are separated, slurred ones are not (level between two notes, dB re the tone)",
+   "value": "-14.2 / -0.3",
+   "ok": true,
+   "limit": "tongued < -6, slurred > -3",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello a legato note after a rest is tongued (onset within)",
+   "value": 0.0,
+   "ok": true,
+   "limit": "<= 40 ms",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello sustain: loudness rises with velocity at every semitone (429 notes), smallest step",
+   "value": 0.91,
+   "ok": true,
+   "limit": ">= 0 dB (no step down)",
+   "info": "C6 vel 84->88",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello sustain: level at velocity 96 over the semitones, spread",
+   "value": 0.48,
+   "ok": true,
+   "limit": "<= 1.5 dB",
+   "info": "median -19.96 LUFS",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello sustain: loudness velocity 20 -> 127 (median)",
+   "value": 23.44,
+   "ok": true,
+   "limit": ">= 20 dB",
+   "info": "min 23.3, max 23.5",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello sustain: colour does not fall back as velocity rises, largest drop of the centroid per 4 velocities",
+   "value": 0.895,
+   "ok": true,
+   "limit": ">= x0.82",
+   "info": "C6 vel 84->88",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello sustain: colour is continuous (also where recorded dynamics hand over), largest rise of the centroid per 4 velocities",
+   "value": 1.138,
+   "ok": true,
+   "limit": "<= x1.35",
+   "info": "F4 vel 92->96",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello sustain: brighter at ff than at p, centroid vel 118 / vel 36 (lowest semitone / median)",
+   "value": "1.13 / 2.07",
+   "ok": true,
+   "limit": ">= 1.03 / >= 1.25",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello staccato: loudness rises with velocity at every semitone (429 notes), smallest step",
+   "value": 0.99,
+   "ok": true,
+   "limit": ">= 0 dB (no step down)",
+   "info": "C#5 vel 84->88",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello staccato: level at velocity 96 over the semitones, spread",
+   "value": 0.59,
+   "ok": true,
+   "limit": "<= 1.5 dB",
+   "info": "median -23.08 LUFS",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello staccato: loudness velocity 20 -> 127 (median)",
+   "value": 23.44,
+   "ok": true,
+   "limit": ">= 20 dB",
+   "info": "min 23.4, max 23.5",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello staccato: colour does not fall back as velocity rises, largest drop of the centroid per 4 velocities",
+   "value": 0.994,
+   "ok": true,
+   "limit": ">= x0.75 (a 100 ms body measures less exactly)",
+   "info": "B4 vel 118->127",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello staccato: colour is continuous (also where recorded dynamics hand over), largest rise of the centroid per 4 velocities",
+   "value": 1.275,
+   "ok": true,
+   "limit": "<= x1.35",
+   "info": "G#4 vel 84->88",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello staccato: brighter at ff than at p, centroid vel 118 / vel 36 (lowest semitone / median)",
+   "value": "1.53 / 2.24",
+   "ok": true,
+   "limit": ">= 1.03 / >= 1.25",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello mid C5: harmonics above 1.5 kHz against all, vel 30 / vel 120 (dB)",
+   "value": "-18.1 / -2.4",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello sustain: S7 table (3 registers x 8 velocities, vibrato on) monotonic, smallest step",
+   "value": 2.63,
+   "ok": true,
+   "limit": ">= 0 dB",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello sustain table E4 (LUFS at vel 20 36 50 64 78 92 108 127)",
+   "value": "-38.9 -34.9 -31.4 -27.8 -24.3 -20.8 -18.1 -15.5",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello sustain table C5 (LUFS at vel 20 36 50 64 78 92 108 127)",
+   "value": "-38.9 -34.9 -31.3 -27.8 -24.3 -20.8 -18.1 -15.5",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello sustain table G#5 (LUFS at vel 20 36 50 64 78 92 108 127)",
+   "value": "-38.9 -34.9 -31.3 -27.8 -24.3 -20.8 -18.1 -15.5",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello staccato: S7 table (3 registers x 8 velocities, vibrato on) monotonic, smallest step",
+   "value": 2.64,
+   "ok": true,
+   "limit": ">= 0 dB",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello staccato table E4 (LUFS at vel 20 36 50 64 78 92 108 127)",
+   "value": "-42.2 -38.2 -34.7 -31.1 -27.6 -24.1 -21.4 -18.8",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello staccato table C5 (LUFS at vel 20 36 50 64 78 92 108 127)",
+   "value": "-42.2 -38.2 -34.6 -31.1 -27.6 -24.1 -21.4 -18.8",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello staccato table G#5 (LUFS at vel 20 36 50 64 78 92 108 127)",
+   "value": "-42.2 -38.2 -34.6 -31.1 -27.6 -24.1 -21.4 -18.8",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello runs at p (vel 45) E4: held | staccato 0.14 0.28 | tongued 0.14 0.20 0.28 | marcato 0.14 0.28 (LUFS)",
+   "value": "-32.6 | -31.1 -33.2 | -33.4 -33.2 -33.2 | -31.6 -31.9",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello runs at f (vel 96) E4: held | staccato 0.14 0.28 | tongued 0.14 0.20 0.28 | marcato 0.14 0.28 (LUFS)",
+   "value": "-19.8 | -18.4 -20.1 | -20.0 -20.0 -20.1 | -18.1 -18.5",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello runs at ff (vel 127) E4: held | staccato 0.14 0.28 | tongued 0.14 0.20 0.28 | marcato 0.14 0.28 (LUFS)",
+   "value": "-15.5 | -14.1 -15.8 | -15.6 -15.6 -15.7 | -13.5 -14.1",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello runs at p (vel 45) C5: held | staccato 0.14 0.28 | tongued 0.14 0.20 0.28 | marcato 0.14 0.28 (LUFS)",
+   "value": "-32.6 | -30.9 -32.9 | -33.7 -33.4 -33.3 | -31.9 -31.9",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello runs at f (vel 96) C5: held | staccato 0.14 0.28 | tongued 0.14 0.20 0.28 | marcato 0.14 0.28 (LUFS)",
+   "value": "-19.8 | -18.2 -20.1 | -20.0 -20.2 -19.9 | -17.6 -18.3",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello runs at ff (vel 127) C5: held | staccato 0.14 0.28 | tongued 0.14 0.20 0.28 | marcato 0.14 0.28 (LUFS)",
+   "value": "-15.5 | -13.9 -15.8 | -15.6 -15.9 -15.5 | -13.2 -13.9",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello runs at p (vel 45) G#5: held | staccato 0.14 0.28 | tongued 0.14 0.20 0.28 | marcato 0.14 0.28 (LUFS)",
+   "value": "-32.6 | -31.0 -32.9 | -34.6 -34.0 -33.5 | -32.9 -32.5",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello runs at f (vel 96) G#5: held | staccato 0.14 0.28 | tongued 0.14 0.20 0.28 | marcato 0.14 0.28 (LUFS)",
+   "value": "-19.8 | -18.5 -20.1 | -19.9 -20.0 -20.0 | -18.0 -18.6",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello runs at ff (vel 127) G#5: held | staccato 0.14 0.28 | tongued 0.14 0.20 0.28 | marcato 0.14 0.28 (LUFS)",
+   "value": "-15.5 | -14.1 -15.8 | -16.0 -15.9 -15.9 | -14.1 -14.5",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello a run of staccato notes reads what a held note reads at the same velocity (p, f, ff; 3 registers)",
+   "value": "-0.6 .. +1.7",
+   "ok": true,
+   "limit": "within +-2.5 dB",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello a run of short tongued notes speaks (0.14-0.28 s notes against the held note)",
+   "value": -1.99,
+   "ok": true,
+   "limit": ">= -4 dB",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello the loud end is reachable in short notes: staccato runs at vel 127 (lowest)",
+   "value": -15.85,
+   "ok": true,
+   "limit": ">= -17.5 LUFS (ff = reference + 3 dB = -17)",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello vibrato E4: depth of a long note (cents)",
+   "value": 9.7,
+   "ok": true,
+   "limit": "7.0..13.0 (the library's vibrato takes: 10.0)",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello vibrato E4: rate (Hz)",
+   "value": 5.3,
+   "ok": true,
+   "limit": "5.21 +-0.35",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello vibrato E4: grows on a long note, depth in its first 0.4 s over the note without vibrato",
+   "value": 0.03,
+   "ok": true,
+   "limit": "< 30 % of the full depth",
+   "info": "0.42 cents with, 0.38 without",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello vibrato E4: little on a short note (0.5 s), over the note without vibrato",
+   "value": -0.04,
+   "ok": true,
+   "limit": "< 30 % of the full depth",
+   "info": "0.41 cents with, 0.45 without",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello vibrato E4: params.vib = 0 switches it off",
+   "value": 0.74,
+   "ok": true,
+   "limit": "< 1.5 cents",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello vibrato E4: params.vib = 1.5 deepens it (x)",
+   "value": 1.49,
+   "ok": true,
+   "limit": "1.25..1.75",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello vibrato E4: depth at vel 36 / level modulation at vel 92",
+   "value": "6.1 cents / 0.49 dB",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello vibrato E4: the note stays in tune under it",
+   "value": 0.62,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello vibrato G#5: depth of a long note (cents)",
+   "value": 11.06,
+   "ok": true,
+   "limit": "8.2..15.2 (the library's vibrato takes: 11.7)",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello vibrato G#5: rate (Hz)",
+   "value": 5.3,
+   "ok": true,
+   "limit": "5.21 +-0.35",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello vibrato G#5: grows on a long note, depth in its first 0.4 s over the note without vibrato",
+   "value": 0.15,
+   "ok": true,
+   "limit": "< 30 % of the full depth",
+   "info": "1.10 cents with, 0.95 without",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello vibrato G#5: little on a short note (0.5 s), over the note without vibrato",
+   "value": 0.12,
+   "ok": true,
+   "limit": "< 30 % of the full depth",
+   "info": "0.63 cents with, 0.51 without",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello vibrato G#5: params.vib = 0 switches it off",
+   "value": 0.87,
+   "ok": true,
+   "limit": "< 1.5 cents",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello vibrato G#5: params.vib = 1.5 deepens it (x)",
+   "value": 1.51,
+   "ok": true,
+   "limit": "1.25..1.75",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello vibrato G#5: depth at vel 36 / level modulation at vel 92",
+   "value": "7.0 cents / 0.57 dB",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello vibrato G#5: the note stays in tune under it",
+   "value": 1.08,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello marcato E4: over the sustain in the first 100 ms / after 0.8 s (dB)",
+   "value": "+2.5 / +0.0",
+   "ok": true,
+   "limit": "+1.2..+4.5 / 0",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello marcato C5: over the sustain in the first 100 ms / after 0.8 s (dB)",
+   "value": "+1.5 / +0.0",
+   "ok": true,
+   "limit": "+1.2..+4.5 / 0",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello marcato G#5: over the sustain in the first 100 ms / after 0.8 s (dB)",
+   "value": "+2.0 / +0.0",
+   "ok": true,
+   "limit": "+1.2..+4.5 / 0",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello marcato: the accent is brighter too (centroid 50-200 ms over the sustain's at vel 96, median of the registers, x)",
+   "value": 1.09,
+   "ok": true,
+   "limit": ">= 1.03, no register under 1",
+   "info": "1.162 1.090 1.029",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello marcato at vel 112 (beyond the loudest recorded dynamic): the same ratio per register",
+   "value": "1.126 1.052 1.026",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello crescendo on one note (expr 0.12 -> 1 at vel 127): rise",
+   "value": 22.07,
+   "ok": true,
+   "limit": ">= 18 dB",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello crescendo: smallest step of the loudness curve (100 ms steps)",
+   "value": 0.12,
+   "ok": true,
+   "limit": ">= -0.3 dB (no step back where the colour versions blend)",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello crescendo: the colour brightens all the way (centroid at 0.5 .. 4.4 s, Hz)",
+   "value": "547 606 751 1130 1482",
+   "ok": true,
+   "limit": "rising, end >= 1.25 x start",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello crescendo: isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello click at note-off (worst, every 5 semitones, sustain and marcato)",
+   "value": 1.56,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello release: no re-swell (worst) / falls 60 dB within (s, worst)",
+   "value": "0.00 / 0.23",
+   "ok": true,
+   "limit": "< 4 dB / <= 0.5 s",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello staccato decays 40 dB within (s)",
+   "value": 0.156,
+   "ok": true,
+   "limit": "<= 0.4 s",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello staccato line: the old note is gone 60-120 ms after the next (dB)",
+   "value": -35.03,
+   "ok": true,
+   "limit": "< -12 dB",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello sustain onset latency (worst, -20 dB point)",
+   "value": 0.01,
+   "ok": true,
+   "limit": "<= 40 ms",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello repeated sustain notes: no recording is replayed, what differs between consecutive attacks (80 ms) over the same line with one take forced (smallest)",
+   "value": 24.3,
+   "ok": true,
+   "limit": ">= 6 dB",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello repeated sustain notes: similarity of consecutive notes (worst)",
+   "value": 0.9,
+   "ok": true,
+   "limit": "<= 0.97 (one take replayed: 0.99+)",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello repeated sustain notes: colour spread of the takes (median)",
+   "value": 9.1,
+   "ok": true,
+   "limit": "<= 18 % harmonic centroid",
+   "info": "worst 22 %",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello repeated staccato notes: no recording is replayed, what differs between consecutive attacks (80 ms) over the same line with one take forced (smallest)",
+   "value": 54.7,
+   "ok": true,
+   "limit": ">= 6 dB",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello repeated staccato notes: similarity of consecutive notes (worst)",
+   "value": 0.841,
+   "ok": true,
+   "limit": "<= 0.97 (one take replayed: 0.99+)",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello repeated staccato notes: colour spread of the takes (median)",
+   "value": 9.1,
+   "ok": true,
+   "limit": "<= 18 % harmonic centroid",
+   "info": "worst 22 %",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello 14 s note: clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello 14 s note: loudness swing 1-13.5 s",
+   "value": 0.67,
+   "ok": true,
+   "limit": "< 2 dB (no pumping, no drift)",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello 14 s note: pitch in its second half",
+   "value": 0.6,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello 4 s notes at vel 30 and 110, every 3 semitones: loudness swing (worst)",
+   "value": 0.69,
+   "ok": true,
+   "limit": "< 2 dB",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello energy below 0.6 f0 (worst, every 3 st, vel 35/100)",
+   "value": -58.6,
+   "ok": true,
+   "limit": "< -40 dB",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello centred mono source: both channels identical",
+   "value": true,
+   "ok": true,
+   "limit": "True (README: the recorded pair does not sum)",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello rejected: below the range (G3)",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello rejected: above the range (F6)",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello rejected: two notes at once (one player)",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello rejected: an unknown articulation",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello level table is current: 20 takes at a random pitch and colour against the reference (worst)",
+   "value": 0.01,
+   "ok": true,
+   "limit": "<= 0.25 dB (else run saxophones_levelcal.py)",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello render 120 s of dense solo writing (s)",
+   "value": 3.02,
+   "ok": true,
+   "limit": "< 30 s",
+   "info": "315 notes",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello dense part peak (dBFS)",
+   "value": -8.25,
+   "ok": true,
+   "limit": "< -1",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello dense part: isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "<= 2",
+   "info": "[]",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello same seed, same samples (slurs, staccato, vibrato)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello another seed, another performance",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "saxello test time (s)",
+   "value": 53.2,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "saxello"
+  },
+  {
+   "check": "section: worst note of the four parts (chorale, hits, octaves, swell)",
+   "value": 1.85,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "",
+   "instrument": "section"
+  },
+  {
+   "check": "section chorale: the four parts at one velocity, spread of their loudness",
+   "value": 0.49,
+   "ok": true,
+   "limit": "<= 2 dB",
+   "info": "soprano -25.04 alto -24.71 tenor -24.55 baritone -24.83",
+   "instrument": "section"
+  },
+  {
+   "check": "section hits: the four attacks land together (spread of the -20 dB points, worst hit)",
+   "value": 19.2,
+   "ok": true,
+   "limit": "<= 25 ms",
+   "info": "",
+   "instrument": "section"
+  },
+  {
+   "check": "section swell: the mix rises and falls (LUFS at 0.5, 2, 4, 5.5, 6.7 s)",
+   "value": "-30.0 -20.0 -10.7 -20.2 -28.9",
+   "ok": true,
+   "limit": "up by >= 15 dB, then down",
+   "info": "",
+   "instrument": "section"
+  },
+  {
+   "check": "section mix: peak (dBFS)",
+   "value": -1.78,
+   "ok": true,
+   "limit": "< -1 (four parts at ff, equal gain)",
+   "info": "",
+   "instrument": "section"
+  },
+  {
+   "check": "section mix: isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "",
+   "instrument": "section"
+  },
+  {
+   "check": "section octaves: worst pitch per part (cents)",
+   "value": "soprano 1.85 alto 0.68 tenor 0.74 baritone 0.79",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "section"
+  },
+  {
+   "check": "section chorale: mix momentary max (LUFS) / peak (dBFS) / parts' median loudness",
+   "value": "-18.06 / -9.69 / -25.04 -24.71 -24.55 -24.83",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "section"
+  },
+  {
+   "check": "section hits: mix momentary max (LUFS) / peak (dBFS) / parts' median loudness",
+   "value": "-11.23 / -1.78 / -20.6 -20.64 -21.02 -20.71",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "section"
+  },
+  {
+   "check": "section octaves: mix momentary max (LUFS) / peak (dBFS) / parts' median loudness",
+   "value": "-13.48 / -5.9 / -21.34 -21.25 -21.05 -21.23",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "section"
+  },
+  {
+   "check": "section swell: mix momentary max (LUFS) / peak (dBFS) / parts' median loudness",
+   "value": "-10.66 / -2.99 / -26.69 -26.75 -26.57 -26.91",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "section"
+  },
+  {
+   "check": "section: same seed, same samples",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "",
+   "instrument": "section"
+  }
+ ]
+}

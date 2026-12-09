@@ -1,0 +1,257 @@
+{
+ "instrument": "horns",
+ "tag": "v1",
+ "seconds": 74.6125,
+ "dry": {
+  "lufs_integrated": -20.720623960986988,
+  "lufs_momentary_max": -14.142746250812394,
+  "peak_dbfs": -5.723755359649658,
+  "true_peak_dbtp": -5.718227875419888,
+  "dc": [
+   -2.3205878374205013e-12,
+   -9.75444430945631e-13
+  ],
+  "bands_db": {
+   "sub": -64.64904628784024,
+   "low": -13.136441271336572,
+   "low_mid": -0.5140517625863684,
+   "mid": -12.021851407192896,
+   "high": -35.670372158551146
+  },
+  "centroid_hz": 550.5324711106041,
+  "clicks": []
+ },
+ "wet_trim_db": 0.0,
+ "marks": [
+  [
+   0.3,
+   "scale"
+  ],
+  [
+   6.4875,
+   "staccato"
+  ],
+  [
+   12.9875,
+   "chord"
+  ],
+  [
+   17.9875,
+   "crescendo"
+  ],
+  [
+   25.4875,
+   "leitmotif"
+  ],
+  [
+   34.9875,
+   "pp chords"
+  ],
+  [
+   43.9875,
+   "leitmotif ff"
+  ],
+  [
+   52.9875,
+   "marcato / stacc"
+  ],
+  [
+   60.1125,
+   "swell <>"
+  ],
+  [
+   67.6125,
+   "octaves a2"
+  ]
+ ],
+ "horns": {
+  "render_seconds": 17.3,
+  "timbre_by_velocity": {
+   "45": [
+    {
+     "vel": 30,
+     "lufs": -30.6,
+     "bi_db": -85.1,
+     "band_1_4k_db": -40.8,
+     "centroid_hz": 291
+    },
+    {
+     "vel": 64,
+     "lufs": -28.0,
+     "bi_db": -62.0,
+     "band_1_4k_db": -24.8,
+     "centroid_hz": 355
+    },
+    {
+     "vel": 96,
+     "lufs": -20.0,
+     "bi_db": -50.9,
+     "band_1_4k_db": -18.5,
+     "centroid_hz": 428
+    },
+    {
+     "vel": 120,
+     "lufs": -13.4,
+     "bi_db": -42.1,
+     "band_1_4k_db": -15.9,
+     "centroid_hz": 485
+    },
+    {
+     "vel": 127,
+     "lufs": -12.5,
+     "bi_db": -40.1,
+     "band_1_4k_db": -15.2,
+     "centroid_hz": 491
+    }
+   ],
+   "53": [
+    {
+     "vel": 30,
+     "lufs": -33.1,
+     "bi_db": -82.1,
+     "band_1_4k_db": -41.2,
+     "centroid_hz": 351
+    },
+    {
+     "vel": 64,
+     "lufs": -24.0,
+     "bi_db": -62.9,
+     "band_1_4k_db": -22.5,
+     "centroid_hz": 512
+    },
+    {
+     "vel": 96,
+     "lufs": -20.0,
+     "bi_db": -50.4,
+     "band_1_4k_db": -18.1,
+     "centroid_hz": 560
+    },
+    {
+     "vel": 120,
+     "lufs": -15.7,
+     "bi_db": -41.8,
+     "band_1_4k_db": -15.6,
+     "centroid_hz": 572
+    },
+    {
+     "vel": 127,
+     "lufs": -14.8,
+     "bi_db": -39.8,
+     "band_1_4k_db": -14.9,
+     "centroid_hz": 576
+    }
+   ],
+   "62": [
+    {
+     "vel": 30,
+     "lufs": -33.8,
+     "bi_db": -76.8,
+     "band_1_4k_db": -41.5,
+     "centroid_hz": 327
+    },
+    {
+     "vel": 64,
+     "lufs": -27.7,
+     "bi_db": -56.9,
+     "band_1_4k_db": -22.9,
+     "centroid_hz": 512
+    },
+    {
+     "vel": 96,
+     "lufs": -20.0,
+     "bi_db": -43.3,
+     "band_1_4k_db": -18.4,
+     "centroid_hz": 579
+    },
+    {
+     "vel": 120,
+     "lufs": -15.5,
+     "bi_db": -30.4,
+     "band_1_4k_db": -11.2,
+     "centroid_hz": 636
+    },
+    {
+     "vel": 127,
+     "lufs": -14.5,
+     "bi_db": -27.5,
+     "band_1_4k_db": -10.0,
+     "centroid_hz": 668
+    }
+   ],
+   "67": [
+    {
+     "vel": 30,
+     "lufs": -34.5,
+     "bi_db": -65.0,
+     "band_1_4k_db": -29.8,
+     "centroid_hz": 412
+    },
+    {
+     "vel": 64,
+     "lufs": -27.5,
+     "bi_db": -49.4,
+     "band_1_4k_db": -23.5,
+     "centroid_hz": 562
+    },
+    {
+     "vel": 96,
+     "lufs": -20.0,
+     "bi_db": -37.3,
+     "band_1_4k_db": -18.8,
+     "centroid_hz": 573
+    },
+    {
+     "vel": 120,
+     "lufs": -15.5,
+     "bi_db": -25.1,
+     "band_1_4k_db": -11.8,
+     "centroid_hz": 641
+    },
+    {
+     "vel": 127,
+     "lufs": -14.5,
+     "bi_db": -22.8,
+     "band_1_4k_db": -10.4,
+     "centroid_hz": 685
+    }
+   ],
+   "74": [
+    {
+     "vel": 30,
+     "lufs": -36.4,
+     "bi_db": -50.1,
+     "band_1_4k_db": -17.0,
+     "centroid_hz": 600
+    },
+    {
+     "vel": 64,
+     "lufs": -28.4,
+     "bi_db": -41.9,
+     "band_1_4k_db": -18.3,
+     "centroid_hz": 598
+    },
+    {
+     "vel": 96,
+     "lufs": -20.7,
+     "bi_db": -34.0,
+     "band_1_4k_db": -14.7,
+     "centroid_hz": 616
+    },
+    {
+     "vel": 120,
+     "lufs": -16.2,
+     "bi_db": -26.1,
+     "band_1_4k_db": -10.4,
+     "centroid_hz": 677
+    },
+    {
+     "vel": 127,
+     "lufs": -15.1,
+     "bi_db": -24.5,
+     "band_1_4k_db": -9.2,
+     "centroid_hz": 711
+    }
+   ]
+  }
+ }
+}

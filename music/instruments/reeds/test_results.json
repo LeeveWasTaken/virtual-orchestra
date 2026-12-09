@@ -1,0 +1,2365 @@
+{
+ "name": "reeds",
+ "failures": 0,
+ "rows": [
+  {
+   "check": "accordion: pitch sustain E1",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "accordion: pitch sustain A1",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "accordion: pitch sustain D2",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "accordion: pitch sustain G2",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "accordion: pitch sustain C3",
+   "value": -0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "accordion: pitch sustain F3",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "accordion: pitch sustain A#3",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "accordion: pitch sustain D#4",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "accordion: pitch sustain G#4",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "accordion: pitch sustain C#5",
+   "value": -0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "accordion: pitch sustain F#5",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "accordion: pitch sustain B5",
+   "value": -0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "accordion: pitch sustain E6",
+   "value": -0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "accordion: pitch sustain A6",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "accordion: pitch sustain D7",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "accordion: pitch sustain G7",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "accordion: pitch sustain C8",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "accordion: pitch sustain C#8",
+   "value": -0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "accordion: pitch marcato E1",
+   "value": -0.02,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "accordion: pitch marcato A1",
+   "value": -0.02,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "accordion: pitch marcato D2",
+   "value": -0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "accordion: pitch marcato G2",
+   "value": -0.01,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "accordion: pitch marcato C3",
+   "value": -0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "accordion: pitch marcato F3",
+   "value": -0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "accordion: pitch marcato A#3",
+   "value": -0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "accordion: pitch marcato D#4",
+   "value": -0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "accordion: pitch marcato G#4",
+   "value": -0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "accordion: pitch marcato C#5",
+   "value": -0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "accordion: pitch marcato F#5",
+   "value": -0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "accordion: pitch marcato B5",
+   "value": -0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "accordion: pitch marcato E6",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "accordion: pitch marcato A6",
+   "value": -0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "accordion: pitch marcato D7",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "accordion: pitch marcato G7",
+   "value": -0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "accordion: pitch marcato C8",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "accordion: pitch marcato C#8",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "accordion: pitch worst |cents|",
+   "value": 0.02,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "accordion: loudness spread sustain",
+   "value": 0.0,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min G5 -20.0 / max G2 -20.0"
+  },
+  {
+   "check": "accordion: reference level sustain vel96",
+   "value": -20.0,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": ""
+  },
+  {
+   "check": "accordion: loudness spread legato",
+   "value": 0.0,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min G5 -20.0 / max G2 -20.0"
+  },
+  {
+   "check": "accordion: dynamic range vel30->vel120",
+   "value": 19.62,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": ""
+  },
+  {
+   "check": "accordion: peak ff (max polyphony)",
+   "value": -1.5,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "accordion: true peak ff",
+   "value": -1.4,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "accordion: peak ff single note",
+   "value": -8.51,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "accordion: DC offset",
+   "value": 8.01155017552856e-08,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": ""
+  },
+  {
+   "check": "accordion: click at note-off sustain",
+   "value": 0.1,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "accordion: onset HF score sustain",
+   "value": -29.04,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "accordion: click at note-off legato",
+   "value": 0.1,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "accordion: onset HF score legato",
+   "value": -29.04,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "accordion: click at note-off marcato",
+   "value": 0.1,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "accordion: click at note-off staccato",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "accordion: click at legato junction t=1.0",
+   "value": 0.02,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "accordion: click at legato junction t=1.8",
+   "value": 0.02,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "accordion: release sustain: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "accordion: release sustain: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "accordion: release sustain: t60 (s)",
+   "value": 0.39,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "accordion: release legato: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "accordion: release legato: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "accordion: release legato: t60 (s)",
+   "value": 0.39,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "accordion: deterministic (same seed, same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "accordion: out-of-range note rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "accordion: time: battery (s)",
+   "value": 7.8,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "accordion: limiter gain reduction in the last render (dB)",
+   "value": 0.0,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "accordion: pitch at every key: worst |cents|",
+   "value": 1.26,
+   "ok": true,
+   "limit": "<= 5",
+   "info": "82 keys E1..C#8, worst at F1 (-1.26)"
+  },
+  {
+   "check": "accordion: level at every key: spread",
+   "value": 0.25,
+   "ok": true,
+   "limit": "<= 4 dB",
+   "info": "min F#6 -20.2 / max B5 -20.0 LUFS"
+  },
+  {
+   "check": "accordion: level at every key: worst distance from -20",
+   "value": 0.25,
+   "ok": true,
+   "limit": "<= 2 dB",
+   "info": ""
+  },
+  {
+   "check": "accordion: musette at 11 keys E2..E7: lower reed worst |cents|",
+   "value": 0.28,
+   "ok": true,
+   "limit": "<= 5",
+   "info": ""
+  },
+  {
+   "check": "accordion: musette at 11 keys: distance of the pair from the measured curve",
+   "value": 0.74,
+   "ok": true,
+   "limit": "<= 2 cents",
+   "info": ""
+  },
+  {
+   "check": "accordion: musette at 11 keys: level against dry (-20 LUFS)",
+   "value": 0.29,
+   "ok": true,
+   "limit": "<= 1.5 dB",
+   "info": ""
+  },
+  {
+   "check": "accordion: keyboard evenness: median step between neighbouring keys",
+   "value": 1.12,
+   "ok": true,
+   "limit": "<= 2.0 dB (partials 1..40, weighted RMS)",
+   "info": "the dataset's first takes: 6.8 dB"
+  },
+  {
+   "check": "accordion: keyboard evenness: 90th percentile step",
+   "value": 2.5,
+   "ok": true,
+   "limit": "<= 3.5 dB",
+   "info": "the dataset's first takes: 10.71 dB"
+  },
+  {
+   "check": "accordion: keyboard evenness: largest step",
+   "value": 4.28,
+   "ok": null,
+   "limit": "",
+   "info": "at G5"
+  },
+  {
+   "check": "accordion: noise between the partials above 4 kHz: worst key",
+   "value": -38.5,
+   "ok": true,
+   "limit": "<= -38 dB re the note",
+   "info": "at C#6; median -53.5 dB"
+  },
+  {
+   "check": "accordion: speaking (to 10 dB under the held level) from C3 up: slowest key",
+   "value": 0.086,
+   "ok": true,
+   "limit": "<= 0.10 s",
+   "info": "at A#7; median 0.040 s; E1 0.100 s"
+  },
+  {
+   "check": "accordion: velocity ladder C2: smallest step",
+   "value": 1.88,
+   "ok": true,
+   "limit": "> 0.3 dB (rising, no step down)",
+   "info": "v16:-46.1 v32:-36.2 v48:-30.3 v64:-26.0 v80:-22.7 v96:-20.0 v112:-17.7 v127:-15.8"
+  },
+  {
+   "check": "accordion: velocity table C2 (LUFS M-max)",
+   "value": "-46.1 -36.2 -30.3 -26.0 -22.7 -20.0 -17.7 -15.8",
+   "ok": null,
+   "limit": "",
+   "info": "velocities 16 32 48 64 80 96 112 127"
+  },
+  {
+   "check": "accordion: brightness C2 (centroid Hz)",
+   "value": "483 521 544 559 571 580 587 593",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "accordion: velocity ladder C4: smallest step",
+   "value": 1.85,
+   "ok": true,
+   "limit": "> 0.3 dB (rising, no step down)",
+   "info": "v16:-45.7 v32:-35.9 v48:-30.1 v64:-25.9 v80:-22.7 v96:-20.0 v112:-17.7 v127:-15.9"
+  },
+  {
+   "check": "accordion: velocity table C4 (LUFS M-max)",
+   "value": "-45.7 -35.9 -30.1 -25.9 -22.7 -20.0 -17.7 -15.9",
+   "ok": null,
+   "limit": "",
+   "info": "velocities 16 32 48 64 80 96 112 127"
+  },
+  {
+   "check": "accordion: brightness C4 (centroid Hz)",
+   "value": "887 993 1060 1110 1148 1179 1206 1227",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "accordion: velocity ladder C6: smallest step",
+   "value": 1.75,
+   "ok": true,
+   "limit": "> 0.3 dB (rising, no step down)",
+   "info": "v16:-44.4 v32:-35.0 v48:-29.5 v64:-25.6 v80:-22.5 v96:-20.0 v112:-17.9 v127:-16.1"
+  },
+  {
+   "check": "accordion: velocity table C6 (LUFS M-max)",
+   "value": "-44.4 -35.0 -29.5 -25.6 -22.5 -20.0 -17.9 -16.1",
+   "ok": null,
+   "limit": "",
+   "info": "velocities 16 32 48 64 80 96 112 127"
+  },
+  {
+   "check": "accordion: brightness C6 (centroid Hz)",
+   "value": "1503 1559 1599 1631 1658 1681 1702 1719",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "accordion: velocity ladder C4 musette: smallest step",
+   "value": 1.85,
+   "ok": true,
+   "limit": "> 0.3 dB (rising, no step down)",
+   "info": "v16:-45.6 v32:-35.8 v48:-30.0 v64:-25.8 v80:-22.6 v96:-19.9 v112:-17.7 v127:-15.8"
+  },
+  {
+   "check": "accordion: velocity table C4 musette (LUFS M-max)",
+   "value": "-45.6 -35.8 -30.0 -25.8 -22.6 -19.9 -17.7 -15.8",
+   "ok": null,
+   "limit": "",
+   "info": "velocities 16 32 48 64 80 96 112 127"
+  },
+  {
+   "check": "accordion: brightness C4 musette (centroid Hz)",
+   "value": "922 1033 1104 1155 1195 1228 1255 1277",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "accordion: held 12 s G1: level swing",
+   "value": 0.31,
+   "ok": true,
+   "limit": "<= 1.5 dB (400 ms windows)",
+   "info": ""
+  },
+  {
+   "check": "accordion: held 12 s G1: clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "none",
+   "info": "[]"
+  },
+  {
+   "check": "accordion: held 12 s G1: pitch after 2 s",
+   "value": 2.05,
+   "ok": true,
+   "limit": "|c| <= 5",
+   "info": ""
+  },
+  {
+   "check": "accordion: held 12 s C3: level swing",
+   "value": 0.06,
+   "ok": true,
+   "limit": "<= 1.5 dB (400 ms windows)",
+   "info": ""
+  },
+  {
+   "check": "accordion: held 12 s C3: clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "none",
+   "info": "[]"
+  },
+  {
+   "check": "accordion: held 12 s C3: pitch after 2 s",
+   "value": 0.02,
+   "ok": true,
+   "limit": "|c| <= 5",
+   "info": ""
+  },
+  {
+   "check": "accordion: held 12 s A4: level swing",
+   "value": 0.09,
+   "ok": true,
+   "limit": "<= 1.5 dB (400 ms windows)",
+   "info": ""
+  },
+  {
+   "check": "accordion: held 12 s A4: clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "none",
+   "info": "[]"
+  },
+  {
+   "check": "accordion: held 12 s A4: pitch after 2 s",
+   "value": 0.02,
+   "ok": true,
+   "limit": "|c| <= 5",
+   "info": ""
+  },
+  {
+   "check": "accordion: held 12 s C7: level swing",
+   "value": 0.03,
+   "ok": true,
+   "limit": "<= 1.5 dB (400 ms windows)",
+   "info": ""
+  },
+  {
+   "check": "accordion: held 12 s C7: clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "none",
+   "info": "[]"
+  },
+  {
+   "check": "accordion: held 12 s C7: pitch after 2 s",
+   "value": -0.17,
+   "ok": true,
+   "limit": "|c| <= 5",
+   "info": ""
+  },
+  {
+   "check": "accordion: swell expr 0.1 -> 1 on E4: rise",
+   "value": 22.06,
+   "ok": true,
+   "limit": ">= 15 dB",
+   "info": ""
+  },
+  {
+   "check": "accordion: swell on E4: largest step back",
+   "value": 0.0,
+   "ok": true,
+   "limit": "<= 1 dB",
+   "info": ""
+  },
+  {
+   "check": "accordion: swell on E4: gets brighter",
+   "value": 1.251,
+   "ok": true,
+   "limit": "centroid ratio > 1.03",
+   "info": ""
+  },
+  {
+   "check": "accordion: swell on E4: clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "none",
+   "info": ""
+  },
+  {
+   "check": "accordion: release at 8 keys: loudest buffer end",
+   "value": -106.7,
+   "ok": true,
+   "limit": "< -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "accordion: release at 8 keys: largest re-swell",
+   "value": 0.14,
+   "ok": true,
+   "limit": "< 4 dB",
+   "info": ""
+  },
+  {
+   "check": "accordion: release: seconds to fall 30 dB",
+   "value": "E1:0.190 E2:0.199 E3:0.173 E4:0.154 E5:0.133 E6:0.110 E7:0.092 C#8:0.079",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "accordion: speaking time: E1 slower than C4, C4 not faster than 15 ms",
+   "value": 0.272,
+   "ok": true,
+   "limit": "E1 > C4 > 0.015 s",
+   "info": "E1:0.272 C2:0.164 C3:0.060 C4:0.056 C5:0.058 C7:0.070"
+  },
+  {
+   "check": "accordion: speaking time: a soft C4 (velocity 30) speaks later than velocity 96",
+   "value": 0.022,
+   "ok": true,
+   "limit": ">= 0.02 s (the recordings: pp takes about 0.1 s later than mf)",
+   "info": ""
+  },
+  {
+   "check": "accordion: 12-note chord renders, peak",
+   "value": -2.97,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "accordion: 12-note chord at velocity 80: limiter gain reduction (dB)",
+   "value": 0.0,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "accordion: 13 notes rejected",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "accordion: melody over a held chord: melody pitch",
+   "value": -0.0,
+   "ok": true,
+   "limit": "|c| <= 5",
+   "info": ""
+  },
+  {
+   "check": "accordion: musette A3: two reeds",
+   "value": "+0.0 / +22.4 c",
+   "ok": true,
+   "limit": "lower |c| <= 5, apart 22.4 +- 2 c",
+   "info": "weaker reed -1.0 dB"
+  },
+  {
+   "check": "accordion: musette A4: two reeds",
+   "value": "+0.0 / +20.6 c",
+   "ok": true,
+   "limit": "lower |c| <= 5, apart 20.6 +- 2 c",
+   "info": "weaker reed -1.2 dB"
+  },
+  {
+   "check": "accordion: musette A5: two reeds",
+   "value": "-0.2 / +18.7 c",
+   "ok": true,
+   "limit": "lower |c| <= 5, apart 18.7 +- 2 c",
+   "info": "weaker reed -0.8 dB"
+  },
+  {
+   "check": "accordion: dry A4: one reed only",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "accordion: musette 'tremolo' A4: cents apart",
+   "value": 14.4,
+   "ok": true,
+   "limit": "14.4 +- 2",
+   "info": ""
+  },
+  {
+   "check": "accordion: musette 'swing' A4: cents apart",
+   "value": 7.2,
+   "ok": true,
+   "limit": "7.2 +- 2",
+   "info": ""
+  },
+  {
+   "check": "accordion: staccato: sounding length",
+   "value": 0.17,
+   "ok": true,
+   "limit": "0.04 .. 0.25 s",
+   "info": ""
+  },
+  {
+   "check": "accordion: marcato: accent over sustain (first 400 ms)",
+   "value": 1.56,
+   "ok": true,
+   "limit": "1 .. 5 dB",
+   "info": ""
+  },
+  {
+   "check": "accordion: speed: seconds of audio per second (40 notes, 4 voices)",
+   "value": 20.6,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "accordion: time (s)",
+   "value": 27.7,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "harmonica: pitch sustain C3",
+   "value": -0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "harmonica: pitch sustain F3",
+   "value": 0.1,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "harmonica: pitch sustain A#3",
+   "value": -0.1,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "harmonica: pitch sustain D#4",
+   "value": -0.05,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "harmonica: pitch sustain G#4",
+   "value": -0.01,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "harmonica: pitch sustain C#5",
+   "value": -0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "harmonica: pitch sustain F#5",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "harmonica: pitch sustain B5",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "harmonica: pitch sustain E6",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "harmonica: pitch sustain A6",
+   "value": -0.08,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "harmonica: pitch sustain D7",
+   "value": -0.23,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "harmonica: pitch marcato C3",
+   "value": -0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "harmonica: pitch marcato F3",
+   "value": 0.1,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "harmonica: pitch marcato A#3",
+   "value": -0.1,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "harmonica: pitch marcato D#4",
+   "value": -0.05,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "harmonica: pitch marcato G#4",
+   "value": -0.01,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "harmonica: pitch marcato C#5",
+   "value": -0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "harmonica: pitch marcato F#5",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "harmonica: pitch marcato B5",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "harmonica: pitch marcato E6",
+   "value": -0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "harmonica: pitch marcato A6",
+   "value": -0.08,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "harmonica: pitch marcato D7",
+   "value": -0.23,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "harmonica: pitch worst |cents|",
+   "value": 0.23,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "harmonica: loudness spread sustain",
+   "value": 0.08,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min A3 -20.2 / max C3 -20.1"
+  },
+  {
+   "check": "harmonica: reference level sustain vel96",
+   "value": -20.14,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": ""
+  },
+  {
+   "check": "harmonica: loudness spread legato",
+   "value": 0.08,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min A3 -20.2 / max C3 -20.1"
+  },
+  {
+   "check": "harmonica: dynamic range vel30->vel120",
+   "value": 16.68,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": ""
+  },
+  {
+   "check": "harmonica: peak ff (max polyphony)",
+   "value": -8.58,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "harmonica: true peak ff",
+   "value": -8.58,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "harmonica: peak ff single note",
+   "value": -12.48,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "harmonica: DC offset",
+   "value": 2.317061252822002e-07,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": ""
+  },
+  {
+   "check": "harmonica: click at note-off sustain",
+   "value": 0.74,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "harmonica: onset HF score sustain",
+   "value": -33.93,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "harmonica: click at note-off legato",
+   "value": 0.74,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "harmonica: onset HF score legato",
+   "value": -33.93,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "harmonica: click at note-off marcato",
+   "value": 0.74,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "harmonica: click at note-off staccato",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "harmonica: click at legato junction t=1.0",
+   "value": -1.01,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "harmonica: click at legato junction t=1.8",
+   "value": -1.27,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "harmonica: release sustain: tail reaches silence",
+   "value": -153.7,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "harmonica: release sustain: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "harmonica: release sustain: t60 (s)",
+   "value": 0.36,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "harmonica: release legato: tail reaches silence",
+   "value": -153.7,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "harmonica: release legato: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "harmonica: release legato: t60 (s)",
+   "value": 0.36,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "harmonica: deterministic (same seed, same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "harmonica: out-of-range note rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "harmonica: time: battery (s)",
+   "value": 3.2,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "harmonica: pitch at every key (chromatic): worst |cents|",
+   "value": 0.48,
+   "ok": true,
+   "limit": "<= 5",
+   "info": "51 keys C3..D7, worst at F#3 (+0.48)"
+  },
+  {
+   "check": "harmonica: level at every key (chromatic): spread",
+   "value": 0.37,
+   "ok": true,
+   "limit": "<= 4 dB",
+   "info": "min A#5 -20.3 / max E4 -20.0 LUFS"
+  },
+  {
+   "check": "harmonica: level at every key (chromatic): worst distance from -20",
+   "value": 0.34,
+   "ok": true,
+   "limit": "<= 2 dB",
+   "info": ""
+  },
+  {
+   "check": "harmonica: chromatic: keys with a whistle beside the tone (over -25 dB re the strongest partial)",
+   "value": 0,
+   "ok": true,
+   "limit": "none",
+   "info": "{} (the Super 64's G6 take held one at -12 dB: notched in calibration)"
+  },
+  {
+   "check": "harmonica: chromatic: largest colour step between neighbouring keys",
+   "value": 1.22,
+   "ok": true,
+   "limit": "<= 2 dB (band above 3 f0 against the band below)",
+   "info": "before grading: 4.03 dB"
+  },
+  {
+   "check": "harmonica: chromatic: farthest a key is read from its recording",
+   "value": 2,
+   "ok": true,
+   "limit": "<= 2 semitones",
+   "info": "recorded: C3 E3 G3 C4 E4 G4 C5 E5 G5 C6 E6 G6 C7"
+  },
+  {
+   "check": "harmonica: velocity ladder G3 chromatic: smallest step",
+   "value": 1.58,
+   "ok": true,
+   "limit": "> 0.3 dB (rising, no step down)",
+   "info": "v16:-40.6 v32:-33.1 v48:-28.4 v64:-25.0 v80:-22.3 v96:-20.1 v112:-18.2 v127:-16.6"
+  },
+  {
+   "check": "harmonica: velocity table G3 chromatic (LUFS M-max)",
+   "value": "-40.6 -33.1 -28.4 -25.0 -22.3 -20.1 -18.2 -16.6",
+   "ok": null,
+   "limit": "",
+   "info": "velocities 16 32 48 64 80 96 112 127"
+  },
+  {
+   "check": "harmonica: brightness G3 chromatic (centroid Hz)",
+   "value": "770 983 1142 1266 1365 1447 1516 1571",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "harmonica: velocity ladder C5 chromatic: smallest step",
+   "value": 1.6,
+   "ok": true,
+   "limit": "> 0.3 dB (rising, no step down)",
+   "info": "v16:-41.1 v32:-33.4 v48:-28.6 v64:-25.1 v80:-22.4 v96:-20.1 v112:-18.2 v127:-16.6"
+  },
+  {
+   "check": "harmonica: velocity table C5 chromatic (LUFS M-max)",
+   "value": "-41.1 -33.4 -28.6 -25.1 -22.4 -20.1 -18.2 -16.6",
+   "ok": null,
+   "limit": "",
+   "info": "velocities 16 32 48 64 80 96 112 127"
+  },
+  {
+   "check": "harmonica: brightness C5 chromatic (centroid Hz)",
+   "value": "2639 3199 3570 3838 4043 4205 4336 4439",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "harmonica: velocity ladder G6 chromatic: smallest step",
+   "value": 1.42,
+   "ok": true,
+   "limit": "> 0.3 dB (rising, no step down)",
+   "info": "v16:-39.0 v32:-31.9 v48:-27.6 v64:-24.5 v80:-22.1 v96:-20.1 v112:-18.3 v127:-16.9"
+  },
+  {
+   "check": "harmonica: velocity table G6 chromatic (LUFS M-max)",
+   "value": "-39.0 -31.9 -27.6 -24.5 -22.1 -20.1 -18.3 -16.9",
+   "ok": null,
+   "limit": "",
+   "info": "velocities 16 32 48 64 80 96 112 127"
+  },
+  {
+   "check": "harmonica: brightness G6 chromatic (centroid Hz)",
+   "value": "4286 4583 4803 4979 5126 5251 5360 5451",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "harmonica: held 12 s G4 chromatic no vibrato: level swing",
+   "value": 0.23,
+   "ok": true,
+   "limit": "<= 1.5 dB (400 ms windows)",
+   "info": ""
+  },
+  {
+   "check": "harmonica: held 12 s G4 chromatic no vibrato: clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "none",
+   "info": "[]"
+  },
+  {
+   "check": "harmonica: held 12 s G4 chromatic no vibrato: pitch after 2 s",
+   "value": 0.01,
+   "ok": true,
+   "limit": "|c| <= 5",
+   "info": ""
+  },
+  {
+   "check": "harmonica: chromatic release at 4 keys: loudest buffer end",
+   "value": -120.2,
+   "ok": true,
+   "limit": "< -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "harmonica: chromatic release at 4 keys: largest re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 4 dB",
+   "info": ""
+  },
+  {
+   "check": "harmonica: chromatic release: seconds to fall 30 dB",
+   "value": "C3:0.163 C5:0.125 C6:0.123 D7:0.107",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "harmonica: pitch at every key (diatonic): worst |cents|",
+   "value": 0.18,
+   "ok": true,
+   "limit": "<= 5",
+   "info": "39 keys C4..D7, worst at D#6 (+0.18)"
+  },
+  {
+   "check": "harmonica: level at every key (diatonic): spread",
+   "value": 0.13,
+   "ok": true,
+   "limit": "<= 4 dB",
+   "info": "min D7 -20.1 / max A#5 -20.0 LUFS"
+  },
+  {
+   "check": "harmonica: level at every key (diatonic): worst distance from -20",
+   "value": 0.11,
+   "ok": true,
+   "limit": "<= 2 dB",
+   "info": ""
+  },
+  {
+   "check": "harmonica: diatonic: keys with a whistle beside the tone (over -25 dB re the strongest partial)",
+   "value": 0,
+   "ok": true,
+   "limit": "none",
+   "info": "{} (the Super 64's G6 take held one at -12 dB: notched in calibration)"
+  },
+  {
+   "check": "harmonica: diatonic: largest colour step between neighbouring keys",
+   "value": 1.39,
+   "ok": true,
+   "limit": "<= 2 dB (band above 3 f0 against the band below)",
+   "info": "before grading: 4.43 dB"
+  },
+  {
+   "check": "harmonica: diatonic: farthest a key is read from its recording",
+   "value": 2,
+   "ok": true,
+   "limit": "<= 2 semitones",
+   "info": "recorded: C4 E4 F4 A4 C5 E5 F5 G5 A5 C6 E6 F6 G6 C7"
+  },
+  {
+   "check": "harmonica: velocity ladder E4 diatonic: smallest step",
+   "value": 1.59,
+   "ok": true,
+   "limit": "> 0.3 dB (rising, no step down)",
+   "info": "v16:-41.0 v32:-33.2 v48:-28.5 v64:-25.1 v80:-22.3 v96:-20.1 v112:-18.1 v127:-16.6"
+  },
+  {
+   "check": "harmonica: velocity table E4 diatonic (LUFS M-max)",
+   "value": "-41.0 -33.2 -28.5 -25.1 -22.3 -20.1 -18.1 -16.6",
+   "ok": null,
+   "limit": "",
+   "info": "velocities 16 32 48 64 80 96 112 127"
+  },
+  {
+   "check": "harmonica: brightness E4 diatonic (centroid Hz)",
+   "value": "1333 1729 2017 2240 2417 2563 2684 2782",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "harmonica: velocity ladder C6 diatonic: smallest step",
+   "value": 1.48,
+   "ok": true,
+   "limit": "> 0.3 dB (rising, no step down)",
+   "info": "v16:-39.7 v32:-32.4 v48:-28.0 v64:-24.8 v80:-22.2 v96:-20.1 v112:-18.3 v127:-16.8"
+  },
+  {
+   "check": "harmonica: velocity table C6 diatonic (LUFS M-max)",
+   "value": "-39.7 -32.4 -28.0 -24.8 -22.2 -20.1 -18.3 -16.8",
+   "ok": null,
+   "limit": "",
+   "info": "velocities 16 32 48 64 80 96 112 127"
+  },
+  {
+   "check": "harmonica: brightness C6 diatonic (centroid Hz)",
+   "value": "3117 3733 4196 4570 4882 5149 5380 5571",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "harmonica: held 12 s G4 diatonic no vibrato: level swing",
+   "value": 0.24,
+   "ok": true,
+   "limit": "<= 1.5 dB (400 ms windows)",
+   "info": ""
+  },
+  {
+   "check": "harmonica: held 12 s G4 diatonic no vibrato: clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "none",
+   "info": "[]"
+  },
+  {
+   "check": "harmonica: held 12 s G4 diatonic no vibrato: pitch after 2 s",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|c| <= 5",
+   "info": ""
+  },
+  {
+   "check": "harmonica: diatonic release at 4 keys: loudest buffer end",
+   "value": -131.4,
+   "ok": true,
+   "limit": "< -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "harmonica: diatonic release at 4 keys: largest re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 4 dB",
+   "info": ""
+  },
+  {
+   "check": "harmonica: diatonic release: seconds to fall 30 dB",
+   "value": "C4:0.150 C5:0.121 C6:0.121 D7:0.113",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "harmonica: held 12 s E5 no vibrato: level swing",
+   "value": 0.24,
+   "ok": true,
+   "limit": "<= 1.5 dB (400 ms windows)",
+   "info": ""
+  },
+  {
+   "check": "harmonica: held 12 s E5 no vibrato: clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "none",
+   "info": "[]"
+  },
+  {
+   "check": "harmonica: held 12 s E5 no vibrato: pitch after 2 s",
+   "value": -0.11,
+   "ok": true,
+   "limit": "|c| <= 5",
+   "info": ""
+  },
+  {
+   "check": "harmonica: swell expr 0.1 -> 1 on C5: rise",
+   "value": 18.55,
+   "ok": true,
+   "limit": ">= 11 dB",
+   "info": ""
+  },
+  {
+   "check": "harmonica: swell on C5: largest step back",
+   "value": 0.0,
+   "ok": true,
+   "limit": "<= 1 dB",
+   "info": ""
+  },
+  {
+   "check": "harmonica: swell on C5: gets brighter",
+   "value": 1.422,
+   "ok": true,
+   "limit": "centroid ratio > 1.03",
+   "info": ""
+  },
+  {
+   "check": "harmonica: swell on C5: clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "none",
+   "info": ""
+  },
+  {
+   "check": "harmonica: diatonic rejects B3",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "harmonica: two notes at once rejected",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "harmonica: vibrato 1.0 on C4: level swing",
+   "value": 6.58,
+   "ok": true,
+   "limit": "4 .. 9 dB peak to peak (measured takes: 6.5)",
+   "info": ""
+  },
+  {
+   "check": "harmonica: vibrato 1.0 on C4: rate",
+   "value": 5.05,
+   "ok": true,
+   "limit": "4.4 .. 5.6 Hz",
+   "info": ""
+  },
+  {
+   "check": "harmonica: vibrato 1.0 on C4: pitch swing",
+   "value": 15.43,
+   "ok": true,
+   "limit": "8.0 .. 25.6 cents peak to peak",
+   "info": ""
+  },
+  {
+   "check": "harmonica: vibrato 1.0 on C4: mean pitch",
+   "value": 0.44,
+   "ok": true,
+   "limit": "|c| <= 5",
+   "info": ""
+  },
+  {
+   "check": "harmonica: vibrato 1.0 on E5: level swing",
+   "value": 6.38,
+   "ok": true,
+   "limit": "4 .. 9 dB peak to peak (measured takes: 6.5)",
+   "info": ""
+  },
+  {
+   "check": "harmonica: vibrato 1.0 on E5: rate",
+   "value": 5.05,
+   "ok": true,
+   "limit": "4.4 .. 5.6 Hz",
+   "info": ""
+  },
+  {
+   "check": "harmonica: vibrato 1.0 on E5: pitch swing",
+   "value": 4.86,
+   "ok": true,
+   "limit": "2.7 .. 8.5 cents peak to peak",
+   "info": ""
+  },
+  {
+   "check": "harmonica: vibrato 1.0 on E5: mean pitch",
+   "value": -0.18,
+   "ok": true,
+   "limit": "|c| <= 5",
+   "info": ""
+  },
+  {
+   "check": "harmonica: vibrato 0: level swing",
+   "value": 0.26,
+   "ok": true,
+   "limit": "< 1.5 dB",
+   "info": ""
+  },
+  {
+   "check": "harmonica: a short note carries no vibrato",
+   "value": -79.8,
+   "ok": true,
+   "limit": "difference < -30 dBFS",
+   "info": ""
+  },
+  {
+   "check": "harmonica: bend -1 semitone: pitch during the bend",
+   "value": -98.6,
+   "ok": true,
+   "limit": "-100 +- 8 cents",
+   "info": ""
+  },
+  {
+   "check": "harmonica: bend: back at the written pitch",
+   "value": -0.01,
+   "ok": true,
+   "limit": "|c| <= 5",
+   "info": ""
+  },
+  {
+   "check": "harmonica: bend: clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "none",
+   "info": ""
+  },
+  {
+   "check": "harmonica: legato junction t=0.7: level dip",
+   "value": 1.5,
+   "ok": true,
+   "limit": "<= 4 dB",
+   "info": ""
+  },
+  {
+   "check": "harmonica: legato junction t=0.7: click",
+   "value": -1.53,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "harmonica: legato junction t=1.2: level dip",
+   "value": 1.69,
+   "ok": true,
+   "limit": "<= 4 dB",
+   "info": ""
+  },
+  {
+   "check": "harmonica: legato junction t=1.2: click",
+   "value": -1.94,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "harmonica: legato junction t=1.7: level dip",
+   "value": 2.14,
+   "ok": true,
+   "limit": "<= 4 dB",
+   "info": ""
+  },
+  {
+   "check": "harmonica: legato junction t=1.7: click",
+   "value": -1.08,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "harmonica: legato line: pitch of C5 at 0.3 s",
+   "value": 1.32,
+   "ok": true,
+   "limit": "|c| <= 8 (0.35 s windows)",
+   "info": ""
+  },
+  {
+   "check": "harmonica: legato line: pitch of D5 at 0.8 s",
+   "value": -0.77,
+   "ok": true,
+   "limit": "|c| <= 8 (0.35 s windows)",
+   "info": ""
+  },
+  {
+   "check": "harmonica: legato line: pitch of E5 at 1.3 s",
+   "value": -0.37,
+   "ok": true,
+   "limit": "|c| <= 8 (0.35 s windows)",
+   "info": ""
+  },
+  {
+   "check": "harmonica: legato line: pitch of C5 at 1.8 s",
+   "value": 0.17,
+   "ok": true,
+   "limit": "|c| <= 8 (0.35 s windows)",
+   "info": ""
+  },
+  {
+   "check": "harmonica: legato entry is fuller in its first 20 ms than a tongued one",
+   "value": 14.18,
+   "ok": true,
+   "limit": "> 0 dB",
+   "info": ""
+  },
+  {
+   "check": "harmonica: staccato: sounding length",
+   "value": 0.206,
+   "ok": true,
+   "limit": "0.04 .. 0.3 s",
+   "info": ""
+  },
+  {
+   "check": "harmonica: marcato: accent over sustain (first 400 ms)",
+   "value": 1.31,
+   "ok": true,
+   "limit": "1 .. 5 dB",
+   "info": ""
+  },
+  {
+   "check": "harmonica: repeated note is not a sample copy",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "harmonica: time (s)",
+   "value": 15.2,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: pitch sustain F4",
+   "value": -0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "bagpipe: pitch sustain A#4",
+   "value": -0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "bagpipe: pitch sustain D#5",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "bagpipe: pitch sustain G#5",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "bagpipe: pitch sustain A5",
+   "value": 0.0,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental"
+  },
+  {
+   "check": "bagpipe: pitch worst |cents|",
+   "value": 0.0,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: loudness spread sustain",
+   "value": 0.61,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min B4 -20.0 / max G#4 -19.4"
+  },
+  {
+   "check": "bagpipe: reference level sustain vel96",
+   "value": -20.0,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: loudness spread legato",
+   "value": 0.61,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min B4 -20.0 / max G#4 -19.4"
+  },
+  {
+   "check": "bagpipe: dynamic range vel30->vel120",
+   "value": 12.04,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: peak ff (max polyphony)",
+   "value": -12.44,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: true peak ff",
+   "value": -12.44,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: peak ff single note",
+   "value": -13.71,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: click at note-off sustain",
+   "value": -0.56,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: onset HF score sustain",
+   "value": -27.83,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "bagpipe: click at note-off legato",
+   "value": -0.56,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: onset HF score legato",
+   "value": -27.83,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike"
+  },
+  {
+   "check": "bagpipe: click at note-off drone",
+   "value": -1.06,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: click at legato junction t=1.0",
+   "value": -1.94,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: click at legato junction t=1.8",
+   "value": -1.16,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: release sustain: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: release sustain: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: release sustain: t60 (s)",
+   "value": 0.24,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: release legato: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: release legato: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: release legato: t60 (s)",
+   "value": 0.24,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: deterministic (same seed, same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: out-of-range note rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: time: battery (s)",
+   "value": 1.4,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: DC offset (chanter and both drones)",
+   "value": 1.2541067917481996e-07,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: pitch at every key (chanter, first take): worst |cents|",
+   "value": 0.88,
+   "ok": true,
+   "limit": "<= 5",
+   "info": "17 keys F4..A5, worst at F#5 (+0.88)"
+  },
+  {
+   "check": "bagpipe: level at every key (chanter, first take): spread",
+   "value": 0.4,
+   "ok": true,
+   "limit": "<= 4 dB",
+   "info": "min F#4 -20.2 / max A5 -19.8 LUFS"
+  },
+  {
+   "check": "bagpipe: level at every key (chanter, first take): worst distance from -20",
+   "value": 0.2,
+   "ok": true,
+   "limit": "<= 2 dB",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: all 24 chanter takes at their own key: worst |cents|",
+   "value": 0.0,
+   "ok": true,
+   "limit": "<= 5",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: all 24 chanter takes: level spread",
+   "value": 0.0,
+   "ok": true,
+   "limit": "<= 2 dB",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: chanter keys made from a neighbour",
+   "value": "F#4 G#4 G#5 A5",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: takes alternate: 1st and 2nd differ, 1st and 3rd are the same take",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: finger change t=0.6: level dip",
+   "value": 0.07,
+   "ok": true,
+   "limit": "<= 3 dB",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: finger change t=0.6: click",
+   "value": 0.05,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: finger change t=1.0: level dip",
+   "value": -0.23,
+   "ok": true,
+   "limit": "<= 3 dB",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: finger change t=1.0: click",
+   "value": -1.36,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: finger change t=1.4: level dip",
+   "value": 1.42,
+   "ok": true,
+   "limit": "<= 3 dB",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: finger change t=1.4: click",
+   "value": 0.68,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: finger change t=1.8: level dip",
+   "value": 1.47,
+   "ok": true,
+   "limit": "<= 3 dB",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: finger change t=1.8: click",
+   "value": -1.98,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: tune: pitch of G4 at 0.3 s",
+   "value": -4.05,
+   "ok": true,
+   "limit": "|c| <= 8 (0.35 s windows)",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: tune: pitch of A4 at 0.6 s",
+   "value": -0.06,
+   "ok": true,
+   "limit": "|c| <= 8 (0.35 s windows)",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: tune: pitch of B4 at 1.0 s",
+   "value": -0.26,
+   "ok": true,
+   "limit": "|c| <= 8 (0.35 s windows)",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: tune: pitch of C5 at 1.4 s",
+   "value": -1.09,
+   "ok": true,
+   "limit": "|c| <= 8 (0.35 s windows)",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: tune: pitch of D5 at 1.9 s",
+   "value": -1.34,
+   "ok": true,
+   "limit": "|c| <= 8 (0.35 s windows)",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: held 12 s F4: level swing",
+   "value": 2.44,
+   "ok": true,
+   "limit": "<= 3.5 dB (400 ms windows)",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: held 12 s F4: clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "none",
+   "info": "[]"
+  },
+  {
+   "check": "bagpipe: held 12 s F4: pitch after 2 s",
+   "value": 0.13,
+   "ok": true,
+   "limit": "|c| <= 5",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: held 12 s C5: level swing",
+   "value": 1.72,
+   "ok": true,
+   "limit": "<= 3.5 dB (400 ms windows)",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: held 12 s C5: clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "none",
+   "info": "[]"
+  },
+  {
+   "check": "bagpipe: held 12 s C5: pitch after 2 s",
+   "value": -1.32,
+   "ok": true,
+   "limit": "|c| <= 5",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: held 12 s G5: level swing",
+   "value": 0.57,
+   "ok": true,
+   "limit": "<= 3.5 dB (400 ms windows)",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: held 12 s G5: clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "none",
+   "info": "[]"
+  },
+  {
+   "check": "bagpipe: held 12 s G5: pitch after 2 s",
+   "value": -0.39,
+   "ok": true,
+   "limit": "|c| <= 5",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: velocity ladder G4: smallest step",
+   "value": 1.09,
+   "ok": true,
+   "limit": "> 0.3 dB (rising, no step down)",
+   "info": "v16:-35.6 v32:-29.5 v48:-26.0 v64:-23.5 v80:-21.6 v96:-20.0 v112:-18.7 v127:-17.6"
+  },
+  {
+   "check": "bagpipe: velocity table G4 (LUFS M-max)",
+   "value": "-35.6 -29.5 -26.0 -23.5 -21.6 -20.0 -18.7 -17.6",
+   "ok": null,
+   "limit": "",
+   "info": "velocities 16 32 48 64 80 96 112 127"
+  },
+  {
+   "check": "bagpipe: brightness G4 (centroid Hz)",
+   "value": "2411 2411 2411 2411 2411 2411 2411 2411",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: velocity does not change the colour on G4",
+   "value": 1.0,
+   "ok": true,
+   "limit": "centroid ratio < 1.05",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: velocity ladder E5: smallest step",
+   "value": 1.09,
+   "ok": true,
+   "limit": "> 0.3 dB (rising, no step down)",
+   "info": "v16:-35.6 v32:-29.5 v48:-26.0 v64:-23.5 v80:-21.6 v96:-20.0 v112:-18.7 v127:-17.6"
+  },
+  {
+   "check": "bagpipe: velocity table E5 (LUFS M-max)",
+   "value": "-35.6 -29.5 -26.0 -23.5 -21.6 -20.0 -18.7 -17.6",
+   "ok": null,
+   "limit": "",
+   "info": "velocities 16 32 48 64 80 96 112 127"
+  },
+  {
+   "check": "bagpipe: brightness E5 (centroid Hz)",
+   "value": "2804 2804 2804 2804 2804 2804 2804 2804",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: velocity does not change the colour on E5",
+   "value": 1.0,
+   "ok": true,
+   "limit": "centroid ratio < 1.05",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: swell expr 0.1 -> 1 on C5: rise",
+   "value": 11.98,
+   "ok": true,
+   "limit": ">= 10 dB",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: swell on C5: largest step back",
+   "value": 0.23,
+   "ok": true,
+   "limit": "<= 1 dB",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: swell on C5: colour unchanged",
+   "value": 0.999,
+   "ok": true,
+   "limit": "ratio 1 +- 0.06",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: swell on C5: clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "none",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: release at 3 keys: loudest buffer end",
+   "value": -200.0,
+   "ok": true,
+   "limit": "< -70 dBFS",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: release at 3 keys: largest re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 4 dB",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: release: seconds to fall 30 dB",
+   "value": "F4:0.068 C5:0.068 A5:0.074",
+   "ok": null,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: scale 'own' A4",
+   "value": 7.1,
+   "ok": true,
+   "limit": "+7.1 +- 3 cents",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: scale 'own' D#5",
+   "value": -25.18,
+   "ok": true,
+   "limit": "-25.2 +- 3 cents",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: scale 'own' E5",
+   "value": -22.61,
+   "ok": true,
+   "limit": "-22.6 +- 3 cents",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: drone G2: pitch",
+   "value": 0.04,
+   "ok": true,
+   "limit": "|c| <= 5",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: drone G2: level at velocity 96 (the library's balance under the chanter)",
+   "value": -34.9,
+   "ok": true,
+   "limit": "-34.9 +- 1 LUFS",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: drone G2: level with params.level = +14.9",
+   "value": -20.0,
+   "ok": true,
+   "limit": "-20 +- 1 LUFS",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: drone G3: pitch",
+   "value": 0.04,
+   "ok": true,
+   "limit": "|c| <= 5",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: drone G3: level at velocity 96 (the library's balance under the chanter)",
+   "value": -25.9,
+   "ok": true,
+   "limit": "-25.9 +- 1 LUFS",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: drone G3: level with params.level = +5.9",
+   "value": -20.0,
+   "ok": true,
+   "limit": "-20 +- 1 LUFS",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: drone keys 36..59: worst |cents|",
+   "value": 0.11,
+   "ok": true,
+   "limit": "<= 5",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: drone held 20 s: level swing",
+   "value": 0.14,
+   "ok": true,
+   "limit": "<= 1.5 dB",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: drone held 20 s: clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "none",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: drones under a tune: low drone pitch in the mix",
+   "value": 0.03,
+   "ok": true,
+   "limit": "|c| <= 5",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: drones under a tune: peak",
+   "value": -11.85,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: two chanter notes at once rejected",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: three drones rejected",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: chanter above A5 rejected",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": ""
+  },
+  {
+   "check": "bagpipe: time (s)",
+   "value": 9.4,
+   "ok": null,
+   "limit": "",
+   "info": ""
+  }
+ ]
+}

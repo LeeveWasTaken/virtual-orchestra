@@ -1,0 +1,3388 @@
+{
+ "name": "recorders",
+ "ids": [
+  "recorder_soprano",
+  "recorder_alto",
+  "recorder_tenor",
+  "recorder_bass"
+ ],
+ "failures": 0,
+ "rows": [
+  {
+   "check": "pitch sustain C5",
+   "value": -0.58,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "pitch sustain F5",
+   "value": -0.57,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "pitch sustain A#5",
+   "value": -0.57,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "pitch sustain D#6",
+   "value": -0.56,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "pitch sustain G#6",
+   "value": -0.57,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "pitch sustain C7",
+   "value": -0.58,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "pitch legato C5",
+   "value": -0.58,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "pitch legato F5",
+   "value": -0.57,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "pitch legato A#5",
+   "value": -0.57,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "pitch legato D#6",
+   "value": -0.56,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "pitch legato G#6",
+   "value": -0.57,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "pitch legato C7",
+   "value": -0.58,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "pitch worst |cents|",
+   "value": 0.58,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "loudness spread sustain",
+   "value": 0.09,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min F#5 -20.1 / max A6 -20.0",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "reference level sustain vel96",
+   "value": -20.12,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "loudness spread legato",
+   "value": 0.09,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min F#5 -20.1 / max A6 -20.0",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "dynamic range vel30->vel120",
+   "value": 13.51,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "peak ff (max polyphony)",
+   "value": -15.11,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "true peak ff",
+   "value": -15.11,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "peak ff single note",
+   "value": -16.86,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "DC offset",
+   "value": 2.3852383344648485e-09,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "click at note-off sustain",
+   "value": 0.43,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "onset HF score sustain",
+   "value": -59.73,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "click at note-off legato",
+   "value": 0.43,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "onset HF score legato",
+   "value": -83.32,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "click at note-off staccato",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "click at legato junction t=1.0",
+   "value": -2.26,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "click at legato junction t=1.8",
+   "value": -1.16,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "release sustain: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "release sustain: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "release sustain: t60 (s)",
+   "value": 0.23,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "release legato: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "release legato: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "release legato: t60 (s)",
+   "value": 0.23,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "deterministic (same seed, same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "out-of-range note rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano staccato pitch, the battery's spectral measure (info)",
+   "value": 0.92,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano pitch, every semitone held, p and f (50 notes): worst mean",
+   "value": 0.73,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "G#5 vel 40",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano pitch stands still: largest wander inside a held note (sd, 0.15-1.9 s)",
+   "value": 0.35,
+   "ok": true,
+   "limit": "<= 2 cents",
+   "info": "A6",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano pitch, core spectral measure, worst / mean pitch of a note's first 20-100 ms, worst (cents)",
+   "value": "0.75 / 2.6",
+   "ok": null,
+   "limit": "",
+   "info": "15 % of the tongue's own scoop is left in",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano pitch against velocity 20 / 64 / 127 (every 3rd semitone): largest difference",
+   "value": 0.0,
+   "ok": true,
+   "limit": "<= 1 cent",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano pitch across a crescendo pp -> ff on one note (last second minus first)",
+   "value": -0.009,
+   "ok": true,
+   "limit": "|c| <= 1 cent",
+   "info": "on the instrument: about +3 cents per dB (README)",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano sustain velocity 96 at every semitone (LUFS M-max): furthest from -20",
+   "value": -19.85,
+   "ok": true,
+   "limit": "-20 +-0.5",
+   "info": "-20.14 .. -19.85",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano sustain: velocity -> loudness at every semitone (25 x 19 notes), smallest step",
+   "value": 0.34,
+   "ok": true,
+   "limit": "> 0 dB (no step down)",
+   "info": "D#5 vel 62->64",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano sustain: loudness velocity 20 -> 127 (dB, min / median / max over the range)",
+   "value": "15.8 / 15.8 / 15.9",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano staccato velocity 96 at every semitone (LUFS M-max of the short note): min .. max",
+   "value": "-26.36 .. -24.90",
+   "ok": null,
+   "limit": "",
+   "info": "the tone of a short note is as loud as a held one (check 4)",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano staccato velocity 96: spread over the range",
+   "value": 1.46,
+   "ok": true,
+   "limit": "<= 3 dB",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano staccato: velocity -> loudness at every semitone (25 x 19 notes), smallest step",
+   "value": 0.35,
+   "ok": true,
+   "limit": "> 0 dB (no step down)",
+   "info": "F5 vel 62->64",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano staccato: loudness velocity 20 -> 127 (dB, min / median / max over the range)",
+   "value": "15.8 / 15.9 / 15.9",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano staccato: loudest 100 ms against the held note's steady level, every semitone and take (dB)",
+   "value": "-0.44 .. +0.32",
+   "ok": true,
+   "limit": "within +-1 dB",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano staccato is short: 40 dB down after (s, longest)",
+   "value": 0.281,
+   "ok": true,
+   "limit": "<= 0.4 s",
+   "info": "shortest 0.194",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano pitch, every semitone staccato, 3 velocities x 4 repeats (300 notes): worst",
+   "value": 2.84,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "G5 vel 115",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano colour: harmonic centroid velocity 120 / 30 (median over the range)",
+   "value": 1.008,
+   "ok": true,
+   "limit": ">= 1.0, never darker when louder",
+   "info": "min 1.001 max 1.072",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano colour: harmonics 3-5 against the fundamental, velocity 120 minus 30 (dB, median / max)",
+   "value": "+2.34 / +2.48",
+   "ok": null,
+   "limit": "",
+   "info": "one recorded dynamic: velocity is level, hardly colour",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano sustain onset: -20 dB point after the note start (worst)",
+   "value": 0.011,
+   "ok": true,
+   "limit": "<= 30 ms",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano sustain onset: within 3 dB of the steady level after (worst)",
+   "value": 0.046,
+   "ok": true,
+   "limit": "<= 100 ms",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano staccato onset: -20 dB re peak (worst)",
+   "value": 0.015,
+   "ok": true,
+   "limit": "<= 30 ms",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano held notes at every semitone: isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano note-off click score at every semitone (worst)",
+   "value": 0.83,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano release at every 3rd semitone: buffer ends at (dBFS, worst)",
+   "value": -200.0,
+   "ok": true,
+   "limit": "< -70",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano release: largest re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 4 dB",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano release: 60 dB down after (s, longest)",
+   "value": 0.23,
+   "ok": true,
+   "limit": "<= 0.4 s",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano slurs (72 joins over the range): worst click score",
+   "value": 1.05,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano slurs: deepest level dip at a join",
+   "value": 1.5,
+   "ok": true,
+   "limit": "< 3 dB (no hole)",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano slurs: old pitch left 60-120 ms after a join (worst of 72 measurable joins)",
+   "value": -39.61,
+   "ok": true,
+   "limit": "< -15 dB (no smear)",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano slurs: aperiodicity 60-260 ms after a join (YIN, worst of all 72)",
+   "value": 0.006,
+   "ok": true,
+   "limit": "< 0.2 (one pitch)",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano slurs: worst pitch of a slurred note (from 50 ms after the join)",
+   "value": 0.82,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano slurs: isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano slur: lowest 5 ms level across the join against the held tone",
+   "value": -1.82,
+   "ok": true,
+   "limit": "> -3 dB",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano tongued: the same two notes re-articulated dip by",
+   "value": -7.12,
+   "ok": true,
+   "limit": "< -3 dB (a new attack)",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano run of 0.125 s notes, staccato, p (velocity 45): level spread note to note (worst)",
+   "value": 1.2,
+   "ok": true,
+   "limit": "<= 3 dB",
+   "info": "median 0.91; the notes' loudest 60 ms sit +0.4 dB against a held note",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano run of 0.125 s notes, staccato, f (velocity 105): level spread note to note (worst)",
+   "value": 1.2,
+   "ok": true,
+   "limit": "<= 3 dB",
+   "info": "median 0.91; the notes' loudest 60 ms sit +0.4 dB against a held note",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano run of 0.125 s notes, sustain, p (velocity 45): level spread note to note (worst)",
+   "value": 1.29,
+   "ok": true,
+   "limit": "<= 3 dB",
+   "info": "median 0.98; the notes' loudest 60 ms sit -0.4 dB against a held note",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano run of 0.125 s notes, sustain, f (velocity 105): level spread note to note (worst)",
+   "value": 1.02,
+   "ok": true,
+   "limit": "<= 3 dB",
+   "info": "median 0.95; the notes' loudest 60 ms sit -0.4 dB against a held note",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano eight repeated staccato notes, every semitone: neighbours that are one take replayed",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "highest correlation above 2.5 f0 0.86, least different starts 0.76 dB; semitones with a single take (replayed): none",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano eight repeated staccato notes: level spread (worst)",
+   "value": 0.41,
+   "ok": true,
+   "limit": "<= 2 dB",
+   "info": "median 0.32",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano eight repeated tongued held notes, every semitone: neighbours that are one take replayed",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "highest correlation above 2.5 f0 0.86, least different starts 0.62 dB; semitones with a single take (replayed): none",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano eight repeated tongued held notes: level spread (worst)",
+   "value": 0.4,
+   "ok": true,
+   "limit": "<= 3 dB (loudest 100 ms of the first 120 ms)",
+   "info": "median 0.27",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano eight repeated tongued held notes: latest -20 dB point of any start",
+   "value": 0.013,
+   "ok": true,
+   "limit": "<= 30 ms",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano 14 s note: isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano 14 s note: loudness swing 1-13.5 s",
+   "value": 0.02,
+   "ok": true,
+   "limit": "< 1 dB (no pumping at the loop, no drift)",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano 14 s note: pitch range",
+   "value": 1.54,
+   "ok": true,
+   "limit": "<= 4 cents",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano the level at the end of a 0.4 / 1 / 3 / 8 s note (every 4th semitone): largest difference",
+   "value": 0.08,
+   "ok": true,
+   "limit": "<= 1 dB (a note's loudness does not depend on its length)",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano crescendo on one note (expr 0.15 -> 1): rise",
+   "value": 13.5,
+   "ok": true,
+   "limit": ">= 12 dB",
+   "info": "largest fall on the way 0.00 dB",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano crescendo: never falls on the way",
+   "value": 0.061,
+   "ok": true,
+   "limit": "> -0.1 dB",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano diminuendo to expr 0: the last 0.4 s peak at (dBFS)",
+   "value": -114.3,
+   "ok": true,
+   "limit": "< -60 (niente)",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano params.attack = 0.3: the tone comes within 3 dB after (s)",
+   "value": 0.189,
+   "ok": true,
+   "limit": "0.1 .. 0.3 s",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano straight by default: 3-9 Hz pitch movement of a held note",
+   "value": 0.07,
+   "ok": true,
+   "limit": "< 1 cent",
+   "info": "level movement 0.02 dB",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano params.vib = 1: depth (cents, peak)",
+   "value": 5.69,
+   "ok": true,
+   "limit": "4.5 .. 7.5 (design 6)",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano params.vib = 1: rate (Hz)",
+   "value": 5.41,
+   "ok": true,
+   "limit": "4.8 .. 5.9 (design 5.42)",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano params.vib = 1: level modulation (dB peak) / depth in the first 0.5 s (cents)",
+   "value": "1.49 / 6.04",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano params.vib = 1: mean pitch of the note",
+   "value": 1.24,
+   "ok": true,
+   "limit": "|c|<=3 cents",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano energy below 0.6 f0 (worst, every 3rd semitone, velocity 35 / 100)",
+   "value": -50.4,
+   "ok": true,
+   "limit": "< -40 dB",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano both channels carry the same signal (largest difference)",
+   "value": 0.0,
+   "ok": true,
+   "limit": "0 (one player, one microphone: a mono sum loses nothing)",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano two notes at once rejected (one player)",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano the notes just outside the range are rejected",
+   "value": 4,
+   "ok": true,
+   "limit": "4 of 4",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano furthest a recording is moved (semitones)",
+   "value": 2,
+   "ok": true,
+   "limit": "<= 2",
+   "info": "semitones with no recording of their own: sustain 13, staccato 13 of 25",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano seed changes the performance",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano render 120 s dense solo part (s)",
+   "value": 1.09,
+   "ok": true,
+   "limit": "< 30 s",
+   "info": "338 notes",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano dense part peak (dBFS)",
+   "value": -16.08,
+   "ok": true,
+   "limit": "< -1",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano dense part: isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "[]",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano dense part: same notes and seed, same samples",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "recorder_soprano test time (s)",
+   "value": 50.5,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "recorder_soprano"
+  },
+  {
+   "check": "pitch sustain F4",
+   "value": -0.56,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "pitch sustain A#4",
+   "value": -0.57,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "pitch sustain D#5",
+   "value": -0.56,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "pitch sustain G#5",
+   "value": -0.57,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "pitch sustain C#6",
+   "value": -0.57,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "pitch sustain F#6",
+   "value": -0.56,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "pitch legato F4",
+   "value": -0.56,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "pitch legato A#4",
+   "value": -0.57,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "pitch legato D#5",
+   "value": -0.56,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "pitch legato G#5",
+   "value": -0.57,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "pitch legato C#6",
+   "value": -0.57,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "pitch legato F#6",
+   "value": -0.56,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "pitch worst |cents|",
+   "value": 0.57,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "loudness spread sustain",
+   "value": 0.06,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min F5 -20.1 / max D5 -20.1",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "reference level sustain vel96",
+   "value": -20.12,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "loudness spread legato",
+   "value": 0.06,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min F5 -20.1 / max D5 -20.1",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "dynamic range vel30->vel120",
+   "value": 13.51,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "peak ff (max polyphony)",
+   "value": -13.84,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "true peak ff",
+   "value": -13.81,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "peak ff single note",
+   "value": -15.68,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "DC offset",
+   "value": 1.2271615223832402e-07,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "click at note-off sustain",
+   "value": 0.89,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "onset HF score sustain",
+   "value": -52.69,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "click at note-off legato",
+   "value": 0.89,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "onset HF score legato",
+   "value": -82.12,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "click at note-off staccato",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "click at legato junction t=1.0",
+   "value": -2.14,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "click at legato junction t=1.8",
+   "value": -0.32,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "release sustain: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "release sustain: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "release sustain: t60 (s)",
+   "value": 0.23,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "release legato: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "release legato: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "release legato: t60 (s)",
+   "value": 0.23,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "deterministic (same seed, same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "out-of-range note rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto staccato pitch, the battery's spectral measure (info)",
+   "value": 1.13,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto pitch, every semitone held, p and f (52 notes): worst mean",
+   "value": 0.74,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "G#5 vel 40",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto pitch stands still: largest wander inside a held note (sd, 0.15-1.9 s)",
+   "value": 0.75,
+   "ok": true,
+   "limit": "<= 2 cents",
+   "info": "F4",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto pitch, core spectral measure, worst / mean pitch of a note's first 20-100 ms, worst (cents)",
+   "value": "0.74 / 1.4",
+   "ok": null,
+   "limit": "",
+   "info": "15 % of the tongue's own scoop is left in",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto pitch against velocity 20 / 64 / 127 (every 3rd semitone): largest difference",
+   "value": 0.0,
+   "ok": true,
+   "limit": "<= 1 cent",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto pitch across a crescendo pp -> ff on one note (last second minus first)",
+   "value": -0.018,
+   "ok": true,
+   "limit": "|c| <= 1 cent",
+   "info": "on the instrument: about +3 cents per dB (README)",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto sustain velocity 96 at every semitone (LUFS M-max): furthest from -20",
+   "value": -19.82,
+   "ok": true,
+   "limit": "-20 +-0.5",
+   "info": "-20.14 .. -19.82",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto sustain: velocity -> loudness at every semitone (26 x 19 notes), smallest step",
+   "value": 0.34,
+   "ok": true,
+   "limit": "> 0 dB (no step down)",
+   "info": "G#4 vel 66->68",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto sustain: loudness velocity 20 -> 127 (dB, min / median / max over the range)",
+   "value": "15.7 / 15.8 / 15.9",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto staccato velocity 96 at every semitone (LUFS M-max of the short note): min .. max",
+   "value": "-25.85 .. -24.85",
+   "ok": null,
+   "limit": "",
+   "info": "the tone of a short note is as loud as a held one (check 4)",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto staccato velocity 96: spread over the range",
+   "value": 0.99,
+   "ok": true,
+   "limit": "<= 3 dB",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto staccato: velocity -> loudness at every semitone (26 x 19 notes), smallest step",
+   "value": 0.34,
+   "ok": true,
+   "limit": "> 0 dB (no step down)",
+   "info": "A#5 vel 62->64",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto staccato: loudness velocity 20 -> 127 (dB, min / median / max over the range)",
+   "value": "15.8 / 15.9 / 15.9",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto staccato: loudest 100 ms against the held note's steady level, every semitone and take (dB)",
+   "value": "-0.45 .. +0.30",
+   "ok": true,
+   "limit": "within +-1 dB",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto staccato is short: 40 dB down after (s, longest)",
+   "value": 0.284,
+   "ok": true,
+   "limit": "<= 0.4 s",
+   "info": "shortest 0.229",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto pitch, every semitone staccato, 3 velocities x 4 repeats (312 notes): worst",
+   "value": 2.48,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "G4 vel 115",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto colour: harmonic centroid velocity 120 / 30 (median over the range)",
+   "value": 1.011,
+   "ok": true,
+   "limit": ">= 1.0, never darker when louder",
+   "info": "min 1.006 max 1.103",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto colour: harmonics 3-5 against the fundamental, velocity 120 minus 30 (dB, median / max)",
+   "value": "+2.43 / +2.53",
+   "ok": null,
+   "limit": "",
+   "info": "one recorded dynamic: velocity is level, hardly colour",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto sustain onset: -20 dB point after the note start (worst)",
+   "value": 0.013,
+   "ok": true,
+   "limit": "<= 30 ms",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto sustain onset: within 3 dB of the steady level after (worst)",
+   "value": 0.059,
+   "ok": true,
+   "limit": "<= 100 ms",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto staccato onset: -20 dB re peak (worst)",
+   "value": 0.013,
+   "ok": true,
+   "limit": "<= 30 ms",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto held notes at every semitone: isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto note-off click score at every semitone (worst)",
+   "value": 1.15,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto release at every 3rd semitone: buffer ends at (dBFS, worst)",
+   "value": -200.0,
+   "ok": true,
+   "limit": "< -70",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto release: largest re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 4 dB",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto release: 60 dB down after (s, longest)",
+   "value": 0.23,
+   "ok": true,
+   "limit": "<= 0.4 s",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto slurs (72 joins over the range): worst click score",
+   "value": 0.32,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto slurs: deepest level dip at a join",
+   "value": 1.58,
+   "ok": true,
+   "limit": "< 3 dB (no hole)",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto slurs: old pitch left 60-120 ms after a join (worst of 70 measurable joins)",
+   "value": -31.05,
+   "ok": true,
+   "limit": "< -15 dB (no smear)",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto slurs: aperiodicity 60-260 ms after a join (YIN, worst of all 72)",
+   "value": 0.005,
+   "ok": true,
+   "limit": "< 0.2 (one pitch)",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto slurs: worst pitch of a slurred note (from 50 ms after the join)",
+   "value": 0.77,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto slurs: isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto slur: lowest 5 ms level across the join against the held tone",
+   "value": -1.03,
+   "ok": true,
+   "limit": "> -3 dB",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto tongued: the same two notes re-articulated dip by",
+   "value": -10.21,
+   "ok": true,
+   "limit": "< -3 dB (a new attack)",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto run of 0.125 s notes, staccato, p (velocity 45): level spread note to note (worst)",
+   "value": 1.01,
+   "ok": true,
+   "limit": "<= 3 dB",
+   "info": "median 0.84; the notes' loudest 60 ms sit +0.5 dB against a held note",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto run of 0.125 s notes, staccato, f (velocity 105): level spread note to note (worst)",
+   "value": 1.04,
+   "ok": true,
+   "limit": "<= 3 dB",
+   "info": "median 0.85; the notes' loudest 60 ms sit +0.5 dB against a held note",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto run of 0.125 s notes, sustain, p (velocity 45): level spread note to note (worst)",
+   "value": 1.47,
+   "ok": true,
+   "limit": "<= 3 dB",
+   "info": "median 1.26; the notes' loudest 60 ms sit -0.2 dB against a held note",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto run of 0.125 s notes, sustain, f (velocity 105): level spread note to note (worst)",
+   "value": 1.46,
+   "ok": true,
+   "limit": "<= 3 dB",
+   "info": "median 1.26; the notes' loudest 60 ms sit -0.2 dB against a held note",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto eight repeated staccato notes, every semitone: neighbours that are one take replayed",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "highest correlation above 2.5 f0 0.84, least different starts 1.14 dB; semitones with a single take (replayed): none",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto eight repeated staccato notes: level spread (worst)",
+   "value": 0.58,
+   "ok": true,
+   "limit": "<= 2 dB",
+   "info": "median 0.36",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto eight repeated tongued held notes, every semitone: neighbours that are one take replayed",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "highest correlation above 2.5 f0 0.83, least different starts 0.60 dB; semitones with a single take (replayed): none",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto eight repeated tongued held notes: level spread (worst)",
+   "value": 0.56,
+   "ok": true,
+   "limit": "<= 3 dB (loudest 100 ms of the first 120 ms)",
+   "info": "median 0.29",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto eight repeated tongued held notes: latest -20 dB point of any start",
+   "value": 0.014,
+   "ok": true,
+   "limit": "<= 30 ms",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto 14 s note: isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto 14 s note: loudness swing 1-13.5 s",
+   "value": 0.01,
+   "ok": true,
+   "limit": "< 1 dB (no pumping at the loop, no drift)",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto 14 s note: pitch range",
+   "value": 1.04,
+   "ok": true,
+   "limit": "<= 4 cents",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto the level at the end of a 0.4 / 1 / 3 / 8 s note (every 4th semitone): largest difference",
+   "value": 0.04,
+   "ok": true,
+   "limit": "<= 1 dB (a note's loudness does not depend on its length)",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto crescendo on one note (expr 0.15 -> 1): rise",
+   "value": 13.49,
+   "ok": true,
+   "limit": ">= 12 dB",
+   "info": "largest fall on the way 0.00 dB",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto crescendo: never falls on the way",
+   "value": 0.058,
+   "ok": true,
+   "limit": "> -0.1 dB",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto diminuendo to expr 0: the last 0.4 s peak at (dBFS)",
+   "value": -113.5,
+   "ok": true,
+   "limit": "< -60 (niente)",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto params.attack = 0.3: the tone comes within 3 dB after (s)",
+   "value": 0.191,
+   "ok": true,
+   "limit": "0.1 .. 0.3 s",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto straight by default: 3-9 Hz pitch movement of a held note",
+   "value": 0.05,
+   "ok": true,
+   "limit": "< 1 cent",
+   "info": "level movement 0.02 dB",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto params.vib = 1: depth (cents, peak)",
+   "value": 5.68,
+   "ok": true,
+   "limit": "4.5 .. 7.5 (design 6)",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto params.vib = 1: rate (Hz)",
+   "value": 5.41,
+   "ok": true,
+   "limit": "4.8 .. 5.9 (design 5.42)",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto params.vib = 1: level modulation (dB peak) / depth in the first 0.5 s (cents)",
+   "value": "1.50 / 3.43",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto params.vib = 1: mean pitch of the note",
+   "value": 1.24,
+   "ok": true,
+   "limit": "|c|<=3 cents",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto energy below 0.6 f0 (worst, every 3rd semitone, velocity 35 / 100)",
+   "value": -53.2,
+   "ok": true,
+   "limit": "< -40 dB",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto both channels carry the same signal (largest difference)",
+   "value": 0.0,
+   "ok": true,
+   "limit": "0 (one player, one microphone: a mono sum loses nothing)",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto two notes at once rejected (one player)",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto the notes just outside the range are rejected",
+   "value": 4,
+   "ok": true,
+   "limit": "4 of 4",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto furthest a recording is moved (semitones)",
+   "value": 2,
+   "ok": true,
+   "limit": "<= 2",
+   "info": "semitones with no recording of their own: sustain 15, staccato 13 of 26",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto seed changes the performance",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto render 120 s dense solo part (s)",
+   "value": 1.12,
+   "ok": true,
+   "limit": "< 30 s",
+   "info": "338 notes",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto dense part peak (dBFS)",
+   "value": -16.42,
+   "ok": true,
+   "limit": "< -1",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto dense part: isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "[]",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto dense part: same notes and seed, same samples",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "recorder_alto test time (s)",
+   "value": 50.6,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "recorder_alto"
+  },
+  {
+   "check": "pitch sustain C4",
+   "value": -0.43,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "pitch sustain F4",
+   "value": -0.68,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "pitch sustain A#4",
+   "value": -0.57,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "pitch sustain D#5",
+   "value": -0.56,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "pitch sustain G#5",
+   "value": -0.57,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "pitch sustain C#6",
+   "value": -0.57,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "pitch sustain D6",
+   "value": -0.57,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "pitch legato C4",
+   "value": -0.43,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "pitch legato F4",
+   "value": -0.68,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "pitch legato A#4",
+   "value": -0.57,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "pitch legato D#5",
+   "value": -0.56,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "pitch legato G#5",
+   "value": -0.57,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "pitch legato C#6",
+   "value": -0.57,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "pitch legato D6",
+   "value": -0.57,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "pitch worst |cents|",
+   "value": 0.68,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "loudness spread sustain",
+   "value": 0.03,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min F#5 -20.1 / max A5 -20.1",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "reference level sustain vel96",
+   "value": -20.12,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "loudness spread legato",
+   "value": 0.03,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min F#5 -20.1 / max A5 -20.1",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "dynamic range vel30->vel120",
+   "value": 13.51,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "peak ff (max polyphony)",
+   "value": -12.25,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "true peak ff",
+   "value": -12.24,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "peak ff single note",
+   "value": -16.38,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "DC offset",
+   "value": 3.828610401994987e-07,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "click at note-off sustain",
+   "value": -0.04,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "onset HF score sustain",
+   "value": -49.55,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "click at note-off legato",
+   "value": -0.04,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "onset HF score legato",
+   "value": -78.8,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "click at note-off staccato",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "click at legato junction t=1.0",
+   "value": -1.45,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "click at legato junction t=1.8",
+   "value": -1.04,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "release sustain: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "release sustain: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "release sustain: t60 (s)",
+   "value": 0.23,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "release legato: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "release legato: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "release legato: t60 (s)",
+   "value": 0.23,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "deterministic (same seed, same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "out-of-range note rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor staccato pitch, the battery's spectral measure (info)",
+   "value": 1.88,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor pitch, every semitone held, p and f (54 notes): worst mean",
+   "value": 0.87,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "E4 vel 40",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor pitch stands still: largest wander inside a held note (sd, 0.15-1.9 s)",
+   "value": 0.74,
+   "ok": true,
+   "limit": "<= 2 cents",
+   "info": "E4",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor pitch, core spectral measure, worst / mean pitch of a note's first 20-100 ms, worst (cents)",
+   "value": "0.74 / 4.2",
+   "ok": null,
+   "limit": "",
+   "info": "15 % of the tongue's own scoop is left in",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor pitch against velocity 20 / 64 / 127 (every 3rd semitone): largest difference",
+   "value": 0.016,
+   "ok": true,
+   "limit": "<= 1 cent",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor pitch across a crescendo pp -> ff on one note (last second minus first)",
+   "value": -0.033,
+   "ok": true,
+   "limit": "|c| <= 1 cent",
+   "info": "on the instrument: about +3 cents per dB (README)",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor sustain velocity 96 at every semitone (LUFS M-max): furthest from -20",
+   "value": -19.84,
+   "ok": true,
+   "limit": "-20 +-0.5",
+   "info": "-20.14 .. -19.84",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor sustain: velocity -> loudness at every semitone (27 x 19 notes), smallest step",
+   "value": 0.34,
+   "ok": true,
+   "limit": "> 0 dB (no step down)",
+   "info": "E4 vel 62->64",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor sustain: loudness velocity 20 -> 127 (dB, min / median / max over the range)",
+   "value": "15.8 / 15.8 / 15.9",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor staccato velocity 96 at every semitone (LUFS M-max of the short note): min .. max",
+   "value": "-26.21 .. -25.11",
+   "ok": null,
+   "limit": "",
+   "info": "the tone of a short note is as loud as a held one (check 4)",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor staccato velocity 96: spread over the range",
+   "value": 1.11,
+   "ok": true,
+   "limit": "<= 3 dB",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor staccato: velocity -> loudness at every semitone (27 x 19 notes), smallest step",
+   "value": 0.34,
+   "ok": true,
+   "limit": "> 0 dB (no step down)",
+   "info": "C#4 vel 62->64",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor staccato: loudness velocity 20 -> 127 (dB, min / median / max over the range)",
+   "value": "15.7 / 15.9 / 15.9",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor staccato: loudest 100 ms against the held note's steady level, every semitone and take (dB)",
+   "value": "-0.43 .. +0.33",
+   "ok": true,
+   "limit": "within +-1 dB",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor staccato is short: 40 dB down after (s, longest)",
+   "value": 0.274,
+   "ok": true,
+   "limit": "<= 0.4 s",
+   "info": "shortest 0.191",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor pitch, every semitone staccato, 3 velocities x 4 repeats (324 notes): worst",
+   "value": 2.81,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "G4 vel 115",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor colour: harmonic centroid velocity 120 / 30 (median over the range)",
+   "value": 1.012,
+   "ok": true,
+   "limit": ">= 1.0, never darker when louder",
+   "info": "min 1.001 max 1.192",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor colour: harmonics 3-5 against the fundamental, velocity 120 minus 30 (dB, median / max)",
+   "value": "+2.45 / +2.53",
+   "ok": null,
+   "limit": "",
+   "info": "one recorded dynamic: velocity is level, hardly colour",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor sustain onset: -20 dB point after the note start (worst)",
+   "value": 0.013,
+   "ok": true,
+   "limit": "<= 30 ms",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor sustain onset: within 3 dB of the steady level after (worst)",
+   "value": 0.049,
+   "ok": true,
+   "limit": "<= 100 ms",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor staccato onset: -20 dB re peak (worst)",
+   "value": 0.013,
+   "ok": true,
+   "limit": "<= 30 ms",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor held notes at every semitone: isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor note-off click score at every semitone (worst)",
+   "value": 1.94,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor release at every 3rd semitone: buffer ends at (dBFS, worst)",
+   "value": -200.0,
+   "ok": true,
+   "limit": "< -70",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor release: largest re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 4 dB",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor release: 60 dB down after (s, longest)",
+   "value": 0.23,
+   "ok": true,
+   "limit": "<= 0.4 s",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor slurs (72 joins over the range): worst click score",
+   "value": 1.27,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor slurs: deepest level dip at a join",
+   "value": 1.59,
+   "ok": true,
+   "limit": "< 3 dB (no hole)",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor slurs: old pitch left 60-120 ms after a join (worst of 69 measurable joins)",
+   "value": -30.33,
+   "ok": true,
+   "limit": "< -15 dB (no smear)",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor slurs: aperiodicity 60-260 ms after a join (YIN, worst of all 72)",
+   "value": 0.002,
+   "ok": true,
+   "limit": "< 0.2 (one pitch)",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor slurs: worst pitch of a slurred note (from 50 ms after the join)",
+   "value": 0.82,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor slurs: isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor slur: lowest 5 ms level across the join against the held tone",
+   "value": -0.56,
+   "ok": true,
+   "limit": "> -3 dB",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor tongued: the same two notes re-articulated dip by",
+   "value": -13.92,
+   "ok": true,
+   "limit": "< -3 dB (a new attack)",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor run of 0.125 s notes, staccato, p (velocity 45): level spread note to note (worst)",
+   "value": 1.3,
+   "ok": true,
+   "limit": "<= 3 dB",
+   "info": "median 1.24; the notes' loudest 60 ms sit +0.6 dB against a held note",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor run of 0.125 s notes, staccato, f (velocity 105): level spread note to note (worst)",
+   "value": 1.27,
+   "ok": true,
+   "limit": "<= 3 dB",
+   "info": "median 1.22; the notes' loudest 60 ms sit +0.6 dB against a held note",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor run of 0.125 s notes, sustain, p (velocity 45): level spread note to note (worst)",
+   "value": 0.96,
+   "ok": true,
+   "limit": "<= 3 dB",
+   "info": "median 0.84; the notes' loudest 60 ms sit +0.0 dB against a held note",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor run of 0.125 s notes, sustain, f (velocity 105): level spread note to note (worst)",
+   "value": 0.97,
+   "ok": true,
+   "limit": "<= 3 dB",
+   "info": "median 0.85; the notes' loudest 60 ms sit -0.0 dB against a held note",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor eight repeated staccato notes, every semitone: neighbours that are one take replayed",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "highest correlation above 2.5 f0 0.94, least different starts 1.06 dB; semitones with a single take (replayed): D6",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor eight repeated staccato notes: level spread (worst)",
+   "value": 0.57,
+   "ok": true,
+   "limit": "<= 2 dB",
+   "info": "median 0.35",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor eight repeated tongued held notes, every semitone: neighbours that are one take replayed",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "highest correlation above 2.5 f0 0.91, least different starts 0.48 dB; semitones with a single take (replayed): none",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor eight repeated tongued held notes: level spread (worst)",
+   "value": 0.48,
+   "ok": true,
+   "limit": "<= 3 dB (loudest 100 ms of the first 120 ms)",
+   "info": "median 0.27",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor eight repeated tongued held notes: latest -20 dB point of any start",
+   "value": 0.014,
+   "ok": true,
+   "limit": "<= 30 ms",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor 14 s note: isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor 14 s note: loudness swing 1-13.5 s",
+   "value": 0.01,
+   "ok": true,
+   "limit": "< 1 dB (no pumping at the loop, no drift)",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor 14 s note: pitch range",
+   "value": 1.26,
+   "ok": true,
+   "limit": "<= 4 cents",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor the level at the end of a 0.4 / 1 / 3 / 8 s note (every 4th semitone): largest difference",
+   "value": 0.14,
+   "ok": true,
+   "limit": "<= 1 dB (a note's loudness does not depend on its length)",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor crescendo on one note (expr 0.15 -> 1): rise",
+   "value": 13.49,
+   "ok": true,
+   "limit": ">= 12 dB",
+   "info": "largest fall on the way 0.00 dB",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor crescendo: never falls on the way",
+   "value": 0.052,
+   "ok": true,
+   "limit": "> -0.1 dB",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor diminuendo to expr 0: the last 0.4 s peak at (dBFS)",
+   "value": -114.0,
+   "ok": true,
+   "limit": "< -60 (niente)",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor params.attack = 0.3: the tone comes within 3 dB after (s)",
+   "value": 0.194,
+   "ok": true,
+   "limit": "0.1 .. 0.3 s",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor straight by default: 3-9 Hz pitch movement of a held note",
+   "value": 0.05,
+   "ok": true,
+   "limit": "< 1 cent",
+   "info": "level movement 0.02 dB",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor params.vib = 1: depth (cents, peak)",
+   "value": 5.69,
+   "ok": true,
+   "limit": "4.5 .. 7.5 (design 6)",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor params.vib = 1: rate (Hz)",
+   "value": 5.41,
+   "ok": true,
+   "limit": "4.8 .. 5.9 (design 5.42)",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor params.vib = 1: level modulation (dB peak) / depth in the first 0.5 s (cents)",
+   "value": "1.49 / 5.19",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor params.vib = 1: mean pitch of the note",
+   "value": 1.23,
+   "ok": true,
+   "limit": "|c|<=3 cents",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor energy below 0.6 f0 (worst, every 3rd semitone, velocity 35 / 100)",
+   "value": -59.2,
+   "ok": true,
+   "limit": "< -40 dB",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor both channels carry the same signal (largest difference)",
+   "value": 0.0,
+   "ok": true,
+   "limit": "0 (one player, one microphone: a mono sum loses nothing)",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor two notes at once rejected (one player)",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor the notes just outside the range are rejected",
+   "value": 4,
+   "ok": true,
+   "limit": "4 of 4",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor furthest a recording is moved (semitones)",
+   "value": 2,
+   "ok": true,
+   "limit": "<= 2",
+   "info": "semitones with no recording of their own: sustain 15, staccato 13 of 27",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor seed changes the performance",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor render 120 s dense solo part (s)",
+   "value": 2.01,
+   "ok": true,
+   "limit": "< 30 s",
+   "info": "338 notes",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor dense part peak (dBFS)",
+   "value": -14.33,
+   "ok": true,
+   "limit": "< -1",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor dense part: isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "[]",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor dense part: same notes and seed, same samples",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "recorder_tenor test time (s)",
+   "value": 56.5,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "recorder_tenor"
+  },
+  {
+   "check": "pitch sustain F3",
+   "value": -0.55,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "pitch sustain A#3",
+   "value": -0.45,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "pitch sustain D#4",
+   "value": -0.57,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "pitch sustain G#4",
+   "value": -0.57,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "pitch sustain C#5",
+   "value": -0.57,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "pitch sustain F5",
+   "value": -0.57,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "pitch legato F3",
+   "value": -0.55,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "pitch legato A#3",
+   "value": -0.45,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "pitch legato D#4",
+   "value": -0.57,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "pitch legato G#4",
+   "value": -0.57,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "pitch legato C#5",
+   "value": -0.57,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "pitch legato F5",
+   "value": -0.57,
+   "ok": true,
+   "limit": "|c|<=5.0",
+   "info": "fundamental",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "pitch worst |cents|",
+   "value": 0.57,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "loudness spread sustain",
+   "value": 0.03,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min D5 -20.1 / max D4 -20.1",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "reference level sustain vel96",
+   "value": -20.11,
+   "ok": true,
+   "limit": "-20.0+-2.0 LUFS(M max)",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "loudness spread legato",
+   "value": 0.03,
+   "ok": true,
+   "limit": "<= 6.0 dB",
+   "info": "min D5 -20.1 / max D4 -20.1",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "dynamic range vel30->vel120",
+   "value": 13.52,
+   "ok": true,
+   "limit": ">= 10.0 dB",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "peak ff (max polyphony)",
+   "value": -12.38,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "true peak ff",
+   "value": -12.37,
+   "ok": true,
+   "limit": "< -0.5 dBTP",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "peak ff single note",
+   "value": -15.49,
+   "ok": true,
+   "limit": "<= -3 dBFS",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "DC offset",
+   "value": 1.3717818603159196e-08,
+   "ok": true,
+   "limit": "< 1e-3 (-60 dBFS)",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "click at note-off sustain",
+   "value": 0.92,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "onset HF score sustain",
+   "value": -37.58,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "click at note-off legato",
+   "value": 0.92,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "onset HF score legato",
+   "value": -68.84,
+   "ok": null,
+   "limit": "",
+   "info": "a natural attack scores high; a click is a spike",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "click at note-off staccato",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "click at legato junction t=1.0",
+   "value": -2.11,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "click at legato junction t=1.8",
+   "value": -3.54,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "release sustain: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "release sustain: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "release sustain: t60 (s)",
+   "value": 0.23,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "release legato: tail reaches silence",
+   "value": -200.0,
+   "ok": true,
+   "limit": "end < -70 dBFS",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "release legato: no re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "rise < 4 dB",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "release legato: t60 (s)",
+   "value": 0.23,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "deterministic (same seed, same samples)",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "out-of-range note rejected",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass staccato pitch, the battery's spectral measure (info)",
+   "value": 3.53,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass pitch, every semitone held, p and f (50 notes): worst mean",
+   "value": 0.77,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "G#3 vel 110",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass pitch stands still: largest wander inside a held note (sd, 0.15-1.9 s)",
+   "value": 0.98,
+   "ok": true,
+   "limit": "<= 2 cents",
+   "info": "C4",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass pitch, core spectral measure, worst / mean pitch of a note's first 20-100 ms, worst (cents)",
+   "value": "0.75 / 2.1",
+   "ok": null,
+   "limit": "",
+   "info": "15 % of the tongue's own scoop is left in",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass pitch against velocity 20 / 64 / 127 (every 3rd semitone): largest difference",
+   "value": 0.0,
+   "ok": true,
+   "limit": "<= 1 cent",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass pitch across a crescendo pp -> ff on one note (last second minus first)",
+   "value": -0.035,
+   "ok": true,
+   "limit": "|c| <= 1 cent",
+   "info": "on the instrument: about +3 cents per dB (README)",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass sustain velocity 96 at every semitone (LUFS M-max): furthest from -20",
+   "value": -19.85,
+   "ok": true,
+   "limit": "-20 +-0.5",
+   "info": "-20.11 .. -19.85",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass sustain: velocity -> loudness at every semitone (25 x 19 notes), smallest step",
+   "value": 0.34,
+   "ok": true,
+   "limit": "> 0 dB (no step down)",
+   "info": "F#3 vel 62->64",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass sustain: loudness velocity 20 -> 127 (dB, min / median / max over the range)",
+   "value": "15.7 / 15.8 / 15.9",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass staccato velocity 96 at every semitone (LUFS M-max of the short note): min .. max",
+   "value": "-25.91 .. -24.68",
+   "ok": null,
+   "limit": "",
+   "info": "the tone of a short note is as loud as a held one (check 4)",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass staccato velocity 96: spread over the range",
+   "value": 1.23,
+   "ok": true,
+   "limit": "<= 3 dB",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass staccato: velocity -> loudness at every semitone (25 x 19 notes), smallest step",
+   "value": 0.34,
+   "ok": true,
+   "limit": "> 0 dB (no step down)",
+   "info": "F3 vel 62->64",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass staccato: loudness velocity 20 -> 127 (dB, min / median / max over the range)",
+   "value": "15.8 / 15.9 / 16.0",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass staccato: loudest 100 ms against the held note's steady level, every semitone and take (dB)",
+   "value": "-0.51 .. +0.32",
+   "ok": true,
+   "limit": "within +-1 dB",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass staccato is short: 40 dB down after (s, longest)",
+   "value": 0.276,
+   "ok": true,
+   "limit": "<= 0.4 s",
+   "info": "shortest 0.202",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass pitch, every semitone staccato, 3 velocities x 4 repeats (300 notes): worst",
+   "value": 2.47,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "D4 vel 75",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass colour: harmonic centroid velocity 120 / 30 (median over the range)",
+   "value": 1.038,
+   "ok": true,
+   "limit": ">= 1.0, never darker when louder",
+   "info": "min 1.000 max 1.079",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass colour: harmonics 3-5 against the fundamental, velocity 120 minus 30 (dB, median / max)",
+   "value": "+2.45 / +2.53",
+   "ok": null,
+   "limit": "",
+   "info": "one recorded dynamic: velocity is level, hardly colour",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass sustain onset: -20 dB point after the note start (worst)",
+   "value": 0.011,
+   "ok": true,
+   "limit": "<= 30 ms",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass sustain onset: within 3 dB of the steady level after (worst)",
+   "value": 0.051,
+   "ok": true,
+   "limit": "<= 100 ms",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass staccato onset: -20 dB re peak (worst)",
+   "value": 0.013,
+   "ok": true,
+   "limit": "<= 30 ms",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass held notes at every semitone: isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass note-off click score at every semitone (worst)",
+   "value": 1.19,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass release at every 3rd semitone: buffer ends at (dBFS, worst)",
+   "value": -200.0,
+   "ok": true,
+   "limit": "< -70",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass release: largest re-swell",
+   "value": 0.0,
+   "ok": true,
+   "limit": "< 4 dB",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass release: 60 dB down after (s, longest)",
+   "value": 0.23,
+   "ok": true,
+   "limit": "<= 0.4 s",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass slurs (72 joins over the range): worst click score",
+   "value": 0.61,
+   "ok": true,
+   "limit": "< 12 dB",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass slurs: deepest level dip at a join",
+   "value": 1.5,
+   "ok": true,
+   "limit": "< 3 dB (no hole)",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass slurs: old pitch left 60-120 ms after a join (worst of 69 measurable joins)",
+   "value": -29.24,
+   "ok": true,
+   "limit": "< -15 dB (no smear)",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass slurs: aperiodicity 60-260 ms after a join (YIN, worst of all 72)",
+   "value": 0.002,
+   "ok": true,
+   "limit": "< 0.2 (one pitch)",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass slurs: worst pitch of a slurred note (from 50 ms after the join)",
+   "value": 1.21,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass slurs: isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass slur: lowest 5 ms level across the join against the held tone",
+   "value": -1.22,
+   "ok": true,
+   "limit": "> -3 dB",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass tongued: the same two notes re-articulated dip by",
+   "value": -8.09,
+   "ok": true,
+   "limit": "< -3 dB (a new attack)",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass run of 0.125 s notes, staccato, p (velocity 45): level spread note to note (worst)",
+   "value": 1.57,
+   "ok": true,
+   "limit": "<= 3 dB",
+   "info": "median 1.24; the notes' loudest 60 ms sit +0.5 dB against a held note",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass run of 0.125 s notes, staccato, f (velocity 105): level spread note to note (worst)",
+   "value": 1.58,
+   "ok": true,
+   "limit": "<= 3 dB",
+   "info": "median 1.33; the notes' loudest 60 ms sit +0.5 dB against a held note",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass run of 0.125 s notes, sustain, p (velocity 45): level spread note to note (worst)",
+   "value": 1.21,
+   "ok": true,
+   "limit": "<= 3 dB",
+   "info": "median 1.08; the notes' loudest 60 ms sit -0.0 dB against a held note",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass run of 0.125 s notes, sustain, f (velocity 105): level spread note to note (worst)",
+   "value": 1.21,
+   "ok": true,
+   "limit": "<= 3 dB",
+   "info": "median 0.86; the notes' loudest 60 ms sit -0.0 dB against a held note",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass eight repeated staccato notes, every semitone: neighbours that are one take replayed",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "highest correlation above 2.5 f0 0.90, least different starts 1.42 dB; semitones with a single take (replayed): none",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass eight repeated staccato notes: level spread (worst)",
+   "value": 0.48,
+   "ok": true,
+   "limit": "<= 2 dB",
+   "info": "median 0.35",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass eight repeated tongued held notes, every semitone: neighbours that are one take replayed",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "highest correlation above 2.5 f0 0.86, least different starts 0.62 dB; semitones with a single take (replayed): none",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass eight repeated tongued held notes: level spread (worst)",
+   "value": 0.54,
+   "ok": true,
+   "limit": "<= 3 dB (loudest 100 ms of the first 120 ms)",
+   "info": "median 0.29",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass eight repeated tongued held notes: latest -20 dB point of any start",
+   "value": 0.014,
+   "ok": true,
+   "limit": "<= 30 ms",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass 14 s note: isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass 14 s note: loudness swing 1-13.5 s",
+   "value": 0.01,
+   "ok": true,
+   "limit": "< 1 dB (no pumping at the loop, no drift)",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass 14 s note: pitch range",
+   "value": 1.63,
+   "ok": true,
+   "limit": "<= 4 cents",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass the level at the end of a 0.4 / 1 / 3 / 8 s note (every 4th semitone): largest difference",
+   "value": 0.1,
+   "ok": true,
+   "limit": "<= 1 dB (a note's loudness does not depend on its length)",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass crescendo on one note (expr 0.15 -> 1): rise",
+   "value": 13.52,
+   "ok": true,
+   "limit": ">= 12 dB",
+   "info": "largest fall on the way 0.00 dB",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass crescendo: never falls on the way",
+   "value": 0.06,
+   "ok": true,
+   "limit": "> -0.1 dB",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass diminuendo to expr 0: the last 0.4 s peak at (dBFS)",
+   "value": -113.1,
+   "ok": true,
+   "limit": "< -60 (niente)",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass params.attack = 0.3: the tone comes within 3 dB after (s)",
+   "value": 0.186,
+   "ok": true,
+   "limit": "0.1 .. 0.3 s",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass straight by default: 3-9 Hz pitch movement of a held note",
+   "value": 0.08,
+   "ok": true,
+   "limit": "< 1 cent",
+   "info": "level movement 0.04 dB",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass params.vib = 1: depth (cents, peak)",
+   "value": 5.68,
+   "ok": true,
+   "limit": "4.5 .. 7.5 (design 6)",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass params.vib = 1: rate (Hz)",
+   "value": 5.41,
+   "ok": true,
+   "limit": "4.8 .. 5.9 (design 5.42)",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass params.vib = 1: level modulation (dB peak) / depth in the first 0.5 s (cents)",
+   "value": "1.50 / 3.14",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass params.vib = 1: mean pitch of the note",
+   "value": 1.22,
+   "ok": true,
+   "limit": "|c|<=3 cents",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass energy below 0.6 f0 (worst, every 3rd semitone, velocity 35 / 100)",
+   "value": -51.6,
+   "ok": true,
+   "limit": "< -40 dB",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass both channels carry the same signal (largest difference)",
+   "value": 0.0,
+   "ok": true,
+   "limit": "0 (one player, one microphone: a mono sum loses nothing)",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass two notes at once rejected (one player)",
+   "value": true,
+   "ok": true,
+   "limit": "PlayabilityError",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass the notes just outside the range are rejected",
+   "value": 4,
+   "ok": true,
+   "limit": "4 of 4",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass furthest a recording is moved (semitones)",
+   "value": 2,
+   "ok": true,
+   "limit": "<= 2",
+   "info": "semitones with no recording of their own: sustain 14, staccato 8 of 25",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass seed changes the performance",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass render 120 s dense solo part (s)",
+   "value": 1.77,
+   "ok": true,
+   "limit": "< 30 s",
+   "info": "338 notes",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass dense part peak (dBFS)",
+   "value": -14.08,
+   "ok": true,
+   "limit": "< -1",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass dense part: isolated clicks",
+   "value": 0,
+   "ok": true,
+   "limit": "0",
+   "info": "[]",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass dense part: same notes and seed, same samples",
+   "value": true,
+   "ok": true,
+   "limit": "",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "recorder_bass test time (s)",
+   "value": 49.8,
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "recorder_bass"
+  },
+  {
+   "check": "engine constants = calibration.json (shelf dB per dB, vibrato Hz, cents per dB)",
+   "value": "(0.34, 5.42, 3.8)",
+   "ok": true,
+   "limit": "(0.34, 5.42, 3.8)",
+   "info": "",
+   "instrument": "consort"
+  },
+  {
+   "check": "consort: four-part chord F3 C5 F5 A5, velocity 96, dry sum (LUFS M-max / peak dBFS / true peak)",
+   "value": "-14.25 / -7.34 / -7.33",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "consort"
+  },
+  {
+   "check": "consort: four-part chord F3 C5 F5 A5, velocity 127, dry sum (LUFS M-max / peak dBFS / true peak)",
+   "value": "-11.58 / -4.70 / -4.69",
+   "ok": null,
+   "limit": "",
+   "info": "",
+   "instrument": "consort"
+  },
+  {
+   "check": "consort: four parts at ff, dry sum peak",
+   "value": -4.7,
+   "ok": true,
+   "limit": "< -1 dBFS",
+   "info": "",
+   "instrument": "consort"
+  },
+  {
+   "check": "consort: soprano in the chord, pitch of its fundamental",
+   "value": -0.85,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "",
+   "instrument": "consort"
+  },
+  {
+   "check": "consort: alto in the chord, pitch of its fundamental",
+   "value": -0.58,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "",
+   "instrument": "consort"
+  },
+  {
+   "check": "consort: tenor in the chord, pitch of its fundamental",
+   "value": -0.48,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "",
+   "instrument": "consort"
+  },
+  {
+   "check": "consort: bass in the chord, pitch of its fundamental",
+   "value": -2.44,
+   "ok": true,
+   "limit": "|c|<=5 cents",
+   "info": "",
+   "instrument": "consort"
+  }
+ ]
+}

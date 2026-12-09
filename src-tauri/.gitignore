@@ -1,0 +1,4 @@
+# cargo's build output, Tauri's generated schemas, the app as built for a release build (scripts/build.mjs)
+target/
+gen/
+web-dist/

@@ -1,0 +1,83 @@
+{
+ "instrument": "guitar_classical",
+ "tag": "v1",
+ "seconds": 73.509375,
+ "dry": {
+  "lufs_integrated": -21.418869672735273,
+  "lufs_momentary_max": -14.929841632021986,
+  "peak_dbfs": -2.5901925563812256,
+  "true_peak_dbtp": -2.2610937939014506,
+  "dc": [
+   -2.117566765667131e-06,
+   -2.117566765667131e-06
+  ],
+  "bands_db": {
+   "sub": -56.257494237015166,
+   "low": -4.376213071605445,
+   "low_mid": -2.548256000369617,
+   "mid": -11.46228297088383,
+   "high": -21.38090590414166
+  },
+  "centroid_hz": 454.2232640642318,
+  "clicks": []
+ },
+ "wet_trim_db": 0.0,
+ "marks": [
+  [
+   0.3,
+   "scale"
+  ],
+  [
+   8.296875,
+   "fingerpicking"
+  ],
+  [
+   19.796875,
+   "strums down and up"
+  ],
+  [
+   33.496875,
+   "hammer-ons and pull-offs"
+  ],
+  [
+   44.871875,
+   "palm mutes"
+  ],
+  [
+   50.671875,
+   "staccato"
+  ],
+  [
+   53.971875,
+   "phrase p (vel 40)"
+  ],
+  [
+   60.084374999999994,
+   "phrase mf (vel 80)"
+  ],
+  [
+   66.19687499999999,
+   "phrase ff (vel 118)"
+  ]
+ ],
+ "guitar": {
+  "notes": 308,
+  "limiter_gain_reduction_db": 0.0,
+  "strings": {
+   "1": 81,
+   "2": 70,
+   "3": 67,
+   "4": 47,
+   "5": 30,
+   "6": 13
+  },
+  "takes_used": 72,
+  "layers": {
+   "ff": 61,
+   "mf": 229,
+   "pp": 18
+  },
+  "slurred_notes": 18,
+  "notes_ended_by_a_new_pluck": 302
+ }
+}

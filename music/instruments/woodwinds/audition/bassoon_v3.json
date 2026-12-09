@@ -1,0 +1,93 @@
+{
+ "instrument": "bassoon",
+ "tag": "v3",
+ "seconds": 61.4875,
+ "dry": {
+  "lufs_integrated": -21.40867164811126,
+  "lufs_momentary_max": -15.900382082548719,
+  "peak_dbfs": -6.068095684051514,
+  "true_peak_dbtp": -6.062568303748728,
+  "dc": [
+   2.5790697329717896e-08,
+   3.072462952449066e-08
+  ],
+  "bands_db": {
+   "sub": -70.59530181512959,
+   "low": -11.579639807326974,
+   "low_mid": -0.5731287639660116,
+   "mid": -12.66878229078166,
+   "high": -46.70032778563939
+  },
+  "centroid_hz": 552.9263084574663,
+  "clicks": []
+ },
+ "wet_trim_db": 0.0,
+ "marks": [
+  [
+   0.3,
+   "scale"
+  ],
+  [
+   6.4875,
+   "staccato"
+  ],
+  [
+   12.9875,
+   "chord"
+  ],
+  [
+   17.9875,
+   "crescendo"
+  ],
+  [
+   25.4875,
+   "leitmotif"
+  ],
+  [
+   34.9875,
+   "breath pp"
+  ],
+  [
+   40.1125,
+   "vibrato"
+  ],
+  [
+   46.1125,
+   "a2 thirds"
+  ],
+  [
+   55.6125,
+   "ostinato"
+  ]
+ ],
+ "woodwinds": {
+  "vibrato_f": {
+   "depth_cents": 2.32,
+   "rate_hz": 5.62,
+   "am_db": 0.81
+  },
+  "brightness_by_velocity": {
+   "30": {
+    "centroid_hz": 501,
+    "harmonic_brightness_db": -28.54
+   },
+   "64": {
+    "centroid_hz": 532,
+    "harmonic_brightness_db": -25.89
+   },
+   "96": {
+    "centroid_hz": 567,
+    "harmonic_brightness_db": -27.76
+   },
+   "120": {
+    "centroid_hz": 580,
+    "harmonic_brightness_db": -26.76
+   }
+  },
+  "leitmotif": {
+   "worst_pitch_cents": 0.76,
+   "max_junction_dip_db": 2.6,
+   "max_old_residue_db": -22.9
+  }
+ }
+}

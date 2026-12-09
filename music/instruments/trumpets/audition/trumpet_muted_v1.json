@@ -1,0 +1,91 @@
+{
+ "instrument": "trumpet_muted",
+ "tag": "v1",
+ "seconds": 107.4125,
+ "dry": {
+  "lufs_integrated": -20.090540148727413,
+  "lufs_momentary_max": -14.150440475185292,
+  "peak_dbfs": -4.325798988342285,
+  "true_peak_dbtp": -4.316738874773279,
+  "dc": [
+   1.2675930849804477e-06,
+   1.610539368598895e-06
+  ],
+  "bands_db": {
+   "sub": -60.45372845719436,
+   "low": -43.11973430642213,
+   "low_mid": -9.530431226357784,
+   "mid": -1.8090064315324108,
+   "high": -6.397909776945618
+  },
+  "centroid_hz": 3009.925734072574,
+  "clicks": []
+ },
+ "wet_trim_db": 0.0,
+ "marks": [
+  [
+   0.3,
+   "straight: scale"
+  ],
+  [
+   6.1875,
+   "straight: staccato"
+  ],
+  [
+   12.075,
+   "straight: melody (slurred)"
+  ],
+  [
+   20.575,
+   "straight: fanfare"
+  ],
+  [
+   26.575,
+   "straight: pp to ff on one note"
+  ],
+  [
+   32.775,
+   "straight: velocities 20..127"
+  ],
+  [
+   39.375,
+   "straight: sixteenths p, f, ff"
+  ],
+  [
+   44.59375,
+   "straight: three players"
+  ],
+  [
+   54.91875,
+   "harmon: scale"
+  ],
+  [
+   60.806250000000006,
+   "harmon: staccato"
+  ],
+  [
+   66.69375000000001,
+   "harmon: melody (slurred)"
+  ],
+  [
+   75.19375000000001,
+   "harmon: fanfare"
+  ],
+  [
+   81.19375000000001,
+   "harmon: pp to ff on one note"
+  ],
+  [
+   87.39375000000001,
+   "harmon: velocities 20..127"
+  ],
+  [
+   93.99375,
+   "harmon: sixteenths p, f, ff"
+  ],
+  [
+   99.2125,
+   "harmon: three players"
+  ]
+ ]
+}

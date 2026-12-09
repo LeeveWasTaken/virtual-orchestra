@@ -1,0 +1,13 @@
+{
+  "name": "virtual-orchestra",
+  "description": "The Virtual Orchestra's skill for Claude Code: compose music from one instrument to the full orchestra.",
+  "owner": { "name": "LeeveWasTaken" },
+  "plugins": [
+    {
+      "name": "virtual-orchestra",
+      "source": "./",
+      "description": "Compose, render and mix original music with the Virtual Orchestra engine (Python 3.12; the sample libraries are downloaded on demand).",
+      "category": "creative"
+    }
+  ]
+}

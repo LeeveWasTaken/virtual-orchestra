@@ -1,0 +1,5134 @@
+{
+ "tables": {
+  "recorder_soprano": {
+   "range": [
+    72,
+    96
+   ],
+   "range_names": [
+    "C5",
+    "C7"
+   ],
+   "velocity_to_loudness_lufs": {
+    "sustain": {
+     "velocities": [
+      20,
+      36,
+      50,
+      64,
+      78,
+      92,
+      96,
+      108,
+      127
+     ],
+     "registers": {
+      "F#5": [
+       -33.03,
+       -30.25,
+       -27.83,
+       -25.4,
+       -22.98,
+       -20.55,
+       -19.86,
+       -18.82,
+       -17.18
+      ],
+      "C6": [
+       -33.03,
+       -30.25,
+       -27.83,
+       -25.4,
+       -22.98,
+       -20.55,
+       -19.86,
+       -18.82,
+       -17.18
+      ],
+      "F#6": [
+       -33.03,
+       -30.25,
+       -27.83,
+       -25.41,
+       -22.98,
+       -20.56,
+       -19.86,
+       -18.83,
+       -17.18
+      ]
+     },
+     "every_semitone_min": [
+      -33.3,
+      -30.53,
+      -28.1,
+      -25.68,
+      -23.25,
+      -20.83,
+      -20.14,
+      -19.1,
+      -17.45
+     ],
+     "every_semitone_median": [
+      -33.12,
+      -30.35,
+      -27.93,
+      -25.51,
+      -23.09,
+      -20.67,
+      -19.97,
+      -18.93,
+      -17.29
+     ],
+     "every_semitone_max": [
+      -33.01,
+      -30.24,
+      -27.81,
+      -25.39,
+      -22.96,
+      -20.54,
+      -19.85,
+      -18.81,
+      -17.16
+     ]
+    },
+    "staccato": {
+     "velocities": [
+      20,
+      36,
+      50,
+      64,
+      78,
+      92,
+      96,
+      108,
+      127
+     ],
+     "registers": {
+      "F#5": [
+       -38.45,
+       -35.68,
+       -33.25,
+       -30.82,
+       -28.39,
+       -25.96,
+       -25.27,
+       -24.23,
+       -22.58
+      ],
+      "C6": [
+       -38.2,
+       -35.43,
+       -33.0,
+       -30.58,
+       -28.15,
+       -25.73,
+       -25.03,
+       -23.99,
+       -22.35
+      ],
+      "F#6": [
+       -38.42,
+       -35.64,
+       -33.22,
+       -30.79,
+       -28.37,
+       -25.94,
+       -25.25,
+       -24.21,
+       -22.57
+      ]
+     },
+     "every_semitone_min": [
+      -39.53,
+      -36.76,
+      -34.33,
+      -31.91,
+      -29.48,
+      -27.05,
+      -26.36,
+      -25.32,
+      -23.68
+     ],
+     "every_semitone_median": [
+      -38.65,
+      -35.88,
+      -33.45,
+      -31.03,
+      -28.6,
+      -26.18,
+      -25.48,
+      -24.44,
+      -22.8
+     ],
+     "every_semitone_max": [
+      -38.06,
+      -35.29,
+      -32.87,
+      -30.44,
+      -28.02,
+      -25.6,
+      -24.9,
+      -23.86,
+      -22.22
+     ]
+    }
+   },
+   "runs": {
+    "staccato 0.125 s p (velocity 45)": {
+     "note_to_note_spread_db_median_worst": [
+      1.17,
+      1.23
+     ],
+     "loudest_60ms_vs_held_db_median": 0.35,
+     "run_lufs_mmax_vs_held_db_median": -0.36,
+     "run_lufs_mmax_vs_held_db_min_max": [
+      -0.5,
+      -0.19
+     ]
+    },
+    "staccato 0.125 s f (velocity 105)": {
+     "note_to_note_spread_db_median_worst": [
+      1.17,
+      1.23
+     ],
+     "loudest_60ms_vs_held_db_median": 0.34,
+     "run_lufs_mmax_vs_held_db_median": -0.36,
+     "run_lufs_mmax_vs_held_db_min_max": [
+      -0.44,
+      -0.17
+     ]
+    },
+    "staccato 0.25 s p (velocity 45)": {
+     "note_to_note_spread_db_median_worst": [
+      1.19,
+      1.3
+     ],
+     "loudest_60ms_vs_held_db_median": 0.36,
+     "run_lufs_mmax_vs_held_db_median": -2.24,
+     "run_lufs_mmax_vs_held_db_min_max": [
+      -2.37,
+      -2.06
+     ]
+    },
+    "staccato 0.25 s f (velocity 105)": {
+     "note_to_note_spread_db_median_worst": [
+      1.19,
+      1.33
+     ],
+     "loudest_60ms_vs_held_db_median": 0.35,
+     "run_lufs_mmax_vs_held_db_median": -2.23,
+     "run_lufs_mmax_vs_held_db_min_max": [
+      -2.36,
+      -2.03
+     ]
+    },
+    "sustain 0.125 s p (velocity 45)": {
+     "note_to_note_spread_db_median_worst": [
+      1.11,
+      1.71
+     ],
+     "loudest_60ms_vs_held_db_median": -0.47,
+     "run_lufs_mmax_vs_held_db_median": -1.5,
+     "run_lufs_mmax_vs_held_db_min_max": [
+      -1.62,
+      -1.35
+     ]
+    },
+    "sustain 0.125 s f (velocity 105)": {
+     "note_to_note_spread_db_median_worst": [
+      1.07,
+      1.38
+     ],
+     "loudest_60ms_vs_held_db_median": -0.48,
+     "run_lufs_mmax_vs_held_db_median": -1.47,
+     "run_lufs_mmax_vs_held_db_min_max": [
+      -1.63,
+      -1.36
+     ]
+    },
+    "sustain 0.25 s p (velocity 45)": {
+     "note_to_note_spread_db_median_worst": [
+      0.48,
+      0.93
+     ],
+     "loudest_60ms_vs_held_db_median": -0.01,
+     "run_lufs_mmax_vs_held_db_median": -0.58,
+     "run_lufs_mmax_vs_held_db_min_max": [
+      -0.73,
+      -0.45
+     ]
+    },
+    "sustain 0.25 s f (velocity 105)": {
+     "note_to_note_spread_db_median_worst": [
+      0.44,
+      0.93
+     ],
+     "loudest_60ms_vs_held_db_median": -0.02,
+     "run_lufs_mmax_vs_held_db_median": -0.57,
+     "run_lufs_mmax_vs_held_db_min_max": [
+      -0.73,
+      -0.42
+     ]
+    }
+   },
+   "colour_velocity_30_to_120": {
+    "harmonic_centroid_ratio_min_median_max": [
+     1.001,
+     1.008,
+     1.073
+    ],
+    "harmonic_2_vs_fundamental_db_median": 1.28,
+    "harmonic_3_vs_fundamental_db_median": 2.01,
+    "level_db": 13.5
+   },
+   "colour_semitone_to_semitone": {
+    "harmonic_centroid_over_f0_min_median_max": [
+     1.0,
+     1.02,
+     1.18
+    ],
+    "strongest_of_harmonics_2_to_4_vs_fundamental_db_min_median_max": [
+     -35.5,
+     -23.6,
+     -14.1
+    ],
+    "centroid_step_between_neighbours_median_largest": [
+     1.002,
+     1.15
+    ],
+    "largest_step_at": "C#5->D5"
+   },
+   "colour_inside_a_note": {
+    "centroid_first_quarter_second_vs_steady_semitones_median_worst": [
+     0.06,
+     1.55
+    ]
+   },
+   "stretch": {
+    "sustain": {
+     "C5": [
+      [
+       "SopSus_C4",
+       0
+      ]
+     ],
+     "C#5": [
+      [
+       "SopSus_C4",
+       1
+      ]
+     ],
+     "D5": [
+      [
+       "SopSus_D4",
+       0
+      ]
+     ],
+     "D#5": [
+      [
+       "SopSus_D4",
+       1
+      ]
+     ],
+     "E5": [
+      [
+       "SopSus_E4",
+       0
+      ]
+     ],
+     "F5": [
+      [
+       "SopSus_E4",
+       1
+      ]
+     ],
+     "F#5": [
+      [
+       "SopSus_F#4",
+       0
+      ]
+     ],
+     "G5": [
+      [
+       "SopSus_F#4",
+       1
+      ]
+     ],
+     "G#5": [
+      [
+       "SopSus_G#4",
+       0
+      ]
+     ],
+     "A5": [
+      [
+       "SopSus_G#4",
+       1
+      ]
+     ],
+     "A#5": [
+      [
+       "SopSus_A#4",
+       0
+      ]
+     ],
+     "B5": [
+      [
+       "SopSus_A#4",
+       1
+      ]
+     ],
+     "C6": [
+      [
+       "SopSus_C5",
+       0
+      ]
+     ],
+     "C#6": [
+      [
+       "SopSus_C5",
+       1
+      ]
+     ],
+     "D6": [
+      [
+       "SopSus_D5",
+       0
+      ]
+     ],
+     "D#6": [
+      [
+       "SopSus_D5",
+       1
+      ]
+     ],
+     "E6": [
+      [
+       "SopSus_E5",
+       0
+      ]
+     ],
+     "F6": [
+      [
+       "SopSus_E5",
+       1
+      ]
+     ],
+     "F#6": [
+      [
+       "SopSus_F#5",
+       0
+      ]
+     ],
+     "G6": [
+      [
+       "SopSus_G5",
+       0
+      ]
+     ],
+     "G#6": [
+      [
+       "SopSus_G5",
+       1
+      ]
+     ],
+     "A6": [
+      [
+       "SopSus_A#5",
+       -1
+      ]
+     ],
+     "A#6": [
+      [
+       "SopSus_A#5",
+       0
+      ]
+     ],
+     "B6": [
+      [
+       "SopSus_A#5",
+       1
+      ]
+     ],
+     "C7": [
+      [
+       "SopSus_A#5",
+       2
+      ]
+     ]
+    },
+    "staccato": {
+     "C5": [
+      [
+       "SopStac_C4",
+       0
+      ],
+      [
+       "SopSus_C4",
+       0
+      ]
+     ],
+     "C#5": [
+      [
+       "SopStac_C4",
+       1
+      ],
+      [
+       "SopSus_C4",
+       1
+      ]
+     ],
+     "D5": [
+      [
+       "SopStac_D4",
+       0
+      ],
+      [
+       "SopSus_D4",
+       0
+      ]
+     ],
+     "D#5": [
+      [
+       "SopStac_D4",
+       1
+      ],
+      [
+       "SopSus_D4",
+       1
+      ]
+     ],
+     "E5": [
+      [
+       "SopStac_E4",
+       0
+      ],
+      [
+       "SopSus_E4",
+       0
+      ]
+     ],
+     "F5": [
+      [
+       "SopStac_E4",
+       1
+      ],
+      [
+       "SopSus_E4",
+       1
+      ]
+     ],
+     "F#5": [
+      [
+       "SopStac_F#4",
+       0
+      ],
+      [
+       "SopSus_F#4",
+       0
+      ]
+     ],
+     "G5": [
+      [
+       "SopStac_F#4",
+       1
+      ],
+      [
+       "SopSus_F#4",
+       1
+      ]
+     ],
+     "G#5": [
+      [
+       "SopStac_G#4",
+       0
+      ],
+      [
+       "SopSus_G#4",
+       0
+      ]
+     ],
+     "A5": [
+      [
+       "SopStac_G#4",
+       1
+      ],
+      [
+       "SopSus_G#4",
+       1
+      ]
+     ],
+     "A#5": [
+      [
+       "SopStac_A#4",
+       0
+      ],
+      [
+       "SopSus_A#4",
+       0
+      ]
+     ],
+     "B5": [
+      [
+       "SopStac_A#4",
+       1
+      ],
+      [
+       "SopSus_A#4",
+       1
+      ]
+     ],
+     "C6": [
+      [
+       "SopStac_C5",
+       0
+      ],
+      [
+       "SopSus_C5",
+       0
+      ]
+     ],
+     "C#6": [
+      [
+       "SopStac_C5",
+       1
+      ],
+      [
+       "SopSus_C5",
+       1
+      ]
+     ],
+     "D6": [
+      [
+       "SopStac_D5",
+       0
+      ],
+      [
+       "SopSus_D5",
+       0
+      ]
+     ],
+     "D#6": [
+      [
+       "SopStac_D5",
+       1
+      ],
+      [
+       "SopSus_D5",
+       1
+      ]
+     ],
+     "E6": [
+      [
+       "SopStac_E5",
+       0
+      ],
+      [
+       "SopSus_E5",
+       0
+      ]
+     ],
+     "F6": [
+      [
+       "SopStac_E5",
+       1
+      ],
+      [
+       "SopSus_E5",
+       1
+      ]
+     ],
+     "F#6": [
+      [
+       "SopStac_F#5",
+       0
+      ],
+      [
+       "SopSus_F#5",
+       0
+      ]
+     ],
+     "G6": [
+      [
+       "SopStac_G5",
+       0
+      ],
+      [
+       "SopSus_G5",
+       0
+      ]
+     ],
+     "G#6": [
+      [
+       "SopStac_G5",
+       1
+      ],
+      [
+       "SopSus_G5",
+       1
+      ]
+     ],
+     "A6": [
+      [
+       "SopStac_A#5",
+       -1
+      ],
+      [
+       "SopSus_A#5",
+       -1
+      ]
+     ],
+     "A#6": [
+      [
+       "SopStac_A#5",
+       0
+      ],
+      [
+       "SopSus_A#5",
+       0
+      ]
+     ],
+     "B6": [
+      [
+       "SopStac_A#5",
+       1
+      ],
+      [
+       "SopSus_A#5",
+       1
+      ]
+     ],
+     "C7": [
+      [
+       "SopStac_A#5",
+       2
+      ],
+      [
+       "SopSus_A#5",
+       2
+      ]
+     ]
+    },
+    "tongued": {
+     "C5": [
+      [
+       "SopSus_C4",
+       0
+      ],
+      [
+       "SopStac_C4#graft",
+       0
+      ]
+     ],
+     "C#5": [
+      [
+       "SopSus_C4",
+       1
+      ],
+      [
+       "SopStac_C4#graft",
+       1
+      ]
+     ],
+     "D5": [
+      [
+       "SopSus_D4",
+       0
+      ],
+      [
+       "SopStac_D4#graft",
+       0
+      ]
+     ],
+     "D#5": [
+      [
+       "SopSus_D4",
+       1
+      ],
+      [
+       "SopStac_D4#graft",
+       1
+      ]
+     ],
+     "E5": [
+      [
+       "SopSus_E4",
+       0
+      ],
+      [
+       "SopStac_E4#graft",
+       0
+      ]
+     ],
+     "F5": [
+      [
+       "SopSus_E4",
+       1
+      ],
+      [
+       "SopStac_E4#graft",
+       1
+      ]
+     ],
+     "F#5": [
+      [
+       "SopSus_F#4",
+       0
+      ],
+      [
+       "SopStac_F#4#graft",
+       0
+      ]
+     ],
+     "G5": [
+      [
+       "SopSus_F#4",
+       1
+      ],
+      [
+       "SopStac_F#4#graft",
+       1
+      ]
+     ],
+     "G#5": [
+      [
+       "SopSus_G#4",
+       0
+      ],
+      [
+       "SopStac_G#4#graft",
+       0
+      ]
+     ],
+     "A5": [
+      [
+       "SopSus_G#4",
+       1
+      ],
+      [
+       "SopStac_G#4#graft",
+       1
+      ]
+     ],
+     "A#5": [
+      [
+       "SopSus_A#4",
+       0
+      ],
+      [
+       "SopStac_A#4#graft",
+       0
+      ]
+     ],
+     "B5": [
+      [
+       "SopSus_A#4",
+       1
+      ],
+      [
+       "SopStac_A#4#graft",
+       1
+      ]
+     ],
+     "C6": [
+      [
+       "SopSus_C5",
+       0
+      ],
+      [
+       "SopStac_C5#graft",
+       0
+      ]
+     ],
+     "C#6": [
+      [
+       "SopSus_C5",
+       1
+      ],
+      [
+       "SopStac_C5#graft",
+       1
+      ]
+     ],
+     "D6": [
+      [
+       "SopSus_D5",
+       0
+      ],
+      [
+       "SopStac_D5#graft",
+       0
+      ]
+     ],
+     "D#6": [
+      [
+       "SopSus_D5",
+       1
+      ],
+      [
+       "SopStac_D5#graft",
+       1
+      ]
+     ],
+     "E6": [
+      [
+       "SopSus_E5",
+       0
+      ],
+      [
+       "SopStac_E5#graft",
+       0
+      ]
+     ],
+     "F6": [
+      [
+       "SopSus_E5",
+       1
+      ],
+      [
+       "SopStac_E5#graft",
+       1
+      ]
+     ],
+     "F#6": [
+      [
+       "SopSus_F#5",
+       0
+      ],
+      [
+       "SopStac_F#5#graft",
+       0
+      ]
+     ],
+     "G6": [
+      [
+       "SopSus_G5",
+       0
+      ],
+      [
+       "SopStac_G5#graft",
+       0
+      ]
+     ],
+     "G#6": [
+      [
+       "SopSus_G5",
+       1
+      ],
+      [
+       "SopStac_G5#graft",
+       1
+      ]
+     ],
+     "A6": [
+      [
+       "SopSus_A#5",
+       -1
+      ],
+      [
+       "SopStac_A#5#graft",
+       -1
+      ]
+     ],
+     "A#6": [
+      [
+       "SopSus_A#5",
+       0
+      ],
+      [
+       "SopStac_A#5#graft",
+       0
+      ]
+     ],
+     "B6": [
+      [
+       "SopSus_A#5",
+       1
+      ],
+      [
+       "SopStac_A#5#graft",
+       1
+      ]
+     ],
+     "C7": [
+      [
+       "SopSus_A#5",
+       2
+      ],
+      [
+       "SopStac_A#5#graft",
+       2
+      ]
+     ]
+    }
+   },
+   "moved_semitones": {
+    "sustain": {
+     "0": 12,
+     "1": 12,
+     "2": 1
+    },
+    "staccato": {
+     "0": 12,
+     "1": 12,
+     "2": 1
+    }
+   }
+  },
+  "recorder_alto": {
+   "range": [
+    65,
+    90
+   ],
+   "range_names": [
+    "F4",
+    "F#6"
+   ],
+   "velocity_to_loudness_lufs": {
+    "sustain": {
+     "velocities": [
+      20,
+      36,
+      50,
+      64,
+      78,
+      92,
+      96,
+      108,
+      127
+     ],
+     "registers": {
+      "B4": [
+       -33.02,
+       -30.25,
+       -27.82,
+       -25.4,
+       -22.98,
+       -20.56,
+       -19.86,
+       -18.82,
+       -17.18
+      ],
+      "F#5": [
+       -33.03,
+       -30.26,
+       -27.83,
+       -25.41,
+       -22.98,
+       -20.56,
+       -19.86,
+       -18.82,
+       -17.18
+      ],
+      "C6": [
+       -33.02,
+       -30.25,
+       -27.83,
+       -25.4,
+       -22.98,
+       -20.55,
+       -19.86,
+       -18.82,
+       -17.17
+      ]
+     },
+     "every_semitone_min": [
+      -33.31,
+      -30.54,
+      -28.11,
+      -25.69,
+      -23.26,
+      -20.83,
+      -20.14,
+      -19.1,
+      -17.46
+     ],
+     "every_semitone_median": [
+      -33.11,
+      -30.33,
+      -27.91,
+      -25.49,
+      -23.07,
+      -20.65,
+      -19.96,
+      -18.91,
+      -17.27
+     ],
+     "every_semitone_max": [
+      -32.98,
+      -30.22,
+      -27.8,
+      -25.37,
+      -22.94,
+      -20.52,
+      -19.82,
+      -18.78,
+      -17.14
+     ]
+    },
+    "staccato": {
+     "velocities": [
+      20,
+      36,
+      50,
+      64,
+      78,
+      92,
+      96,
+      108,
+      127
+     ],
+     "registers": {
+      "B4": [
+       -38.66,
+       -35.88,
+       -33.46,
+       -31.03,
+       -28.6,
+       -26.18,
+       -25.48,
+       -24.44,
+       -22.8
+      ],
+      "F#5": [
+       -38.38,
+       -35.61,
+       -33.18,
+       -30.76,
+       -28.33,
+       -25.9,
+       -25.21,
+       -24.17,
+       -22.52
+      ],
+      "C6": [
+       -38.62,
+       -35.85,
+       -33.43,
+       -31.0,
+       -28.58,
+       -26.15,
+       -25.46,
+       -24.42,
+       -22.77
+      ]
+     },
+     "every_semitone_min": [
+      -39.01,
+      -36.24,
+      -33.82,
+      -31.39,
+      -28.97,
+      -26.54,
+      -25.85,
+      -24.81,
+      -23.16
+     ],
+     "every_semitone_median": [
+      -38.57,
+      -35.79,
+      -33.36,
+      -30.94,
+      -28.51,
+      -26.08,
+      -25.38,
+      -24.34,
+      -22.69
+     ],
+     "every_semitone_max": [
+      -38.02,
+      -35.25,
+      -32.82,
+      -30.4,
+      -27.97,
+      -25.55,
+      -24.85,
+      -23.82,
+      -22.17
+     ]
+    }
+   },
+   "runs": {
+    "staccato 0.125 s p (velocity 45)": {
+     "note_to_note_spread_db_median_worst": [
+      1.15,
+      1.25
+     ],
+     "loudest_60ms_vs_held_db_median": 0.61,
+     "run_lufs_mmax_vs_held_db_median": -0.54,
+     "run_lufs_mmax_vs_held_db_min_max": [
+      -0.73,
+      -0.27
+     ]
+    },
+    "staccato 0.125 s f (velocity 105)": {
+     "note_to_note_spread_db_median_worst": [
+      1.15,
+      1.26
+     ],
+     "loudest_60ms_vs_held_db_median": 0.58,
+     "run_lufs_mmax_vs_held_db_median": -0.53,
+     "run_lufs_mmax_vs_held_db_min_max": [
+      -0.63,
+      -0.27
+     ]
+    },
+    "staccato 0.25 s p (velocity 45)": {
+     "note_to_note_spread_db_median_worst": [
+      1.24,
+      1.42
+     ],
+     "loudest_60ms_vs_held_db_median": 0.65,
+     "run_lufs_mmax_vs_held_db_median": -2.17,
+     "run_lufs_mmax_vs_held_db_min_max": [
+      -2.39,
+      -2.1
+     ]
+    },
+    "staccato 0.25 s f (velocity 105)": {
+     "note_to_note_spread_db_median_worst": [
+      1.24,
+      1.46
+     ],
+     "loudest_60ms_vs_held_db_median": 0.62,
+     "run_lufs_mmax_vs_held_db_median": -2.17,
+     "run_lufs_mmax_vs_held_db_min_max": [
+      -2.3,
+      -2.09
+     ]
+    },
+    "sustain 0.125 s p (velocity 45)": {
+     "note_to_note_spread_db_median_worst": [
+      1.26,
+      1.82
+     ],
+     "loudest_60ms_vs_held_db_median": -0.15,
+     "run_lufs_mmax_vs_held_db_median": -1.44,
+     "run_lufs_mmax_vs_held_db_min_max": [
+      -1.66,
+      -1.24
+     ]
+    },
+    "sustain 0.125 s f (velocity 105)": {
+     "note_to_note_spread_db_median_worst": [
+      1.17,
+      1.83
+     ],
+     "loudest_60ms_vs_held_db_median": -0.14,
+     "run_lufs_mmax_vs_held_db_median": -1.5,
+     "run_lufs_mmax_vs_held_db_min_max": [
+      -1.61,
+      -1.19
+     ]
+    },
+    "sustain 0.25 s p (velocity 45)": {
+     "note_to_note_spread_db_median_worst": [
+      0.9,
+      1.48
+     ],
+     "loudest_60ms_vs_held_db_median": 0.13,
+     "run_lufs_mmax_vs_held_db_median": -0.53,
+     "run_lufs_mmax_vs_held_db_min_max": [
+      -0.62,
+      -0.28
+     ]
+    },
+    "sustain 0.25 s f (velocity 105)": {
+     "note_to_note_spread_db_median_worst": [
+      0.88,
+      1.3
+     ],
+     "loudest_60ms_vs_held_db_median": 0.14,
+     "run_lufs_mmax_vs_held_db_median": -0.53,
+     "run_lufs_mmax_vs_held_db_min_max": [
+      -0.61,
+      -0.36
+     ]
+    }
+   },
+   "colour_velocity_30_to_120": {
+    "harmonic_centroid_ratio_min_median_max": [
+     1.006,
+     1.011,
+     1.103
+    ],
+    "harmonic_2_vs_fundamental_db_median": 1.31,
+    "harmonic_3_vs_fundamental_db_median": 2.08,
+    "level_db": 13.51
+   },
+   "colour_semitone_to_semitone": {
+    "harmonic_centroid_over_f0_min_median_max": [
+     1.01,
+     1.02,
+     1.31
+    ],
+    "strongest_of_harmonics_2_to_4_vs_fundamental_db_min_median_max": [
+     -35.1,
+     -23.0,
+     -7.9
+    ],
+    "centroid_step_between_neighbours_median_largest": [
+     1.003,
+     1.282
+    ],
+    "largest_step_at": "F#4->G4"
+   },
+   "colour_inside_a_note": {
+    "centroid_first_quarter_second_vs_steady_semitones_median_worst": [
+     0.14,
+     4.96
+    ]
+   },
+   "stretch": {
+    "sustain": {
+     "F4": [
+      [
+       "AltSus_F3",
+       0
+      ]
+     ],
+     "F#4": [
+      [
+       "AltSus_F3",
+       1
+      ]
+     ],
+     "G4": [
+      [
+       "AltSus_G#3",
+       -1
+      ]
+     ],
+     "G#4": [
+      [
+       "AltSus_G#3",
+       0
+      ]
+     ],
+     "A4": [
+      [
+       "AltSus_G#3",
+       1
+      ]
+     ],
+     "A#4": [
+      [
+       "AltSus_A#3",
+       0
+      ]
+     ],
+     "B4": [
+      [
+       "AltSus_A#3",
+       1
+      ]
+     ],
+     "C5": [
+      [
+       "AltSus_C4",
+       0
+      ]
+     ],
+     "C#5": [
+      [
+       "AltSus_C4",
+       1
+      ]
+     ],
+     "D5": [
+      [
+       "AltSus_C4",
+       2
+      ]
+     ],
+     "D#5": [
+      [
+       "AltSus_E4",
+       -1
+      ]
+     ],
+     "E5": [
+      [
+       "AltSus_E4",
+       0
+      ]
+     ],
+     "F5": [
+      [
+       "AltSus_E4",
+       1
+      ]
+     ],
+     "F#5": [
+      [
+       "AltSus_F#4",
+       0
+      ]
+     ],
+     "G5": [
+      [
+       "AltSus_F#4",
+       1
+      ]
+     ],
+     "G#5": [
+      [
+       "AltSus_G#4",
+       0
+      ]
+     ],
+     "A5": [
+      [
+       "AltSus_G#4",
+       1
+      ]
+     ],
+     "A#5": [
+      [
+       "AltSus_A#4",
+       0
+      ]
+     ],
+     "B5": [
+      [
+       "AltSus_A#4",
+       1
+      ]
+     ],
+     "C6": [
+      [
+       "AltSus_C5",
+       0
+      ]
+     ],
+     "C#6": [
+      [
+       "AltSus_C5",
+       1
+      ]
+     ],
+     "D6": [
+      [
+       "AltSus_D5",
+       0
+      ]
+     ],
+     "D#6": [
+      [
+       "AltSus_D5",
+       1
+      ]
+     ],
+     "E6": [
+      [
+       "AltSus_E5",
+       0
+      ]
+     ],
+     "F6": [
+      [
+       "AltSus_E5",
+       1
+      ]
+     ],
+     "F#6": [
+      [
+       "AltSus_E5",
+       2
+      ]
+     ]
+    },
+    "staccato": {
+     "F4": [
+      [
+       "AltStac_F#3",
+       -1
+      ],
+      [
+       "AltSus_F3",
+       0
+      ]
+     ],
+     "F#4": [
+      [
+       "AltStac_F#3",
+       0
+      ],
+      [
+       "AltSus_F3",
+       1
+      ]
+     ],
+     "G4": [
+      [
+       "AltStac_F#3",
+       1
+      ],
+      [
+       "AltSus_G#3",
+       -1
+      ]
+     ],
+     "G#4": [
+      [
+       "AltStac_G#3",
+       0
+      ],
+      [
+       "AltSus_G#3",
+       0
+      ]
+     ],
+     "A4": [
+      [
+       "AltStac_G#3",
+       1
+      ],
+      [
+       "AltSus_G#3",
+       1
+      ]
+     ],
+     "A#4": [
+      [
+       "AltStac_A#3",
+       0
+      ],
+      [
+       "AltSus_A#3",
+       0
+      ]
+     ],
+     "B4": [
+      [
+       "AltStac_A#3",
+       1
+      ],
+      [
+       "AltSus_A#3",
+       1
+      ]
+     ],
+     "C5": [
+      [
+       "AltStac_C4",
+       0
+      ],
+      [
+       "AltSus_C4",
+       0
+      ]
+     ],
+     "C#5": [
+      [
+       "AltStac_C4",
+       1
+      ],
+      [
+       "AltSus_C4",
+       1
+      ]
+     ],
+     "D5": [
+      [
+       "AltStac_D4",
+       0
+      ],
+      [
+       "AltSus_C4",
+       2
+      ]
+     ],
+     "D#5": [
+      [
+       "AltStac_D4",
+       1
+      ],
+      [
+       "AltSus_E4",
+       -1
+      ]
+     ],
+     "E5": [
+      [
+       "AltStac_E4",
+       0
+      ],
+      [
+       "AltSus_E4",
+       0
+      ]
+     ],
+     "F5": [
+      [
+       "AltStac_E4",
+       1
+      ],
+      [
+       "AltSus_E4",
+       1
+      ]
+     ],
+     "F#5": [
+      [
+       "AltStac_F#4",
+       0
+      ],
+      [
+       "AltSus_F#4",
+       0
+      ]
+     ],
+     "G5": [
+      [
+       "AltStac_F#4",
+       1
+      ],
+      [
+       "AltSus_F#4",
+       1
+      ]
+     ],
+     "G#5": [
+      [
+       "AltStac_G#4",
+       0
+      ],
+      [
+       "AltSus_G#4",
+       0
+      ]
+     ],
+     "A5": [
+      [
+       "AltStac_G#4",
+       1
+      ],
+      [
+       "AltSus_G#4",
+       1
+      ]
+     ],
+     "A#5": [
+      [
+       "AltStac_A#4",
+       0
+      ],
+      [
+       "AltSus_A#4",
+       0
+      ]
+     ],
+     "B5": [
+      [
+       "AltStac_A#4",
+       1
+      ],
+      [
+       "AltSus_A#4",
+       1
+      ]
+     ],
+     "C6": [
+      [
+       "AltStac_C5",
+       0
+      ],
+      [
+       "AltSus_C5",
+       0
+      ]
+     ],
+     "C#6": [
+      [
+       "AltStac_C5",
+       1
+      ],
+      [
+       "AltSus_C5",
+       1
+      ]
+     ],
+     "D6": [
+      [
+       "AltStac_D5",
+       0
+      ],
+      [
+       "AltSus_D5",
+       0
+      ]
+     ],
+     "D#6": [
+      [
+       "AltStac_D5",
+       1
+      ],
+      [
+       "AltSus_D5",
+       1
+      ]
+     ],
+     "E6": [
+      [
+       "AltStac_E5",
+       0
+      ],
+      [
+       "AltSus_E5",
+       0
+      ]
+     ],
+     "F6": [
+      [
+       "AltStac_E5",
+       1
+      ],
+      [
+       "AltSus_E5",
+       1
+      ]
+     ],
+     "F#6": [
+      [
+       "AltStac_E5",
+       2
+      ],
+      [
+       "AltSus_E5",
+       2
+      ]
+     ]
+    },
+    "tongued": {
+     "F4": [
+      [
+       "AltSus_F3",
+       0
+      ],
+      [
+       "AltStac_F#3#graft",
+       0
+      ]
+     ],
+     "F#4": [
+      [
+       "AltSus_F3",
+       1
+      ],
+      [
+       "AltStac_F#3#graft",
+       1
+      ]
+     ],
+     "G4": [
+      [
+       "AltSus_G#3",
+       -1
+      ],
+      [
+       "AltStac_G#3#graft",
+       -1
+      ]
+     ],
+     "G#4": [
+      [
+       "AltSus_G#3",
+       0
+      ],
+      [
+       "AltStac_G#3#graft",
+       0
+      ]
+     ],
+     "A4": [
+      [
+       "AltSus_G#3",
+       1
+      ],
+      [
+       "AltStac_G#3#graft",
+       1
+      ]
+     ],
+     "A#4": [
+      [
+       "AltSus_A#3",
+       0
+      ],
+      [
+       "AltStac_A#3#graft",
+       0
+      ]
+     ],
+     "B4": [
+      [
+       "AltSus_A#3",
+       1
+      ],
+      [
+       "AltStac_A#3#graft",
+       1
+      ]
+     ],
+     "C5": [
+      [
+       "AltSus_C4",
+       0
+      ],
+      [
+       "AltStac_C4#graft",
+       0
+      ]
+     ],
+     "C#5": [
+      [
+       "AltSus_C4",
+       1
+      ],
+      [
+       "AltStac_C4#graft",
+       1
+      ]
+     ],
+     "D5": [
+      [
+       "AltSus_C4",
+       2
+      ],
+      [
+       "AltStac_C4#graft",
+       2
+      ]
+     ],
+     "D#5": [
+      [
+       "AltSus_E4",
+       -1
+      ],
+      [
+       "AltStac_E4#graft",
+       -1
+      ]
+     ],
+     "E5": [
+      [
+       "AltSus_E4",
+       0
+      ],
+      [
+       "AltStac_E4#graft",
+       0
+      ]
+     ],
+     "F5": [
+      [
+       "AltSus_E4",
+       1
+      ],
+      [
+       "AltStac_E4#graft",
+       1
+      ]
+     ],
+     "F#5": [
+      [
+       "AltSus_F#4",
+       0
+      ],
+      [
+       "AltStac_F#4#graft",
+       0
+      ]
+     ],
+     "G5": [
+      [
+       "AltSus_F#4",
+       1
+      ],
+      [
+       "AltStac_F#4#graft",
+       1
+      ]
+     ],
+     "G#5": [
+      [
+       "AltSus_G#4",
+       0
+      ],
+      [
+       "AltStac_G#4#graft",
+       0
+      ]
+     ],
+     "A5": [
+      [
+       "AltSus_G#4",
+       1
+      ],
+      [
+       "AltStac_G#4#graft",
+       1
+      ]
+     ],
+     "A#5": [
+      [
+       "AltSus_A#4",
+       0
+      ],
+      [
+       "AltStac_A#4#graft",
+       0
+      ]
+     ],
+     "B5": [
+      [
+       "AltSus_A#4",
+       1
+      ],
+      [
+       "AltStac_A#4#graft",
+       1
+      ]
+     ],
+     "C6": [
+      [
+       "AltSus_C5",
+       0
+      ],
+      [
+       "AltStac_C5#graft",
+       0
+      ]
+     ],
+     "C#6": [
+      [
+       "AltSus_C5",
+       1
+      ],
+      [
+       "AltStac_C5#graft",
+       1
+      ]
+     ],
+     "D6": [
+      [
+       "AltSus_D5",
+       0
+      ],
+      [
+       "AltStac_D5#graft",
+       0
+      ]
+     ],
+     "D#6": [
+      [
+       "AltSus_D5",
+       1
+      ],
+      [
+       "AltStac_D5#graft",
+       1
+      ]
+     ],
+     "E6": [
+      [
+       "AltSus_E5",
+       0
+      ],
+      [
+       "AltStac_E5#graft",
+       0
+      ]
+     ],
+     "F6": [
+      [
+       "AltSus_E5",
+       1
+      ],
+      [
+       "AltStac_E5#graft",
+       1
+      ]
+     ],
+     "F#6": [
+      [
+       "AltSus_E5",
+       2
+      ],
+      [
+       "AltStac_E5#graft",
+       2
+      ]
+     ]
+    }
+   },
+   "moved_semitones": {
+    "sustain": {
+     "0": 11,
+     "1": 13,
+     "2": 2
+    },
+    "staccato": {
+     "0": 13,
+     "1": 12,
+     "2": 1
+    }
+   }
+  },
+  "recorder_tenor": {
+   "range": [
+    60,
+    86
+   ],
+   "range_names": [
+    "C4",
+    "D6"
+   ],
+   "velocity_to_loudness_lufs": {
+    "sustain": {
+     "velocities": [
+      20,
+      36,
+      50,
+      64,
+      78,
+      92,
+      96,
+      108,
+      127
+     ],
+     "registers": {
+      "F#4": [
+       -33.02,
+       -30.25,
+       -27.83,
+       -25.4,
+       -22.98,
+       -20.56,
+       -19.86,
+       -18.82,
+       -17.18
+      ],
+      "C#5": [
+       -33.02,
+       -30.25,
+       -27.83,
+       -25.4,
+       -22.98,
+       -20.55,
+       -19.86,
+       -18.82,
+       -17.17
+      ],
+      "G#5": [
+       -33.02,
+       -30.25,
+       -27.82,
+       -25.4,
+       -22.97,
+       -20.55,
+       -19.86,
+       -18.82,
+       -17.17
+      ]
+     },
+     "every_semitone_min": [
+      -33.3,
+      -30.53,
+      -28.1,
+      -25.68,
+      -23.25,
+      -20.83,
+      -20.14,
+      -19.1,
+      -17.45
+     ],
+     "every_semitone_median": [
+      -33.12,
+      -30.35,
+      -27.92,
+      -25.5,
+      -23.08,
+      -20.65,
+      -19.96,
+      -18.92,
+      -17.28
+     ],
+     "every_semitone_max": [
+      -32.99,
+      -30.23,
+      -27.8,
+      -25.38,
+      -22.96,
+      -20.54,
+      -19.84,
+      -18.8,
+      -17.15
+     ]
+    },
+    "staccato": {
+     "velocities": [
+      20,
+      36,
+      50,
+      64,
+      78,
+      92,
+      96,
+      108,
+      127
+     ],
+     "registers": {
+      "F#4": [
+       -38.39,
+       -35.61,
+       -33.18,
+       -30.76,
+       -28.33,
+       -25.9,
+       -25.2,
+       -24.16,
+       -22.51
+      ],
+      "C#5": [
+       -38.04,
+       -35.26,
+       -32.84,
+       -30.41,
+       -27.99,
+       -25.56,
+       -24.87,
+       -23.83,
+       -22.18
+      ],
+      "G#5": [
+       -38.25,
+       -35.48,
+       -33.06,
+       -30.63,
+       -28.21,
+       -25.78,
+       -25.09,
+       -24.05,
+       -22.4
+      ]
+     },
+     "every_semitone_min": [
+      -39.34,
+      -36.57,
+      -34.15,
+      -31.74,
+      -29.32,
+      -26.9,
+      -26.21,
+      -25.18,
+      -23.54
+     ],
+     "every_semitone_median": [
+      -38.74,
+      -35.96,
+      -33.53,
+      -31.1,
+      -28.67,
+      -26.23,
+      -25.54,
+      -24.49,
+      -22.84
+     ],
+     "every_semitone_max": [
+      -38.27,
+      -35.5,
+      -33.07,
+      -30.65,
+      -28.22,
+      -25.8,
+      -25.11,
+      -24.07,
+      -22.42
+     ]
+    }
+   },
+   "runs": {
+    "staccato 0.125 s p (velocity 45)": {
+     "note_to_note_spread_db_median_worst": [
+      1.29,
+      1.41
+     ],
+     "loudest_60ms_vs_held_db_median": 0.46,
+     "run_lufs_mmax_vs_held_db_median": -0.51,
+     "run_lufs_mmax_vs_held_db_min_max": [
+      -0.78,
+      -0.41
+     ]
+    },
+    "staccato 0.125 s f (velocity 105)": {
+     "note_to_note_spread_db_median_worst": [
+      1.21,
+      1.41
+     ],
+     "loudest_60ms_vs_held_db_median": 0.47,
+     "run_lufs_mmax_vs_held_db_median": -0.48,
+     "run_lufs_mmax_vs_held_db_min_max": [
+      -0.78,
+      -0.39
+     ]
+    },
+    "staccato 0.25 s p (velocity 45)": {
+     "note_to_note_spread_db_median_worst": [
+      1.25,
+      1.37
+     ],
+     "loudest_60ms_vs_held_db_median": 0.61,
+     "run_lufs_mmax_vs_held_db_median": -2.33,
+     "run_lufs_mmax_vs_held_db_min_max": [
+      -2.48,
+      -2.22
+     ]
+    },
+    "staccato 0.25 s f (velocity 105)": {
+     "note_to_note_spread_db_median_worst": [
+      1.2,
+      1.38
+     ],
+     "loudest_60ms_vs_held_db_median": 0.61,
+     "run_lufs_mmax_vs_held_db_median": -2.33,
+     "run_lufs_mmax_vs_held_db_min_max": [
+      -2.48,
+      -2.2
+     ]
+    },
+    "sustain 0.125 s p (velocity 45)": {
+     "note_to_note_spread_db_median_worst": [
+      0.93,
+      1.34
+     ],
+     "loudest_60ms_vs_held_db_median": -0.08,
+     "run_lufs_mmax_vs_held_db_median": -1.59,
+     "run_lufs_mmax_vs_held_db_min_max": [
+      -1.74,
+      -1.43
+     ]
+    },
+    "sustain 0.125 s f (velocity 105)": {
+     "note_to_note_spread_db_median_worst": [
+      0.93,
+      1.16
+     ],
+     "loudest_60ms_vs_held_db_median": -0.09,
+     "run_lufs_mmax_vs_held_db_median": -1.58,
+     "run_lufs_mmax_vs_held_db_min_max": [
+      -1.74,
+      -1.42
+     ]
+    },
+    "sustain 0.25 s p (velocity 45)": {
+     "note_to_note_spread_db_median_worst": [
+      0.56,
+      0.9
+     ],
+     "loudest_60ms_vs_held_db_median": 0.09,
+     "run_lufs_mmax_vs_held_db_median": -0.57,
+     "run_lufs_mmax_vs_held_db_min_max": [
+      -0.68,
+      -0.43
+     ]
+    },
+    "sustain 0.25 s f (velocity 105)": {
+     "note_to_note_spread_db_median_worst": [
+      0.57,
+      0.9
+     ],
+     "loudest_60ms_vs_held_db_median": 0.07,
+     "run_lufs_mmax_vs_held_db_median": -0.56,
+     "run_lufs_mmax_vs_held_db_min_max": [
+      -0.68,
+      -0.42
+     ]
+    }
+   },
+   "colour_velocity_30_to_120": {
+    "harmonic_centroid_ratio_min_median_max": [
+     1.001,
+     1.012,
+     1.192
+    ],
+    "harmonic_2_vs_fundamental_db_median": 1.32,
+    "harmonic_3_vs_fundamental_db_median": 2.08,
+    "level_db": 13.51
+   },
+   "colour_semitone_to_semitone": {
+    "harmonic_centroid_over_f0_min_median_max": [
+     1.0,
+     1.02,
+     2.05
+    ],
+    "strongest_of_harmonics_2_to_4_vs_fundamental_db_min_median_max": [
+     -37.3,
+     -20.7,
+     -0.7
+    ],
+    "centroid_step_between_neighbours_median_largest": [
+     1.003,
+     1.877
+    ],
+    "largest_step_at": "F4->F#4"
+   },
+   "colour_inside_a_note": {
+    "centroid_first_quarter_second_vs_steady_semitones_median_worst": [
+     0.1,
+     4.67
+    ]
+   },
+   "stretch": {
+    "sustain": {
+     "C4": [
+      [
+       "TenSus_C3",
+       0
+      ]
+     ],
+     "C#4": [
+      [
+       "TenSus_C3",
+       1
+      ]
+     ],
+     "D4": [
+      [
+       "TenSus_D3",
+       0
+      ]
+     ],
+     "D#4": [
+      [
+       "TenSus_D3",
+       1
+      ]
+     ],
+     "E4": [
+      [
+       "TenSus_E3",
+       0
+      ]
+     ],
+     "F4": [
+      [
+       "TenSus_E3",
+       1
+      ]
+     ],
+     "F#4": [
+      [
+       "TenSus_F#3",
+       0
+      ]
+     ],
+     "G4": [
+      [
+       "TenSus_F#3",
+       1
+      ]
+     ],
+     "G#4": [
+      [
+       "TenSus_G#3",
+       0
+      ]
+     ],
+     "A4": [
+      [
+       "TenSus_G#3",
+       1
+      ]
+     ],
+     "A#4": [
+      [
+       "TenSus_A#3",
+       0
+      ]
+     ],
+     "B4": [
+      [
+       "TenSus_A#3",
+       1
+      ]
+     ],
+     "C5": [
+      [
+       "TenSus_A#3",
+       2
+      ]
+     ],
+     "C#5": [
+      [
+       "TenSus_D4",
+       -1
+      ]
+     ],
+     "D5": [
+      [
+       "TenSus_D4",
+       0
+      ]
+     ],
+     "D#5": [
+      [
+       "TenSus_D4",
+       1
+      ]
+     ],
+     "E5": [
+      [
+       "TenSus_E4",
+       0
+      ]
+     ],
+     "F5": [
+      [
+       "TenSus_E4",
+       1
+      ]
+     ],
+     "F#5": [
+      [
+       "TenSus_F#4",
+       0
+      ]
+     ],
+     "G5": [
+      [
+       "TenSus_F#4",
+       1
+      ]
+     ],
+     "G#5": [
+      [
+       "TenSus_G#4",
+       0
+      ]
+     ],
+     "A5": [
+      [
+       "TenSus_A4",
+       0
+      ]
+     ],
+     "A#5": [
+      [
+       "TenSus_A4",
+       1
+      ]
+     ],
+     "B5": [
+      [
+       "TenSus_C5",
+       -1
+      ]
+     ],
+     "C6": [
+      [
+       "TenSus_C5",
+       0
+      ]
+     ],
+     "C#6": [
+      [
+       "TenSus_C5",
+       1
+      ]
+     ],
+     "D6": [
+      [
+       "TenSus_C5",
+       2
+      ]
+     ]
+    },
+    "staccato": {
+     "C4": [
+      [
+       "TenStac_C3",
+       0
+      ],
+      [
+       "TenSus_C3",
+       0
+      ]
+     ],
+     "C#4": [
+      [
+       "TenStac_C3",
+       1
+      ],
+      [
+       "TenSus_C3",
+       1
+      ]
+     ],
+     "D4": [
+      [
+       "TenStac_D3",
+       0
+      ],
+      [
+       "TenSus_D3",
+       0
+      ]
+     ],
+     "D#4": [
+      [
+       "TenStac_D3",
+       1
+      ],
+      [
+       "TenSus_D3",
+       1
+      ]
+     ],
+     "E4": [
+      [
+       "TenStac_E3",
+       0
+      ],
+      [
+       "TenSus_E3",
+       0
+      ]
+     ],
+     "F4": [
+      [
+       "TenStac_E3",
+       1
+      ],
+      [
+       "TenSus_E3",
+       1
+      ]
+     ],
+     "F#4": [
+      [
+       "TenStac_F#3",
+       0
+      ],
+      [
+       "TenSus_F#3",
+       0
+      ]
+     ],
+     "G4": [
+      [
+       "TenStac_F#3",
+       1
+      ],
+      [
+       "TenSus_F#3",
+       1
+      ]
+     ],
+     "G#4": [
+      [
+       "TenStac_G#3",
+       0
+      ],
+      [
+       "TenSus_G#3",
+       0
+      ]
+     ],
+     "A4": [
+      [
+       "TenStac_G#3",
+       1
+      ],
+      [
+       "TenSus_G#3",
+       1
+      ]
+     ],
+     "A#4": [
+      [
+       "TenStac_A#3",
+       0
+      ],
+      [
+       "TenSus_A#3",
+       0
+      ]
+     ],
+     "B4": [
+      [
+       "TenStac_A#3",
+       1
+      ],
+      [
+       "TenSus_A#3",
+       1
+      ]
+     ],
+     "C5": [
+      [
+       "TenStac_C4",
+       0
+      ],
+      [
+       "TenSus_A#3",
+       2
+      ]
+     ],
+     "C#5": [
+      [
+       "TenStac_C4",
+       1
+      ],
+      [
+       "TenSus_D4",
+       -1
+      ]
+     ],
+     "D5": [
+      [
+       "TenStac_D4",
+       0
+      ],
+      [
+       "TenSus_D4",
+       0
+      ]
+     ],
+     "D#5": [
+      [
+       "TenStac_D4",
+       1
+      ],
+      [
+       "TenSus_D4",
+       1
+      ]
+     ],
+     "E5": [
+      [
+       "TenStac_E4",
+       0
+      ],
+      [
+       "TenSus_E4",
+       0
+      ]
+     ],
+     "F5": [
+      [
+       "TenStac_E4",
+       1
+      ],
+      [
+       "TenSus_E4",
+       1
+      ]
+     ],
+     "F#5": [
+      [
+       "TenStac_F#4",
+       0
+      ],
+      [
+       "TenSus_F#4",
+       0
+      ]
+     ],
+     "G5": [
+      [
+       "TenStac_F#4",
+       1
+      ],
+      [
+       "TenSus_F#4",
+       1
+      ]
+     ],
+     "G#5": [
+      [
+       "TenStac_G#4",
+       0
+      ],
+      [
+       "TenSus_G#4",
+       0
+      ]
+     ],
+     "A5": [
+      [
+       "TenStac_G#4",
+       1
+      ],
+      [
+       "TenSus_A4",
+       0
+      ]
+     ],
+     "A#5": [
+      [
+       "TenStac_B4",
+       -1
+      ],
+      [
+       "TenSus_A4",
+       1
+      ]
+     ],
+     "B5": [
+      [
+       "TenStac_B4",
+       0
+      ],
+      [
+       "TenSus_C5",
+       -1
+      ]
+     ],
+     "C6": [
+      [
+       "TenStac_B4",
+       1
+      ],
+      [
+       "TenSus_C5",
+       0
+      ]
+     ],
+     "C#6": [
+      [
+       "TenStac_B4",
+       2
+      ],
+      [
+       "TenSus_C5",
+       1
+      ]
+     ],
+     "D6": [
+      [
+       "TenSus_C5",
+       2
+      ]
+     ]
+    },
+    "tongued": {
+     "C4": [
+      [
+       "TenSus_C3",
+       0
+      ],
+      [
+       "TenStac_C3#graft",
+       0
+      ]
+     ],
+     "C#4": [
+      [
+       "TenSus_C3",
+       1
+      ],
+      [
+       "TenStac_C3#graft",
+       1
+      ]
+     ],
+     "D4": [
+      [
+       "TenSus_D3",
+       0
+      ],
+      [
+       "TenStac_D3#graft",
+       0
+      ]
+     ],
+     "D#4": [
+      [
+       "TenSus_D3",
+       1
+      ],
+      [
+       "TenStac_D3#graft",
+       1
+      ]
+     ],
+     "E4": [
+      [
+       "TenSus_E3",
+       0
+      ],
+      [
+       "TenStac_E3#graft",
+       0
+      ]
+     ],
+     "F4": [
+      [
+       "TenSus_E3",
+       1
+      ],
+      [
+       "TenStac_E3#graft",
+       1
+      ]
+     ],
+     "F#4": [
+      [
+       "TenSus_F#3",
+       0
+      ],
+      [
+       "TenStac_F#3#graft",
+       0
+      ]
+     ],
+     "G4": [
+      [
+       "TenSus_F#3",
+       1
+      ],
+      [
+       "TenStac_F#3#graft",
+       1
+      ]
+     ],
+     "G#4": [
+      [
+       "TenSus_G#3",
+       0
+      ],
+      [
+       "TenStac_G#3#graft",
+       0
+      ]
+     ],
+     "A4": [
+      [
+       "TenSus_G#3",
+       1
+      ],
+      [
+       "TenStac_G#3#graft",
+       1
+      ]
+     ],
+     "A#4": [
+      [
+       "TenSus_A#3",
+       0
+      ],
+      [
+       "TenStac_A#3#graft",
+       0
+      ]
+     ],
+     "B4": [
+      [
+       "TenSus_A#3",
+       1
+      ],
+      [
+       "TenStac_A#3#graft",
+       1
+      ]
+     ],
+     "C5": [
+      [
+       "TenSus_A#3",
+       2
+      ],
+      [
+       "TenStac_A#3#graft",
+       2
+      ]
+     ],
+     "C#5": [
+      [
+       "TenSus_D4",
+       -1
+      ],
+      [
+       "TenStac_D4#graft",
+       -1
+      ]
+     ],
+     "D5": [
+      [
+       "TenSus_D4",
+       0
+      ],
+      [
+       "TenStac_D4#graft",
+       0
+      ]
+     ],
+     "D#5": [
+      [
+       "TenSus_D4",
+       1
+      ],
+      [
+       "TenStac_D4#graft",
+       1
+      ]
+     ],
+     "E5": [
+      [
+       "TenSus_E4",
+       0
+      ],
+      [
+       "TenStac_E4#graft",
+       0
+      ]
+     ],
+     "F5": [
+      [
+       "TenSus_E4",
+       1
+      ],
+      [
+       "TenStac_E4#graft",
+       1
+      ]
+     ],
+     "F#5": [
+      [
+       "TenSus_F#4",
+       0
+      ],
+      [
+       "TenStac_F#4#graft",
+       0
+      ]
+     ],
+     "G5": [
+      [
+       "TenSus_F#4",
+       1
+      ],
+      [
+       "TenStac_F#4#graft",
+       1
+      ]
+     ],
+     "G#5": [
+      [
+       "TenSus_G#4",
+       0
+      ],
+      [
+       "TenStac_G#4#graft",
+       0
+      ]
+     ],
+     "A5": [
+      [
+       "TenSus_A4",
+       0
+      ],
+      [
+       "TenStac_G#4#graft",
+       0
+      ]
+     ],
+     "A#5": [
+      [
+       "TenSus_A4",
+       1
+      ],
+      [
+       "TenStac_G#4#graft",
+       1
+      ]
+     ],
+     "B5": [
+      [
+       "TenSus_C5",
+       -1
+      ],
+      [
+       "TenStac_B4#graft",
+       -1
+      ]
+     ],
+     "C6": [
+      [
+       "TenSus_C5",
+       0
+      ],
+      [
+       "TenStac_B4#graft",
+       0
+      ]
+     ],
+     "C#6": [
+      [
+       "TenSus_C5",
+       1
+      ],
+      [
+       "TenStac_B4#graft",
+       1
+      ]
+     ],
+     "D6": [
+      [
+       "TenSus_C5",
+       2
+      ],
+      [
+       "TenStac_B4#graft",
+       2
+      ]
+     ]
+    }
+   },
+   "moved_semitones": {
+    "sustain": {
+     "0": 12,
+     "1": 13,
+     "2": 2
+    },
+    "staccato": {
+     "0": 14,
+     "1": 12,
+     "2": 1
+    }
+   }
+  },
+  "recorder_bass": {
+   "range": [
+    53,
+    77
+   ],
+   "range_names": [
+    "F3",
+    "F5"
+   ],
+   "velocity_to_loudness_lufs": {
+    "sustain": {
+     "velocities": [
+      20,
+      36,
+      50,
+      64,
+      78,
+      92,
+      96,
+      108,
+      127
+     ],
+     "registers": {
+      "B3": [
+       -32.98,
+       -30.21,
+       -27.79,
+       -25.37,
+       -22.94,
+       -20.52,
+       -19.82,
+       -18.78,
+       -17.14
+      ],
+      "F4": [
+       -33.01,
+       -30.24,
+       -27.82,
+       -25.4,
+       -22.97,
+       -20.54,
+       -19.85,
+       -18.81,
+       -17.16
+      ],
+      "B4": [
+       -32.99,
+       -30.22,
+       -27.8,
+       -25.37,
+       -22.94,
+       -20.52,
+       -19.83,
+       -18.79,
+       -17.14
+      ]
+     },
+     "every_semitone_min": [
+      -33.28,
+      -30.51,
+      -28.08,
+      -25.66,
+      -23.23,
+      -20.81,
+      -20.11,
+      -19.07,
+      -17.43
+     ],
+     "every_semitone_median": [
+      -33.11,
+      -30.34,
+      -27.92,
+      -25.5,
+      -23.07,
+      -20.65,
+      -19.95,
+      -18.91,
+      -17.26
+     ],
+     "every_semitone_max": [
+      -32.91,
+      -30.15,
+      -27.75,
+      -25.35,
+      -22.95,
+      -20.54,
+      -19.85,
+      -18.81,
+      -17.16
+     ]
+    },
+    "staccato": {
+     "velocities": [
+      20,
+      36,
+      50,
+      64,
+      78,
+      92,
+      96,
+      108,
+      127
+     ],
+     "registers": {
+      "B3": [
+       -38.49,
+       -35.72,
+       -33.29,
+       -30.87,
+       -28.45,
+       -26.02,
+       -25.33,
+       -24.29,
+       -22.65
+      ],
+      "F4": [
+       -38.74,
+       -35.97,
+       -33.54,
+       -31.12,
+       -28.69,
+       -26.26,
+       -25.57,
+       -24.53,
+       -22.88
+      ],
+      "B4": [
+       -38.55,
+       -35.78,
+       -33.35,
+       -30.92,
+       -28.5,
+       -26.07,
+       -25.38,
+       -24.34,
+       -22.7
+      ]
+     },
+     "every_semitone_min": [
+      -39.13,
+      -36.36,
+      -33.92,
+      -31.49,
+      -29.05,
+      -26.61,
+      -25.91,
+      -24.87,
+      -23.21
+     ],
+     "every_semitone_median": [
+      -38.73,
+      -35.96,
+      -33.53,
+      -31.11,
+      -28.68,
+      -26.26,
+      -25.56,
+      -24.52,
+      -22.88
+     ],
+     "every_semitone_max": [
+      -37.9,
+      -35.13,
+      -32.72,
+      -30.29,
+      -27.84,
+      -25.39,
+      -24.68,
+      -23.63,
+      -21.97
+     ]
+    }
+   },
+   "runs": {
+    "staccato 0.125 s p (velocity 45)": {
+     "note_to_note_spread_db_median_worst": [
+      1.44,
+      1.69
+     ],
+     "loudest_60ms_vs_held_db_median": 0.55,
+     "run_lufs_mmax_vs_held_db_median": -0.43,
+     "run_lufs_mmax_vs_held_db_min_max": [
+      -0.61,
+      -0.2
+     ]
+    },
+    "staccato 0.125 s f (velocity 105)": {
+     "note_to_note_spread_db_median_worst": [
+      1.48,
+      1.69
+     ],
+     "loudest_60ms_vs_held_db_median": 0.56,
+     "run_lufs_mmax_vs_held_db_median": -0.41,
+     "run_lufs_mmax_vs_held_db_min_max": [
+      -0.59,
+      -0.17
+     ]
+    },
+    "staccato 0.25 s p (velocity 45)": {
+     "note_to_note_spread_db_median_worst": [
+      1.18,
+      1.65
+     ],
+     "loudest_60ms_vs_held_db_median": 0.64,
+     "run_lufs_mmax_vs_held_db_median": -2.34,
+     "run_lufs_mmax_vs_held_db_min_max": [
+      -2.51,
+      -2.27
+     ]
+    },
+    "staccato 0.25 s f (velocity 105)": {
+     "note_to_note_spread_db_median_worst": [
+      1.22,
+      1.65
+     ],
+     "loudest_60ms_vs_held_db_median": 0.64,
+     "run_lufs_mmax_vs_held_db_median": -2.31,
+     "run_lufs_mmax_vs_held_db_min_max": [
+      -2.48,
+      -2.21
+     ]
+    },
+    "sustain 0.125 s p (velocity 45)": {
+     "note_to_note_spread_db_median_worst": [
+      1.05,
+      1.25
+     ],
+     "loudest_60ms_vs_held_db_median": -0.07,
+     "run_lufs_mmax_vs_held_db_median": -1.55,
+     "run_lufs_mmax_vs_held_db_min_max": [
+      -1.6,
+      -1.37
+     ]
+    },
+    "sustain 0.125 s f (velocity 105)": {
+     "note_to_note_spread_db_median_worst": [
+      0.97,
+      1.12
+     ],
+     "loudest_60ms_vs_held_db_median": -0.04,
+     "run_lufs_mmax_vs_held_db_median": -1.49,
+     "run_lufs_mmax_vs_held_db_min_max": [
+      -1.56,
+      -1.34
+     ]
+    },
+    "sustain 0.25 s p (velocity 45)": {
+     "note_to_note_spread_db_median_worst": [
+      0.57,
+      0.68
+     ],
+     "loudest_60ms_vs_held_db_median": 0.14,
+     "run_lufs_mmax_vs_held_db_median": -0.5,
+     "run_lufs_mmax_vs_held_db_min_max": [
+      -0.68,
+      -0.41
+     ]
+    },
+    "sustain 0.25 s f (velocity 105)": {
+     "note_to_note_spread_db_median_worst": [
+      0.62,
+      0.7
+     ],
+     "loudest_60ms_vs_held_db_median": 0.15,
+     "run_lufs_mmax_vs_held_db_median": -0.48,
+     "run_lufs_mmax_vs_held_db_min_max": [
+      -0.62,
+      -0.41
+     ]
+    }
+   },
+   "colour_velocity_30_to_120": {
+    "harmonic_centroid_ratio_min_median_max": [
+     1.0,
+     1.038,
+     1.079
+    ],
+    "harmonic_2_vs_fundamental_db_median": 1.28,
+    "harmonic_3_vs_fundamental_db_median": 2.09,
+    "level_db": 13.51
+   },
+   "colour_semitone_to_semitone": {
+    "harmonic_centroid_over_f0_min_median_max": [
+     1.0,
+     1.09,
+     2.94
+    ],
+    "strongest_of_harmonics_2_to_4_vs_fundamental_db_min_median_max": [
+     -36.7,
+     -16.5,
+     10.3
+    ],
+    "centroid_step_between_neighbours_median_largest": [
+     1.005,
+     2.334
+    ],
+    "largest_step_at": "G#3->A3"
+   },
+   "colour_inside_a_note": {
+    "centroid_first_quarter_second_vs_steady_semitones_median_worst": [
+     0.16,
+     3.48
+    ]
+   },
+   "stretch": {
+    "sustain": {
+     "F3": [
+      [
+       "BassSus_F#2",
+       -1
+      ]
+     ],
+     "F#3": [
+      [
+       "BassSus_F#2",
+       0
+      ]
+     ],
+     "G3": [
+      [
+       "BassSus_F#2",
+       1
+      ]
+     ],
+     "G#3": [
+      [
+       "BassSus_F#2",
+       2
+      ]
+     ],
+     "A3": [
+      [
+       "BassSus_A#2",
+       -1
+      ]
+     ],
+     "A#3": [
+      [
+       "BassSus_A#2",
+       0
+      ]
+     ],
+     "B3": [
+      [
+       "BassSus_A#2",
+       1
+      ]
+     ],
+     "C4": [
+      [
+       "BassSus_C3",
+       0
+      ]
+     ],
+     "C#4": [
+      [
+       "BassSus_C3",
+       1
+      ]
+     ],
+     "D4": [
+      [
+       "BassSus_D3",
+       0
+      ]
+     ],
+     "D#4": [
+      [
+       "BassSus_D3",
+       1
+      ]
+     ],
+     "E4": [
+      [
+       "BassSus_E3",
+       0
+      ]
+     ],
+     "F4": [
+      [
+       "BassSus_E3",
+       1
+      ]
+     ],
+     "F#4": [
+      [
+       "BassSus_F#3",
+       0
+      ]
+     ],
+     "G4": [
+      [
+       "BassSus_F#3",
+       1
+      ]
+     ],
+     "G#4": [
+      [
+       "BassSus_G#3",
+       0
+      ]
+     ],
+     "A4": [
+      [
+       "BassSus_G#3",
+       1
+      ]
+     ],
+     "A#4": [
+      [
+       "BassSus_A#3",
+       0
+      ]
+     ],
+     "B4": [
+      [
+       "BassSus_A#3",
+       1
+      ]
+     ],
+     "C5": [
+      [
+       "BassSus_C4",
+       0
+      ]
+     ],
+     "C#5": [
+      [
+       "BassSus_C4",
+       1
+      ]
+     ],
+     "D5": [
+      [
+       "BassSus_D4",
+       0
+      ]
+     ],
+     "D#5": [
+      [
+       "BassSus_D4",
+       1
+      ]
+     ],
+     "E5": [
+      [
+       "BassSus_E4",
+       0
+      ]
+     ],
+     "F5": [
+      [
+       "BassSus_E4",
+       1
+      ]
+     ]
+    },
+    "staccato": {
+     "F3": [
+      [
+       "BassStac_G2",
+       -2
+      ],
+      [
+       "BassSus_F#2",
+       -1
+      ]
+     ],
+     "F#3": [
+      [
+       "BassStac_G2",
+       -1
+      ],
+      [
+       "BassSus_F#2",
+       0
+      ]
+     ],
+     "G3": [
+      [
+       "BassStac_G2",
+       0
+      ],
+      [
+       "BassSus_F#2",
+       1
+      ]
+     ],
+     "G#3": [
+      [
+       "BassStac_G2",
+       1
+      ],
+      [
+       "BassSus_F#2",
+       2
+      ]
+     ],
+     "A3": [
+      [
+       "BassStac_A#2",
+       -1
+      ],
+      [
+       "BassSus_A#2",
+       -1
+      ]
+     ],
+     "A#3": [
+      [
+       "BassStac_A#2",
+       0
+      ],
+      [
+       "BassSus_A#2",
+       0
+      ]
+     ],
+     "B3": [
+      [
+       "BassStac_A#2",
+       1
+      ],
+      [
+       "BassSus_A#2",
+       1
+      ]
+     ],
+     "C4": [
+      [
+       "BassStac_C3",
+       0
+      ],
+      [
+       "BassSus_C3",
+       0
+      ]
+     ],
+     "C#4": [
+      [
+       "BassStac_C3",
+       1
+      ],
+      [
+       "BassSus_C3",
+       1
+      ]
+     ],
+     "D4": [
+      [
+       "BassStac_D3",
+       0
+      ],
+      [
+       "BassSus_D3",
+       0
+      ]
+     ],
+     "D#4": [
+      [
+       "BassStac_D3",
+       1
+      ],
+      [
+       "BassSus_D3",
+       1
+      ]
+     ],
+     "E4": [
+      [
+       "BassStac_E3",
+       0
+      ],
+      [
+       "BassSus_E3",
+       0
+      ]
+     ],
+     "F4": [
+      [
+       "BassStac_F3",
+       0
+      ],
+      [
+       "BassSus_E3",
+       1
+      ]
+     ],
+     "F#4": [
+      [
+       "BassStac_F3",
+       1
+      ],
+      [
+       "BassSus_F#3",
+       0
+      ]
+     ],
+     "G4": [
+      [
+       "BassStac_G3",
+       0
+      ],
+      [
+       "BassSus_F#3",
+       1
+      ]
+     ],
+     "G#4": [
+      [
+       "BassStac_G3",
+       1
+      ],
+      [
+       "BassSus_G#3",
+       0
+      ]
+     ],
+     "A4": [
+      [
+       "BassStac_A3",
+       0
+      ],
+      [
+       "BassSus_G#3",
+       1
+      ]
+     ],
+     "A#4": [
+      [
+       "BassStac_A3",
+       1
+      ],
+      [
+       "BassSus_A#3",
+       0
+      ]
+     ],
+     "B4": [
+      [
+       "BassStac_B3",
+       0
+      ],
+      [
+       "BassSus_A#3",
+       1
+      ]
+     ],
+     "C5": [
+      [
+       "BassStac_C4",
+       0
+      ],
+      [
+       "BassSus_C4",
+       0
+      ]
+     ],
+     "C#5": [
+      [
+       "BassStac_C4",
+       1
+      ],
+      [
+       "BassSus_C4",
+       1
+      ]
+     ],
+     "D5": [
+      [
+       "BassStac_D4",
+       0
+      ],
+      [
+       "BassSus_D4",
+       0
+      ]
+     ],
+     "D#5": [
+      [
+       "BassStac_D4",
+       1
+      ],
+      [
+       "BassSus_D4",
+       1
+      ]
+     ],
+     "E5": [
+      [
+       "BassStac_E4",
+       0
+      ],
+      [
+       "BassSus_E4",
+       0
+      ]
+     ],
+     "F5": [
+      [
+       "BassStac_F4",
+       0
+      ],
+      [
+       "BassSus_E4",
+       1
+      ]
+     ]
+    },
+    "tongued": {
+     "F3": [
+      [
+       "BassSus_F#2",
+       -1
+      ],
+      [
+       "BassStac_G2#graft",
+       -1
+      ]
+     ],
+     "F#3": [
+      [
+       "BassSus_F#2",
+       0
+      ],
+      [
+       "BassStac_G2#graft",
+       0
+      ]
+     ],
+     "G3": [
+      [
+       "BassSus_F#2",
+       1
+      ],
+      [
+       "BassStac_G2#graft",
+       1
+      ]
+     ],
+     "G#3": [
+      [
+       "BassSus_F#2",
+       2
+      ],
+      [
+       "BassStac_G2#graft",
+       2
+      ]
+     ],
+     "A3": [
+      [
+       "BassSus_A#2",
+       -1
+      ],
+      [
+       "BassStac_A#2#graft",
+       -1
+      ]
+     ],
+     "A#3": [
+      [
+       "BassSus_A#2",
+       0
+      ],
+      [
+       "BassStac_A#2#graft",
+       0
+      ]
+     ],
+     "B3": [
+      [
+       "BassSus_A#2",
+       1
+      ],
+      [
+       "BassStac_A#2#graft",
+       1
+      ]
+     ],
+     "C4": [
+      [
+       "BassSus_C3",
+       0
+      ],
+      [
+       "BassStac_C3#graft",
+       0
+      ]
+     ],
+     "C#4": [
+      [
+       "BassSus_C3",
+       1
+      ],
+      [
+       "BassStac_C3#graft",
+       1
+      ]
+     ],
+     "D4": [
+      [
+       "BassSus_D3",
+       0
+      ],
+      [
+       "BassStac_D3#graft",
+       0
+      ]
+     ],
+     "D#4": [
+      [
+       "BassSus_D3",
+       1
+      ],
+      [
+       "BassStac_D3#graft",
+       1
+      ]
+     ],
+     "E4": [
+      [
+       "BassSus_E3",
+       0
+      ],
+      [
+       "BassStac_E3#graft",
+       0
+      ]
+     ],
+     "F4": [
+      [
+       "BassSus_E3",
+       1
+      ],
+      [
+       "BassStac_E3#graft",
+       1
+      ]
+     ],
+     "F#4": [
+      [
+       "BassSus_F#3",
+       0
+      ],
+      [
+       "BassStac_F3#graft",
+       0
+      ]
+     ],
+     "G4": [
+      [
+       "BassSus_F#3",
+       1
+      ],
+      [
+       "BassStac_F3#graft",
+       1
+      ]
+     ],
+     "G#4": [
+      [
+       "BassSus_G#3",
+       0
+      ],
+      [
+       "BassStac_G3#graft",
+       0
+      ]
+     ],
+     "A4": [
+      [
+       "BassSus_G#3",
+       1
+      ],
+      [
+       "BassStac_G3#graft",
+       1
+      ]
+     ],
+     "A#4": [
+      [
+       "BassSus_A#3",
+       0
+      ],
+      [
+       "BassStac_A3#graft",
+       0
+      ]
+     ],
+     "B4": [
+      [
+       "BassSus_A#3",
+       1
+      ],
+      [
+       "BassStac_A3#graft",
+       1
+      ]
+     ],
+     "C5": [
+      [
+       "BassSus_C4",
+       0
+      ],
+      [
+       "BassStac_C4#graft",
+       0
+      ]
+     ],
+     "C#5": [
+      [
+       "BassSus_C4",
+       1
+      ],
+      [
+       "BassStac_C4#graft",
+       1
+      ]
+     ],
+     "D5": [
+      [
+       "BassSus_D4",
+       0
+      ],
+      [
+       "BassStac_D4#graft",
+       0
+      ]
+     ],
+     "D#5": [
+      [
+       "BassSus_D4",
+       1
+      ],
+      [
+       "BassStac_D4#graft",
+       1
+      ]
+     ],
+     "E5": [
+      [
+       "BassSus_E4",
+       0
+      ],
+      [
+       "BassStac_E4#graft",
+       0
+      ]
+     ],
+     "F5": [
+      [
+       "BassSus_E4",
+       1
+      ],
+      [
+       "BassStac_E4#graft",
+       1
+      ]
+     ]
+    }
+   },
+   "moved_semitones": {
+    "sustain": {
+     "0": 11,
+     "1": 13,
+     "2": 1
+    },
+    "staccato": {
+     "0": 17,
+     "1": 8,
+     "2": 0
+    }
+   }
+  }
+ },
+ "iterations": {
+  "v1 recordings as they are": {
+   "options": {
+    "pitch_fix": false,
+    "level_fix": false,
+    "window": false,
+    "stac_body": 99.0,
+    "align": false,
+    "graft": false,
+    "att_fix": false
+   },
+   "per_instrument": {
+    "recorder_soprano": {
+     "held: worst mean pitch (cents)": 10.65,
+     "held: wander inside a 2 s note, sd (cents), median / worst": [
+      2.59,
+      3.59
+     ],
+     "held: mean pitch of the first 20-100 ms, worst (cents)": 12.7,
+     "held: pitch range inside an 8 s note (cents), median / worst": [
+      17.2,
+      27.1
+     ],
+     "held: velocity 96 at every semitone, LUFS M-max, min .. max": [
+      -20.6,
+      -11.11
+     ],
+     "held: loudness swing inside an 8 s note (dB), median / worst": [
+      4.47,
+      9.12
+     ],
+     "held: level at the end of a 0.4 / 1 / 3 / 8 s note, largest difference (dB), median / worst": [
+      3.32,
+      12.99
+     ],
+     "staccato: worst pitch (cents)": 11.21,
+     "staccato: eight repeats, spread of each note's LUFS M-max (dB), median / worst": [
+      0.68,
+      1.92
+     ],
+     "staccato: loudest 100 ms against the held tone (dB), min .. max": [
+      -0.78,
+      4.79
+     ],
+     "tongued repeats: neighbours that are one take replayed, of 175": 46,
+     "tongued repeats: semitones with a single start, of 25": 25,
+     "tongued repeats: spread of the first 120 ms (dB), median / worst": [
+      0.24,
+      0.32
+     ],
+     "slurs: level dip at the join (dB), median / worst": [
+      1.71,
+      7.94
+     ]
+    },
+    "recorder_alto": {
+     "held: worst mean pitch (cents)": 6.87,
+     "held: wander inside a 2 s note, sd (cents), median / worst": [
+      2.44,
+      4.49
+     ],
+     "held: mean pitch of the first 20-100 ms, worst (cents)": 10.3,
+     "held: pitch range inside an 8 s note (cents), median / worst": [
+      17.0,
+      33.2
+     ],
+     "held: velocity 96 at every semitone, LUFS M-max, min .. max": [
+      -21.45,
+      -18.1
+     ],
+     "held: loudness swing inside an 8 s note (dB), median / worst": [
+      2.17,
+      8.74
+     ],
+     "held: level at the end of a 0.4 / 1 / 3 / 8 s note, largest difference (dB), median / worst": [
+      1.45,
+      4.63
+     ],
+     "staccato: worst pitch (cents)": 11.04,
+     "staccato: eight repeats, spread of each note's LUFS M-max (dB), median / worst": [
+      1.57,
+      2.79
+     ],
+     "staccato: loudest 100 ms against the held tone (dB), min .. max": [
+      -1.04,
+      4.59
+     ],
+     "tongued repeats: neighbours that are one take replayed, of 182": 59,
+     "tongued repeats: semitones with a single start, of 26": 26,
+     "tongued repeats: spread of the first 120 ms (dB), median / worst": [
+      0.26,
+      0.3
+     ],
+     "slurs: level dip at the join (dB), median / worst": [
+      2.79,
+      11.78
+     ]
+    },
+    "recorder_tenor": {
+     "held: worst mean pitch (cents)": 5.81,
+     "held: wander inside a 2 s note, sd (cents), median / worst": [
+      2.47,
+      4.31
+     ],
+     "held: mean pitch of the first 20-100 ms, worst (cents)": 18.3,
+     "held: pitch range inside an 8 s note (cents), median / worst": [
+      20.4,
+      34.5
+     ],
+     "held: velocity 96 at every semitone, LUFS M-max, min .. max": [
+      -20.68,
+      -18.37
+     ],
+     "held: loudness swing inside an 8 s note (dB), median / worst": [
+      2.5,
+      8.18
+     ],
+     "held: level at the end of a 0.4 / 1 / 3 / 8 s note, largest difference (dB), median / worst": [
+      1.73,
+      6.21
+     ],
+     "staccato: worst pitch (cents)": 15.9,
+     "staccato: eight repeats, spread of each note's LUFS M-max (dB), median / worst": [
+      0.48,
+      1.36
+     ],
+     "staccato: loudest 100 ms against the held tone (dB), min .. max": [
+      -1.23,
+      2.87
+     ],
+     "tongued repeats: neighbours that are one take replayed, of 189": 75,
+     "tongued repeats: semitones with a single start, of 27": 27,
+     "tongued repeats: spread of the first 120 ms (dB), median / worst": [
+      0.26,
+      0.3
+     ],
+     "slurs: level dip at the join (dB), median / worst": [
+      1.77,
+      11.37
+     ]
+    },
+    "recorder_bass": {
+     "held: worst mean pitch (cents)": 4.58,
+     "held: wander inside a 2 s note, sd (cents), median / worst": [
+      2.53,
+      6.01
+     ],
+     "held: mean pitch of the first 20-100 ms, worst (cents)": 12.0,
+     "held: pitch range inside an 8 s note (cents), median / worst": [
+      14.7,
+      44.3
+     ],
+     "held: velocity 96 at every semitone, LUFS M-max, min .. max": [
+      -20.21,
+      -16.68
+     ],
+     "held: loudness swing inside an 8 s note (dB), median / worst": [
+      1.99,
+      7.1
+     ],
+     "held: level at the end of a 0.4 / 1 / 3 / 8 s note, largest difference (dB), median / worst": [
+      1.01,
+      6.34
+     ],
+     "staccato: worst pitch (cents)": 10.08,
+     "staccato: eight repeats, spread of each note's LUFS M-max (dB), median / worst": [
+      0.57,
+      1.88
+     ],
+     "staccato: loudest 100 ms against the held tone (dB), min .. max": [
+      -2.16,
+      1.63
+     ],
+     "tongued repeats: neighbours that are one take replayed, of 175": 91,
+     "tongued repeats: semitones with a single start, of 25": 25,
+     "tongued repeats: spread of the first 120 ms (dB), median / worst": [
+      0.25,
+      0.31
+     ],
+     "slurs: level dip at the join (dB), median / worst": [
+      2.19,
+      13.83
+     ]
+    }
+   },
+   "all_four": {
+    "held: worst mean pitch (cents)": 10.65,
+    "held: wander inside a 2 s note, sd (cents), median / worst": [
+     2.5,
+     6.01
+    ],
+    "held: mean pitch of the first 20-100 ms, worst (cents)": 18.3,
+    "held: pitch range inside an 8 s note (cents), median / worst": [
+     17.1,
+     44.3
+    ],
+    "held: velocity 96 at every semitone, LUFS M-max, min .. max": [
+     -21.45,
+     -11.11
+    ],
+    "held: loudness swing inside an 8 s note (dB), median / worst": [
+     2.33,
+     9.12
+    ],
+    "held: level at the end of a 0.4 / 1 / 3 / 8 s note, largest difference (dB), median / worst": [
+     1.59,
+     12.99
+    ],
+    "staccato: worst pitch (cents)": 15.9,
+    "staccato: eight repeats, spread of each note's LUFS M-max (dB), median / worst": [
+     0.62,
+     2.79
+    ],
+    "staccato: loudest 100 ms against the held tone (dB), min .. max": [
+     -2.16,
+     4.79
+    ],
+    "tongued repeats: neighbours that are one take replayed": 271,
+    "tongued repeats: semitones with a single start": 103,
+    "tongued repeats: spread of the first 120 ms (dB), median / worst": [
+     0.26,
+     0.32
+    ],
+    "slurs: level dip at the join (dB), median / worst": [
+     1.98,
+     13.83
+    ]
+   }
+  },
+  "v2 pitch held": {
+   "options": {
+    "pitch_fix": true,
+    "level_fix": false,
+    "window": false,
+    "stac_body": 99.0,
+    "align": false,
+    "graft": false,
+    "att_fix": false
+   },
+   "per_instrument": {
+    "recorder_soprano": {
+     "held: worst mean pitch (cents)": 0.73,
+     "held: wander inside a 2 s note, sd (cents), median / worst": [
+      0.23,
+      0.34
+     ],
+     "held: mean pitch of the first 20-100 ms, worst (cents)": 3.2,
+     "held: pitch range inside an 8 s note (cents), median / worst": [
+      1.7,
+      3.8
+     ],
+     "held: velocity 96 at every semitone, LUFS M-max, min .. max": [
+      -20.61,
+      -11.13
+     ],
+     "held: loudness swing inside an 8 s note (dB), median / worst": [
+      4.48,
+      9.13
+     ],
+     "held: level at the end of a 0.4 / 1 / 3 / 8 s note, largest difference (dB), median / worst": [
+      3.31,
+      12.97
+     ],
+     "staccato: worst pitch (cents)": 3.1,
+     "staccato: eight repeats, spread of each note's LUFS M-max (dB), median / worst": [
+      0.67,
+      1.92
+     ],
+     "staccato: loudest 100 ms against the held tone (dB), min .. max": [
+      -0.78,
+      4.76
+     ],
+     "tongued repeats: neighbours that are one take replayed, of 175": 38,
+     "tongued repeats: semitones with a single start, of 25": 25,
+     "tongued repeats: spread of the first 120 ms (dB), median / worst": [
+      0.25,
+      0.36
+     ],
+     "slurs: level dip at the join (dB), median / worst": [
+      1.27,
+      7.48
+     ]
+    },
+    "recorder_alto": {
+     "held: worst mean pitch (cents)": 0.75,
+     "held: wander inside a 2 s note, sd (cents), median / worst": [
+      0.2,
+      0.81
+     ],
+     "held: mean pitch of the first 20-100 ms, worst (cents)": 1.7,
+     "held: pitch range inside an 8 s note (cents), median / worst": [
+      1.5,
+      4.8
+     ],
+     "held: velocity 96 at every semitone, LUFS M-max, min .. max": [
+      -21.46,
+      -18.1
+     ],
+     "held: loudness swing inside an 8 s note (dB), median / worst": [
+      2.07,
+      8.73
+     ],
+     "held: level at the end of a 0.4 / 1 / 3 / 8 s note, largest difference (dB), median / worst": [
+      1.43,
+      4.61
+     ],
+     "staccato: worst pitch (cents)": 2.35,
+     "staccato: eight repeats, spread of each note's LUFS M-max (dB), median / worst": [
+      1.57,
+      2.8
+     ],
+     "staccato: loudest 100 ms against the held tone (dB), min .. max": [
+      -1.03,
+      4.6
+     ],
+     "tongued repeats: neighbours that are one take replayed, of 182": 57,
+     "tongued repeats: semitones with a single start, of 26": 26,
+     "tongued repeats: spread of the first 120 ms (dB), median / worst": [
+      0.25,
+      0.3
+     ],
+     "slurs: level dip at the join (dB), median / worst": [
+      2.69,
+      11.52
+     ]
+    },
+    "recorder_tenor": {
+     "held: worst mean pitch (cents)": 0.87,
+     "held: wander inside a 2 s note, sd (cents), median / worst": [
+      0.21,
+      0.84
+     ],
+     "held: mean pitch of the first 20-100 ms, worst (cents)": 2.4,
+     "held: pitch range inside an 8 s note (cents), median / worst": [
+      1.5,
+      12.5
+     ],
+     "held: velocity 96 at every semitone, LUFS M-max, min .. max": [
+      -20.68,
+      -18.36
+     ],
+     "held: loudness swing inside an 8 s note (dB), median / worst": [
+      2.49,
+      8.19
+     ],
+     "held: level at the end of a 0.4 / 1 / 3 / 8 s note, largest difference (dB), median / worst": [
+      1.74,
+      6.22
+     ],
+     "staccato: worst pitch (cents)": 2.83,
+     "staccato: eight repeats, spread of each note's LUFS M-max (dB), median / worst": [
+      0.49,
+      1.36
+     ],
+     "staccato: loudest 100 ms against the held tone (dB), min .. max": [
+      -1.22,
+      2.86
+     ],
+     "tongued repeats: neighbours that are one take replayed, of 189": 69,
+     "tongued repeats: semitones with a single start, of 27": 27,
+     "tongued repeats: spread of the first 120 ms (dB), median / worst": [
+      0.25,
+      0.3
+     ],
+     "slurs: level dip at the join (dB), median / worst": [
+      1.71,
+      10.31
+     ]
+    },
+    "recorder_bass": {
+     "held: worst mean pitch (cents)": 0.77,
+     "held: wander inside a 2 s note, sd (cents), median / worst": [
+      0.35,
+      0.64
+     ],
+     "held: mean pitch of the first 20-100 ms, worst (cents)": 2.4,
+     "held: pitch range inside an 8 s note (cents), median / worst": [
+      2.2,
+      6.6
+     ],
+     "held: velocity 96 at every semitone, LUFS M-max, min .. max": [
+      -20.21,
+      -16.69
+     ],
+     "held: loudness swing inside an 8 s note (dB), median / worst": [
+      1.99,
+      7.09
+     ],
+     "held: level at the end of a 0.4 / 1 / 3 / 8 s note, largest difference (dB), median / worst": [
+      1.01,
+      6.32
+     ],
+     "staccato: worst pitch (cents)": 2.46,
+     "staccato: eight repeats, spread of each note's LUFS M-max (dB), median / worst": [
+      0.57,
+      1.85
+     ],
+     "staccato: loudest 100 ms against the held tone (dB), min .. max": [
+      -2.15,
+      1.62
+     ],
+     "tongued repeats: neighbours that are one take replayed, of 175": 87,
+     "tongued repeats: semitones with a single start, of 25": 25,
+     "tongued repeats: spread of the first 120 ms (dB), median / worst": [
+      0.26,
+      0.3
+     ],
+     "slurs: level dip at the join (dB), median / worst": [
+      1.75,
+      13.78
+     ]
+    }
+   },
+   "all_four": {
+    "held: worst mean pitch (cents)": 0.87,
+    "held: wander inside a 2 s note, sd (cents), median / worst": [
+     0.22,
+     0.84
+    ],
+    "held: mean pitch of the first 20-100 ms, worst (cents)": 3.2,
+    "held: pitch range inside an 8 s note (cents), median / worst": [
+     1.6,
+     12.5
+    ],
+    "held: velocity 96 at every semitone, LUFS M-max, min .. max": [
+     -21.46,
+     -11.13
+    ],
+    "held: loudness swing inside an 8 s note (dB), median / worst": [
+     2.28,
+     9.13
+    ],
+    "held: level at the end of a 0.4 / 1 / 3 / 8 s note, largest difference (dB), median / worst": [
+     1.58,
+     12.97
+    ],
+    "staccato: worst pitch (cents)": 3.1,
+    "staccato: eight repeats, spread of each note's LUFS M-max (dB), median / worst": [
+     0.62,
+     2.8
+    ],
+    "staccato: loudest 100 ms against the held tone (dB), min .. max": [
+     -2.15,
+     4.76
+    ],
+    "tongued repeats: neighbours that are one take replayed": 251,
+    "tongued repeats: semitones with a single start": 103,
+    "tongued repeats: spread of the first 120 ms (dB), median / worst": [
+     0.25,
+     0.36
+    ],
+    "slurs: level dip at the join (dB), median / worst": [
+     1.73,
+     13.78
+    ]
+   }
+  },
+  "v3 level held, steady window": {
+   "options": {
+    "pitch_fix": true,
+    "level_fix": true,
+    "window": true,
+    "stac_body": 99.0,
+    "align": false,
+    "graft": false,
+    "att_fix": false
+   },
+   "per_instrument": {
+    "recorder_soprano": {
+     "held: worst mean pitch (cents)": 0.75,
+     "held: wander inside a 2 s note, sd (cents), median / worst": [
+      0.22,
+      0.35
+     ],
+     "held: mean pitch of the first 20-100 ms, worst (cents)": 3.2,
+     "held: pitch range inside an 8 s note (cents), median / worst": [
+      1.4,
+      2.1
+     ],
+     "held: velocity 96 at every semitone, LUFS M-max, min .. max": [
+      -20.14,
+      -19.85
+     ],
+     "held: loudness swing inside an 8 s note (dB), median / worst": [
+      0.02,
+      0.06
+     ],
+     "held: level at the end of a 0.4 / 1 / 3 / 8 s note, largest difference (dB), median / worst": [
+      0.02,
+      0.82
+     ],
+     "staccato: worst pitch (cents)": 2.75,
+     "staccato: eight repeats, spread of each note's LUFS M-max (dB), median / worst": [
+      0.65,
+      1.57
+     ],
+     "staccato: loudest 100 ms against the held tone (dB), min .. max": [
+      -0.43,
+      0.32
+     ],
+     "tongued repeats: neighbours that are one take replayed, of 175": 40,
+     "tongued repeats: semitones with a single start, of 25": 25,
+     "tongued repeats: spread of the first 120 ms (dB), median / worst": [
+      0.24,
+      0.31
+     ],
+     "slurs: level dip at the join (dB), median / worst": [
+      2.33,
+      8.33
+     ]
+    },
+    "recorder_alto": {
+     "held: worst mean pitch (cents)": 0.74,
+     "held: wander inside a 2 s note, sd (cents), median / worst": [
+      0.18,
+      0.75
+     ],
+     "held: mean pitch of the first 20-100 ms, worst (cents)": 1.8,
+     "held: pitch range inside an 8 s note (cents), median / worst": [
+      1.1,
+      4.7
+     ],
+     "held: velocity 96 at every semitone, LUFS M-max, min .. max": [
+      -20.14,
+      -19.85
+     ],
+     "held: loudness swing inside an 8 s note (dB), median / worst": [
+      0.02,
+      0.04
+     ],
+     "held: level at the end of a 0.4 / 1 / 3 / 8 s note, largest difference (dB), median / worst": [
+      0.01,
+      0.06
+     ],
+     "staccato: worst pitch (cents)": 2.29,
+     "staccato: eight repeats, spread of each note's LUFS M-max (dB), median / worst": [
+      1.54,
+      2.41
+     ],
+     "staccato: loudest 100 ms against the held tone (dB), min .. max": [
+      -0.45,
+      0.32
+     ],
+     "tongued repeats: neighbours that are one take replayed, of 182": 63,
+     "tongued repeats: semitones with a single start, of 26": 26,
+     "tongued repeats: spread of the first 120 ms (dB), median / worst": [
+      0.25,
+      0.31
+     ],
+     "slurs: level dip at the join (dB), median / worst": [
+      4.16,
+      12.14
+     ]
+    },
+    "recorder_tenor": {
+     "held: worst mean pitch (cents)": 0.8,
+     "held: wander inside a 2 s note, sd (cents), median / worst": [
+      0.17,
+      0.55
+     ],
+     "held: mean pitch of the first 20-100 ms, worst (cents)": 2.4,
+     "held: pitch range inside an 8 s note (cents), median / worst": [
+      1.1,
+      3.3
+     ],
+     "held: velocity 96 at every semitone, LUFS M-max, min .. max": [
+      -20.13,
+      -19.84
+     ],
+     "held: loudness swing inside an 8 s note (dB), median / worst": [
+      0.01,
+      0.1
+     ],
+     "held: level at the end of a 0.4 / 1 / 3 / 8 s note, largest difference (dB), median / worst": [
+      0.01,
+      0.14
+     ],
+     "staccato: worst pitch (cents)": 2.85,
+     "staccato: eight repeats, spread of each note's LUFS M-max (dB), median / worst": [
+      0.49,
+      1.54
+     ],
+     "staccato: loudest 100 ms against the held tone (dB), min .. max": [
+      -0.46,
+      0.33
+     ],
+     "tongued repeats: neighbours that are one take replayed, of 189": 61,
+     "tongued repeats: semitones with a single start, of 27": 27,
+     "tongued repeats: spread of the first 120 ms (dB), median / worst": [
+      0.25,
+      0.31
+     ],
+     "slurs: level dip at the join (dB), median / worst": [
+      3.49,
+      13.33
+     ]
+    },
+    "recorder_bass": {
+     "held: worst mean pitch (cents)": 0.81,
+     "held: wander inside a 2 s note, sd (cents), median / worst": [
+      0.29,
+      0.98
+     ],
+     "held: mean pitch of the first 20-100 ms, worst (cents)": 2.4,
+     "held: pitch range inside an 8 s note (cents), median / worst": [
+      1.8,
+      4.9
+     ],
+     "held: velocity 96 at every semitone, LUFS M-max, min .. max": [
+      -20.11,
+      -19.85
+     ],
+     "held: loudness swing inside an 8 s note (dB), median / worst": [
+      0.02,
+      0.06
+     ],
+     "held: level at the end of a 0.4 / 1 / 3 / 8 s note, largest difference (dB), median / worst": [
+      0.02,
+      0.05
+     ],
+     "staccato: worst pitch (cents)": 2.41,
+     "staccato: eight repeats, spread of each note's LUFS M-max (dB), median / worst": [
+      0.6,
+      1.88
+     ],
+     "staccato: loudest 100 ms against the held tone (dB), min .. max": [
+      -0.52,
+      0.32
+     ],
+     "tongued repeats: neighbours that are one take replayed, of 175": 89,
+     "tongued repeats: semitones with a single start, of 25": 25,
+     "tongued repeats: spread of the first 120 ms (dB), median / worst": [
+      0.26,
+      0.29
+     ],
+     "slurs: level dip at the join (dB), median / worst": [
+      2.43,
+      13.78
+     ]
+    }
+   },
+   "all_four": {
+    "held: worst mean pitch (cents)": 0.81,
+    "held: wander inside a 2 s note, sd (cents), median / worst": [
+     0.2,
+     0.98
+    ],
+    "held: mean pitch of the first 20-100 ms, worst (cents)": 3.2,
+    "held: pitch range inside an 8 s note (cents), median / worst": [
+     1.25,
+     4.9
+    ],
+    "held: velocity 96 at every semitone, LUFS M-max, min .. max": [
+     -20.14,
+     -19.84
+    ],
+    "held: loudness swing inside an 8 s note (dB), median / worst": [
+     0.02,
+     0.1
+    ],
+    "held: level at the end of a 0.4 / 1 / 3 / 8 s note, largest difference (dB), median / worst": [
+     0.01,
+     0.82
+    ],
+    "staccato: worst pitch (cents)": 2.85,
+    "staccato: eight repeats, spread of each note's LUFS M-max (dB), median / worst": [
+     0.62,
+     2.41
+    ],
+    "staccato: loudest 100 ms against the held tone (dB), min .. max": [
+     -0.52,
+     0.33
+    ],
+    "tongued repeats: neighbours that are one take replayed": 253,
+    "tongued repeats: semitones with a single start": 103,
+    "tongued repeats: spread of the first 120 ms (dB), median / worst": [
+     0.25,
+     0.31
+    ],
+    "slurs: level dip at the join (dB), median / worst": [
+     2.96,
+     13.78
+    ]
+   }
+  },
+  "v4 short notes of one length, slurs in phase": {
+   "options": {
+    "pitch_fix": true,
+    "level_fix": true,
+    "window": true,
+    "stac_body": 0.0,
+    "align": true,
+    "graft": false,
+    "att_fix": false
+   },
+   "per_instrument": {
+    "recorder_soprano": {
+     "held: worst mean pitch (cents)": 0.75,
+     "held: wander inside a 2 s note, sd (cents), median / worst": [
+      0.22,
+      0.35
+     ],
+     "held: mean pitch of the first 20-100 ms, worst (cents)": 3.2,
+     "held: pitch range inside an 8 s note (cents), median / worst": [
+      1.4,
+      2.1
+     ],
+     "held: velocity 96 at every semitone, LUFS M-max, min .. max": [
+      -20.14,
+      -19.85
+     ],
+     "held: loudness swing inside an 8 s note (dB), median / worst": [
+      0.02,
+      0.06
+     ],
+     "held: level at the end of a 0.4 / 1 / 3 / 8 s note, largest difference (dB), median / worst": [
+      0.02,
+      0.82
+     ],
+     "staccato: worst pitch (cents)": 2.75,
+     "staccato: eight repeats, spread of each note's LUFS M-max (dB), median / worst": [
+      0.57,
+      0.83
+     ],
+     "staccato: loudest 100 ms against the held tone (dB), min .. max": [
+      -0.44,
+      0.32
+     ],
+     "tongued repeats: neighbours that are one take replayed, of 175": 40,
+     "tongued repeats: semitones with a single start, of 25": 25,
+     "tongued repeats: spread of the first 120 ms (dB), median / worst": [
+      0.24,
+      0.31
+     ],
+     "slurs: level dip at the join (dB), median / worst": [
+      0.56,
+      1.36
+     ]
+    },
+    "recorder_alto": {
+     "held: worst mean pitch (cents)": 0.74,
+     "held: wander inside a 2 s note, sd (cents), median / worst": [
+      0.18,
+      0.75
+     ],
+     "held: mean pitch of the first 20-100 ms, worst (cents)": 1.8,
+     "held: pitch range inside an 8 s note (cents), median / worst": [
+      1.1,
+      4.7
+     ],
+     "held: velocity 96 at every semitone, LUFS M-max, min .. max": [
+      -20.14,
+      -19.85
+     ],
+     "held: loudness swing inside an 8 s note (dB), median / worst": [
+      0.02,
+      0.04
+     ],
+     "held: level at the end of a 0.4 / 1 / 3 / 8 s note, largest difference (dB), median / worst": [
+      0.01,
+      0.06
+     ],
+     "staccato: worst pitch (cents)": 2.29,
+     "staccato: eight repeats, spread of each note's LUFS M-max (dB), median / worst": [
+      0.5,
+      1.0
+     ],
+     "staccato: loudest 100 ms against the held tone (dB), min .. max": [
+      -0.45,
+      0.36
+     ],
+     "tongued repeats: neighbours that are one take replayed, of 182": 63,
+     "tongued repeats: semitones with a single start, of 26": 26,
+     "tongued repeats: spread of the first 120 ms (dB), median / worst": [
+      0.25,
+      0.31
+     ],
+     "slurs: level dip at the join (dB), median / worst": [
+      0.55,
+      1.44
+     ]
+    },
+    "recorder_tenor": {
+     "held: worst mean pitch (cents)": 0.8,
+     "held: wander inside a 2 s note, sd (cents), median / worst": [
+      0.17,
+      0.55
+     ],
+     "held: mean pitch of the first 20-100 ms, worst (cents)": 2.4,
+     "held: pitch range inside an 8 s note (cents), median / worst": [
+      1.1,
+      3.3
+     ],
+     "held: velocity 96 at every semitone, LUFS M-max, min .. max": [
+      -20.13,
+      -19.84
+     ],
+     "held: loudness swing inside an 8 s note (dB), median / worst": [
+      0.01,
+      0.1
+     ],
+     "held: level at the end of a 0.4 / 1 / 3 / 8 s note, largest difference (dB), median / worst": [
+      0.01,
+      0.14
+     ],
+     "staccato: worst pitch (cents)": 2.85,
+     "staccato: eight repeats, spread of each note's LUFS M-max (dB), median / worst": [
+      0.55,
+      1.11
+     ],
+     "staccato: loudest 100 ms against the held tone (dB), min .. max": [
+      -0.46,
+      0.33
+     ],
+     "tongued repeats: neighbours that are one take replayed, of 189": 61,
+     "tongued repeats: semitones with a single start, of 27": 27,
+     "tongued repeats: spread of the first 120 ms (dB), median / worst": [
+      0.25,
+      0.31
+     ],
+     "slurs: level dip at the join (dB), median / worst": [
+      0.52,
+      1.38
+     ]
+    },
+    "recorder_bass": {
+     "held: worst mean pitch (cents)": 0.81,
+     "held: wander inside a 2 s note, sd (cents), median / worst": [
+      0.29,
+      0.98
+     ],
+     "held: mean pitch of the first 20-100 ms, worst (cents)": 2.4,
+     "held: pitch range inside an 8 s note (cents), median / worst": [
+      1.8,
+      4.9
+     ],
+     "held: velocity 96 at every semitone, LUFS M-max, min .. max": [
+      -20.11,
+      -19.85
+     ],
+     "held: loudness swing inside an 8 s note (dB), median / worst": [
+      0.02,
+      0.06
+     ],
+     "held: level at the end of a 0.4 / 1 / 3 / 8 s note, largest difference (dB), median / worst": [
+      0.02,
+      0.05
+     ],
+     "staccato: worst pitch (cents)": 2.41,
+     "staccato: eight repeats, spread of each note's LUFS M-max (dB), median / worst": [
+      0.47,
+      0.99
+     ],
+     "staccato: loudest 100 ms against the held tone (dB), min .. max": [
+      -0.52,
+      0.32
+     ],
+     "tongued repeats: neighbours that are one take replayed, of 175": 89,
+     "tongued repeats: semitones with a single start, of 25": 25,
+     "tongued repeats: spread of the first 120 ms (dB), median / worst": [
+      0.26,
+      0.29
+     ],
+     "slurs: level dip at the join (dB), median / worst": [
+      0.38,
+      1.4
+     ]
+    }
+   },
+   "all_four": {
+    "held: worst mean pitch (cents)": 0.81,
+    "held: wander inside a 2 s note, sd (cents), median / worst": [
+     0.2,
+     0.98
+    ],
+    "held: mean pitch of the first 20-100 ms, worst (cents)": 3.2,
+    "held: pitch range inside an 8 s note (cents), median / worst": [
+     1.25,
+     4.9
+    ],
+    "held: velocity 96 at every semitone, LUFS M-max, min .. max": [
+     -20.14,
+     -19.84
+    ],
+    "held: loudness swing inside an 8 s note (dB), median / worst": [
+     0.02,
+     0.1
+    ],
+    "held: level at the end of a 0.4 / 1 / 3 / 8 s note, largest difference (dB), median / worst": [
+     0.01,
+     0.82
+    ],
+    "staccato: worst pitch (cents)": 2.85,
+    "staccato: eight repeats, spread of each note's LUFS M-max (dB), median / worst": [
+     0.53,
+     1.11
+    ],
+    "staccato: loudest 100 ms against the held tone (dB), min .. max": [
+     -0.52,
+     0.36
+    ],
+    "tongued repeats: neighbours that are one take replayed": 253,
+    "tongued repeats: semitones with a single start": 103,
+    "tongued repeats: spread of the first 120 ms (dB), median / worst": [
+     0.25,
+     0.31
+    ],
+    "slurs: level dip at the join (dB), median / worst": [
+     0.54,
+     1.44
+    ]
+   }
+  },
+  "v5 second tongued start, starts of one weight": {
+   "options": {},
+   "per_instrument": {
+    "recorder_soprano": {
+     "held: worst mean pitch (cents)": 0.73,
+     "held: wander inside a 2 s note, sd (cents), median / worst": [
+      0.21,
+      0.35
+     ],
+     "held: mean pitch of the first 20-100 ms, worst (cents)": 2.5,
+     "held: pitch range inside an 8 s note (cents), median / worst": [
+      1.4,
+      2.1
+     ],
+     "held: velocity 96 at every semitone, LUFS M-max, min .. max": [
+      -20.14,
+      -19.85
+     ],
+     "held: loudness swing inside an 8 s note (dB), median / worst": [
+      0.02,
+      0.06
+     ],
+     "held: level at the end of a 0.4 / 1 / 3 / 8 s note, largest difference (dB), median / worst": [
+      0.03,
+      0.83
+     ],
+     "staccato: worst pitch (cents)": 2.75,
+     "staccato: eight repeats, spread of each note's LUFS M-max (dB), median / worst": [
+      0.57,
+      0.83
+     ],
+     "staccato: loudest 100 ms against the held tone (dB), min .. max": [
+      -0.44,
+      0.32
+     ],
+     "tongued repeats: neighbours that are one take replayed, of 175": 0,
+     "tongued repeats: semitones with a single start, of 25": 0,
+     "tongued repeats: spread of the first 120 ms (dB), median / worst": [
+      0.27,
+      0.4
+     ],
+     "slurs: level dip at the join (dB), median / worst": [
+      0.6,
+      1.41
+     ]
+    },
+    "recorder_alto": {
+     "held: worst mean pitch (cents)": 0.74,
+     "held: wander inside a 2 s note, sd (cents), median / worst": [
+      0.17,
+      0.75
+     ],
+     "held: mean pitch of the first 20-100 ms, worst (cents)": 1.4,
+     "held: pitch range inside an 8 s note (cents), median / worst": [
+      1.1,
+      4.7
+     ],
+     "held: velocity 96 at every semitone, LUFS M-max, min .. max": [
+      -20.14,
+      -19.82
+     ],
+     "held: loudness swing inside an 8 s note (dB), median / worst": [
+      0.02,
+      0.04
+     ],
+     "held: level at the end of a 0.4 / 1 / 3 / 8 s note, largest difference (dB), median / worst": [
+      0.03,
+      0.1
+     ],
+     "staccato: worst pitch (cents)": 2.29,
+     "staccato: eight repeats, spread of each note's LUFS M-max (dB), median / worst": [
+      0.5,
+      1.0
+     ],
+     "staccato: loudest 100 ms against the held tone (dB), min .. max": [
+      -0.45,
+      0.36
+     ],
+     "tongued repeats: neighbours that are one take replayed, of 182": 0,
+     "tongued repeats: semitones with a single start, of 26": 0,
+     "tongued repeats: spread of the first 120 ms (dB), median / worst": [
+      0.29,
+      0.56
+     ],
+     "slurs: level dip at the join (dB), median / worst": [
+      0.52,
+      1.36
+     ]
+    },
+    "recorder_tenor": {
+     "held: worst mean pitch (cents)": 0.8,
+     "held: wander inside a 2 s note, sd (cents), median / worst": [
+      0.17,
+      0.56
+     ],
+     "held: mean pitch of the first 20-100 ms, worst (cents)": 4.2,
+     "held: pitch range inside an 8 s note (cents), median / worst": [
+      1.1,
+      3.3
+     ],
+     "held: velocity 96 at every semitone, LUFS M-max, min .. max": [
+      -20.14,
+      -19.84
+     ],
+     "held: loudness swing inside an 8 s note (dB), median / worst": [
+      0.01,
+      0.1
+     ],
+     "held: level at the end of a 0.4 / 1 / 3 / 8 s note, largest difference (dB), median / worst": [
+      0.01,
+      0.14
+     ],
+     "staccato: worst pitch (cents)": 2.85,
+     "staccato: eight repeats, spread of each note's LUFS M-max (dB), median / worst": [
+      0.55,
+      1.11
+     ],
+     "staccato: loudest 100 ms against the held tone (dB), min .. max": [
+      -0.46,
+      0.33
+     ],
+     "tongued repeats: neighbours that are one take replayed, of 189": 0,
+     "tongued repeats: semitones with a single start, of 27": 0,
+     "tongued repeats: spread of the first 120 ms (dB), median / worst": [
+      0.27,
+      0.48
+     ],
+     "slurs: level dip at the join (dB), median / worst": [
+      0.51,
+      1.45
+     ]
+    },
+    "recorder_bass": {
+     "held: worst mean pitch (cents)": 0.77,
+     "held: wander inside a 2 s note, sd (cents), median / worst": [
+      0.29,
+      0.98
+     ],
+     "held: mean pitch of the first 20-100 ms, worst (cents)": 2.1,
+     "held: pitch range inside an 8 s note (cents), median / worst": [
+      1.8,
+      4.9
+     ],
+     "held: velocity 96 at every semitone, LUFS M-max, min .. max": [
+      -20.11,
+      -19.85
+     ],
+     "held: loudness swing inside an 8 s note (dB), median / worst": [
+      0.02,
+      0.06
+     ],
+     "held: level at the end of a 0.4 / 1 / 3 / 8 s note, largest difference (dB), median / worst": [
+      0.02,
+      0.1
+     ],
+     "staccato: worst pitch (cents)": 2.41,
+     "staccato: eight repeats, spread of each note's LUFS M-max (dB), median / worst": [
+      0.47,
+      0.99
+     ],
+     "staccato: loudest 100 ms against the held tone (dB), min .. max": [
+      -0.52,
+      0.32
+     ],
+     "tongued repeats: neighbours that are one take replayed, of 175": 0,
+     "tongued repeats: semitones with a single start, of 25": 0,
+     "tongued repeats: spread of the first 120 ms (dB), median / worst": [
+      0.29,
+      0.54
+     ],
+     "slurs: level dip at the join (dB), median / worst": [
+      0.38,
+      1.4
+     ]
+    }
+   },
+   "all_four": {
+    "held: worst mean pitch (cents)": 0.8,
+    "held: wander inside a 2 s note, sd (cents), median / worst": [
+     0.19,
+     0.98
+    ],
+    "held: mean pitch of the first 20-100 ms, worst (cents)": 4.2,
+    "held: pitch range inside an 8 s note (cents), median / worst": [
+     1.25,
+     4.9
+    ],
+    "held: velocity 96 at every semitone, LUFS M-max, min .. max": [
+     -20.14,
+     -19.82
+    ],
+    "held: loudness swing inside an 8 s note (dB), median / worst": [
+     0.02,
+     0.1
+    ],
+    "held: level at the end of a 0.4 / 1 / 3 / 8 s note, largest difference (dB), median / worst": [
+     0.03,
+     0.83
+    ],
+    "staccato: worst pitch (cents)": 2.85,
+    "staccato: eight repeats, spread of each note's LUFS M-max (dB), median / worst": [
+     0.53,
+     1.11
+    ],
+    "staccato: loudest 100 ms against the held tone (dB), min .. max": [
+     -0.52,
+     0.36
+    ],
+    "tongued repeats: neighbours that are one take replayed": 0,
+    "tongued repeats: semitones with a single start": 0,
+    "tongued repeats: spread of the first 120 ms (dB), median / worst": [
+     0.28,
+     0.56
+    ],
+    "slurs: level dip at the join (dB), median / worst": [
+     0.52,
+     1.45
+    ]
+   }
+  }
+ },
+ "tongued_starts": {
+  "grafts, starts as recorded": {
+   "spread_first_120ms_db_median_worst": [
+    0.62,
+    2.4
+   ],
+   "vel96_lufs_min_max": [
+    -20.14,
+    -19.73
+   ]
+  },
+  "grafts, starts of one weight": {
+   "spread_first_120ms_db_median_worst": [
+    0.28,
+    0.56
+   ],
+   "vel96_lufs_min_max": [
+    -20.14,
+    -19.78
+   ]
+  }
+ }
+}

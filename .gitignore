@@ -1,0 +1,31 @@
+# Orchestra: caches, renders, local paths, scratch, audition WAVs (all regenerable)
+music/.cache/
+music/out/
+music/vendor/
+music/libraries.local.json
+**/_work/
+music/instruments/*/audition/*.wav
+# Pictures every run draws again (audition spectrograms, the mix's spectrogram and loudness plots): not committed
+music/instruments/*/audition/*.png
+music/pieces/*/mix_spectrogram*.png
+music/pieces/*/mix_loudness*.png
+docs/screenshots/
+# Game-style export output (music/export/export.py)
+assets/audio/
+# Python
+__pycache__/
+*.pyc
+# JavaScript / web (for the app)
+node_modules/
+dist/
+.vite/
+# Claude Code: the orchestra skill is shared (.claude/skills/); local settings, worktrees, launch configs are not
+.claude/*
+!.claude/skills/
+# OS / editors
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
+# Orchestra Visualizer data (python music/export/app_export.py; regenerable)
+app/public/data/

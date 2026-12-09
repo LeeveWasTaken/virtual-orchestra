@@ -1,0 +1,71 @@
+{
+ "instrument": "dan_tranh",
+ "tag": "v1",
+ "seconds": 66.72002083333334,
+ "dry": {
+  "lufs_integrated": -20.85395286724677,
+  "lufs_momentary_max": -15.052529629267728,
+  "peak_dbfs": -2.9997596740722656,
+  "true_peak_dbtp": -2.9723000424951196,
+  "dc": [
+   9.054935838454441e-07,
+   9.054935838454441e-07
+  ],
+  "bands_db": {
+   "sub": -58.976034820831686,
+   "low": -14.818988697199975,
+   "low_mid": -1.8248661076008357,
+   "mid": -5.722176789945037,
+   "high": -13.734916487619842
+  },
+  "centroid_hz": 914.2679238872902,
+  "clicks": []
+ },
+ "wet_trim_db": 0.0,
+ "marks": [
+  [
+   0.3,
+   "scale"
+  ],
+  [
+   9.020000000000001,
+   "leitmotif"
+  ],
+  [
+   18.020000000000003,
+   "leitmotif with vibrato"
+  ],
+  [
+   27.020000000000003,
+   "arpeggios, chord"
+  ],
+  [
+   34.830000000000005,
+   "three dynamics pp"
+  ],
+  [
+   36.93000000000001,
+   "three dynamics mf"
+  ],
+  [
+   39.03000000000001,
+   "three dynamics ff"
+  ],
+  [
+   41.73000000000001,
+   "bends (press, hold, release)"
+  ],
+  [
+   49.13000000000001,
+   "twang: whole (params.twang = 1)"
+  ],
+  [
+   52.83000000000001,
+   "tremolo crescendo"
+  ],
+  [
+   59.33000000000001,
+   "stopped (staccato)"
+  ]
+ ]
+}

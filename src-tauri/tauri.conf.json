@@ -1,0 +1,17 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Virtual Orchestra",
+  "mainBinaryName": "virtual-orchestra",
+  "version": "0.1.0",
+  "identifier": "dev.virtual-orchestra.desktop",
+  "build": {
+    "devUrl": "http://localhost:5174",
+    "frontendDist": "./web-dist"
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [],
+    "security": { "csp": null }
+  },
+  "bundle": { "active": false }
+}

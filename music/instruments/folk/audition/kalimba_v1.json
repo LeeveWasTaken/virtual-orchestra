@@ -1,0 +1,67 @@
+{
+ "instrument": "kalimba",
+ "tag": "v1",
+ "seconds": 52.775020833333336,
+ "dry": {
+  "lufs_integrated": -20.054724908607398,
+  "lufs_momentary_max": -15.975442634500206,
+  "peak_dbfs": -1.7376691102981567,
+  "true_peak_dbtp": -1.6752624611520854,
+  "dc": [
+   6.438667725694755e-07,
+   4.7094193791770873e-07
+  ],
+  "bands_db": {
+   "sub": -62.503244251050575,
+   "low": -9.57158627095345,
+   "low_mid": -1.1576883758132603,
+   "mid": -9.648138900506364,
+   "high": -18.207606406792465
+  },
+  "centroid_hz": 636.6630625858855,
+  "clicks": []
+ },
+ "wet_trim_db": 0.0,
+ "marks": [
+  [
+   0.3,
+   "scale"
+  ],
+  [
+   6.78,
+   "leitmotif"
+  ],
+  [
+   15.780000000000001,
+   "arpeggios, chord"
+  ],
+  [
+   23.590000000000003,
+   "three dynamics pp"
+  ],
+  [
+   25.690000000000005,
+   "three dynamics mf"
+  ],
+  [
+   27.790000000000006,
+   "three dynamics ff"
+  ],
+  [
+   30.49000000000001,
+   "stopped (staccato)"
+  ],
+  [
+   33.290000000000006,
+   "held and damped (sustain)"
+  ],
+  [
+   36.89000000000001,
+   "model tanzania: scale"
+  ],
+  [
+   45.790000000000006,
+   "own tuning: the pentatonic of the tines"
+  ]
+ ]
+}

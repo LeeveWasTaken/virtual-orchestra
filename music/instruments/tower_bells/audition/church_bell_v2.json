@@ -1,0 +1,46 @@
+{
+ "instrument": "church_bell",
+ "tag": "v2",
+ "seconds": 99.7,
+ "wet_db": -6.0,
+ "bed": "cellos D2 A2 F3 (vel [50, 46, 42]) from 71.8 s, 15 s, audition only",
+ "dry": {
+  "lufs_integrated": -25.751542512327028,
+  "lufs_momentary_max": -17.14476519738733,
+  "peak_dbfs": -6.783760070800781,
+  "true_peak_dbtp": -6.778232965071669,
+  "dc": [
+   3.7354056572485287e-06,
+   -1.1900460677655507e-06
+  ],
+  "bands_db": {
+   "sub": -17.231469849789217,
+   "low": -2.2900713436226963,
+   "low_mid": -4.217219379483405,
+   "mid": -19.37421407781759,
+   "high": -32.69847247536262
+  },
+  "centroid_hz": 243.24954673227649,
+  "clicks": [],
+  "limiter_gr_db": 0.0
+ },
+ "wet_trim_db": 0.0,
+ "marks": [
+  [
+   0.3,
+   "toll D3 every 2.5 s"
+  ],
+  [
+   24.3,
+   "range D4 A3 F3 D3 A2 D2"
+  ],
+  [
+   51.8,
+   "velocity ramp D3"
+  ],
+  [
+   71.8,
+   "over a soft Dm chord (cellos)"
+  ]
+ ]
+}

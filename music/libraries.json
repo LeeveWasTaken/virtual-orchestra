@@ -1,0 +1,222 @@
+{
+ "_doc": "External sample libraries used by the orchestra. Not in the repository. Found via env MUSIC_LIB_<NAME>, music/libraries.local.json, or music/vendor/<name>. `python music/tools/fetch_libraries.py` gets what is missing: an entry with `repo` is cloned at its pinned `commit`, an entry with `url` is downloaded from its author, checked against `bytes` and `sha256` and unpacked. Licences: public domain or CC0, attribution licences (credited in CREDITS.md) and 'free for any use' statements; nothing non-commercial or share-alike.",
+ "vsco2ce": {
+  "title": "VS Chamber Orchestra: Community Edition (VSCO 2 CE) 1.1",
+  "author": "Versilian Studios (Sam Gossner, Simon Dalzell; sample cutting Elan Hickler/Soundemote)",
+  "repo": "https://github.com/sgossner/VSCO-2-CE",
+  "commit": "6dd651d55dde97fd4028699be9d4481f26917891",
+  "license": "CC0-1.0",
+  "size_gb": 5.2,
+  "required": true
+ },
+ "vcsl": {
+  "title": "Versilian Community Sample Library (VCSL)",
+  "author": "Versilian Studios LLC and contributors",
+  "repo": "https://github.com/sgossner/VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "license": "CC0-1.0",
+  "size_gb": 9.6,
+  "required": true
+ },
+ "black_green_guitars": {
+  "title": "Karoryfer Black And Green Guitars 1.000",
+  "author": "Karoryfer Samples (D. Smolken)",
+  "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/releases/download/v1.000/Karoryfer_Black_And_Green_Guitars_1000.zip",
+  "license": "CC0-1.0",
+  "for": "clean electric guitars (two hollowbodies)",
+  "bytes": 481838512,
+  "sha256": "ba95221d32fb6386c5d0a0799b93904fd55520aca017c5f121da290075c140c0"
+ },
+ "shinyguitar": {
+  "title": "Karoryfer Shinyguitar 1.002",
+  "author": "Karoryfer Samples (D. Smolken)",
+  "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar/releases/download/v1.002/Karoryfer.Shinyguitar.v1.002.zip",
+  "license": "CC0-1.0",
+  "for": "acoustic archtop guitar, microphone and pickup",
+  "bytes": 368411844,
+  "sha256": "23cf4030cbf9ce9e2c84d7cbb1c022fbca124bfff0ad118a14eda7cf6c921d7b"
+ },
+ "iowa_guitar": {
+  "title": "University of Iowa Musical Instrument Samples: Guitar (mono 16-bit 44.1 kHz)",
+  "author": "University of Iowa Electronic Music Studios (Lawrence Fritts)",
+  "url": "https://theremin.music.uiowa.edu/sound%20files/MIS/Piano_Other/guitar/Guitar.mono.1644.1.zip",
+  "license": "free for any use (the page: no restrictions; no formal licence)",
+  "for": "classical guitar",
+  "bytes": 119980148,
+  "sha256": "42b24075a939a33d6eab12758bca763a24944fcd32b642ceb4f9290999c894dd"
+ },
+ "black_blue_basses": {
+  "title": "Karoryfer Black And Blue Basses 1.002",
+  "author": "Karoryfer Samples (D. Smolken)",
+  "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/releases/download/v1.002/Black_And_Blue_Basses_1002.zip",
+  "license": "CC0-1.0",
+  "for": "electric bass: fingers (hollowbody) and pick (solidbody)",
+  "bytes": 1008690586,
+  "sha256": "cf77fc782abf996826fe75cfd948d356968de7c8b967c471c6a433835d2b4f55"
+ },
+ "meatbass": {
+  "title": "Karoryfer Meatbass 1.001",
+  "author": "Karoryfer Samples (D. Smolken)",
+  "url": "https://github.com/sfzinstruments/karoryfer.meatbass/releases/download/v1.001/Karoryfer.Meatbass.v1.001.zip",
+  "license": "CC0-1.0",
+  "for": "upright bass, pizzicato and arco",
+  "bytes": 255425351,
+  "sha256": "bc053061d4f39fb76ba56bc1f323efa228d1f63757c331738812479bcf04fe96"
+ },
+ "big_rusty_drums": {
+  "title": "Karoryfer Big Rusty Drums 1.100",
+  "author": "Karoryfer Samples (D. Smolken)",
+  "url": "https://github.com/sfzinstruments/karoryfer.big-rusty-drums/releases/download/v1.100/Big_Rusty_Drums_1100.zip",
+  "license": "CC0-1.0",
+  "for": "drum kit: sticks, brushes, mallets",
+  "bytes": 619600370,
+  "sha256": "d4a9990acd19376d91ce446dae415c81428728b5adebb6a88eddbb3a6aac8744"
+ },
+ "virtuosity_drums": {
+  "title": "Virtuosity Drums 0.925",
+  "author": "Versilian Studios and Karoryfer Samples",
+  "url": "https://versilian-studios.com/Distro/Virtuosity_Drums_v0.925.zip",
+  "license": "CC0-1.0",
+  "for": "jazz drum kit, many dynamic layers",
+  "bytes": 1227151376,
+  "sha256": "c6c5d0fe11a394e94be3146a950c3377ec102cb57d189d5a23cec26183d1963a"
+ },
+ "jrhodes3d": {
+  "title": "jRhodes3d",
+  "author": "Jeff Learman",
+  "url": "https://github.com/sfzinstruments/jlearman.jRhodes3d/archive/4508215a0ec6613a2af19d6f4dc7b329e0e7bba0.zip",
+  "license": "CC-BY-4.0",
+  "for": "Rhodes electric piano",
+  "bytes": 94663022,
+  "sha256": "0835dc211b53a943b01fadeb18e2f15ee660db82c82e817f35a016537e52ac53"
+ },
+ "sullivan_epianos": {
+  "title": "Greg Sullivan's E-Pianos",
+  "author": "Greg Sullivan",
+  "url": "https://github.com/sfzinstruments/GregSullivan.E-Pianos/archive/8c3e581acda3594b553948ff0222d4f84a698376.zip",
+  "license": "CC-BY (3.0 in the repository, 4.0 on the author's site)",
+  "for": "Wurlitzer EP200, Yamaha CP80, Hohner Pianet T",
+  "bytes": 19263422,
+  "sha256": "c36a5c9092688b9419d7d3ab330d9b317856c3752c3696bdc7e0b65dd4d79bdf"
+ },
+ "bigcat_cello": {
+  "title": "Karoryfer x bigcat cello 1.001",
+  "author": "Karoryfer Samples and bigcat instruments",
+  "url": "https://github.com/sfzinstruments/karoryfer-bigcat.cello/releases/download/v1.001/Karoryfer_Bigcat_cello.v1.001.zip",
+  "license": "CC0-1.0",
+  "for": "solo cello, recorded without vibrato",
+  "bytes": 132605500,
+  "sha256": "f340e2afc161de70b0484cda964f2e17e5b0c1e271fc18ade6a21bd0cc3c5e22"
+ },
+ "tinysol": {
+  "title": "TinySOL",
+  "author": "Ircam: Carmine Emanuele Cella, Daniele Ghisi, Vincent Lostanlen, Fabien Levy, Joshua Fineberg, Yan Maresz",
+  "url": "https://zenodo.org/records/3685367/files/TinySOL.tar.gz",
+  "license": "CC-BY-4.0",
+  "for": "single notes at pp, mf, ff: viola, cello, accordion, horn, alto sax and nine more",
+  "bytes": 1026917185,
+  "sha256": "a537e5de4f64edf0a56032369f66fc76adcb67db875e466f54cad2999e00364c"
+ },
+ "weresax": {
+  "title": "Karoryfer Weresax 1.003",
+  "author": "Karoryfer Samples (D. Smolken)",
+  "url": "https://github.com/sfzinstruments/karoryfer.weresax/releases/download/v1.003/Karoryfer.Weresax.v.1.003.zip",
+  "license": "CC0-1.0",
+  "for": "alto saxophone",
+  "bytes": 197565664,
+  "sha256": "916dcb44b2ec8f03a3578c374dd1f1fdaa43e9e0264d921f65da2a339539d2ba"
+ },
+ "bear_sax": {
+  "title": "Karoryfer Bear Sax 1.004",
+  "author": "Karoryfer Samples (D. Smolken)",
+  "url": "https://github.com/sfzinstruments/karoryfer.bear-sax/releases/download/v1.004/Karoryfer.Bear_Sax.v1.004.zip",
+  "license": "CC0-1.0",
+  "for": "baritone saxophone",
+  "bytes": 131505201,
+  "sha256": "66c28ea361c86943b2e2bcda6ca48cf105fec4f60a8f40e7c6bbf584be45c654"
+ },
+ "mtg_solo_sax": {
+  "title": "MTG Solo Sax",
+  "author": "Music Technology Group, Universitat Pompeu Fabra; packaged by kinwie",
+  "url": "https://github.com/sfzinstruments/MTG.SoloSax/archive/b494d256549b3d088fdec176ce82867f8a1f58b2.zip",
+  "license": "CC-BY-4.0",
+  "for": "soprano, alto, tenor and baritone saxophone",
+  "bytes": 105062187,
+  "sha256": "ea91b5b7ac3199701155a49a22fc4f221bd7c74865ebdad5f12a917352b6d291"
+ },
+ "iowa_bass_clarinet": {
+  "title": "University of Iowa Musical Instrument Samples: Bass Clarinet (ff, stereo)",
+  "author": "University of Iowa Electronic Music Studios (Lawrence Fritts)",
+  "url": "https://theremin.music.uiowa.edu/sound%20files/MIS%20Pitches%20-%202014/Woodwinds/Bass%20Clarinet/BassClarinet.ff.stereo.zip",
+  "license": "free for any use (the page: no restrictions; no formal licence)",
+  "for": "bass clarinet, loud notes only",
+  "bytes": 14708958,
+  "sha256": "57393a66fdd85771f0c677d9970c790fda41171eb3997b56e9eb2e7c865d10bf"
+ },
+ "freepats_ukulele": {
+  "title": "FreePats Ukulele (2026-08-11)",
+  "author": "FreePats project",
+  "url": "https://github.com/freepats/ukulele1/archive/86d345f6f7b79a106ace98eca0da19b087786dba.zip",
+  "license": "CC0-1.0",
+  "for": "tenor ukulele",
+  "bytes": 2409190,
+  "sha256": "263f6c0ba12364eda85489ea38460ba744f642d3e63a7682c27a0cd9ab532329",
+  "note": "the project's own repository at a pinned commit (its release is a .7z that needs 7-Zip; same samples)"
+ },
+ "jsteeldrum": {
+  "title": "jSteelDrum v2",
+  "author": "Jeff Learman",
+  "url": "https://github.com/sfzinstruments/jlearman.SteelDrum/archive/dc15a36ad69a43b0d240fcbd0cc78fbc61b2b47e.zip",
+  "license": "Unlicense (public domain)",
+  "for": "tenor steel pan",
+  "bytes": 39763772,
+  "sha256": "ae65eeba3971ef910ac138c0221cef3f86a4de7578eedeb381f05e1050e085f6"
+ },
+ "ganjo": {
+  "title": "ganjo",
+  "author": "itsclipping",
+  "url": "https://github.com/sfzinstruments/ganjo/archive/ccff5cd5cd3b513873a48994c07724d9d3c39e1c.zip",
+  "license": "CC0-1.0",
+  "for": "six-string guitar-banjo",
+  "bytes": 24320939,
+  "sha256": "192f381bd5e19330afc5c203ab5aa348361fb97ee4890f96b62f395ca0fd90be"
+ },
+ "freepats_accordion": {
+  "title": "FreePats Button Accordion HN (2024-03-29)",
+  "author": "FreePats project",
+  "url": "https://github.com/freepats/button-accordion-HN/archive/d70d16456fd99305d1c24c612b205ab38846eb0f.zip",
+  "license": "CC0-1.0",
+  "for": "button accordion",
+  "bytes": 5057851,
+  "sha256": "d2fe7c2e726ef2f638f5be1973cec336ddc9997dcf1a75a38b15548cce982b29",
+  "note": "the project's own repository at a pinned commit (its release is a .7z that needs 7-Zip; same samples)"
+ },
+ "freepats_bagpipe": {
+  "title": "FreePats Bagpipe (2026-08-06)",
+  "author": "FreePats project",
+  "url": "https://github.com/freepats/bagpipe/archive/496f2f6e82f226d650e270c0f0ad5febbebec249.zip",
+  "license": "CC0-1.0",
+  "for": "bagpipe in G",
+  "bytes": 21550089,
+  "sha256": "55288963571c38565a61248c6f994003b846b3931eca101ecb5b01a31b247b34",
+  "note": "the project's own repository at a pinned commit (its release is a .7z that needs 7-Zip; same samples)"
+ },
+ "vocalset": {
+  "title": "VocalSet: A Singing Voice Dataset (version 1.1)",
+  "author": "Julia Wilkins, Prem Seetharaman, Alison Wahl, Bryan Pardo (Northwestern University)",
+  "url": "https://zenodo.org/records/1442513/files/VocalSet11.zip",
+  "license": "CC-BY-4.0",
+  "for": "solo singers: 20 voices (9 women, 11 men), five vowels, long tones, scales and arpeggios in several techniques; 3,613 takes, 8.8 hours",
+  "bytes": 2077243579,
+  "sha256": "df3dbe37b3dd840dce4bf7a4d2545d36daf38abc63a368f0e2003764aa7fa124"
+ },
+ "legato_vocal": {
+  "title": "Legato vocal tutorial samples",
+  "author": "Karoryfer Samples (D. Smolken)",
+  "url": "https://github.com/sfzinstruments/legato_vocal_tutorial/archive/fac6461ee4c7f498b23246eced644616fa58d2ec.zip",
+  "license": "CC0-1.0",
+  "for": "one voice on \"a\", C3 to B-flat 4: 23 sustains, short notes in four takes, 396 recorded legato transitions",
+  "bytes": 163809042,
+  "sha256": "87553561fbd969365dd37a0c58b9452fa2ee54dc5a262ba88f8d1c215d770d8a"
+ }
+}

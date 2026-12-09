@@ -1,0 +1,1328 @@
+{
+ "source": {
+  "importer": "musicxml",
+  "file": "source/musescore-7878515/symphony-no5-op67-ludwig-van-beethoven.mxl",
+  "sha256": "91a13fbfc1d704b8d26611aa93318eaae76380d9560d7476c12650118c45d050",
+  "software": "MuseScore Studio 4.7.3",
+  "measures": [
+   751,
+   1572
+  ],
+  "repeats": "unfold",
+  "piece": "beethoven-5",
+  "unit": "mvt3-4"
+ },
+ "measures": {
+  "in_file": 1572,
+  "read": 822,
+  "played": 925,
+  "irregular": [
+   {
+    "file_measure": 751,
+    "movement": "III",
+    "printed_bar": 1,
+    "pass": 1,
+    "time": "3/4",
+    "length_qn": "1",
+    "nominal_qn": "3"
+   },
+   {
+    "file_measure": 891,
+    "movement": "III",
+    "printed_bar": 141,
+    "pass": 1,
+    "time": "3/4",
+    "length_qn": "2",
+    "nominal_qn": "3"
+   },
+   {
+    "file_measure": 892,
+    "movement": "III",
+    "printed_bar": 142,
+    "pass": 1,
+    "time": "3/4",
+    "length_qn": "1",
+    "nominal_qn": "3"
+   },
+   {
+    "file_measure": 912,
+    "movement": "III",
+    "printed_bar": 162,
+    "pass": 1,
+    "time": "3/4",
+    "length_qn": "2",
+    "nominal_qn": "3"
+   },
+   {
+    "file_measure": 892,
+    "movement": "III",
+    "printed_bar": 142,
+    "pass": 2,
+    "time": "3/4",
+    "length_qn": "1",
+    "nominal_qn": "3"
+   }
+  ]
+ },
+ "length_qn": "3242",
+ "movements": [
+  {
+   "id": "III",
+   "title": "III. Scherzo: Allegro",
+   "key": "C minor",
+   "start": "0"
+  },
+  {
+   "id": "IV",
+   "title": "IV. Allegro",
+   "key": "C major",
+   "start": "1180"
+  }
+ ],
+ "repeats": [
+  {
+   "kind": "volta",
+   "start": "420",
+   "length": "60",
+   "bars": 21,
+   "times": 2,
+   "unfolded": true,
+   "from_measure": 892,
+   "to_measure": 912
+  },
+  {
+   "kind": "volta",
+   "start": "1184",
+   "length": "340",
+   "bars": 85,
+   "times": 2,
+   "unfolded": true,
+   "from_measure": 1128,
+   "to_measure": 1212
+  }
+ ],
+ "jumps_not_taken": [
+  {
+   "file_measure": 754,
+   "sign": "segno",
+   "where": "III bar 4"
+  },
+  {
+   "file_measure": 754,
+   "sound": "fine=yes",
+   "text": "",
+   "where": "III bar 4"
+  },
+  {
+   "file_measure": 988,
+   "sound": "dalsegno=segno",
+   "text": "(optional) D.S. al Fine",
+   "where": "III bar 238"
+  }
+ ],
+ "tempo_marks": [
+  {
+   "at": "0",
+   "unit": "3",
+   "per_minute": 96.0,
+   "text": "Allegro",
+   "from": "metronome",
+   "where": "III bar 1 (unit bar 0)"
+  },
+  {
+   "at": "24",
+   "unit": "1",
+   "per_minute": 288.0,
+   "text": "a tempo",
+   "from": "sound",
+   "where": "III bar 9 (unit bar 8) +2"
+  },
+  {
+   "at": "55",
+   "unit": "1",
+   "per_minute": 288.0,
+   "text": "a tempo",
+   "from": "sound",
+   "where": "III bar 20 (unit bar 19)"
+  },
+  {
+   "at": "156",
+   "unit": "1",
+   "per_minute": 288.0,
+   "text": "a tempo",
+   "from": "sound",
+   "where": "III bar 53 (unit bar 52) +2"
+  },
+  {
+   "at": "792",
+   "unit": "1",
+   "per_minute": 288.0,
+   "text": "a tempo",
+   "from": "sound",
+   "where": "III bar 247 (unit bar 266) +2"
+  },
+  {
+   "at": "823",
+   "unit": "1",
+   "per_minute": 288.0,
+   "text": "a tempo",
+   "from": "sound",
+   "where": "III bar 258 (unit bar 277)"
+  },
+  {
+   "at": "857",
+   "unit": "1",
+   "per_minute": 288.0,
+   "text": "a tempo",
+   "from": "sound",
+   "where": "III bar 269 (unit bar 288) +1"
+  },
+  {
+   "at": "1180",
+   "unit": "2",
+   "per_minute": 84.0,
+   "text": "Allegro",
+   "from": "metronome",
+   "where": "IV bar 1 (unit bar 396)"
+  },
+  {
+   "at": "2128",
+   "unit": "3",
+   "per_minute": 96.0,
+   "text": "Tempo I",
+   "from": "metronome",
+   "where": "IV bar 155 (unit bar 633)"
+  },
+  {
+   "at": "2290",
+   "unit": "2",
+   "per_minute": 84.0,
+   "text": "Allegro",
+   "from": "metronome",
+   "where": "IV bar 209 (unit bar 687)"
+  },
+  {
+   "at": "2910",
+   "unit": "4",
+   "per_minute": 112.0,
+   "text": "Presto",
+   "from": "metronome",
+   "where": "IV bar 364 (unit bar 842)"
+  }
+ ],
+ "tempo_texts": [
+  {
+   "at": "0",
+   "bar": 0,
+   "source_bar": 1,
+   "rep": null,
+   "text": "Allegro",
+   "scope": "global",
+   "movement": "III",
+   "where": "III bar 1 (unit bar 0)"
+  },
+  {
+   "at": "19",
+   "bar": 7,
+   "source_bar": 8,
+   "rep": null,
+   "text": "poco ritard",
+   "scope": "global",
+   "movement": "III",
+   "until": "24",
+   "where": "III bar 8 (unit bar 7)"
+  },
+  {
+   "at": "24",
+   "bar": 8,
+   "source_bar": 9,
+   "rep": null,
+   "text": "a tempo",
+   "scope": "global",
+   "movement": "III",
+   "where": "III bar 9 (unit bar 8) +2"
+  },
+  {
+   "at": "49",
+   "bar": 17,
+   "source_bar": 18,
+   "rep": null,
+   "text": "poco ritard",
+   "scope": "global",
+   "movement": "III",
+   "until": "55",
+   "where": "III bar 18 (unit bar 17)"
+  },
+  {
+   "at": "55",
+   "bar": 19,
+   "source_bar": 20,
+   "rep": null,
+   "text": "a tempo",
+   "scope": "global",
+   "movement": "III",
+   "where": "III bar 20 (unit bar 19)"
+  },
+  {
+   "at": "151",
+   "bar": 51,
+   "source_bar": 52,
+   "rep": null,
+   "text": "poco rit.",
+   "scope": "global",
+   "movement": "III",
+   "until": "156",
+   "where": "III bar 52 (unit bar 51)"
+  },
+  {
+   "at": "156",
+   "bar": 52,
+   "source_bar": 53,
+   "rep": null,
+   "text": "a tempo",
+   "scope": "global",
+   "movement": "III",
+   "where": "III bar 53 (unit bar 52) +2"
+  },
+  {
+   "at": "787",
+   "bar": 265,
+   "source_bar": 246,
+   "rep": null,
+   "text": "poco ritard.",
+   "scope": "global",
+   "movement": "III",
+   "until": "792",
+   "where": "III bar 246 (unit bar 265)"
+  },
+  {
+   "at": "792",
+   "bar": 266,
+   "source_bar": 247,
+   "rep": null,
+   "text": "a tempo",
+   "scope": "global",
+   "movement": "III",
+   "where": "III bar 247 (unit bar 266) +2"
+  },
+  {
+   "at": "817",
+   "bar": 275,
+   "source_bar": 256,
+   "rep": null,
+   "text": "poco ritard.",
+   "scope": "global",
+   "movement": "III",
+   "until": "823",
+   "where": "III bar 256 (unit bar 275)"
+  },
+  {
+   "at": "823",
+   "bar": 277,
+   "source_bar": 258,
+   "rep": null,
+   "text": "a tempo",
+   "scope": "global",
+   "movement": "III",
+   "where": "III bar 258 (unit bar 277)"
+  },
+  {
+   "at": "853",
+   "bar": 287,
+   "source_bar": 268,
+   "rep": null,
+   "text": "poco ritard.",
+   "scope": "global",
+   "movement": "III",
+   "until": "857",
+   "where": "III bar 268 (unit bar 287)"
+  },
+  {
+   "at": "857",
+   "bar": 288,
+   "source_bar": 269,
+   "rep": null,
+   "text": "a tempo",
+   "scope": "global",
+   "movement": "III",
+   "where": "III bar 269 (unit bar 288) +1"
+  },
+  {
+   "at": "1180",
+   "bar": 396,
+   "source_bar": 1,
+   "rep": null,
+   "text": "Allegro",
+   "scope": "global",
+   "movement": "IV",
+   "where": "IV bar 1 (unit bar 396)"
+  },
+  {
+   "at": "2128",
+   "bar": 633,
+   "source_bar": 155,
+   "rep": null,
+   "text": "Tempo I",
+   "scope": "global",
+   "movement": "IV",
+   "where": "IV bar 155 (unit bar 633)"
+  },
+  {
+   "at": "2290",
+   "bar": 687,
+   "source_bar": 209,
+   "rep": null,
+   "text": "Allegro",
+   "scope": "global",
+   "movement": "IV",
+   "where": "IV bar 209 (unit bar 687)"
+  },
+  {
+   "at": "2874",
+   "bar": 833,
+   "source_bar": 355,
+   "rep": null,
+   "text": "sempre più Allegro",
+   "scope": "global",
+   "movement": "IV",
+   "until": "2910",
+   "where": "IV bar 355 (unit bar 833)"
+  },
+  {
+   "at": "2910",
+   "bar": 842,
+   "source_bar": 364,
+   "rep": null,
+   "text": "Presto",
+   "scope": "global",
+   "movement": "IV",
+   "where": "IV bar 364 (unit bar 842)"
+  }
+ ],
+ "system_texts_not_tempo": [
+  {
+   "at": "766",
+   "text": "(optional) D.S. al Fine",
+   "file_measure": 988,
+   "where": "III bar 238"
+  },
+  {
+   "at": "1177",
+   "text": "attaca",
+   "file_measure": 1126,
+   "where": "III bar 376"
+  }
+ ],
+ "fermatas": [
+  {
+   "where": "III bar 9 (unit bar 8)",
+   "start": "22",
+   "end": "24",
+   "parts": 12,
+   "on_notes": 11,
+   "on_rests": 7
+  },
+  {
+   "where": "III bar 19 (unit bar 18)",
+   "start": "52",
+   "end": "55",
+   "parts": 10,
+   "on_notes": 10,
+   "on_rests": 5
+  },
+  {
+   "where": "III bar 53 (unit bar 52)",
+   "start": "154",
+   "end": "156",
+   "parts": 10,
+   "on_notes": 11,
+   "on_rests": 2
+  },
+  {
+   "where": "III bar 247 (unit bar 266)",
+   "start": "790",
+   "end": "792",
+   "parts": 8,
+   "on_notes": 8,
+   "on_rests": 3
+  },
+  {
+   "where": "III bar 257 (unit bar 276)",
+   "start": "820",
+   "end": "823",
+   "parts": 8,
+   "on_notes": 0,
+   "on_rests": 11
+  },
+  {
+   "where": "IV bar 446 (unit bar 924)",
+   "start": "3238",
+   "end": "3242",
+   "parts": 17,
+   "on_notes": 20,
+   "on_rests": 3
+  }
+ ],
+ "parts": [
+  {
+   "id": "piccolo",
+   "source_parts": [
+    "Piccolo"
+   ],
+   "players": 1,
+   "notes": 878,
+   "sounding_notes": 844,
+   "written_range": [
+    "E4",
+    "G6"
+   ],
+   "sounding_range": [
+    76,
+    103
+   ],
+   "transposition": 12,
+   "octave_shift": 0,
+   "transposition_changes": [],
+   "ties": 34,
+   "dangling_ties": 0,
+   "slurs": 63,
+   "hairpins": 0,
+   "text_ramps": 3,
+   "grace_notes": 9,
+   "tremolo_notes": 2,
+   "articulations": {
+    "staccato": 180,
+    "marcato": 52,
+    "trill": 1,
+    "fermata": 1
+   },
+   "dynamics": {
+    "ff": 6,
+    "sf": 5,
+    "f": 11,
+    "p": 4
+   },
+   "texts": {
+    "sempre ff": 2,
+    "cresc.": 3,
+    "dolce": 1,
+    "cresc. poco a poco": 1
+   }
+  },
+  {
+   "id": "flutes",
+   "source_parts": [
+    "Flute 1",
+    "Flute 2"
+   ],
+   "players": 2,
+   "notes": 2842,
+   "sounding_notes": 2718,
+   "written_range": [
+    "G4",
+    "A6"
+   ],
+   "sounding_range": [
+    67,
+    93
+   ],
+   "transposition": 0,
+   "octave_shift": 0,
+   "transposition_changes": [],
+   "ties": 124,
+   "dangling_ties": 0,
+   "slurs": 211,
+   "hairpins": 0,
+   "text_ramps": 19,
+   "grace_notes": 50,
+   "tremolo_notes": 26,
+   "articulations": {
+    "staccato": 483,
+    "fermata": 4,
+    "marcato": 156
+   },
+   "dynamics": {
+    "pp": 9,
+    "f": 38,
+    "sf": 52,
+    "p": 19,
+    "ff": 36,
+    "fp": 6
+   },
+   "texts": {
+    "dim.": 4,
+    "sempre p": 2,
+    "cresc.": 10,
+    "dolce": 2,
+    "sempre ff": 4,
+    "dol.": 2,
+    "cresc. poco a poco": 5
+   }
+  },
+  {
+   "id": "oboes",
+   "source_parts": [
+    "Oboe 1",
+    "Oboe 2"
+   ],
+   "players": 2,
+   "notes": 2995,
+   "sounding_notes": 2851,
+   "written_range": [
+    "C4",
+    "D6"
+   ],
+   "sounding_range": [
+    60,
+    86
+   ],
+   "transposition": 0,
+   "octave_shift": 0,
+   "transposition_changes": [],
+   "ties": 144,
+   "dangling_ties": 0,
+   "slurs": 223,
+   "hairpins": 0,
+   "text_ramps": 24,
+   "grace_notes": 12,
+   "tremolo_notes": 28,
+   "articulations": {
+    "staccato": 492,
+    "fermata": 3,
+    "marcato": 174
+   },
+   "dynamics": {
+    "f": 39,
+    "sf": 58,
+    "pp": 16,
+    "p": 19,
+    "ff": 36,
+    "fp": 9
+   },
+   "texts": {
+    "dim.": 4,
+    "cresc.": 16,
+    "sempre p": 2,
+    "dolce": 4,
+    "sempre ff": 4,
+    "dol.": 2,
+    "cresc. poco a poco": 4
+   }
+  },
+  {
+   "id": "clarinets",
+   "source_parts": [
+    "Clarinet 1 in Bb",
+    "Clarinet 2 in Bb"
+   ],
+   "players": 2,
+   "notes": 2536,
+   "sounding_notes": 2444,
+   "written_range": [
+    "G3",
+    "D6"
+   ],
+   "sounding_range": [
+    55,
+    84
+   ],
+   "transposition": -2,
+   "octave_shift": 0,
+   "transposition_changes": [
+    {
+     "at": "0",
+     "semitones": -2,
+     "source_part": "P6",
+     "file_measure": 751,
+     "why": "in force where the range begins"
+    },
+    {
+     "at": "1180",
+     "semitones": 0,
+     "source_part": "P6",
+     "file_measure": 1127,
+     "why": "instrument change with no <transpose>: an instrument in C"
+    },
+    {
+     "at": "0",
+     "semitones": -2,
+     "source_part": "P7",
+     "file_measure": 751,
+     "why": "in force where the range begins"
+    },
+    {
+     "at": "1180",
+     "semitones": 0,
+     "source_part": "P7",
+     "file_measure": 1127,
+     "why": "instrument change with no <transpose>: an instrument in C"
+    }
+   ],
+   "ties": 92,
+   "dangling_ties": 0,
+   "slurs": 155,
+   "hairpins": 0,
+   "text_ramps": 19,
+   "grace_notes": 0,
+   "tremolo_notes": 28,
+   "articulations": {
+    "staccato": 242,
+    "fermata": 10,
+    "marcato": 136
+   },
+   "dynamics": {
+    "p": 23,
+    "f": 36,
+    "sf": 68,
+    "pp": 12,
+    "ff": 36,
+    "fp": 22
+   },
+   "texts": {
+    "dim.": 4,
+    "cresc.": 12,
+    "sempre ff": 4,
+    "dol.": 3,
+    "cresc. poco a poco": 3
+   }
+  },
+  {
+   "id": "bassoons",
+   "source_parts": [
+    "Bassoon 1",
+    "Bassoon 2"
+   ],
+   "players": 2,
+   "notes": 3213,
+   "sounding_notes": 3078,
+   "written_range": [
+    "C2",
+    "A4"
+   ],
+   "sounding_range": [
+    36,
+    69
+   ],
+   "transposition": 0,
+   "octave_shift": 0,
+   "transposition_changes": [],
+   "ties": 135,
+   "dangling_ties": 0,
+   "slurs": 213,
+   "hairpins": 0,
+   "text_ramps": 23,
+   "grace_notes": 0,
+   "tremolo_notes": 26,
+   "articulations": {
+    "staccato": 310,
+    "fermata": 10,
+    "marcato": 165
+   },
+   "dynamics": {
+    "p": 35,
+    "f": 41,
+    "sf": 76,
+    "pp": 22,
+    "ff": 40,
+    "fp": 24
+   },
+   "texts": {
+    "dim.": 4,
+    "cresc.": 17,
+    "sempre pp": 1,
+    "sempre ff": 4,
+    "dol.": 5,
+    "cresc. poco a poco": 2
+   }
+  },
+  {
+   "id": "contrabassoon",
+   "source_parts": [
+    "Contrabassoon"
+   ],
+   "players": 1,
+   "notes": 1253,
+   "sounding_notes": 1199,
+   "written_range": [
+    "C2",
+    "G4"
+   ],
+   "sounding_range": [
+    24,
+    55
+   ],
+   "transposition": -12,
+   "octave_shift": 0,
+   "transposition_changes": [],
+   "ties": 54,
+   "dangling_ties": 0,
+   "slurs": 46,
+   "hairpins": 0,
+   "text_ramps": 5,
+   "grace_notes": 0,
+   "tremolo_notes": 26,
+   "articulations": {
+    "marcato": 75,
+    "staccato": 190,
+    "tenuto": 24,
+    "fermata": 1
+   },
+   "dynamics": {
+    "ff": 15,
+    "sf": 15,
+    "p": 6,
+    "f": 19,
+    "fp": 8
+   },
+   "texts": {
+    "cresc.": 5,
+    "sempre ff": 2
+   }
+  },
+  {
+   "id": "horns",
+   "source_parts": [
+    "Horn 1 in Eb",
+    "Horn 2 in Eb"
+   ],
+   "players": 2,
+   "notes": 2568,
+   "sounding_notes": 2378,
+   "written_range": [
+    "G3",
+    "C6"
+   ],
+   "sounding_range": [
+    43,
+    72
+   ],
+   "transposition": -9,
+   "octave_shift": 0,
+   "transposition_changes": [
+    {
+     "at": "0",
+     "semitones": -9,
+     "source_part": "P11",
+     "file_measure": 751,
+     "why": "instrument change"
+    },
+    {
+     "at": "1168",
+     "semitones": -12,
+     "source_part": "P11",
+     "file_measure": 1123,
+     "why": "instrument change"
+    },
+    {
+     "at": "0",
+     "semitones": -9,
+     "source_part": "P12",
+     "file_measure": 751,
+     "why": "instrument change"
+    },
+    {
+     "at": "1168",
+     "semitones": -12,
+     "source_part": "P12",
+     "file_measure": 1123,
+     "why": "instrument change"
+    }
+   ],
+   "ties": 190,
+   "dangling_ties": 0,
+   "slurs": 38,
+   "hairpins": 0,
+   "text_ramps": 22,
+   "grace_notes": 0,
+   "tremolo_notes": 18,
+   "articulations": {
+    "fermata": 6,
+    "staccato": 48,
+    "marcato": 338
+   },
+   "dynamics": {
+    "p": 29,
+    "ff": 36,
+    "sf": 40,
+    "pp": 20,
+    "f": 50,
+    "fp": 5
+   },
+   "texts": {
+    "dim.": 2,
+    "cresc.": 14,
+    "To Hn. 1 in C": 1,
+    "To Hn. 2 in C": 1,
+    "dolce": 8,
+    "sempre ff": 4,
+    "dol.": 2,
+    "cresc. poco a poco": 6
+   }
+  },
+  {
+   "id": "trumpets",
+   "source_parts": [
+    "Trumpet 1 in C",
+    "Trumpet 2 in C"
+   ],
+   "players": 2,
+   "notes": 1980,
+   "sounding_notes": 1874,
+   "written_range": [
+    "G3",
+    "G5"
+   ],
+   "sounding_range": [
+    55,
+    79
+   ],
+   "transposition": 0,
+   "octave_shift": 0,
+   "transposition_changes": [],
+   "ties": 106,
+   "dangling_ties": 0,
+   "slurs": 4,
+   "hairpins": 0,
+   "text_ramps": 14,
+   "grace_notes": 0,
+   "tremolo_notes": 14,
+   "articulations": {
+    "staccato": 50,
+    "marcato": 306,
+    "fermata": 2
+   },
+   "dynamics": {
+    "f": 54,
+    "sf": 34,
+    "pp": 2,
+    "p": 18,
+    "ff": 34
+   },
+   "texts": {
+    "dim.": 2,
+    "cresc.": 12,
+    "sempre ff": 4
+   }
+  },
+  {
+   "id": "alto_trombone",
+   "source_parts": [
+    "Alto Trombone"
+   ],
+   "players": 1,
+   "notes": 423,
+   "sounding_notes": 388,
+   "written_range": [
+    "Ab3",
+    "F5"
+   ],
+   "sounding_range": [
+    56,
+    77
+   ],
+   "transposition": 0,
+   "octave_shift": 0,
+   "transposition_changes": [],
+   "ties": 35,
+   "dangling_ties": 0,
+   "slurs": 0,
+   "hairpins": 0,
+   "text_ramps": 0,
+   "grace_notes": 0,
+   "tremolo_notes": 0,
+   "articulations": {
+    "staccato": 11,
+    "marcato": 12
+   },
+   "dynamics": {
+    "ff": 14,
+    "f": 12,
+    "p": 2,
+    "sf": 7
+   },
+   "texts": {
+    "sempre ff": 2
+   }
+  },
+  {
+   "id": "tenor_trombone",
+   "source_parts": [
+    "Tenor Trombone"
+   ],
+   "players": 1,
+   "notes": 424,
+   "sounding_notes": 388,
+   "written_range": [
+    "C3",
+    "A4"
+   ],
+   "sounding_range": [
+    48,
+    69
+   ],
+   "transposition": 0,
+   "octave_shift": 0,
+   "transposition_changes": [],
+   "ties": 36,
+   "dangling_ties": 0,
+   "slurs": 0,
+   "hairpins": 0,
+   "text_ramps": 0,
+   "grace_notes": 0,
+   "tremolo_notes": 0,
+   "articulations": {
+    "staccato": 11,
+    "marcato": 12
+   },
+   "dynamics": {
+    "ff": 14,
+    "f": 12,
+    "p": 2,
+    "sf": 7
+   },
+   "texts": {
+    "sempre ff": 2
+   }
+  },
+  {
+   "id": "bass_trombone",
+   "source_parts": [
+    "Bass Trombone"
+   ],
+   "players": 1,
+   "notes": 414,
+   "sounding_notes": 385,
+   "written_range": [
+    "F2",
+    "C4"
+   ],
+   "sounding_range": [
+    41,
+    60
+   ],
+   "transposition": 0,
+   "octave_shift": 0,
+   "transposition_changes": [],
+   "ties": 29,
+   "dangling_ties": 0,
+   "slurs": 0,
+   "hairpins": 0,
+   "text_ramps": 0,
+   "grace_notes": 0,
+   "tremolo_notes": 0,
+   "articulations": {
+    "staccato": 11,
+    "marcato": 12
+   },
+   "dynamics": {
+    "ff": 14,
+    "f": 12,
+    "p": 2,
+    "sf": 7
+   },
+   "texts": {
+    "sempre ff": 1
+   }
+  },
+  {
+   "id": "timpani",
+   "source_parts": [
+    "Timpani in C,G"
+   ],
+   "players": 1,
+   "notes": 1023,
+   "sounding_notes": 1018,
+   "written_range": [
+    "G2",
+    "C3"
+   ],
+   "sounding_range": [
+    43,
+    48
+   ],
+   "transposition": 0,
+   "octave_shift": 0,
+   "transposition_changes": [],
+   "ties": 5,
+   "dangling_ties": 0,
+   "slurs": 0,
+   "hairpins": 1,
+   "text_ramps": 7,
+   "grace_notes": 0,
+   "tremolo_notes": 99,
+   "articulations": {
+    "staccato": 19,
+    "trill": 6,
+    "fermata": 1
+   },
+   "dynamics": {
+    "f": 27,
+    "p": 10,
+    "ff": 15,
+    "pp": 3,
+    "sf": 2
+   },
+   "texts": {
+    "cresc.": 7,
+    "sempre ff": 2
+   }
+  },
+  {
+   "id": "violins1",
+   "source_parts": [
+    "Violins 1"
+   ],
+   "players": null,
+   "notes": 2990,
+   "sounding_notes": 2953,
+   "written_range": [
+    "G3",
+    "A6"
+   ],
+   "sounding_range": [
+    55,
+    93
+   ],
+   "transposition": 0,
+   "octave_shift": 0,
+   "transposition_changes": [],
+   "ties": 37,
+   "dangling_ties": 0,
+   "slurs": 234,
+   "hairpins": 1,
+   "text_ramps": 18,
+   "grace_notes": 49,
+   "tremolo_notes": 247,
+   "articulations": {
+    "staccato": 356,
+    "fermata": 4,
+    "marcato": 46,
+    "accent": 3
+   },
+   "dynamics": {
+    "pp": 16,
+    "f": 22,
+    "sf": 52,
+    "ff": 18,
+    "p": 25,
+    "ppp": 1,
+    "fp": 8
+   },
+   "texts": {
+    "dim.": 3,
+    "cresc.": 12,
+    "pizz.": 5,
+    "arco": 5,
+    "sempre pp": 1,
+    "sempre ff": 2,
+    "cresc. poco a poco": 3
+   }
+  },
+  {
+   "id": "violins2",
+   "source_parts": [
+    "Violins 2"
+   ],
+   "players": null,
+   "notes": 2912,
+   "sounding_notes": 2862,
+   "written_range": [
+    "G3",
+    "D6"
+   ],
+   "sounding_range": [
+    55,
+    86
+   ],
+   "transposition": 0,
+   "octave_shift": 0,
+   "transposition_changes": [],
+   "ties": 50,
+   "dangling_ties": 0,
+   "slurs": 145,
+   "hairpins": 0,
+   "text_ramps": 17,
+   "grace_notes": 12,
+   "tremolo_notes": 387,
+   "articulations": {
+    "staccato": 183,
+    "fermata": 4,
+    "marcato": 64
+   },
+   "dynamics": {
+    "pp": 15,
+    "f": 27,
+    "sf": 45,
+    "ff": 20,
+    "p": 17,
+    "fp": 15
+   },
+   "texts": {
+    "dim.": 2,
+    "cresc.": 13,
+    "pizz.": 2,
+    "arco": 2,
+    "sempre pp": 1,
+    "sempre ff": 2,
+    "cresc. poco a poco": 2
+   }
+  },
+  {
+   "id": "violas",
+   "source_parts": [
+    "Violas"
+   ],
+   "players": null,
+   "notes": 3330,
+   "sounding_notes": 3233,
+   "written_range": [
+    "C3",
+    "G5"
+   ],
+   "sounding_range": [
+    48,
+    79
+   ],
+   "transposition": 0,
+   "octave_shift": 0,
+   "transposition_changes": [],
+   "ties": 97,
+   "dangling_ties": 0,
+   "slurs": 190,
+   "hairpins": 1,
+   "text_ramps": 17,
+   "grace_notes": 108,
+   "tremolo_notes": 421,
+   "articulations": {
+    "staccato": 168,
+    "fermata": 4,
+    "marcato": 64
+   },
+   "dynamics": {
+    "pp": 15,
+    "f": 26,
+    "sf": 45,
+    "ff": 20,
+    "p": 17,
+    "ppp": 1,
+    "fp": 17
+   },
+   "texts": {
+    "dim.": 2,
+    "cresc.": 12,
+    "pizz.": 4,
+    "arco": 5,
+    "sempre pp": 1,
+    "sempre ff": 2,
+    "cresc. poco a poco": 3
+   }
+  },
+  {
+   "id": "cellos",
+   "source_parts": [
+    "Violoncellos"
+   ],
+   "players": null,
+   "notes": 2611,
+   "sounding_notes": 2532,
+   "written_range": [
+    "C2",
+    "A4"
+   ],
+   "sounding_range": [
+    36,
+    69
+   ],
+   "transposition": 0,
+   "octave_shift": 0,
+   "transposition_changes": [],
+   "ties": 79,
+   "dangling_ties": 0,
+   "slurs": 136,
+   "hairpins": 3,
+   "text_ramps": 18,
+   "grace_notes": 0,
+   "tremolo_notes": 45,
+   "articulations": {
+    "fermata": 5,
+    "staccato": 243,
+    "marcato": 83
+   },
+   "dynamics": {
+    "pp": 14,
+    "sfp": 1,
+    "f": 29,
+    "sf": 34,
+    "ff": 18,
+    "p": 27,
+    "ppp": 1,
+    "fp": 10
+   },
+   "texts": {
+    "dim.": 3,
+    "cresc.": 12,
+    "pizz.": 5,
+    "arco": 5,
+    "sempre pp": 1,
+    "sempre ff": 2,
+    "cresc. poco a poco": 3
+   }
+  },
+  {
+   "id": "basses",
+   "source_parts": [
+    "Contrabasses"
+   ],
+   "players": null,
+   "notes": 2016,
+   "sounding_notes": 1929,
+   "written_range": [
+    "C2",
+    "Ab4"
+   ],
+   "sounding_range": [
+    24,
+    56
+   ],
+   "transposition": -12,
+   "octave_shift": 0,
+   "transposition_changes": [],
+   "ties": 87,
+   "dangling_ties": 0,
+   "slurs": 80,
+   "hairpins": 1,
+   "text_ramps": 17,
+   "grace_notes": 0,
+   "tremolo_notes": 46,
+   "articulations": {
+    "fermata": 5,
+    "staccato": 196,
+    "marcato": 75,
+    "accent": 1
+   },
+   "dynamics": {
+    "pp": 13,
+    "sfp": 1,
+    "f": 27,
+    "sf": 23,
+    "ff": 18,
+    "p": 12,
+    "ppp": 1,
+    "fp": 8
+   },
+   "texts": {
+    "dim.": 3,
+    "cresc.": 13,
+    "pizz.": 3,
+    "arco": 3,
+    "sempre ff": 2,
+    "cresc. poco a poco": 1
+   }
+  }
+ ],
+ "source_parts_not_used": [],
+ "not_understood": {
+  "dashes stop without a start": 1
+ },
+ "notes": []
+}

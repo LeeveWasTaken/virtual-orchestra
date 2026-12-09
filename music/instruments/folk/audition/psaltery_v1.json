@@ -1,0 +1,63 @@
+{
+ "instrument": "psaltery",
+ "tag": "v1",
+ "seconds": 63.63,
+ "dry": {
+  "lufs_integrated": -20.47672338988555,
+  "lufs_momentary_max": -15.859491755743807,
+  "peak_dbfs": -4.674739360809326,
+  "true_peak_dbtp": -4.185436539529704,
+  "dc": [
+   -5.03988734731043e-09,
+   -4.632596051424647e-08
+  ],
+  "bands_db": {
+   "sub": -81.57357612442708,
+   "low": -68.70940013973947,
+   "low_mid": -8.95614730683382,
+   "mid": -3.073126926445375,
+   "high": -4.209263247778077
+  },
+  "centroid_hz": 3834.3921083830905,
+  "clicks": []
+ },
+ "wet_trim_db": 0.0,
+ "marks": [
+  [
+   0.3,
+   "scale, plucked (pizzicato)"
+  ],
+  [
+   6.359999999999999,
+   "scale, spiccato bow (staccato)"
+  ],
+  [
+   12.419999999999998,
+   "scale, bowed (sustain)"
+  ],
+  [
+   28.019999999999996,
+   "leitmotif, bowed"
+  ],
+  [
+   38.519999999999996,
+   "arpeggios, chord (pizzicato)"
+  ],
+  [
+   46.32999999999999,
+   "three dynamics (pizzicato) pp"
+  ],
+  [
+   48.42999999999999,
+   "three dynamics (pizzicato) mf"
+  ],
+  [
+   50.529999999999994,
+   "three dynamics (pizzicato) ff"
+  ],
+  [
+   53.23,
+   "bowed swell, two bows"
+  ]
+ ]
+}

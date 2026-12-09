@@ -1,0 +1,37 @@
+{
+ "_doc": "How the app shows each track of Beethoven 5. Read by music/export/stream_export.py. Families group tracks by colour (the same colours as The Tithe); a 'seat' override is added to the seat computed from the mix's pan and hall send (CONTRACT section 6): x = left/right, z = front (0) to back (1+), y = height above the floor. 'players' is what the stage draws: the winds and brass in pairs as Beethoven scores them, two kettles, the string sections the instruments model, and one player each for the piccolo, the contrabassoon and the three trombones, who play only in the finale and sit silent before it.",
+ "families": {
+  "woodwinds": {"label": "Woodwinds", "colour": "#7CCB8F", "order": 2},
+  "brass": {"label": "Brass", "colour": "#EE7A3B", "order": 3},
+  "percussion": {"label": "Timpani", "colour": "#E0435A", "order": 4},
+  "strings": {"label": "Strings", "colour": "#E9C46A", "order": 6}
+ },
+ "tracks": {
+  "piccolo": {"name": "Piccolo", "short": "Picc", "family": "woodwinds", "players": 1},
+  "flutes": {"name": "Flutes", "short": "Fl", "family": "woodwinds", "players": 2},
+  "oboes": {"name": "Oboes", "short": "Ob", "family": "woodwinds", "players": 2},
+  "clarinets": {"name": "Clarinets", "short": "Cl", "family": "woodwinds", "players": 2},
+  "bassoons": {"name": "Bassoons", "short": "Bsn", "family": "woodwinds", "players": 2},
+  "contrabassoon": {"name": "Contrabassoon", "short": "Cbsn", "family": "woodwinds", "players": 1},
+  "horns": {"name": "Horns", "short": "Hn", "family": "brass", "players": 2},
+  "trumpets": {"name": "Trumpets", "short": "Tpt", "family": "brass", "players": 2},
+  "alto_trombone": {"name": "Alto Trombone", "short": "A Tbn", "family": "brass", "players": 1},
+  "tenor_trombone": {"name": "Tenor Trombone", "short": "T Tbn", "family": "brass", "players": 1},
+  "bass_trombone": {"name": "Bass Trombone", "short": "B Tbn", "family": "brass", "players": 1},
+  "timpani": {"name": "Timpani", "short": "Timp", "family": "percussion", "players": 2, "seat": {"z": 0.05}},
+  "violins1": {"name": "Violins I", "short": "Vln I", "family": "strings", "players": 14},
+  "violins2": {"name": "Violins II", "short": "Vln II", "family": "strings", "players": 12},
+  "violas": {"name": "Violas", "short": "Vla", "family": "strings", "players": 10},
+  "cellos": {"name": "Cellos", "short": "Vc", "family": "strings", "players": 8},
+  "basses": {"name": "Basses", "short": "Cb", "family": "strings", "players": 6}
+ },
+ "keymaps": {},
+ "unpitched": [],
+ "stem_labels": {"woodwinds": "Woodwinds", "brass": "Brass", "percussion": "Timpani", "strings": "Strings"},
+ "seat_rules": {
+  "_doc": "seat from the mix: depth = (send - send_front) / (send_back - send_front), clamped 0..1; angle = pan * angle_per_pan (radians); radius = r_front + depth * (r_back - r_front); x = radius * sin(angle) * x_stretch, z = radius * cos(angle). Seats closer than min_distance are pushed apart along x.",
+  "send_front": -14, "send_back": -4, "angle_per_pan": 1.25, "r_front": 0.3, "r_back": 1.0, "x_stretch": 1.75,
+  "no_send_depth": 0.0, "min_distance": 0.13
+ },
+ "audio": {"codec": "libopus", "bitrate_kbps": 96, "envelope_hz": 50, "envelope_floor_db": -80}
+}

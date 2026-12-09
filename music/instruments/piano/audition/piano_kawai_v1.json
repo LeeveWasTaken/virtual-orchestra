@@ -1,0 +1,133 @@
+{
+ "instrument": "piano_kawai",
+ "tag": "v1",
+ "seconds": 59.34585416666667,
+ "dry": {
+  "lufs_integrated": -17.136662320425483,
+  "lufs_momentary_max": -10.459525605618182,
+  "peak_dbfs": -1.3999998569488525,
+  "true_peak_dbtp": -1.3822898176418463,
+  "dc": [
+   1.819162305338799e-05,
+   1.9974957734273204e-05
+  ],
+  "bands_db": {
+   "sub": -35.058362739248516,
+   "low": -5.069825825472812,
+   "low_mid": -2.867261165219829,
+   "mid": -7.695117592934507,
+   "high": -28.368066380966667
+  },
+  "centroid_hz": 524.5625543226071,
+  "clicks": []
+ },
+ "wet_trim_db": -1.1486605069266747,
+ "marks": [
+  [
+   0.3,
+   "scale A0-C8"
+  ],
+  [
+   10.925,
+   "soft chords, pedal"
+  ],
+  [
+   23.425,
+   "fast passage"
+  ],
+  [
+   38.44583333333333,
+   "loud chords"
+  ],
+  [
+   47.69583333333333,
+   "5 velocities"
+  ]
+ ],
+ "piano": {
+  "limiter_gain_reduction_db": 5.23677822698842,
+  "notes": {
+   "36_v40": {
+    "centroid_hz": 227.4,
+    "brightness_db": -85.1,
+    "knock_db": -33.71,
+    "rise_10_50_ms": 4.0
+   },
+   "36_v96": {
+    "centroid_hz": 399.3,
+    "brightness_db": -36.03,
+    "knock_db": -12.7,
+    "rise_10_50_ms": 4.25
+   },
+   "36_v120": {
+    "centroid_hz": 431.3,
+    "brightness_db": -29.54,
+    "knock_db": -11.06,
+    "rise_10_50_ms": 4.25
+   },
+   "62_v40": {
+    "centroid_hz": 443.8,
+    "brightness_db": -51.2,
+    "knock_db": -19.55,
+    "rise_10_50_ms": 1.5
+   },
+   "62_v96": {
+    "centroid_hz": 610.0,
+    "brightness_db": -25.97,
+    "knock_db": -9.96,
+    "rise_10_50_ms": 2.0
+   },
+   "62_v120": {
+    "centroid_hz": 653.9,
+    "brightness_db": -22.63,
+    "knock_db": -8.84,
+    "rise_10_50_ms": 1.75
+   },
+   "86_v40": {
+    "centroid_hz": 1100.7,
+    "brightness_db": -38.05,
+    "knock_db": -54.09,
+    "rise_10_50_ms": 3.5
+   },
+   "86_v96": {
+    "centroid_hz": 1156.5,
+    "brightness_db": -25.54,
+    "knock_db": -31.27,
+    "rise_10_50_ms": 4.5
+   },
+   "86_v120": {
+    "centroid_hz": 1160.0,
+    "brightness_db": -24.51,
+    "knock_db": -29.8,
+    "rise_10_50_ms": 4.5
+   }
+  },
+  "five_velocities": {
+   "25": {
+    "lufs_momentary_max": -35.21,
+    "brightness_db": -45.52,
+    "centroid_hz": 377.1
+   },
+   "50": {
+    "lufs_momentary_max": -24.15,
+    "brightness_db": -31.22,
+    "centroid_hz": 478.7
+   },
+   "75": {
+    "lufs_momentary_max": -17.17,
+    "brightness_db": -26.23,
+    "centroid_hz": 573.6
+   },
+   "100": {
+    "lufs_momentary_max": -12.58,
+    "brightness_db": -24.77,
+    "centroid_hz": 575.2
+   },
+   "125": {
+    "lufs_momentary_max": -11.61,
+    "brightness_db": -21.92,
+    "centroid_hz": 599.8
+   }
+  }
+ }
+}

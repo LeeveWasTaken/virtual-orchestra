@@ -1,0 +1,2853 @@
+{
+ "name": "rhythm_bass",
+ "failures": 0,
+ "seconds": 90.8,
+ "reports": [
+  {
+   "name": "bass_electric",
+   "failures": 0,
+   "seconds": 35.7,
+   "rows": [
+    {
+     "check": "loudness spread sustain",
+     "value": 0.28,
+     "ok": true,
+     "limit": "<= 6.0 dB",
+     "info": "min B0 -20.2 / max B2 -19.9"
+    },
+    {
+     "check": "reference level sustain vel96",
+     "value": -19.98,
+     "ok": true,
+     "limit": "-20.0+-2.0 LUFS(M max)",
+     "info": ""
+    },
+    {
+     "check": "dynamic range vel30->vel120",
+     "value": 16.55,
+     "ok": true,
+     "limit": ">= 10.0 dB",
+     "info": ""
+    },
+    {
+     "check": "peak ff (max polyphony)",
+     "value": -1.53,
+     "ok": true,
+     "limit": "< -1 dBFS",
+     "info": ""
+    },
+    {
+     "check": "true peak ff",
+     "value": -1.52,
+     "ok": true,
+     "limit": "< -0.5 dBTP",
+     "info": ""
+    },
+    {
+     "check": "peak ff single note",
+     "value": -4.77,
+     "ok": true,
+     "limit": "<= -3 dBFS",
+     "info": ""
+    },
+    {
+     "check": "DC offset",
+     "value": 2.1997370841049932e-05,
+     "ok": true,
+     "limit": "< 1e-3 (-60 dBFS)",
+     "info": ""
+    },
+    {
+     "check": "click at note-off sustain",
+     "value": -28.49,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "onset HF score sustain",
+     "value": -15.9,
+     "ok": null,
+     "limit": "",
+     "info": "a natural attack scores high; a click is a spike"
+    },
+    {
+     "check": "click at note-off legato",
+     "value": -28.49,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "click at note-off staccato",
+     "value": -0.45,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "click at note-off ghost",
+     "value": 0.0,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "click at legato junction t=1.0",
+     "value": -14.86,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "click at legato junction t=1.8",
+     "value": -22.63,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "release sustain: tail reaches silence",
+     "value": -200.0,
+     "ok": true,
+     "limit": "end < -70 dBFS",
+     "info": ""
+    },
+    {
+     "check": "release sustain: no re-swell",
+     "value": 0.75,
+     "ok": true,
+     "limit": "rise < 4 dB",
+     "info": ""
+    },
+    {
+     "check": "release sustain: t60 (s)",
+     "value": 0.72,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "deterministic (same seed, same samples)",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "out-of-range note rejected",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": ""
+    },
+    {
+     "check": "pitch sustain: every semitone B0-E4, 168 notes (worst)",
+     "value": 1.78,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "E1 vel 96 {'take': 0}"
+    },
+    {
+     "check": "pitch sustain: fundamental AND partials 2-4, each alone (worst)",
+     "value": 4.23,
+     "ok": true,
+     "limit": "|c|<=5",
+     "info": "where the fundamental is within 12 dB of the strongest low partial"
+    },
+    {
+     "check": "pitch sustain: first 0.6 s of a hard pluck (worst)",
+     "value": 5.62,
+     "ok": true,
+     "limit": "|c|<=6",
+     "info": "a hard pluck starts sharp; the take is tuned 30 % of the way to its early pitch"
+    },
+    {
+     "check": "pitch staccato: every semitone, every take, short-note estimate re an in-tune ringing note of the fret, 168 notes (worst)",
+     "value": -1.63,
+     "ok": true,
+     "limit": "|c|<=5",
+     "info": "E3 take 1"
+    },
+    {
+     "check": "reference level sustain vel96, every semitone (median)",
+     "value": -19.86,
+     "ok": true,
+     "limit": "-20+-1 LUFS",
+     "info": ""
+    },
+    {
+     "check": "loudness spread sustain vel96, every semitone",
+     "value": 0.29,
+     "ok": true,
+     "limit": "<= 1.0 dB",
+     "info": "min B0 -20.1 / max E1 -19.8"
+    },
+    {
+     "check": "peak sustain vel127, every semitone (worst)",
+     "value": -4.71,
+     "ok": true,
+     "limit": "<= -3 dBFS",
+     "info": "G#2"
+    },
+    {
+     "check": "velocity steps sustain B0: smallest loudness step (16 velocities)",
+     "value": 0.35,
+     "ok": true,
+     "limit": "> 0 dB (never down)",
+     "info": "largest 1.93 dB; vel 8 -39.8 .. vel 127 -17.6 LUFS"
+    },
+    {
+     "check": "velocity steps sustain B0: upper partials, loud vs soft",
+     "value": 7.2,
+     "ok": true,
+     "limit": ">= +6.0 dB",
+     "info": "share above 6 x f0: -24.4 -> -16.4 dB"
+    },
+    {
+     "check": "velocity steps sustain B0: largest brightness jump / fall between steps",
+     "value": "1.1/0.2",
+     "ok": true,
+     "limit": "<= +8 / >= -4 dB",
+     "info": "without the morph: one jump of 10-17 dB, 12-14 flat steps"
+    },
+    {
+     "check": "velocity steps sustain B0: attack hardness (peak over loudness) vel 40 -> 120",
+     "value": 0.81,
+     "ok": true,
+     "limit": ">= +0.5 dB",
+     "info": "10.4 -> 11.2 dB"
+    },
+    {
+     "check": "velocity steps sustain A1: smallest loudness step (16 velocities)",
+     "value": 0.34,
+     "ok": true,
+     "limit": "> 0 dB (never down)",
+     "info": "largest 1.93 dB; vel 8 -39.6 .. vel 127 -17.4 LUFS"
+    },
+    {
+     "check": "velocity steps sustain A1: upper partials, loud vs soft",
+     "value": 11.9,
+     "ok": true,
+     "limit": ">= +6.0 dB",
+     "info": "share above 6 x f0: -20.5 -> -7.4 dB"
+    },
+    {
+     "check": "velocity steps sustain A1: largest brightness jump / fall between steps",
+     "value": "3.5/-1.0",
+     "ok": true,
+     "limit": "<= +8 / >= -4 dB",
+     "info": "without the morph: one jump of 10-17 dB, 12-14 flat steps"
+    },
+    {
+     "check": "velocity steps sustain A1: attack hardness (peak over loudness) vel 40 -> 120",
+     "value": 1.6,
+     "ok": true,
+     "limit": ">= +0.5 dB",
+     "info": "9.2 -> 10.8 dB"
+    },
+    {
+     "check": "velocity steps sustain A2: smallest loudness step (16 velocities)",
+     "value": 0.33,
+     "ok": true,
+     "limit": "> 0 dB (never down)",
+     "info": "largest 2.05 dB; vel 8 -39.6 .. vel 127 -17.3 LUFS"
+    },
+    {
+     "check": "velocity steps sustain A2: upper partials, loud vs soft",
+     "value": 21.7,
+     "ok": true,
+     "limit": ">= +6.0 dB",
+     "info": "share above 6 x f0: -28.6 -> -4.6 dB"
+    },
+    {
+     "check": "velocity steps sustain A2: largest brightness jump / fall between steps",
+     "value": "4.8/0.2",
+     "ok": true,
+     "limit": "<= +8 / >= -4 dB",
+     "info": "without the morph: one jump of 10-17 dB, 12-14 flat steps"
+    },
+    {
+     "check": "velocity steps sustain A2: attack hardness (peak over loudness) vel 40 -> 120",
+     "value": 2.71,
+     "ok": true,
+     "limit": ">= +0.5 dB",
+     "info": "8.3 -> 11.0 dB"
+    },
+    {
+     "check": "velocity steps sustain A3: smallest loudness step (16 velocities)",
+     "value": 0.34,
+     "ok": true,
+     "limit": "> 0 dB (never down)",
+     "info": "largest 1.89 dB; vel 8 -39.5 .. vel 127 -17.4 LUFS"
+    },
+    {
+     "check": "velocity steps sustain A3: upper partials, loud vs soft",
+     "value": 16.0,
+     "ok": true,
+     "limit": ">= +6.0 dB",
+     "info": "share above 6 x f0: -30.8 -> -14.7 dB"
+    },
+    {
+     "check": "velocity steps sustain A3: largest brightness jump / fall between steps",
+     "value": "4.4/-1.7",
+     "ok": true,
+     "limit": "<= +8 / >= -4 dB",
+     "info": "without the morph: one jump of 10-17 dB, 12-14 flat steps"
+    },
+    {
+     "check": "velocity steps sustain A3: attack hardness (peak over loudness) vel 40 -> 120",
+     "value": 4.36,
+     "ok": true,
+     "limit": ">= +0.5 dB",
+     "info": "4.4 -> 8.8 dB"
+    },
+    {
+     "check": "velocity -> loudness table sustain (LUFS M-max at vel (8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120, 127))",
+     "value": "{\"B0\": [-39.8, -37.9, -36.0, -34.1, -32.2, -30.3, -28.4, -26.5, -24.8, -23.2, -21.5, -20.1, -19.3, -18.5, -17.9, -17.6], \"A1\": [-39.6, -37.7, -35.8, -33.9, -32.0, -30.1, -28.2, -26.3, -24.6, -22.9, -21.2, -19.9, -19.1, -18.3, -17.7, -17.4], \"A2\": [-39.6, -37.7, -35.8, -33.9, -32.1, -30.2, -28.1, -26.2, -24.6, -22.9, -21.2, -19.8, -19.1, -18.3, -17.7, -17.3], \"A3\": [-39.5, -37.6, -35.7, -33.8, -31.9, -30.0, -28.2, -26.3, -24.6, -22.9, -21.2, -19.9, -19.1, -18.3, -17.7, -17.4]}",
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "velocity steps sustain A2 with the per-note variation (mean of 4 seeds): smallest step",
+     "value": 0.26,
+     "ok": true,
+     "limit": "> 0 dB",
+     "info": "note-to-note spread (std) 0.26 dB"
+    },
+    {
+     "check": "line sustain: held note still rings after 1 s (level fall 0.15 s -> 0.95 s)",
+     "value": 4.8,
+     "ok": true,
+     "limit": "<= 14 dB",
+     "info": ""
+    },
+    {
+     "check": "line sustain: stopped at the note-off (level 0.25 s later)",
+     "value": 49.9,
+     "ok": true,
+     "limit": ">= 30.0 dB down",
+     "info": ""
+    },
+    {
+     "check": "line sustain: the next note takes the string over (first note 30 ms after it)",
+     "value": -277.3,
+     "ok": true,
+     "limit": "<= -50 dB",
+     "info": ""
+    },
+    {
+     "check": "line sustain: no gap before the next note (level 20 ms before it re the held note)",
+     "value": 0.01,
+     "ok": true,
+     "limit": ">= -1 dB",
+     "info": ""
+    },
+    {
+     "check": "line sustain: a 30 ms rest is played through (level in the rest re legato)",
+     "value": 0.0,
+     "ok": true,
+     "limit": "|d| <= 0.5 dB",
+     "info": ""
+    },
+    {
+     "check": "line sustain: a 150 ms rest is silent (level at its end re legato)",
+     "value": -24.5,
+     "ok": true,
+     "limit": "<= -15 dB",
+     "info": ""
+    },
+    {
+     "check": "line sustain: double stop (a fifth) = the two notes as they sound alone (largest sample difference)",
+     "value": 4.470348358154297e-08,
+     "ok": true,
+     "limit": "< 1e-5",
+     "info": "limiter gain reduction 0.00 dB"
+    },
+    {
+     "check": "line sustain: a held note is not cut by notes played over it (level at 1.4 s)",
+     "value": -0.9,
+     "ok": true,
+     "limit": ">= -16 dB re its start",
+     "info": ""
+    },
+    {
+     "check": "three notes at once rejected",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": ""
+    },
+    {
+     "check": "release: identical up to the note-off with and without it",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "release: the recorded stop is there (difference to a plain damping, 0.25 s after the note-off)",
+     "value": -7.3,
+     "ok": true,
+     "limit": ">= -35 dB re the note",
+     "info": ""
+    },
+    {
+     "check": "release: instrument option release=0 equals params.release=0",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "release: params.release = 0.5 halves it (level of the release part)",
+     "value": -6.66,
+     "ok": true,
+     "limit": "-6+-2 dB",
+     "info": ""
+    },
+    {
+     "check": "release: follows the level the string still has (stop re the note just before it, after 0.3 s / 3.5 s)",
+     "value": "-0.7/-0.0",
+     "ok": true,
+     "limit": "|d| <= 6 dB each",
+     "info": "absolute: -22.2 / -32.4 dBFS"
+    },
+    {
+     "check": "release: time to fall 60 dB after the note-off (s)",
+     "value": 0.4,
+     "ok": true,
+     "limit": "<= 1.2 s",
+     "info": ""
+    },
+    {
+     "check": "params.release = 5 rejected",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": ""
+    },
+    {
+     "check": "staccato: 30 dB down after (s)",
+     "value": 0.28,
+     "ok": true,
+     "limit": "<= 0.45 s",
+     "info": ""
+    },
+    {
+     "check": "staccato: loudness re a ringing note at the same velocity",
+     "value": -1.6,
+     "ok": true,
+     "limit": "-9..0 dB",
+     "info": "peak +0.4 dB"
+    },
+    {
+     "check": "staccato: dynamics vel 30 -> 120",
+     "value": 16.6,
+     "ok": true,
+     "limit": ">= 10 dB",
+     "info": ""
+    },
+    {
+     "check": "staccato: the next note damps what is left of it",
+     "value": -280.6,
+     "ok": true,
+     "limit": "<= -45 dB",
+     "info": ""
+    },
+    {
+     "check": "ghost: 30 dB down after (s)",
+     "value": 0.29,
+     "ok": true,
+     "limit": "<= 0.35 s",
+     "info": ""
+    },
+    {
+     "check": "ghost: loudness re a ringing note at the same velocity",
+     "value": -13.1,
+     "ok": true,
+     "limit": "-24..-6 dB",
+     "info": "peak -5.4 dB"
+    },
+    {
+     "check": "ghost: dynamics vel 30 -> 120",
+     "value": 16.6,
+     "ok": true,
+     "limit": ">= 10 dB",
+     "info": ""
+    },
+    {
+     "check": "ghost: the next note damps what is left of it",
+     "value": -266.5,
+     "ok": true,
+     "limit": "<= -45 dB",
+     "info": ""
+    },
+    {
+     "check": "ghost: alternates are different recordings (waveform corr)",
+     "value": 0.821,
+     "ok": true,
+     "limit": "< 0.97",
+     "info": ""
+    },
+    {
+     "check": "legato (legato): the hammered-on note has no pluck (attack HF re its own ring, plucked vs slurred)",
+     "value": "5.3/0.4",
+     "ok": true,
+     "limit": "slurred >= 4 dB less",
+     "info": ""
+    },
+    {
+     "check": "legato (legato): level of the hammered-on note re a plucked one",
+     "value": -2.7,
+     "ok": true,
+     "limit": "-8..0 dB",
+     "info": ""
+    },
+    {
+     "check": "legato (legato): the hammered-on note is in tune",
+     "value": 0.24,
+     "ok": true,
+     "limit": "|c|<=5",
+     "info": ""
+    },
+    {
+     "check": "legato (legato): no click at the junction",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": "[]"
+    },
+    {
+     "check": "legato (legato): a legato note with nothing before it is plucked",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "repeats sustain: a take used again within three notes (32 eighths)",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": ""
+    },
+    {
+     "check": "repeats sustain: different takes used",
+     "value": 8,
+     "ok": true,
+     "limit": ">= 6",
+     "info": "layers ['f', 'mf']"
+    },
+    {
+     "check": "repeats sustain: share of notes that repeat the take 3..8 notes earlier (a loop would be 1.0)",
+     "value": 0.28,
+     "ok": true,
+     "limit": "<= 0.6",
+     "info": ""
+    },
+    {
+     "check": "repeats sustain: level of the 32 notes, first 150 ms each (std / range)",
+     "value": "0.52/1.96",
+     "ok": true,
+     "limit": "0.05..1.2 / <= 4 dB",
+     "info": "they differ, within a player's evenness; peaks std 0.86, range 2.89 dB"
+    },
+    {
+     "check": "repeats sustain: same seed, same takes",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "repeats sustain: another seed, other takes",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "repeats sustain: consecutive notes of the line, waveform corr of their first 120 ms (median / largest)",
+     "value": "0.815/0.968",
+     "ok": true,
+     "limit": "largest < 0.999 (never the same sample twice)",
+     "info": ""
+    },
+    {
+     "check": "repeats sustain: the four takes of the fret are different recordings (waveform corr, median / largest)",
+     "value": "0.935/0.973",
+     "ok": true,
+     "limit": "< 0.9995 (never the same file)",
+     "info": ""
+    },
+    {
+     "check": "repeats staccato: a take used again within three notes (32 eighths)",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": ""
+    },
+    {
+     "check": "repeats staccato: different takes used",
+     "value": 11,
+     "ok": true,
+     "limit": ">= 4",
+     "info": "layers ['-']"
+    },
+    {
+     "check": "repeats staccato: share of notes that repeat the take 3..8 notes earlier (a loop would be 1.0)",
+     "value": 0.19,
+     "ok": true,
+     "limit": "<= 0.6",
+     "info": ""
+    },
+    {
+     "check": "repeats staccato: level of the 32 notes, first 150 ms each (std / range)",
+     "value": "0.41/1.65",
+     "ok": true,
+     "limit": "0.05..1.2 / <= 4 dB",
+     "info": "they differ, within a player's evenness; peaks std 0.67, range 2.33 dB"
+    },
+    {
+     "check": "repeats staccato: same seed, same takes",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "repeats staccato: another seed, other takes",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "repeats staccato: consecutive notes of the line, waveform corr of their first 120 ms (median / largest)",
+     "value": "0.874/0.993",
+     "ok": true,
+     "limit": "largest < 0.999 (never the same sample twice)",
+     "info": ""
+    },
+    {
+     "check": "repeats staccato: the four takes of the fret are different recordings (waveform corr, median / largest)",
+     "value": "0.993/0.996",
+     "ok": true,
+     "limit": "< 0.9995 (never the same file)",
+     "info": ""
+    },
+    {
+     "check": "low end sustain B0: fundamental (30.9 Hz) re the strongest of partials 1-4",
+     "value": -4.4,
+     "ok": true,
+     "limit": ">= -14.0 dB",
+     "info": ""
+    },
+    {
+     "check": "low end sustain B0: energy below 0.6 x f0 / below 20 Hz re the note",
+     "value": "-45.6/-45.0",
+     "ok": true,
+     "limit": "<= -40 dB each",
+     "info": ""
+    },
+    {
+     "check": "low end sustain B0: DC offset",
+     "value": 3.8060696477506215e-06,
+     "ok": true,
+     "limit": "< 1e-4",
+     "info": ""
+    },
+    {
+     "check": "low end sustain C1: fundamental (32.7 Hz) re the strongest of partials 1-4",
+     "value": -4.9,
+     "ok": true,
+     "limit": ">= -14.0 dB",
+     "info": ""
+    },
+    {
+     "check": "low end sustain C1: energy below 0.6 x f0 / below 20 Hz re the note",
+     "value": "-47.2/-47.0",
+     "ok": true,
+     "limit": "<= -40 dB each",
+     "info": ""
+    },
+    {
+     "check": "low end sustain C1: DC offset",
+     "value": 8.043859489053766e-07,
+     "ok": true,
+     "limit": "< 1e-4",
+     "info": ""
+    },
+    {
+     "check": "low end sustain D1: fundamental (36.7 Hz) re the strongest of partials 1-4",
+     "value": 0.0,
+     "ok": true,
+     "limit": ">= -14.0 dB",
+     "info": ""
+    },
+    {
+     "check": "low end sustain D1: energy below 0.6 x f0 / below 20 Hz re the note",
+     "value": "-43.7/-44.9",
+     "ok": true,
+     "limit": "<= -40 dB each",
+     "info": ""
+    },
+    {
+     "check": "low end sustain D1: DC offset",
+     "value": 3.5931172185019563e-06,
+     "ok": true,
+     "limit": "< 1e-4",
+     "info": ""
+    },
+    {
+     "check": "low end sustain E1: fundamental (41.2 Hz) re the strongest of partials 1-4 (dB)",
+     "value": -14.1,
+     "ok": null,
+     "limit": "",
+     "info": "E1 on the B string: this bass has a weak fundamental there (recorded: -16..-20 dB)"
+    },
+    {
+     "check": "low end sustain E1: energy below 0.6 x f0 / below 20 Hz re the note",
+     "value": "-50.0/-51.9",
+     "ok": true,
+     "limit": "<= -40 dB each",
+     "info": ""
+    },
+    {
+     "check": "low end sustain E1: DC offset",
+     "value": 7.553716288442482e-06,
+     "ok": true,
+     "limit": "< 1e-4",
+     "info": ""
+    },
+    {
+     "check": "long note sustain B0 10 s: clicks",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": "[]"
+    },
+    {
+     "check": "long note sustain B0: largest level rise after 1 s",
+     "value": 0.0,
+     "ok": true,
+     "limit": "<= 1.5 dB",
+     "info": ""
+    },
+    {
+     "check": "long note sustain B0: keeps decaying past the recording (4 s -> end)",
+     "value": 12.2,
+     "ok": true,
+     "limit": ">= 3 dB",
+     "info": "level at the note-off -40.4 LUFS"
+    },
+    {
+     "check": "long note sustain E1 10 s: clicks",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": "[]"
+    },
+    {
+     "check": "long note sustain E1: largest level rise after 1 s",
+     "value": 0.03,
+     "ok": true,
+     "limit": "<= 1.5 dB",
+     "info": ""
+    },
+    {
+     "check": "long note sustain E1: keeps decaying past the recording (4 s -> end)",
+     "value": 6.1,
+     "ok": true,
+     "limit": ">= 3 dB",
+     "info": "level at the note-off -33.6 LUFS"
+    },
+    {
+     "check": "long note sustain A2 10 s: clicks",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": "[]"
+    },
+    {
+     "check": "long note sustain A2: largest level rise after 1 s",
+     "value": 0.0,
+     "ok": true,
+     "limit": "<= 1.5 dB",
+     "info": ""
+    },
+    {
+     "check": "long note sustain A2: keeps decaying past the recording (4 s -> end)",
+     "value": 16.9,
+     "ok": true,
+     "limit": ">= 3 dB",
+     "info": "level at the note-off -50.8 LUFS"
+    },
+    {
+     "check": "long note sustain E4 10 s: clicks",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": "[]"
+    },
+    {
+     "check": "long note sustain E4: largest level rise after 1 s",
+     "value": 0.0,
+     "ok": true,
+     "limit": "<= 1.5 dB",
+     "info": ""
+    },
+    {
+     "check": "long note sustain E4: keeps decaying past the recording (4 s -> end)",
+     "value": 32.2,
+     "ok": true,
+     "limit": ">= 3 dB",
+     "info": "level at the note-off -78.1 LUFS"
+    },
+    {
+     "check": "run of 16 short notes sustain: integrated loudness p / f / ff",
+     "value": "-31.4 / -18.8 / -16.8",
+     "ok": true,
+     "limit": "f >= p + 8, ff >= f + 1 dB",
+     "info": "M-max -30.7 / -18.1 / -15.9; peak -21.3 / -6.7 / -5.4"
+    },
+    {
+     "check": "run of 16 short notes sustain: brighter with the dynamic (upper-partial share p -> ff)",
+     "value": 10.1,
+     "ok": true,
+     "limit": ">= +3 dB",
+     "info": ""
+    },
+    {
+     "check": "run of 16 short notes sustain: ff peak",
+     "value": -5.37,
+     "ok": true,
+     "limit": "<= -3 dBFS",
+     "info": ""
+    },
+    {
+     "check": "run of 16 short notes staccato: integrated loudness p / f / ff",
+     "value": "-31.8 / -19.3 / -17.4",
+     "ok": true,
+     "limit": "f >= p + 8, ff >= f + 1 dB",
+     "info": "M-max -30.8 / -18.4 / -16.4; peak -20.2 / -7.9 / -4.8"
+    },
+    {
+     "check": "run of 16 short notes staccato: brighter with the dynamic (upper-partial share p -> ff)",
+     "value": 9.9,
+     "ok": true,
+     "limit": ">= +3 dB",
+     "info": ""
+    },
+    {
+     "check": "run of 16 short notes staccato: ff peak",
+     "value": -4.84,
+     "ok": true,
+     "limit": "<= -3 dBFS",
+     "info": ""
+    },
+    {
+     "check": "short runs: [LUFS-I, LUFS M-max, peak dBFS, upper share dB] at p / f / ff",
+     "value": "{\"sustain\": {\"p\": [-31.4, -30.7, -21.3, -16.1], \"f\": [-18.8, -18.1, -6.7, -11.7], \"ff\": [-16.8, -15.9, -5.4, -6.0]}, \"staccato\": {\"p\": [-31.8, -30.8, -20.2, -15.4], \"f\": [-19.3, -18.4, -7.9, -10.0], \"ff\": [-17.4, -16.4, -4.8, -5.5]}}",
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "phrase (syncopated, ghost notes, rests, a hammer-on): clicks away from plucks and stops",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": "[]"
+    },
+    {
+     "check": "phrase: peak / true peak",
+     "value": "-6.42/-6.41",
+     "ok": true,
+     "limit": "< -1 dBFS / -0.5 dBTP",
+     "info": ""
+    },
+    {
+     "check": "phrase: limiter idle",
+     "value": 0.0,
+     "ok": true,
+     "limit": "0 dB",
+     "info": ""
+    },
+    {
+     "check": "phrase: deterministic (same seed)",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "phrase: another seed differs",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "render speed: 60 s of eighths at 120 bpm (240 notes)",
+     "value": 2.95,
+     "ok": true,
+     "limit": "< 25 s",
+     "info": ""
+    },
+    {
+     "check": "60 s passage: peak / true peak",
+     "value": "-8.60/-8.60",
+     "ok": true,
+     "limit": "< -1 dBFS / -0.5 dBTP",
+     "info": ""
+    },
+    {
+     "check": "60 s passage: limiter idle",
+     "value": 0.0,
+     "ok": true,
+     "limit": "0 dB",
+     "info": ""
+    },
+    {
+     "check": "fff double stop: peak / true peak",
+     "value": "-3.64/-3.63",
+     "ok": true,
+     "limit": "< -1 dBFS / -0.5 dBTP",
+     "info": "limiter gain reduction 0.00 dB"
+    }
+   ]
+  },
+  {
+   "name": "bass_electric_pick",
+   "failures": 0,
+   "seconds": 43.1,
+   "rows": [
+    {
+     "check": "loudness spread sustain",
+     "value": 0.3,
+     "ok": true,
+     "limit": "<= 6.0 dB",
+     "info": "min D1 -20.2 / max F1 -19.9"
+    },
+    {
+     "check": "reference level sustain vel96",
+     "value": -19.99,
+     "ok": true,
+     "limit": "-20.0+-2.0 LUFS(M max)",
+     "info": ""
+    },
+    {
+     "check": "dynamic range vel30->vel120",
+     "value": 16.58,
+     "ok": true,
+     "limit": ">= 10.0 dB",
+     "info": ""
+    },
+    {
+     "check": "peak ff (max polyphony)",
+     "value": -6.61,
+     "ok": true,
+     "limit": "< -1 dBFS",
+     "info": ""
+    },
+    {
+     "check": "true peak ff",
+     "value": -6.61,
+     "ok": true,
+     "limit": "< -0.5 dBTP",
+     "info": ""
+    },
+    {
+     "check": "peak ff single note",
+     "value": -7.43,
+     "ok": true,
+     "limit": "<= -3 dBFS",
+     "info": ""
+    },
+    {
+     "check": "DC offset",
+     "value": 1.730380154659682e-05,
+     "ok": true,
+     "limit": "< 1e-3 (-60 dBFS)",
+     "info": ""
+    },
+    {
+     "check": "click at note-off sustain",
+     "value": -3.4,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "onset HF score sustain",
+     "value": -21.8,
+     "ok": null,
+     "limit": "",
+     "info": "a natural attack scores high; a click is a spike"
+    },
+    {
+     "check": "click at note-off legato",
+     "value": -3.4,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "click at note-off staccato",
+     "value": 0.0,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "click at note-off ghost",
+     "value": 0.0,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "click at legato junction t=1.0",
+     "value": -27.39,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "click at legato junction t=1.8",
+     "value": -32.31,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "release sustain: tail reaches silence",
+     "value": -200.0,
+     "ok": true,
+     "limit": "end < -70 dBFS",
+     "info": ""
+    },
+    {
+     "check": "release sustain: no re-swell",
+     "value": 0.0,
+     "ok": true,
+     "limit": "rise < 4 dB",
+     "info": ""
+    },
+    {
+     "check": "release sustain: t60 (s)",
+     "value": 0.19,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "deterministic (same seed, same samples)",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "out-of-range note rejected",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": ""
+    },
+    {
+     "check": "pitch sustain: every semitone B0-D#4, 304 notes (worst)",
+     "value": 1.76,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "E1 vel 124 {'take': 1}"
+    },
+    {
+     "check": "pitch sustain: fundamental AND partials 2-4, each alone (worst)",
+     "value": 3.85,
+     "ok": true,
+     "limit": "|c|<=5",
+     "info": "where the fundamental is within 12 dB of the strongest low partial"
+    },
+    {
+     "check": "pitch sustain: first 0.6 s of a hard pluck (worst)",
+     "value": 2.87,
+     "ok": true,
+     "limit": "|c|<=6",
+     "info": "a hard pluck starts sharp; the take is tuned 30 % of the way to its early pitch"
+    },
+    {
+     "check": "pitch staccato: every semitone, every take, short-note estimate re the same take ringing, 164 notes (worst)",
+     "value": -3.83,
+     "ok": true,
+     "limit": "|c|<=5",
+     "info": "B2 take 0"
+    },
+    {
+     "check": "reference level sustain vel96, every semitone (median)",
+     "value": -19.87,
+     "ok": true,
+     "limit": "-20+-1 LUFS",
+     "info": ""
+    },
+    {
+     "check": "loudness spread sustain vel96, every semitone",
+     "value": 0.32,
+     "ok": true,
+     "limit": "<= 1.0 dB",
+     "info": "min A1 -20.1 / max E1 -19.8"
+    },
+    {
+     "check": "peak sustain vel127, every semitone (worst)",
+     "value": -4.94,
+     "ok": true,
+     "limit": "<= -3 dBFS",
+     "info": "E2"
+    },
+    {
+     "check": "velocity steps sustain B0: smallest loudness step (16 velocities)",
+     "value": 0.35,
+     "ok": true,
+     "limit": "> 0 dB (never down)",
+     "info": "largest 1.89 dB; vel 8 -39.7 .. vel 127 -17.4 LUFS"
+    },
+    {
+     "check": "velocity steps sustain B0: upper partials, loud vs soft",
+     "value": 5.9,
+     "ok": true,
+     "limit": ">= +4.0 dB",
+     "info": "share above 12 x f0: -26.3 -> -20.0 dB"
+    },
+    {
+     "check": "velocity steps sustain B0: largest brightness jump / fall between steps",
+     "value": "0.6/0.0",
+     "ok": true,
+     "limit": "<= +8 / >= -4 dB",
+     "info": "without the morph: one jump of 10-17 dB, 12-14 flat steps"
+    },
+    {
+     "check": "velocity steps sustain B0: attack hardness (peak over loudness) vel 40 -> 120 (dB)",
+     "value": -0.28,
+     "ok": null,
+     "limit": "",
+     "info": "10.6 -> 10.3 dB; as recorded (a pick, and a plucked low string, are as hard soft as loud)"
+    },
+    {
+     "check": "velocity steps sustain A1: smallest loudness step (16 velocities)",
+     "value": 0.35,
+     "ok": true,
+     "limit": "> 0 dB (never down)",
+     "info": "largest 1.89 dB; vel 8 -39.7 .. vel 127 -17.3 LUFS"
+    },
+    {
+     "check": "velocity steps sustain A1: upper partials, loud vs soft",
+     "value": 10.8,
+     "ok": true,
+     "limit": ">= +4.0 dB",
+     "info": "share above 12 x f0: -26.2 -> -15.0 dB"
+    },
+    {
+     "check": "velocity steps sustain A1: largest brightness jump / fall between steps",
+     "value": "2.8/0.0",
+     "ok": true,
+     "limit": "<= +8 / >= -4 dB",
+     "info": "without the morph: one jump of 10-17 dB, 12-14 flat steps"
+    },
+    {
+     "check": "velocity steps sustain A1: attack hardness (peak over loudness) vel 40 -> 120 (dB)",
+     "value": 2.32,
+     "ok": null,
+     "limit": "",
+     "info": "9.5 -> 11.9 dB; as recorded (a pick, and a plucked low string, are as hard soft as loud)"
+    },
+    {
+     "check": "velocity steps sustain A2: smallest loudness step (16 velocities)",
+     "value": 0.34,
+     "ok": true,
+     "limit": "> 0 dB (never down)",
+     "info": "largest 1.92 dB; vel 8 -39.6 .. vel 127 -17.4 LUFS"
+    },
+    {
+     "check": "velocity steps sustain A2: upper partials, loud vs soft",
+     "value": 18.0,
+     "ok": true,
+     "limit": ">= +4.0 dB",
+     "info": "share above 12 x f0: -40.9 -> -22.3 dB"
+    },
+    {
+     "check": "velocity steps sustain A2: largest brightness jump / fall between steps",
+     "value": "1.8/-0.0",
+     "ok": true,
+     "limit": "<= +8 / >= -4 dB",
+     "info": "without the morph: one jump of 10-17 dB, 12-14 flat steps"
+    },
+    {
+     "check": "velocity steps sustain A2: attack hardness (peak over loudness) vel 40 -> 120 (dB)",
+     "value": 3.96,
+     "ok": null,
+     "limit": "",
+     "info": "7.0 -> 11.0 dB; as recorded (a pick, and a plucked low string, are as hard soft as loud)"
+    },
+    {
+     "check": "velocity steps sustain A3: smallest loudness step (16 velocities)",
+     "value": 0.34,
+     "ok": true,
+     "limit": "> 0 dB (never down)",
+     "info": "largest 1.89 dB; vel 8 -39.5 .. vel 127 -17.4 LUFS"
+    },
+    {
+     "check": "velocity steps sustain A3: upper partials, loud vs soft",
+     "value": 18.9,
+     "ok": true,
+     "limit": ">= +4.0 dB",
+     "info": "share above 12 x f0: -57.6 -> -38.0 dB"
+    },
+    {
+     "check": "velocity steps sustain A3: largest brightness jump / fall between steps",
+     "value": "4.5/-0.0",
+     "ok": true,
+     "limit": "<= +8 / >= -4 dB",
+     "info": "without the morph: one jump of 10-17 dB, 12-14 flat steps"
+    },
+    {
+     "check": "velocity steps sustain A3: attack hardness (peak over loudness) vel 40 -> 120 (dB)",
+     "value": 2.37,
+     "ok": null,
+     "limit": "",
+     "info": "5.6 -> 8.0 dB; as recorded (a pick, and a plucked low string, are as hard soft as loud)"
+    },
+    {
+     "check": "velocity -> loudness table sustain (LUFS M-max at vel (8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120, 127))",
+     "value": "{\"B0\": [-39.7, -37.8, -35.9, -34.0, -32.1, -30.2, -28.4, -26.5, -24.8, -23.1, -21.5, -20.1, -19.2, -18.4, -17.8, -17.4], \"A1\": [-39.7, -37.8, -35.9, -34.1, -32.2, -30.3, -28.4, -26.5, -24.9, -23.2, -21.5, -20.1, -19.0, -18.3, -17.7, -17.3], \"A2\": [-39.6, -37.7, -35.8, -33.9, -31.9, -30.0, -28.1, -26.3, -24.6, -22.9, -21.3, -19.9, -19.1, -18.3, -17.7, -17.4], \"A3\": [-39.5, -37.6, -35.7, -33.8, -31.9, -30.0, -28.1, -26.2, -24.6, -22.9, -21.2, -19.9, -19.1, -18.3, -17.7, -17.4]}",
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "velocity steps sustain A2 with the per-note variation (mean of 4 seeds): smallest step",
+     "value": 0.26,
+     "ok": true,
+     "limit": "> 0 dB",
+     "info": "note-to-note spread (std) 0.25 dB"
+    },
+    {
+     "check": "line sustain: held note still rings after 1 s (level fall 0.15 s -> 0.95 s)",
+     "value": 5.0,
+     "ok": true,
+     "limit": "<= 14 dB",
+     "info": ""
+    },
+    {
+     "check": "line sustain: stopped at the note-off (level 0.25 s later)",
+     "value": 276.4,
+     "ok": true,
+     "limit": ">= 30.0 dB down",
+     "info": ""
+    },
+    {
+     "check": "line sustain: the next note takes the string over (first note 30 ms after it)",
+     "value": -277.1,
+     "ok": true,
+     "limit": "<= -50 dB",
+     "info": ""
+    },
+    {
+     "check": "line sustain: no gap before the next note (level 20 ms before it re the held note)",
+     "value": -0.0,
+     "ok": true,
+     "limit": ">= -1 dB",
+     "info": ""
+    },
+    {
+     "check": "line sustain: a 30 ms rest is played through (level in the rest re legato)",
+     "value": 0.0,
+     "ok": true,
+     "limit": "|d| <= 0.5 dB",
+     "info": ""
+    },
+    {
+     "check": "line sustain: a 150 ms rest is silent (level at its end re legato)",
+     "value": -62.0,
+     "ok": true,
+     "limit": "<= -15 dB",
+     "info": ""
+    },
+    {
+     "check": "line sustain: double stop (a fifth) = the two notes as they sound alone (largest sample difference)",
+     "value": 2.9802322387695312e-08,
+     "ok": true,
+     "limit": "< 1e-5",
+     "info": "limiter gain reduction 0.00 dB"
+    },
+    {
+     "check": "line sustain: a held note is not cut by notes played over it (level at 1.4 s)",
+     "value": -0.7,
+     "ok": true,
+     "limit": ">= -16 dB re its start",
+     "info": ""
+    },
+    {
+     "check": "three notes at once rejected",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": ""
+    },
+    {
+     "check": "staccato: 30 dB down after (s)",
+     "value": 0.14,
+     "ok": true,
+     "limit": "<= 0.45 s",
+     "info": ""
+    },
+    {
+     "check": "staccato: loudness re a ringing note at the same velocity",
+     "value": -4.8,
+     "ok": true,
+     "limit": "-9..0 dB",
+     "info": "peak +0.0 dB"
+    },
+    {
+     "check": "staccato: dynamics vel 30 -> 120",
+     "value": 19.4,
+     "ok": true,
+     "limit": ">= 10 dB",
+     "info": ""
+    },
+    {
+     "check": "staccato: the next note damps what is left of it",
+     "value": -281.1,
+     "ok": true,
+     "limit": "<= -45 dB",
+     "info": ""
+    },
+    {
+     "check": "ghost: 30 dB down after (s)",
+     "value": 0.09,
+     "ok": true,
+     "limit": "<= 0.35 s",
+     "info": ""
+    },
+    {
+     "check": "ghost: loudness re a ringing note at the same velocity",
+     "value": -16.2,
+     "ok": true,
+     "limit": "-24..-6 dB",
+     "info": "peak -6.9 dB"
+    },
+    {
+     "check": "ghost: dynamics vel 30 -> 120",
+     "value": 24.4,
+     "ok": true,
+     "limit": ">= 10 dB",
+     "info": ""
+    },
+    {
+     "check": "ghost: the next note damps what is left of it",
+     "value": -267.9,
+     "ok": true,
+     "limit": "<= -45 dB",
+     "info": ""
+    },
+    {
+     "check": "legato (legato): the hammered-on note has no pluck (attack HF re its own ring, plucked vs slurred)",
+     "value": "11.7/4.2",
+     "ok": true,
+     "limit": "slurred >= 4 dB less",
+     "info": ""
+    },
+    {
+     "check": "legato (legato): level of the hammered-on note re a plucked one",
+     "value": -2.7,
+     "ok": true,
+     "limit": "-8..0 dB",
+     "info": ""
+    },
+    {
+     "check": "legato (legato): the hammered-on note is in tune",
+     "value": 0.55,
+     "ok": true,
+     "limit": "|c|<=5",
+     "info": ""
+    },
+    {
+     "check": "legato (legato): no click at the junction",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": "[]"
+    },
+    {
+     "check": "legato (legato): a legato note with nothing before it is plucked",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "repeats sustain: a take used again within three notes (32 eighths)",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": ""
+    },
+    {
+     "check": "repeats sustain: different takes used",
+     "value": 12,
+     "ok": true,
+     "limit": ">= 6",
+     "info": "layers ['f', 'ff']"
+    },
+    {
+     "check": "repeats sustain: share of notes that repeat the take 3..8 notes earlier (a loop would be 1.0)",
+     "value": 0.12,
+     "ok": true,
+     "limit": "<= 0.6",
+     "info": ""
+    },
+    {
+     "check": "repeats sustain: level of the 32 notes, first 150 ms each (std / range)",
+     "value": "0.70/2.50",
+     "ok": true,
+     "limit": "0.05..1.2 / <= 4 dB",
+     "info": "they differ, within a player's evenness; peaks std 2.18, range 6.16 dB"
+    },
+    {
+     "check": "repeats sustain: same seed, same takes",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "repeats sustain: another seed, other takes",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "repeats sustain: consecutive notes of the line, waveform corr of their first 120 ms (median / largest)",
+     "value": "0.244/0.990",
+     "ok": true,
+     "limit": "largest < 0.999 (never the same sample twice)",
+     "info": ""
+    },
+    {
+     "check": "repeats sustain: the four takes of the fret are different recordings (waveform corr, median / largest)",
+     "value": "0.337/0.395",
+     "ok": true,
+     "limit": "< 0.9995 (never the same file)",
+     "info": ""
+    },
+    {
+     "check": "repeats staccato: a take used again within three notes (32 eighths)",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": ""
+    },
+    {
+     "check": "repeats staccato: different takes used",
+     "value": 12,
+     "ok": true,
+     "limit": ">= 4",
+     "info": "layers ['f', 'ff']"
+    },
+    {
+     "check": "repeats staccato: share of notes that repeat the take 3..8 notes earlier (a loop would be 1.0)",
+     "value": 0.12,
+     "ok": true,
+     "limit": "<= 0.6",
+     "info": ""
+    },
+    {
+     "check": "repeats staccato: level of the 32 notes, first 150 ms each (std / range)",
+     "value": "1.04/3.33",
+     "ok": true,
+     "limit": "0.05..1.2 / <= 4 dB",
+     "info": "they differ, within a player's evenness; peaks std 2.18, range 6.16 dB"
+    },
+    {
+     "check": "repeats staccato: same seed, same takes",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "repeats staccato: another seed, other takes",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "repeats staccato: consecutive notes of the line, waveform corr of their first 120 ms (median / largest)",
+     "value": "0.246/0.990",
+     "ok": true,
+     "limit": "largest < 0.999 (never the same sample twice)",
+     "info": ""
+    },
+    {
+     "check": "repeats staccato: the four takes of the fret are different recordings (waveform corr, median / largest)",
+     "value": "0.337/0.402",
+     "ok": true,
+     "limit": "< 0.9995 (never the same file)",
+     "info": ""
+    },
+    {
+     "check": "low end sustain B0: fundamental (30.9 Hz) re the strongest of partials 1-4",
+     "value": -11.7,
+     "ok": true,
+     "limit": ">= -14.0 dB",
+     "info": ""
+    },
+    {
+     "check": "low end sustain B0: energy below 0.6 x f0 / below 20 Hz re the note",
+     "value": "-55.3/-54.3",
+     "ok": true,
+     "limit": "<= -40 dB each",
+     "info": ""
+    },
+    {
+     "check": "low end sustain B0: DC offset",
+     "value": 9.356163690627432e-06,
+     "ok": true,
+     "limit": "< 1e-4",
+     "info": ""
+    },
+    {
+     "check": "low end sustain C1: fundamental (32.7 Hz) re the strongest of partials 1-4",
+     "value": -12.0,
+     "ok": true,
+     "limit": ">= -14.0 dB",
+     "info": ""
+    },
+    {
+     "check": "low end sustain C1: energy below 0.6 x f0 / below 20 Hz re the note",
+     "value": "-55.5/-55.4",
+     "ok": true,
+     "limit": "<= -40 dB each",
+     "info": ""
+    },
+    {
+     "check": "low end sustain C1: DC offset",
+     "value": 2.4320513963695175e-06,
+     "ok": true,
+     "limit": "< 1e-4",
+     "info": ""
+    },
+    {
+     "check": "low end sustain D1: fundamental (36.7 Hz) re the strongest of partials 1-4",
+     "value": -9.8,
+     "ok": true,
+     "limit": ">= -14.0 dB",
+     "info": ""
+    },
+    {
+     "check": "low end sustain D1: energy below 0.6 x f0 / below 20 Hz re the note",
+     "value": "-59.8/-60.9",
+     "ok": true,
+     "limit": "<= -40 dB each",
+     "info": ""
+    },
+    {
+     "check": "low end sustain D1: DC offset",
+     "value": 5.020451801742863e-06,
+     "ok": true,
+     "limit": "< 1e-4",
+     "info": ""
+    },
+    {
+     "check": "low end sustain E1: fundamental (41.2 Hz) re the strongest of partials 1-4 (dB)",
+     "value": -11.4,
+     "ok": null,
+     "limit": "",
+     "info": "E1 on the B string: this bass has a weak fundamental there (recorded: -16..-20 dB)"
+    },
+    {
+     "check": "low end sustain E1: energy below 0.6 x f0 / below 20 Hz re the note",
+     "value": "-50.7/-51.1",
+     "ok": true,
+     "limit": "<= -40 dB each",
+     "info": ""
+    },
+    {
+     "check": "low end sustain E1: DC offset",
+     "value": 7.272026199211912e-06,
+     "ok": true,
+     "limit": "< 1e-4",
+     "info": ""
+    },
+    {
+     "check": "long note sustain B0 10 s: clicks",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": "[]"
+    },
+    {
+     "check": "long note sustain B0: largest level rise after 1 s",
+     "value": 0.0,
+     "ok": true,
+     "limit": "<= 1.5 dB",
+     "info": ""
+    },
+    {
+     "check": "long note sustain B0: keeps decaying past the recording (4 s -> end)",
+     "value": 21.4,
+     "ok": true,
+     "limit": ">= 3 dB",
+     "info": "level at the note-off -52.6 LUFS"
+    },
+    {
+     "check": "long note sustain E1 10 s: clicks",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": "[]"
+    },
+    {
+     "check": "long note sustain E1: largest level rise after 1 s",
+     "value": 0.0,
+     "ok": true,
+     "limit": "<= 1.5 dB",
+     "info": ""
+    },
+    {
+     "check": "long note sustain E1: keeps decaying past the recording (4 s -> end)",
+     "value": 8.0,
+     "ok": true,
+     "limit": ">= 3 dB",
+     "info": "level at the note-off -34.7 LUFS"
+    },
+    {
+     "check": "long note sustain A2 10 s: clicks",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": "[]"
+    },
+    {
+     "check": "long note sustain A2: largest level rise after 1 s",
+     "value": 0.0,
+     "ok": true,
+     "limit": "<= 1.5 dB",
+     "info": ""
+    },
+    {
+     "check": "long note sustain A2: keeps decaying past the recording (4 s -> end)",
+     "value": 16.5,
+     "ok": true,
+     "limit": ">= 3 dB",
+     "info": "level at the note-off -51.0 LUFS"
+    },
+    {
+     "check": "long note sustain D#4 10 s: clicks",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": "[]"
+    },
+    {
+     "check": "long note sustain D#4: largest level rise after 1 s",
+     "value": 0.0,
+     "ok": true,
+     "limit": "<= 1.5 dB",
+     "info": ""
+    },
+    {
+     "check": "long note sustain D#4: keeps decaying past the recording (4 s -> end)",
+     "value": 23.6,
+     "ok": true,
+     "limit": ">= 3 dB",
+     "info": "level at the note-off -62.9 LUFS"
+    },
+    {
+     "check": "run of 16 short notes sustain: integrated loudness p / f / ff",
+     "value": "-32.6 / -19.7 / -17.5",
+     "ok": true,
+     "limit": "f >= p + 8, ff >= f + 1 dB",
+     "info": "M-max -31.8 / -18.7 / -16.4; peak -22.0 / -6.8 / -4.8"
+    },
+    {
+     "check": "run of 16 short notes sustain: brighter with the dynamic (upper-partial share p -> ff)",
+     "value": 5.4,
+     "ok": true,
+     "limit": ">= +3 dB",
+     "info": ""
+    },
+    {
+     "check": "run of 16 short notes sustain: ff peak",
+     "value": -4.84,
+     "ok": true,
+     "limit": "<= -3 dBFS",
+     "info": ""
+    },
+    {
+     "check": "run of 16 short notes staccato: integrated loudness p / f / ff",
+     "value": "-36.0 / -22.5 / -19.9",
+     "ok": true,
+     "limit": "f >= p + 8, ff >= f + 1 dB",
+     "info": "M-max -34.3 / -20.3 / -18.0; peak -22.0 / -6.8 / -4.8"
+    },
+    {
+     "check": "run of 16 short notes staccato: brighter with the dynamic (upper-partial share p -> ff)",
+     "value": 5.3,
+     "ok": true,
+     "limit": ">= +3 dB",
+     "info": ""
+    },
+    {
+     "check": "run of 16 short notes staccato: ff peak",
+     "value": -4.84,
+     "ok": true,
+     "limit": "<= -3 dBFS",
+     "info": ""
+    },
+    {
+     "check": "short runs: [LUFS-I, LUFS M-max, peak dBFS, upper share dB] at p / f / ff",
+     "value": "{\"sustain\": {\"p\": [-32.6, -31.8, -22.0, -15.3], \"f\": [-19.7, -18.7, -6.8, -10.5], \"ff\": [-17.5, -16.4, -4.8, -9.9]}, \"staccato\": {\"p\": [-36.0, -34.3, -22.0, -14.9], \"f\": [-22.5, -20.3, -6.8, -10.3], \"ff\": [-19.9, -18.0, -4.8, -9.6]}}",
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "phrase (syncopated, ghost notes, rests, a hammer-on): clicks away from plucks and stops",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": "[]"
+    },
+    {
+     "check": "phrase: peak / true peak",
+     "value": "-6.99/-6.98",
+     "ok": true,
+     "limit": "< -1 dBFS / -0.5 dBTP",
+     "info": ""
+    },
+    {
+     "check": "phrase: limiter idle",
+     "value": 0.0,
+     "ok": true,
+     "limit": "0 dB",
+     "info": ""
+    },
+    {
+     "check": "phrase: deterministic (same seed)",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "phrase: another seed differs",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "render speed: 60 s of eighths at 120 bpm (240 notes)",
+     "value": 2.21,
+     "ok": true,
+     "limit": "< 25 s",
+     "info": ""
+    },
+    {
+     "check": "60 s passage: peak / true peak",
+     "value": "-5.97/-5.96",
+     "ok": true,
+     "limit": "< -1 dBFS / -0.5 dBTP",
+     "info": ""
+    },
+    {
+     "check": "60 s passage: limiter idle",
+     "value": 0.0,
+     "ok": true,
+     "limit": "0 dB",
+     "info": ""
+    },
+    {
+     "check": "fff double stop: peak / true peak",
+     "value": "-3.94/-3.93",
+     "ok": true,
+     "limit": "< -1 dBFS / -0.5 dBTP",
+     "info": "limiter gain reduction 0.00 dB"
+    }
+   ]
+  },
+  {
+   "name": "bass_upright",
+   "failures": 0,
+   "seconds": 52.0,
+   "rows": [
+    {
+     "check": "loudness spread pizzicato",
+     "value": 3.99,
+     "ok": true,
+     "limit": "<= 6.0 dB",
+     "info": "min C4 -24.1 / max A1 -20.1"
+    },
+    {
+     "check": "reference level pizzicato vel96",
+     "value": -20.33,
+     "ok": true,
+     "limit": "-20.0+-2.0 LUFS(M max)",
+     "info": ""
+    },
+    {
+     "check": "loudness spread sustain",
+     "value": 0.49,
+     "ok": true,
+     "limit": "<= 6.0 dB",
+     "info": "min D#1 -20.0 / max F#4 -19.5"
+    },
+    {
+     "check": "dynamic range vel30->vel120",
+     "value": 16.52,
+     "ok": true,
+     "limit": ">= 10.0 dB",
+     "info": ""
+    },
+    {
+     "check": "peak ff (max polyphony)",
+     "value": -2.66,
+     "ok": true,
+     "limit": "< -1 dBFS",
+     "info": ""
+    },
+    {
+     "check": "true peak ff",
+     "value": -2.66,
+     "ok": true,
+     "limit": "< -0.5 dBTP",
+     "info": ""
+    },
+    {
+     "check": "peak ff single note",
+     "value": -5.05,
+     "ok": true,
+     "limit": "<= -3 dBFS",
+     "info": ""
+    },
+    {
+     "check": "DC offset",
+     "value": 1.398798098662914e-06,
+     "ok": true,
+     "limit": "< 1e-3 (-60 dBFS)",
+     "info": ""
+    },
+    {
+     "check": "click at note-off pizzicato",
+     "value": 2.65,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "onset HF score pizzicato",
+     "value": -2.22,
+     "ok": null,
+     "limit": "",
+     "info": "a natural attack scores high; a click is a spike"
+    },
+    {
+     "check": "click at note-off ghost",
+     "value": 0.0,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "click at note-off sustain",
+     "value": 1.6,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "onset HF score sustain",
+     "value": -11.97,
+     "ok": null,
+     "limit": "",
+     "info": "a natural attack scores high; a click is a spike"
+    },
+    {
+     "check": "click at note-off legato",
+     "value": 1.6,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "click at legato junction t=1.0",
+     "value": -8.42,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "click at legato junction t=1.8",
+     "value": -7.19,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "release pizzicato: tail reaches silence",
+     "value": -200.0,
+     "ok": true,
+     "limit": "end < -70 dBFS",
+     "info": ""
+    },
+    {
+     "check": "release pizzicato: no re-swell",
+     "value": 0.0,
+     "ok": true,
+     "limit": "rise < 4 dB",
+     "info": ""
+    },
+    {
+     "check": "release pizzicato: t60 (s)",
+     "value": 0.24,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "release sustain: tail reaches silence",
+     "value": -200.0,
+     "ok": true,
+     "limit": "end < -70 dBFS",
+     "info": ""
+    },
+    {
+     "check": "release sustain: no re-swell",
+     "value": 0.0,
+     "ok": true,
+     "limit": "rise < 4 dB",
+     "info": ""
+    },
+    {
+     "check": "release sustain: t60 (s)",
+     "value": 0.39,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "deterministic (same seed, same samples)",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "out-of-range note rejected",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": ""
+    },
+    {
+     "check": "pitch pizzicato: every semitone A0-D4, 168 notes (worst)",
+     "value": -3.62,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "D1 vel 124 {'take': 1}"
+    },
+    {
+     "check": "pitch sustain (bowed): every semitone C1-A#4, 188 notes (worst)",
+     "value": -2.08,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "C#1 vel 124 {'bow': 'up'}"
+    },
+    {
+     "check": "pitch sustain (bowed): fundamental AND partials 2-4, each alone (worst)",
+     "value": 2.92,
+     "ok": true,
+     "limit": "|c|<=5",
+     "info": "where the fundamental is within 12 dB of the strongest low partial"
+    },
+    {
+     "check": "reference level pizzicato vel96, every semitone (median)",
+     "value": -20.21,
+     "ok": true,
+     "limit": "-20+-1 LUFS",
+     "info": ""
+    },
+    {
+     "check": "loudness spread pizzicato vel96, every semitone",
+     "value": 4.02,
+     "ok": true,
+     "limit": "<= 6.0 dB",
+     "info": "min D4 -24.0 / max A#0 -20.0"
+    },
+    {
+     "check": "peak pizzicato vel127, every semitone (worst)",
+     "value": -4.29,
+     "ok": true,
+     "limit": "<= -3 dBFS",
+     "info": "D4"
+    },
+    {
+     "check": "reference level sustain (bowed) vel96, every semitone (median)",
+     "value": -20.0,
+     "ok": true,
+     "limit": "-20+-1 LUFS",
+     "info": ""
+    },
+    {
+     "check": "loudness spread sustain (bowed) vel96, every semitone",
+     "value": 0.75,
+     "ok": true,
+     "limit": "<= 1.5 dB",
+     "info": "min C1 -20.3 / max F#4 -19.6"
+    },
+    {
+     "check": "peak sustain (bowed) vel127, every semitone (worst)",
+     "value": -9.51,
+     "ok": true,
+     "limit": "<= -3 dBFS",
+     "info": "D4"
+    },
+    {
+     "check": "velocity steps pizzicato C1: smallest loudness step (16 velocities)",
+     "value": 0.34,
+     "ok": true,
+     "limit": "> 0 dB (never down)",
+     "info": "largest 1.89 dB; vel 8 -39.6 .. vel 127 -17.5 LUFS"
+    },
+    {
+     "check": "velocity steps pizzicato C1: upper partials, loud vs soft",
+     "value": 1.8,
+     "ok": true,
+     "limit": ">= +1.5 dB",
+     "info": "share above 4 x f0: -20.7 -> -18.3 dB"
+    },
+    {
+     "check": "velocity steps pizzicato C1: largest brightness jump / fall between steps",
+     "value": "0.9/-1.5",
+     "ok": true,
+     "limit": "<= +8 / >= -4 dB",
+     "info": "without the morph: one jump of 10-17 dB, 12-14 flat steps"
+    },
+    {
+     "check": "velocity steps pizzicato C1: attack hardness (peak over loudness) vel 40 -> 120 (dB)",
+     "value": 0.59,
+     "ok": null,
+     "limit": "",
+     "info": "8.5 -> 9.1 dB; as recorded (a pick, and a plucked low string, are as hard soft as loud)"
+    },
+    {
+     "check": "velocity steps pizzicato A1: smallest loudness step (16 velocities)",
+     "value": 0.34,
+     "ok": true,
+     "limit": "> 0 dB (never down)",
+     "info": "largest 1.89 dB; vel 8 -39.6 .. vel 127 -17.5 LUFS"
+    },
+    {
+     "check": "velocity steps pizzicato A1: upper partials, loud vs soft",
+     "value": 7.2,
+     "ok": true,
+     "limit": ">= +1.5 dB",
+     "info": "share above 4 x f0: -20.9 -> -13.1 dB"
+    },
+    {
+     "check": "velocity steps pizzicato A1: largest brightness jump / fall between steps",
+     "value": "1.9/-0.5",
+     "ok": true,
+     "limit": "<= +8 / >= -4 dB",
+     "info": "without the morph: one jump of 10-17 dB, 12-14 flat steps"
+    },
+    {
+     "check": "velocity steps pizzicato A1: attack hardness (peak over loudness) vel 40 -> 120 (dB)",
+     "value": -0.24,
+     "ok": null,
+     "limit": "",
+     "info": "10.5 -> 10.3 dB; as recorded (a pick, and a plucked low string, are as hard soft as loud)"
+    },
+    {
+     "check": "velocity steps pizzicato A2: smallest loudness step (16 velocities)",
+     "value": 0.34,
+     "ok": true,
+     "limit": "> 0 dB (never down)",
+     "info": "largest 1.89 dB; vel 8 -39.6 .. vel 127 -17.5 LUFS"
+    },
+    {
+     "check": "velocity steps pizzicato A2: upper partials, loud vs soft",
+     "value": 13.2,
+     "ok": true,
+     "limit": ">= +1.5 dB",
+     "info": "share above 4 x f0: -34.3 -> -19.8 dB"
+    },
+    {
+     "check": "velocity steps pizzicato A2: largest brightness jump / fall between steps",
+     "value": "7.2/-3.4",
+     "ok": true,
+     "limit": "<= +8 / >= -4 dB",
+     "info": "without the morph: one jump of 10-17 dB, 12-14 flat steps"
+    },
+    {
+     "check": "velocity steps pizzicato A2: attack hardness (peak over loudness) vel 40 -> 120 (dB)",
+     "value": 1.82,
+     "ok": null,
+     "limit": "",
+     "info": "9.7 -> 11.5 dB; as recorded (a pick, and a plucked low string, are as hard soft as loud)"
+    },
+    {
+     "check": "velocity steps pizzicato A3: smallest loudness step (16 velocities)",
+     "value": 0.34,
+     "ok": true,
+     "limit": "> 0 dB (never down)",
+     "info": "largest 1.89 dB; vel 8 -41.1 .. vel 127 -19.0 LUFS"
+    },
+    {
+     "check": "velocity steps pizzicato A3: upper partials, loud vs soft",
+     "value": 11.6,
+     "ok": true,
+     "limit": ">= +1.5 dB",
+     "info": "share above 4 x f0: -25.8 -> -13.3 dB"
+    },
+    {
+     "check": "velocity steps pizzicato A3: largest brightness jump / fall between steps",
+     "value": "5.8/-1.0",
+     "ok": true,
+     "limit": "<= +8 / >= -4 dB",
+     "info": "without the morph: one jump of 10-17 dB, 12-14 flat steps"
+    },
+    {
+     "check": "velocity steps pizzicato A3: attack hardness (peak over loudness) vel 40 -> 120 (dB)",
+     "value": 2.15,
+     "ok": null,
+     "limit": "",
+     "info": "11.1 -> 13.3 dB; as recorded (a pick, and a plucked low string, are as hard soft as loud)"
+    },
+    {
+     "check": "velocity -> loudness table pizzicato (LUFS M-max at vel (8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120, 127))",
+     "value": "{\"C1\": [-39.6, -37.7, -35.8, -33.9, -32.0, -30.2, -28.3, -26.4, -24.7, -23.1, -21.4, -20.0, -19.2, -18.5, -17.8, -17.5], \"A1\": [-39.6, -37.7, -35.8, -33.9, -32.0, -30.2, -28.3, -26.4, -24.7, -23.0, -21.4, -20.0, -19.2, -18.5, -17.8, -17.5], \"A2\": [-39.6, -37.7, -35.8, -33.9, -32.0, -30.1, -28.3, -26.4, -24.7, -23.1, -21.4, -20.0, -19.2, -18.5, -17.8, -17.5], \"A3\": [-41.1, -39.2, -37.3, -35.4, -33.5, -31.6, -29.7, -27.9, -26.2, -24.5, -22.9, -21.5, -20.7, -19.9, -19.3, -19.0]}",
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "velocity steps pizzicato A2 with the per-note variation (mean of 4 seeds): smallest step",
+     "value": 0.26,
+     "ok": true,
+     "limit": "> 0 dB",
+     "info": "note-to-note spread (std) 0.25 dB"
+    },
+    {
+     "check": "line pizzicato: held note still rings after 1 s (level fall 0.15 s -> 0.95 s)",
+     "value": 7.7,
+     "ok": true,
+     "limit": "<= 14 dB",
+     "info": ""
+    },
+    {
+     "check": "line pizzicato: stopped at the note-off (level 0.25 s later)",
+     "value": 103.1,
+     "ok": true,
+     "limit": ">= 25.0 dB down",
+     "info": ""
+    },
+    {
+     "check": "line pizzicato: the next note takes the string over (first note 30 ms after it)",
+     "value": -271.6,
+     "ok": true,
+     "limit": "<= -50 dB",
+     "info": ""
+    },
+    {
+     "check": "line pizzicato: no gap before the next note (level 20 ms before it re the held note)",
+     "value": -0.03,
+     "ok": true,
+     "limit": ">= -1 dB",
+     "info": ""
+    },
+    {
+     "check": "line pizzicato: a 30 ms rest is played through (level in the rest re legato)",
+     "value": 0.0,
+     "ok": true,
+     "limit": "|d| <= 0.5 dB",
+     "info": ""
+    },
+    {
+     "check": "line pizzicato: a 150 ms rest is silent (level at its end re legato)",
+     "value": -43.5,
+     "ok": true,
+     "limit": "<= -15 dB",
+     "info": ""
+    },
+    {
+     "check": "line pizzicato: double stop (a fifth) = the two notes as they sound alone (largest sample difference)",
+     "value": 2.9802322387695312e-08,
+     "ok": true,
+     "limit": "< 1e-5",
+     "info": "limiter gain reduction 0.00 dB"
+    },
+    {
+     "check": "line pizzicato: a held note is not cut by notes played over it (level at 1.4 s)",
+     "value": -4.6,
+     "ok": true,
+     "limit": ">= -16 dB re its start",
+     "info": ""
+    },
+    {
+     "check": "three notes at once rejected",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": ""
+    },
+    {
+     "check": "ghost: 30 dB down after (s)",
+     "value": 0.09,
+     "ok": true,
+     "limit": "<= 0.35 s",
+     "info": ""
+    },
+    {
+     "check": "ghost: loudness re a ringing note at the same velocity",
+     "value": -13.9,
+     "ok": true,
+     "limit": "-24..-6 dB",
+     "info": "peak -6.5 dB"
+    },
+    {
+     "check": "ghost: dynamics vel 30 -> 120",
+     "value": 17.5,
+     "ok": true,
+     "limit": ">= 10 dB",
+     "info": ""
+    },
+    {
+     "check": "ghost: the next note damps what is left of it",
+     "value": -270.7,
+     "ok": true,
+     "limit": "<= -45 dB",
+     "info": ""
+    },
+    {
+     "check": "pizzicato with params.legato: hammered on, no pluck (attack HF re a plucked note)",
+     "value": -9.5,
+     "ok": true,
+     "limit": "<= -4 dB",
+     "info": ""
+    },
+    {
+     "check": "repeats pizzicato: a take used again within three notes (32 eighths)",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": ""
+    },
+    {
+     "check": "repeats pizzicato: different takes used",
+     "value": 8,
+     "ok": true,
+     "limit": ">= 6",
+     "info": "layers ['vl3', 'vl4']"
+    },
+    {
+     "check": "repeats pizzicato: share of notes that repeat the take 3..8 notes earlier (a loop would be 1.0)",
+     "value": 0.18,
+     "ok": true,
+     "limit": "<= 0.6",
+     "info": ""
+    },
+    {
+     "check": "repeats pizzicato: level of the 32 notes, first 150 ms each (std / range)",
+     "value": "0.42/1.65",
+     "ok": true,
+     "limit": "0.05..1.2 / <= 4 dB",
+     "info": "they differ, within a player's evenness; peaks std 0.68, range 2.80 dB"
+    },
+    {
+     "check": "repeats pizzicato: same seed, same takes",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "repeats pizzicato: another seed, other takes",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "repeats pizzicato: consecutive notes of the line, waveform corr of their first 120 ms (median / largest)",
+     "value": "0.794/0.985",
+     "ok": true,
+     "limit": "largest < 0.999 (never the same sample twice)",
+     "info": ""
+    },
+    {
+     "check": "repeats pizzicato: the four takes of the fret are different recordings (waveform corr, median / largest)",
+     "value": "0.856/0.987",
+     "ok": true,
+     "limit": "< 0.9995 (never the same file)",
+     "info": ""
+    },
+    {
+     "check": "low end pizzicato A0: fundamental (27.5 Hz) re the strongest of partials 1-4 (dB)",
+     "value": -21.7,
+     "ok": null,
+     "limit": "",
+     "info": "a double bass radiates little of the fundamental of its lowest notes"
+    },
+    {
+     "check": "low end pizzicato A0: energy below 0.6 x f0 / below 20 Hz re the note",
+     "value": "-51.6/-44.1",
+     "ok": true,
+     "limit": "<= -40 dB each",
+     "info": ""
+    },
+    {
+     "check": "low end pizzicato A0: DC offset",
+     "value": 3.6870444468709353e-09,
+     "ok": true,
+     "limit": "< 1e-4",
+     "info": ""
+    },
+    {
+     "check": "low end pizzicato A#0: fundamental (29.1 Hz) re the strongest of partials 1-4 (dB)",
+     "value": -21.4,
+     "ok": null,
+     "limit": "",
+     "info": "a double bass radiates little of the fundamental of its lowest notes"
+    },
+    {
+     "check": "low end pizzicato A#0: energy below 0.6 x f0 / below 20 Hz re the note",
+     "value": "-55.7/-44.8",
+     "ok": true,
+     "limit": "<= -40 dB each",
+     "info": ""
+    },
+    {
+     "check": "low end pizzicato A#0: DC offset",
+     "value": 1.1059643775372021e-07,
+     "ok": true,
+     "limit": "< 1e-4",
+     "info": ""
+    },
+    {
+     "check": "low end pizzicato C1: fundamental (32.7 Hz) re the strongest of partials 1-4 (dB)",
+     "value": -16.8,
+     "ok": null,
+     "limit": "",
+     "info": "a double bass radiates little of the fundamental of its lowest notes"
+    },
+    {
+     "check": "low end pizzicato C1: energy below 0.6 x f0 / below 20 Hz re the note",
+     "value": "-47.4/-47.4",
+     "ok": true,
+     "limit": "<= -40 dB each",
+     "info": ""
+    },
+    {
+     "check": "low end pizzicato C1: DC offset",
+     "value": 1.8326406388288336e-07,
+     "ok": true,
+     "limit": "< 1e-4",
+     "info": ""
+    },
+    {
+     "check": "low end pizzicato D1: fundamental (36.7 Hz) re the strongest of partials 1-4 (dB)",
+     "value": -10.0,
+     "ok": null,
+     "limit": "",
+     "info": "a double bass radiates little of the fundamental of its lowest notes"
+    },
+    {
+     "check": "low end pizzicato D1: energy below 0.6 x f0 / below 20 Hz re the note",
+     "value": "-43.4/-43.6",
+     "ok": true,
+     "limit": "<= -40 dB each",
+     "info": ""
+    },
+    {
+     "check": "low end pizzicato D1: DC offset",
+     "value": 6.435154626207783e-07,
+     "ok": true,
+     "limit": "< 1e-4",
+     "info": ""
+    },
+    {
+     "check": "low end sustain C1: fundamental (32.7 Hz) re the strongest of partials 1-4 (dB)",
+     "value": -28.1,
+     "ok": null,
+     "limit": "",
+     "info": "a double bass radiates little of the fundamental of its lowest notes"
+    },
+    {
+     "check": "low end sustain C1: energy below 0.6 x f0 / below 20 Hz re the note",
+     "value": "-50.9/-50.8",
+     "ok": true,
+     "limit": "<= -40 dB each",
+     "info": ""
+    },
+    {
+     "check": "low end sustain C1: DC offset",
+     "value": 2.2173140278587602e-07,
+     "ok": true,
+     "limit": "< 1e-4",
+     "info": ""
+    },
+    {
+     "check": "low end sustain C#1: fundamental (34.6 Hz) re the strongest of partials 1-4 (dB)",
+     "value": -28.1,
+     "ok": null,
+     "limit": "",
+     "info": "a double bass radiates little of the fundamental of its lowest notes"
+    },
+    {
+     "check": "low end sustain C#1: energy below 0.6 x f0 / below 20 Hz re the note",
+     "value": "-52.4/-52.4",
+     "ok": true,
+     "limit": "<= -40 dB each",
+     "info": ""
+    },
+    {
+     "check": "low end sustain C#1: DC offset",
+     "value": 6.099288577435623e-07,
+     "ok": true,
+     "limit": "< 1e-4",
+     "info": ""
+    },
+    {
+     "check": "low end sustain D#1: fundamental (38.9 Hz) re the strongest of partials 1-4 (dB)",
+     "value": -15.9,
+     "ok": null,
+     "limit": "",
+     "info": "a double bass radiates little of the fundamental of its lowest notes"
+    },
+    {
+     "check": "low end sustain D#1: energy below 0.6 x f0 / below 20 Hz re the note",
+     "value": "-55.9/-56.4",
+     "ok": true,
+     "limit": "<= -40 dB each",
+     "info": ""
+    },
+    {
+     "check": "low end sustain D#1: DC offset",
+     "value": 1.5640797597080783e-07,
+     "ok": true,
+     "limit": "< 1e-4",
+     "info": ""
+    },
+    {
+     "check": "low end sustain F1: fundamental (43.7 Hz) re the strongest of partials 1-4 (dB)",
+     "value": -8.3,
+     "ok": null,
+     "limit": "",
+     "info": "a double bass radiates little of the fundamental of its lowest notes"
+    },
+    {
+     "check": "low end sustain F1: energy below 0.6 x f0 / below 20 Hz re the note",
+     "value": "-51.1/-51.9",
+     "ok": true,
+     "limit": "<= -40 dB each",
+     "info": ""
+    },
+    {
+     "check": "low end sustain F1: DC offset",
+     "value": 3.9599762700246155e-08,
+     "ok": true,
+     "limit": "< 1e-4",
+     "info": ""
+    },
+    {
+     "check": "long note pizzicato A0 8 s: clicks",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": "[]"
+    },
+    {
+     "check": "long note pizzicato A0: largest level rise after 1 s",
+     "value": 3.2,
+     "ok": true,
+     "limit": "<= 4 dB",
+     "info": ""
+    },
+    {
+     "check": "long note pizzicato A0: level at 4 s / at the note-off (LUFS)",
+     "value": "-47.8/-200.7",
+     "ok": null,
+     "limit": "",
+     "info": "the recording has rung out; nothing is added"
+    },
+    {
+     "check": "long note pizzicato C1 8 s: clicks",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": "[]"
+    },
+    {
+     "check": "long note pizzicato C1: largest level rise after 1 s",
+     "value": 0.03,
+     "ok": true,
+     "limit": "<= 4 dB",
+     "info": ""
+    },
+    {
+     "check": "long note pizzicato C1: level at 4 s / at the note-off (LUFS)",
+     "value": "-44.2/-200.7",
+     "ok": null,
+     "limit": "",
+     "info": "the recording has rung out; nothing is added"
+    },
+    {
+     "check": "long note pizzicato A1 8 s: clicks",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": "[]"
+    },
+    {
+     "check": "long note pizzicato A1: largest level rise after 1 s",
+     "value": 0.0,
+     "ok": true,
+     "limit": "<= 4 dB",
+     "info": ""
+    },
+    {
+     "check": "long note pizzicato A1: level at 4 s / at the note-off (LUFS)",
+     "value": "-68.2/-200.7",
+     "ok": null,
+     "limit": "",
+     "info": "the recording has rung out; nothing is added"
+    },
+    {
+     "check": "run of 16 short notes pizzicato: integrated loudness p / f / ff",
+     "value": "-31.5 / -18.8 / -17.0",
+     "ok": true,
+     "limit": "f >= p + 8, ff >= f + 1 dB",
+     "info": "M-max -30.0 / -17.6 / -15.8; peak -19.0 / -7.6 / -4.9"
+    },
+    {
+     "check": "run of 16 short notes pizzicato: brighter with the dynamic (upper-partial share p -> ff)",
+     "value": 8.6,
+     "ok": true,
+     "limit": ">= +3 dB",
+     "info": ""
+    },
+    {
+     "check": "run of 16 short notes pizzicato: ff peak",
+     "value": -4.85,
+     "ok": true,
+     "limit": "<= -3 dBFS",
+     "info": ""
+    },
+    {
+     "check": "short runs: [LUFS-I, LUFS M-max, peak dBFS, upper share dB] at p / f / ff",
+     "value": "{\"pizzicato\": {\"p\": [-31.5, -30.0, -19.0, -23.2], \"f\": [-18.8, -17.6, -7.6, -14.9], \"ff\": [-17.0, -15.8, -4.9, -14.6]}}",
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "phrase (syncopated, ghost notes, rests, a hammer-on): clicks away from plucks and stops",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": "[]"
+    },
+    {
+     "check": "phrase: peak / true peak",
+     "value": "-7.24/-7.24",
+     "ok": true,
+     "limit": "< -1 dBFS / -0.5 dBTP",
+     "info": ""
+    },
+    {
+     "check": "phrase: limiter idle",
+     "value": 0.0,
+     "ok": true,
+     "limit": "0 dB",
+     "info": ""
+    },
+    {
+     "check": "phrase: deterministic (same seed)",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "phrase: another seed differs",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "render speed: 60 s of eighths at 120 bpm (240 notes)",
+     "value": 3.03,
+     "ok": true,
+     "limit": "< 25 s",
+     "info": ""
+    },
+    {
+     "check": "60 s passage: peak / true peak",
+     "value": "-5.30/-5.30",
+     "ok": true,
+     "limit": "< -1 dBFS / -0.5 dBTP",
+     "info": ""
+    },
+    {
+     "check": "60 s passage: limiter idle",
+     "value": 0.0,
+     "ok": true,
+     "limit": "0 dB",
+     "info": ""
+    },
+    {
+     "check": "fff double stop: peak / true peak",
+     "value": "-3.30/-3.30",
+     "ok": true,
+     "limit": "< -1 dBFS / -0.5 dBTP",
+     "info": "limiter gain reduction 0.00 dB"
+    },
+    {
+     "check": "bowed C1 12 s: steady (1 s loudness std)",
+     "value": 0.19,
+     "ok": true,
+     "limit": "<= 1 dB",
+     "info": ""
+    },
+    {
+     "check": "bowed C1 12 s: no clicks (loop seams)",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": "[]"
+    },
+    {
+     "check": "bowed C1 12 s: pitch in the looped part (7-10 s)",
+     "value": 0.25,
+     "ok": true,
+     "limit": "|c|<=5",
+     "info": ""
+    },
+    {
+     "check": "bowed A1 12 s: steady (1 s loudness std)",
+     "value": 0.07,
+     "ok": true,
+     "limit": "<= 1 dB",
+     "info": ""
+    },
+    {
+     "check": "bowed A1 12 s: no clicks (loop seams)",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": "[]"
+    },
+    {
+     "check": "bowed A1 12 s: pitch in the looped part (7-10 s)",
+     "value": 0.05,
+     "ok": true,
+     "limit": "|c|<=5",
+     "info": ""
+    },
+    {
+     "check": "bowed A2 12 s: steady (1 s loudness std)",
+     "value": 0.14,
+     "ok": true,
+     "limit": "<= 1 dB",
+     "info": ""
+    },
+    {
+     "check": "bowed A2 12 s: no clicks (loop seams)",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": "[]"
+    },
+    {
+     "check": "bowed A2 12 s: pitch in the looped part (7-10 s)",
+     "value": 0.01,
+     "ok": true,
+     "limit": "|c|<=5",
+     "info": ""
+    },
+    {
+     "check": "bowed A3 12 s: steady (1 s loudness std)",
+     "value": 0.18,
+     "ok": true,
+     "limit": "<= 1 dB",
+     "info": ""
+    },
+    {
+     "check": "bowed A3 12 s: no clicks (loop seams)",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": "[]"
+    },
+    {
+     "check": "bowed A3 12 s: pitch in the looped part (7-10 s)",
+     "value": -0.08,
+     "ok": true,
+     "limit": "|c|<=5",
+     "info": ""
+    },
+    {
+     "check": "bowed A#4 12 s: steady (1 s loudness std)",
+     "value": 0.05,
+     "ok": true,
+     "limit": "<= 1 dB",
+     "info": ""
+    },
+    {
+     "check": "bowed A#4 12 s: no clicks (loop seams)",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": "[]"
+    },
+    {
+     "check": "bowed A#4 12 s: pitch in the looped part (7-10 s)",
+     "value": -0.07,
+     "ok": true,
+     "limit": "|c|<=5",
+     "info": ""
+    },
+    {
+     "check": "bowed swell A2 (expr 0.15 -> 1 over 5 s): rise",
+     "value": 17.7,
+     "ok": true,
+     "limit": ">= 15 dB",
+     "info": ""
+    },
+    {
+     "check": "bowed swell: largest dip below the running max",
+     "value": 0.36,
+     "ok": true,
+     "limit": "<= 1.5 dB",
+     "info": ""
+    },
+    {
+     "check": "bowed swell: brighter where it is louder (upper-partial share, loud moment re soft moment of the same stroke)",
+     "value": "+2.0/+1.8",
+     "ok": true,
+     "limit": ">= +1.5 dB each",
+     "info": "at 0.6-1.4 s and at 4.8-5.6 s, crescendo vs its mirror"
+    },
+    {
+     "check": "bowed swell: no clicks",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": "[]"
+    },
+    {
+     "check": "bowed dynamics vel 30 -> 120",
+     "value": 19.2,
+     "ok": true,
+     "limit": ">= 15 dB",
+     "info": "upper-partial share -27.9 -> -24.8 dB"
+    },
+    {
+     "check": "bowed velocity steps A2: smallest loudness step",
+     "value": 0.35,
+     "ok": true,
+     "limit": "> 0 dB",
+     "info": "LUFS -46.0 -42.1 -38.2 -35.7 -33.1 -31.0 -29.1 -27.7 -25.7 -23.8 -21.9 -20.0 -18.9 -17.8 -17.0 -16.7"
+    },
+    {
+     "check": "velocity -> loudness table sustain (bowed) A2",
+     "value": "[-46.0, -42.1, -38.2, -35.7, -33.1, -31.0, -29.1, -27.7, -25.7, -23.8, -21.9, -20.0, -18.9, -17.8, -17.0, -16.7]",
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "bowed: detached notes change the bow (1 = down, 2 = up)",
+     "value": "[1, 2, 1, 2]",
+     "ok": true,
+     "limit": "[1, 2, 1, 2]",
+     "info": ""
+    },
+    {
+     "check": "bowed: slurred notes keep the bow",
+     "value": "[1, 1, 1, 1]",
+     "ok": true,
+     "limit": "one direction",
+     "info": ""
+    },
+    {
+     "check": "bowed slur: no clicks at the junctions",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": "[]"
+    },
+    {
+     "check": "bowed slur: level at the junctions re the note before (worst)",
+     "value": -1.4,
+     "ok": true,
+     "limit": ">= -6 dB",
+     "info": ""
+    },
+    {
+     "check": "bowed bow change: level at the junctions re the note before (dB)",
+     "value": [
+      -4.1,
+      -5.3,
+      -5.4
+     ],
+     "ok": null,
+     "limit": "",
+     "info": "a bow change dips"
+    },
+    {
+     "check": "bowed: params.bow forces the direction",
+     "value": "[2, 2]",
+     "ok": true,
+     "limit": "[2, 2]",
+     "info": ""
+    },
+    {
+     "check": "params.bow = 'sideways' rejected",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": ""
+    },
+    {
+     "check": "bowed and plucked notes in one line: no clicks away from the plucks",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": "[]"
+    },
+    {
+     "check": "bowed release: 0.5 s after the bow stops",
+     "value": 92.1,
+     "ok": true,
+     "limit": ">= 40 dB down",
+     "info": ""
+    },
+    {
+     "check": "bowed A0 rejected (below the bowed range)",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": ""
+    }
+   ]
+  }
+ ]
+}

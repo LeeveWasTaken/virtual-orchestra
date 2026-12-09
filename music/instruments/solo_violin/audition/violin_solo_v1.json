@@ -1,0 +1,171 @@
+{
+ "instrument": "violin_solo",
+ "tag": "v1",
+ "seconds": 100.26,
+ "dry": {
+  "lufs_integrated": -21.25313738613589,
+  "lufs_momentary_max": -15.398025179040493,
+  "peak_dbfs": -2.6655120849609375,
+  "true_peak_dbtp": -2.655787481461637,
+  "dc": [
+   -6.700761792239447e-08,
+   -4.5723290248199386e-08
+  ],
+  "bands_db": {
+   "sub": -78.35897098206583,
+   "low": -24.1576967510421,
+   "low_mid": -3.9118381696824684,
+   "mid": -2.769410926376165,
+   "high": -12.120747813592951
+  },
+  "centroid_hz": 1454.6987351717269,
+  "clicks": []
+ },
+ "wet_trim_db": 0.0,
+ "marks": [
+  [
+   0.3,
+   "scale G3-G6, detached"
+  ],
+  [
+   7.3,
+   "slurred down"
+  ],
+  [
+   14.14,
+   "slow melody"
+  ],
+  [
+   30.64,
+   "spiccato 16ths"
+  ],
+  [
+   35.615,
+   "slurred run"
+  ],
+  [
+   40.235,
+   "marcato"
+  ],
+  [
+   44.935,
+   "double stops"
+  ],
+  [
+   51.36,
+   "chord G-D-B-G"
+  ],
+  [
+   54.76,
+   "pizzicato"
+  ],
+  [
+   63.66,
+   "tremolo"
+  ],
+  [
+   69.66,
+   "phrase pp"
+  ],
+  [
+   77.735,
+   "phrase mf"
+  ],
+  [
+   85.81,
+   "phrase ff"
+  ],
+  [
+   93.885,
+   "top A6-E7"
+  ]
+ ],
+ "sections": [
+  {
+   "at": 0.3,
+   "name": "scale G3-G6, detached",
+   "lufs_momentary_max": -22.73,
+   "lufs_integrated": -23.59
+  },
+  {
+   "at": 7.3,
+   "name": "slurred down",
+   "lufs_momentary_max": -22.65,
+   "lufs_integrated": -23.82
+  },
+  {
+   "at": 14.14,
+   "name": "slow melody",
+   "lufs_momentary_max": -19.28,
+   "lufs_integrated": -24.12
+  },
+  {
+   "at": 30.64,
+   "name": "spiccato 16ths",
+   "lufs_momentary_max": -19.5,
+   "lufs_integrated": -20.72
+  },
+  {
+   "at": 35.62,
+   "name": "slurred run",
+   "lufs_momentary_max": -20.5,
+   "lufs_integrated": -21.58
+  },
+  {
+   "at": 40.23,
+   "name": "marcato",
+   "lufs_momentary_max": -17.96,
+   "lufs_integrated": -18.84
+  },
+  {
+   "at": 44.94,
+   "name": "double stops",
+   "lufs_momentary_max": -19.63,
+   "lufs_integrated": -20.6
+  },
+  {
+   "at": 51.36,
+   "name": "chord G-D-B-G",
+   "lufs_momentary_max": -15.4,
+   "lufs_integrated": -17.59
+  },
+  {
+   "at": 54.76,
+   "name": "pizzicato",
+   "lufs_momentary_max": -16.48,
+   "lufs_integrated": -22.74
+  },
+  {
+   "at": 63.66,
+   "name": "tremolo",
+   "lufs_momentary_max": -16.97,
+   "lufs_integrated": -20.42
+  },
+  {
+   "at": 69.66,
+   "name": "phrase pp",
+   "lufs_momentary_max": -37.8,
+   "lufs_integrated": -39.15
+  },
+  {
+   "at": 77.73,
+   "name": "phrase mf",
+   "lufs_momentary_max": -22.63,
+   "lufs_integrated": -23.93
+  },
+  {
+   "at": 85.81,
+   "name": "phrase ff",
+   "lufs_momentary_max": -16.11,
+   "lufs_integrated": -16.97
+  },
+  {
+   "at": 93.89,
+   "name": "top A6-E7",
+   "lufs_momentary_max": -20.78,
+   "lufs_integrated": -21.99
+  }
+ ],
+ "notes": 193,
+ "safety_limiter_db": 0.0
+}

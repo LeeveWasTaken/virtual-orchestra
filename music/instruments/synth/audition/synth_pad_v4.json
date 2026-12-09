@@ -1,0 +1,55 @@
+{
+ "instrument": "synth_pad",
+ "tag": "v4",
+ "seconds": 65.2,
+ "dry": {
+  "lufs_integrated": -16.582076030603798,
+  "lufs_momentary_max": -11.477394947484385,
+  "peak_dbfs": -2.000000238418579,
+  "true_peak_dbtp": -1.9944728653860364,
+  "dc": [
+   -1.3131839596529234e-07,
+   -1.4605366067894583e-07
+  ],
+  "bands_db": {
+   "sub": -44.583121782580044,
+   "low": -3.004580251314277,
+   "low_mid": -3.6356980553844904,
+   "mid": -11.786774676289147,
+   "high": -51.35882156134079
+  },
+  "centroid_hz": 326.8664002964513,
+  "clicks": []
+ },
+ "wet_trim_db": 0.0,
+ "marks": [
+  [
+   0.3,
+   "scale"
+  ],
+  [
+   6.4875,
+   "chord"
+  ],
+  [
+   11.4875,
+   "crescendo"
+  ],
+  [
+   18.9875,
+   "leitmotif"
+  ],
+  [
+   32.5,
+   "evolving chord"
+  ]
+ ],
+ "synth_extra": {
+  "limiter_gr_db": 0.2702333402873545,
+  "alias_floor_top_note_db": -140.4145762159351,
+  "mono_fold_down_db": 0.8896834333516956,
+  "mono_worst_band_db": 1.513563877139196,
+  "side_mid_db": -6.536774016543461,
+  "lr_corr": 0.63924577865533
+ }
+}

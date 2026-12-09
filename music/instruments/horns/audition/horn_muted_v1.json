@@ -1,0 +1,63 @@
+{
+ "instrument": "horn_muted",
+ "tag": "v1",
+ "seconds": 57.54375,
+ "dry": {
+  "lufs_integrated": -19.720779993404605,
+  "lufs_momentary_max": -12.331424810559893,
+  "peak_dbfs": -4.614118576049805,
+  "true_peak_dbtp": -4.584717560125623,
+  "dc": [
+   1.0963053964890394e-06,
+   2.920824058460666e-06
+  ],
+  "bands_db": {
+   "sub": -61.8966884622158,
+   "low": -22.22878789662968,
+   "low_mid": -1.845499821987115,
+   "mid": -4.837545712792569,
+   "high": -19.237742295748127
+  },
+  "centroid_hz": 996.6402086275813,
+  "clicks": []
+ },
+ "wet_trim_db": 0.0,
+ "marks": [
+  [
+   0.3,
+   "scale"
+  ],
+  [
+   6.1875,
+   "staccato"
+  ],
+  [
+   12.075,
+   "melody (slurred)"
+  ],
+  [
+   20.575,
+   "fanfare"
+  ],
+  [
+   26.575,
+   "pp to ff on one note"
+  ],
+  [
+   32.775,
+   "velocities 20..127"
+  ],
+  [
+   39.375,
+   "sixteenths p, f, ff"
+  ],
+  [
+   44.59375,
+   "sforzato accents"
+  ],
+  [
+   49.54375,
+   "four players"
+  ]
+ ]
+}

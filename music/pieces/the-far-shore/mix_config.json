@@ -1,0 +1,34 @@
+{
+ "_doc": "The Far Shore: what differs from the streaming mixer's defaults (music/mix/stream_config.json, merged key by key). The defaults seat an orchestra in the concert hall of CONTRACT section 6, and this piece is one: seats, widths, sends and the hall (2.4 s) are the defaults. Nothing here was judged by ear: every number is reasoned from the instruments' READMEs and from measurements (analysis.py, mix_check.json).",
+ "_profile": "game: the mastering of a record (stem compressors, mono lows, a glue compressor, normalisation, a true-peak limiter). With the classical profile (one gain, the loudest true peak at -1 dBTP) the piece came out at -18.4 LUFS, 2 dB under the library's other pieces (Beethoven 5 -16.4, Lemon Street -16.5): its peaks are single tutti downbeats (bar 65, the first blow of the storm, 0.6 dB above the next one). Mastered to -16.5 LUFS the limiter takes 1.6 dB at most and more than 0.5 dB for 0.14 % of the time, the glue compressor 1.0 dB at most, and the softest passage still lies 17.7 dB under the loudest (classical: 18.6): the dynamics are the score's.",
+ "_stems": "The orchestra's families, as the score names them (events.json: meta.stems): strings, the two soloists, woodwinds, brass, percussion, colour (harp, celesta, glockenspiel, tubular bells) and the choir. Each has the default compressor of its kind (the strings', woodwinds', brass' and soloists' the slow one of the defaults' 'high' and 'low' stems).",
+ "_balance": "Every instrument is calibrated to the same loudness for ONE note at one velocity, and the score turns a marked dynamic into that loudness on every instrument. So with every gain at 0 dB a pair of flutes at forte is as loud as fourteen violins at forte, the four parts of the choir together are 6 dB louder than the first violins, and a rolled harp chord of eight strings outweighs the string section. Measured on the first mix (every gain 0 dB), at the summit of the landfall: choir -17.8 LUFS, all the strings together -19.2, harp -23.5, first violins -26.4, oboes -26.4. The gains below put the families where an orchestra has them; the marks in the score do the rest. Violins +3 dB (the largest section carries the theme); woodwinds -3 dB (pairs: Beethoven 5's mix lowers them by 5); trombones -1.5 dB (their chords were the loudest thing in the turn); the choir -7 dB (twenty singers behind the orchestra; at the default hall send of -6 dB they are also the wettest track); harp -4 dB; the solo violin +4 dB and the solo cello +2 dB (one player each, in front of the orchestra); timpani and bass drum +2 dB, cymbals +1 dB; the celesta +5 dB (its single high notes sat 20 dB under the stillness they belong to).",
+ "profile": "game",
+ "stems": ["strings", "soloists", "woodwinds", "brass", "percussion", "colour", "choir"],
+ "stem_bus": {
+  "strings": {"gain": 0.0, "eq": [], "comp": {"threshold_rel": 4.0, "ratio": 1.4, "knee": 6.0, "attack": 0.04, "release": 0.5, "rms_time": 0.08}},
+  "soloists": {"gain": 0.0, "eq": [], "comp": {"threshold_rel": 4.0, "ratio": 1.4, "knee": 6.0, "attack": 0.04, "release": 0.5, "rms_time": 0.08}},
+  "woodwinds": {"gain": 0.0, "eq": [], "comp": {"threshold_rel": 4.0, "ratio": 1.4, "knee": 6.0, "attack": 0.04, "release": 0.5, "rms_time": 0.08}},
+  "brass": {"gain": 0.0, "eq": [], "comp": {"threshold_rel": 4.0, "ratio": 1.4, "knee": 6.0, "attack": 0.04, "release": 0.5, "rms_time": 0.08}},
+  "percussion": {"gain": 0.0, "eq": [], "comp": {"threshold_rel": 6.0, "ratio": 1.6, "knee": 6.0, "attack": 0.01, "release": 0.25, "rms_time": 0.02}},
+  "colour": {"gain": 0.0, "eq": [], "comp": {"threshold_rel": 4.0, "ratio": 1.5, "knee": 6.0, "attack": 0.02, "release": 0.3, "rms_time": 0.05}},
+  "choir": {"gain": 0.0, "eq": [], "comp": {"threshold_rel": 3.0, "ratio": 1.5, "knee": 6.0, "attack": 0.05, "release": 0.5, "rms_time": 0.08}}
+ },
+ "instruments": {
+  "violins": {"gain": 3.0},
+  "violin_solo": {"gain": 4.0},
+  "cello_solo": {"gain": 2.0},
+  "flute": {"gain": -3.0},
+  "oboe": {"gain": -3.0},
+  "clarinet": {"gain": -3.0},
+  "bassoon": {"gain": -3.0},
+  "trombones": {"gain": -1.5},
+  "timpani": {"gain": 2.0},
+  "bass_drum": {"gain": 2.0},
+  "cymbals": {"gain": 1.0},
+  "harp": {"gain": -4.0},
+  "celesta": {"gain": 5.0},
+  "chamber_choir": {"gain": -7.0}
+ },
+ "master": {"target_lufs": -16.5}
+}

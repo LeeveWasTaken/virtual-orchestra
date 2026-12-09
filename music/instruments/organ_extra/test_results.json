@@ -1,0 +1,2328 @@
+{
+ "name": "organ_extra",
+ "checks": 273,
+ "failures": 0,
+ "seconds": 147.8,
+ "instruments": {
+  "organ_drawbar": {
+   "failures": 0,
+   "rows": [
+    {
+     "check": "pitch sustain C2",
+     "value": -0.58,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch sustain F2",
+     "value": -0.68,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch sustain A#2",
+     "value": -0.29,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch sustain D#3",
+     "value": -0.09,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch sustain G#3",
+     "value": -0.71,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch sustain C#4",
+     "value": -0.68,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch sustain F#4",
+     "value": 0.03,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch sustain B4",
+     "value": -0.59,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch sustain E5",
+     "value": -0.14,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch sustain A5",
+     "value": -0.0,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch sustain D6",
+     "value": 0.2,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch sustain G6",
+     "value": 0.02,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch sustain C7",
+     "value": -0.58,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch legato C2",
+     "value": -0.58,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch legato F2",
+     "value": -0.68,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch legato A#2",
+     "value": -0.29,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch legato D#3",
+     "value": -0.09,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch legato G#3",
+     "value": -0.71,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch legato C#4",
+     "value": -0.68,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch legato F#4",
+     "value": 0.03,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch legato B4",
+     "value": -0.59,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch legato E5",
+     "value": -0.14,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch legato A5",
+     "value": -0.0,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch legato D6",
+     "value": 0.2,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch legato G6",
+     "value": 0.02,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch legato C7",
+     "value": -0.58,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch worst |cents|",
+     "value": 0.71,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "loudness spread sustain",
+     "value": 1.43,
+     "ok": true,
+     "limit": "<= 6.0 dB",
+     "info": "min C3 -21.1 / max F#2 -19.7"
+    },
+    {
+     "check": "reference level sustain vel96",
+     "value": -20.17,
+     "ok": true,
+     "limit": "-20.0+-2.0 LUFS(M max)",
+     "info": ""
+    },
+    {
+     "check": "loudness spread legato",
+     "value": 1.43,
+     "ok": true,
+     "limit": "<= 6.0 dB",
+     "info": "min C3 -21.1 / max F#2 -19.7"
+    },
+    {
+     "check": "dynamic range vel30->vel120",
+     "value": 21.07,
+     "ok": true,
+     "limit": ">= 10.0 dB",
+     "info": ""
+    },
+    {
+     "check": "peak ff (max polyphony)",
+     "value": -1.5,
+     "ok": true,
+     "limit": "< -1 dBFS",
+     "info": ""
+    },
+    {
+     "check": "true peak ff",
+     "value": -1.49,
+     "ok": true,
+     "limit": "< -0.5 dBTP",
+     "info": ""
+    },
+    {
+     "check": "peak ff single note",
+     "value": -10.23,
+     "ok": true,
+     "limit": "<= -3 dBFS",
+     "info": ""
+    },
+    {
+     "check": "DC offset",
+     "value": 3.145008086691751e-05,
+     "ok": true,
+     "limit": "< 1e-3 (-60 dBFS)",
+     "info": ""
+    },
+    {
+     "check": "click at note-off sustain",
+     "value": -1.44,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "onset HF score sustain",
+     "value": 16.88,
+     "ok": null,
+     "limit": "",
+     "info": "a natural attack scores high; a click is a spike"
+    },
+    {
+     "check": "click at note-off legato",
+     "value": -1.44,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "onset HF score legato",
+     "value": 16.88,
+     "ok": null,
+     "limit": "",
+     "info": "a natural attack scores high; a click is a spike"
+    },
+    {
+     "check": "click at legato junction t=1.0",
+     "value": 5.88,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "click at legato junction t=1.8",
+     "value": -1.9,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "release sustain: tail reaches silence",
+     "value": -200.0,
+     "ok": true,
+     "limit": "end < -70 dBFS",
+     "info": ""
+    },
+    {
+     "check": "release sustain: no re-swell",
+     "value": 0.0,
+     "ok": true,
+     "limit": "rise < 4 dB",
+     "info": ""
+    },
+    {
+     "check": "release sustain: t60 (s)",
+     "value": 0.11,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "release legato: tail reaches silence",
+     "value": -200.0,
+     "ok": true,
+     "limit": "end < -70 dBFS",
+     "info": ""
+    },
+    {
+     "check": "release legato: no re-swell",
+     "value": 0.0,
+     "ok": true,
+     "limit": "rise < 4 dB",
+     "info": ""
+    },
+    {
+     "check": "release legato: t60 (s)",
+     "value": 0.11,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "deterministic (same seed, same samples)",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "out-of-range note rejected",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": ""
+    },
+    {
+     "check": "wheels 1-84 against equal temperament: worst |cents|",
+     "value": 0.71,
+     "ok": true,
+     "limit": "<= 1.0 (the gear ratios give 0.71)",
+     "info": ""
+    },
+    {
+     "check": "wheels 85-91 (192 teeth) against equal temperament: range (cents)",
+     "value": "+1.25..+1.98",
+     "ok": true,
+     "limit": "0..+2.5",
+     "info": ""
+    },
+    {
+     "check": "wheel 46 = A4",
+     "value": 440.0,
+     "ok": true,
+     "limit": "440 Hz exactly",
+     "info": ""
+    },
+    {
+     "check": "octaves between wheels 1-84 are exactly 2:1",
+     "value": 0.0,
+     "ok": true,
+     "limit": "< 1e-12",
+     "info": ""
+    },
+    {
+     "check": "pitch of every key, speaker off (spectral): worst |cents|",
+     "value": 0.71,
+     "ok": true,
+     "limit": "<= 1.0",
+     "info": ""
+    },
+    {
+     "check": "mean pitch through the rotary speaker over whole turns, 6 keys x 3 seeds x slow/fast: worst |cents|",
+     "value": 1.21,
+     "ok": true,
+     "limit": "<= 5",
+     "info": "the speaker's Doppler is +-5 cents at slow and +-40 at fast above 800 Hz"
+    },
+    {
+     "check": "foldback: the 16' of the lowest octave repeats the second octave",
+     "value": "13/13",
+     "ok": true,
+     "limit": "wheel 13",
+     "info": ""
+    },
+    {
+     "check": "foldback: the 1' reaches wheel 91 at key F#5 and drops an octave from G5 (the 44th key)",
+     "value": "91/80",
+     "ok": true,
+     "limit": "91 / 80",
+     "info": ""
+    },
+    {
+     "check": "foldback: the 1' of the top key has dropped two octaves",
+     "value": 85,
+     "ok": true,
+     "limit": "wheel 85",
+     "info": ""
+    },
+    {
+     "check": "foldback heard: low C, 16' alone, 65 Hz against 33 Hz (dB)",
+     "value": 114.6,
+     "ok": true,
+     "limit": "> 60 dB",
+     "info": "nothing sounds an octave below the 8'"
+    },
+    {
+     "check": "foldback heard: top C, 1' alone, sounds wheel 85 (4189 Hz); energy above 13 kHz (dB re total)",
+     "value": -154.9,
+     "ok": true,
+     "limit": "< -40 dB",
+     "info": "wheel 85 at -27.2 dBFS"
+    },
+    {
+     "check": "alias floor, generator, full drawbars C7 vel96",
+     "value": -156.4,
+     "ok": true,
+     "limit": "< -80.0 dB re the strongest wheel",
+     "info": "worst at 13248 Hz"
+    },
+    {
+     "check": "alias floor, generator, full drawbars C7 vel127",
+     "value": -156.5,
+     "ok": true,
+     "limit": "< -80.0 dB re the strongest wheel",
+     "info": "worst at 6976 Hz"
+    },
+    {
+     "check": "alias floor, generator, full drawbars G6 vel96",
+     "value": -156.5,
+     "ok": true,
+     "limit": "< -80.0 dB re the strongest wheel",
+     "info": "worst at 6976 Hz"
+    },
+    {
+     "check": "alias floor, generator, full drawbars G6 vel127",
+     "value": -156.5,
+     "ok": true,
+     "limit": "< -80.0 dB re the strongest wheel",
+     "info": "worst at 6976 Hz"
+    },
+    {
+     "check": "alias floor, generator, full drawbars C6 vel96",
+     "value": -156.5,
+     "ok": true,
+     "limit": "< -80.0 dB re the strongest wheel",
+     "info": "worst at 13248 Hz"
+    },
+    {
+     "check": "alias floor, generator, full drawbars C6 vel127",
+     "value": -156.5,
+     "ok": true,
+     "limit": "< -80.0 dB re the strongest wheel",
+     "info": "worst at 6976 Hz"
+    },
+    {
+     "check": "alias floor, generator, full drawbars C5 vel96",
+     "value": -156.4,
+     "ok": true,
+     "limit": "< -80.0 dB re the strongest wheel",
+     "info": "worst at 17215 Hz"
+    },
+    {
+     "check": "alias floor, generator, full drawbars C5 vel127",
+     "value": -156.7,
+     "ok": true,
+     "limit": "< -80.0 dB re the strongest wheel",
+     "info": "worst at 17738 Hz"
+    },
+    {
+     "check": "alias floor, generator, full drawbars C4 vel96",
+     "value": -156.5,
+     "ok": true,
+     "limit": "< -80.0 dB re the strongest wheel",
+     "info": "worst at 15392 Hz"
+    },
+    {
+     "check": "alias floor, generator, full drawbars C4 vel127",
+     "value": -156.4,
+     "ok": true,
+     "limit": "< -80.0 dB re the strongest wheel",
+     "info": "worst at 15392 Hz"
+    },
+    {
+     "check": "alias floor, generator, full drawbars C3 vel96",
+     "value": -156.4,
+     "ok": true,
+     "limit": "< -80.0 dB re the strongest wheel",
+     "info": "worst at 15392 Hz"
+    },
+    {
+     "check": "alias floor, generator, full drawbars C3 vel127",
+     "value": -156.4,
+     "ok": true,
+     "limit": "< -80.0 dB re the strongest wheel",
+     "info": "worst at 7565 Hz"
+    },
+    {
+     "check": "alias floor, generator, full drawbars C2 vel96",
+     "value": -156.5,
+     "ok": true,
+     "limit": "< -80.0 dB re the strongest wheel",
+     "info": "worst at 7696 Hz"
+    },
+    {
+     "check": "alias floor, generator, full drawbars C2 vel127",
+     "value": -156.5,
+     "ok": true,
+     "limit": "< -80.0 dB re the strongest wheel",
+     "info": "worst at 7565 Hz"
+    },
+    {
+     "check": "alias floor generator, worst (dB)",
+     "value": -156.4,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "alias floor, scanner v3, one wheel at 5925 Hz (F#5)",
+     "value": -109.0,
+     "ok": true,
+     "limit": "< -80.0 dB beyond 3 kHz of a partial",
+     "info": "worst at 20798 Hz"
+    },
+    {
+     "check": "alias floor, scanner c3, one wheel at 5925 Hz (F#5)",
+     "value": -117.1,
+     "ok": true,
+     "limit": "< -80.0 dB beyond 3 kHz of a partial",
+     "info": "worst at 20798 Hz"
+    },
+    {
+     "check": "alias floor, scanner v3, one wheel at 2092 Hz (C7)",
+     "value": -95.6,
+     "ok": true,
+     "limit": "< -80.0 dB beyond 3 kHz of a partial",
+     "info": "worst at 9313 Hz"
+    },
+    {
+     "check": "alias floor, scanner c3, one wheel at 2092 Hz (C7)",
+     "value": -103.9,
+     "ok": true,
+     "limit": "< -80.0 dB beyond 3 kHz of a partial",
+     "info": "worst at 9313 Hz"
+    },
+    {
+     "check": "alias floor, scanner v3, one wheel at 262 Hz (C4)",
+     "value": -141.0,
+     "ok": true,
+     "limit": "< -80.0 dB beyond 3 kHz of a partial",
+     "info": "worst at 15643 Hz"
+    },
+    {
+     "check": "alias floor, scanner c3, one wheel at 262 Hz (C4)",
+     "value": -146.7,
+     "ok": true,
+     "limit": "< -80.0 dB beyond 3 kHz of a partial",
+     "info": "worst at 15643 Hz"
+    },
+    {
+     "check": "alias floor, rotary fast, one wheel at 5925 Hz (F#5)",
+     "value": -122.1,
+     "ok": true,
+     "limit": "< -80.0 dB beyond 60 Hz + 4 % of a partial",
+     "info": "worst at 5142 Hz"
+    },
+    {
+     "check": "alias floor, rotary fast, one wheel at 2092 Hz (C7)",
+     "value": -121.0,
+     "ok": true,
+     "limit": "< -80.0 dB beyond 60 Hz + 4 % of a partial",
+     "info": "worst at 3233 Hz"
+    },
+    {
+     "check": "alias floor, rotary fast, one wheel at 523 Hz (C5)",
+     "value": -116.2,
+     "ok": true,
+     "limit": "< -80.0 dB beyond 60 Hz + 4 % of a partial",
+     "info": "worst at 911 Hz"
+    },
+    {
+     "check": "alias floor, rotary slow, one wheel at 5925 Hz (F#5)",
+     "value": -133.1,
+     "ok": true,
+     "limit": "< -80.0 dB beyond 60 Hz + 4 % of a partial",
+     "info": "worst at 5555 Hz"
+    },
+    {
+     "check": "alias floor, rotary slow, one wheel at 2092 Hz (C7)",
+     "value": -128.5,
+     "ok": true,
+     "limit": "< -80.0 dB beyond 60 Hz + 4 % of a partial",
+     "info": "worst at 2339 Hz"
+    },
+    {
+     "check": "alias floor, rotary slow, one wheel at 523 Hz (C5)",
+     "value": -131.2,
+     "ok": true,
+     "limit": "< -80.0 dB beyond 60 Hz + 4 % of a partial",
+     "info": "worst at 616 Hz"
+    },
+    {
+     "check": "alias detector sensitivity: a delay line read with linear interpolation, 5.9 kHz",
+     "value": -37.9,
+     "ok": true,
+     "limit": "> -60 dB (must detect)",
+     "info": ""
+    },
+    {
+     "check": "key click grows with `click` (HF burst re the tone, dB, click 0 / 0.5 / 1)",
+     "value": "-47.5/-24.1/-18.0",
+     "ok": true,
+     "limit": "0 << 0.5 < 1",
+     "info": ""
+    },
+    {
+     "check": "key click at the default (0.5): HF burst above 2.5 kHz re the tone (dB)",
+     "value": -24.1,
+     "ok": true,
+     "limit": "-32..-16 dB",
+     "info": "an audible tick, well under the note"
+    },
+    {
+     "check": "key click is band-limited: energy above 16 kHz in the onset (dB re total)",
+     "value": -101.8,
+     "ok": true,
+     "limit": "< -80 dB",
+     "info": ""
+    },
+    {
+     "check": "click detector sensitivity: a hard-gated sine, energy above 16 kHz",
+     "value": -32.4,
+     "ok": true,
+     "limit": "> -45 dB (must detect)",
+     "info": ""
+    },
+    {
+     "check": "clicks found away from a note onset (12-note line, click 1)",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": "12 found at onsets"
+    },
+    {
+     "check": "click 0: no clicks at all",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": ""
+    },
+    {
+     "check": "different seed -> the wheels stand elsewhere (another click)",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "percussion 2nd fast: decay time constant (s), wheel 49",
+     "value": 0.08,
+     "ok": true,
+     "limit": "0.08 +-10 %",
+     "info": "523.1 Hz"
+    },
+    {
+     "check": "percussion 3rd fast: decay time constant (s), wheel 56",
+     "value": 0.08,
+     "ok": true,
+     "limit": "0.08 +-10 %",
+     "info": "784.0 Hz"
+    },
+    {
+     "check": "percussion 2nd slow: decay time constant (s), wheel 49",
+     "value": 0.35,
+     "ok": true,
+     "limit": "0.35 +-10 %",
+     "info": "523.1 Hz"
+    },
+    {
+     "check": "percussion 3rd slow: decay time constant (s), wheel 56",
+     "value": 0.35,
+     "ok": true,
+     "limit": "0.35 +-10 %",
+     "info": "784.0 Hz"
+    },
+    {
+     "check": "percussion strikes on every detached note (level 25 ms in, dB: min of 5)",
+     "value": -32.0,
+     "ok": true,
+     "limit": "within 3 dB of each other",
+     "info": ""
+    },
+    {
+     "check": "percussion: silent on slurred notes (dB under a struck note: least of 3)",
+     "value": 30.3,
+     "ok": true,
+     "limit": "> 20 dB",
+     "info": "the first note of a legato group only"
+    },
+    {
+     "check": "percussion: every note of a chord is struck (spread dB)",
+     "value": 0.9,
+     "ok": true,
+     "limit": "< 3 dB",
+     "info": ""
+    },
+    {
+     "check": "percussion: a note added under held keys gets what is left of the decay (dB from the running decay)",
+     "value": -4.3,
+     "ok": true,
+     "limit": "|d| < 6 dB",
+     "info": "no new strike"
+    },
+    {
+     "check": "percussion normal - soft (dB)",
+     "value": 6.0,
+     "ok": true,
+     "limit": "6 +-0.5",
+     "info": ""
+    },
+    {
+     "check": "percussion normal turns the drawbars down (dB)",
+     "value": 3.0,
+     "ok": true,
+     "limit": "3 +-0.3",
+     "info": ""
+    },
+    {
+     "check": "percussion on silences the 1' drawbar (dB)",
+     "value": 238.4,
+     "ok": true,
+     "limit": "> 40 dB",
+     "info": "its contact triggers the percussion"
+    },
+    {
+     "check": "scanner v1: rate (Hz)",
+     "value": 6.87,
+     "ok": true,
+     "limit": "6.87 +-0.1",
+     "info": ""
+    },
+    {
+     "check": "scanner v1: depth (+-cents)",
+     "value": 8.7,
+     "ok": true,
+     "limit": "8.3 +-20 %",
+     "info": ""
+    },
+    {
+     "check": "scanner v2: rate (Hz)",
+     "value": 6.87,
+     "ok": true,
+     "limit": "6.87 +-0.1",
+     "info": ""
+    },
+    {
+     "check": "scanner v2: depth (+-cents)",
+     "value": 16.2,
+     "ok": true,
+     "limit": "15.4 +-20 %",
+     "info": ""
+    },
+    {
+     "check": "scanner v3: rate (Hz)",
+     "value": 6.87,
+     "ok": true,
+     "limit": "6.87 +-0.1",
+     "info": ""
+    },
+    {
+     "check": "scanner v3: depth (+-cents)",
+     "value": 24.9,
+     "ok": true,
+     "limit": "23.6 +-20 %",
+     "info": ""
+    },
+    {
+     "check": "scanner: v1 < v2 < v3",
+     "value": "8.7/16.2/24.9",
+     "ok": true,
+     "limit": "rising",
+     "info": ""
+    },
+    {
+     "check": "scanner: mean pitch over 20 turns, 6 modes x 3 keys: worst |cents|",
+     "value": 0.58,
+     "ok": true,
+     "limit": "<= 5",
+     "info": ""
+    },
+    {
+     "check": "chorus c3: the straight and the vibrato signal beat (level swing dB, A4)",
+     "value": 13.1,
+     "ok": true,
+     "limit": "> 3 dB",
+     "info": ""
+    },
+    {
+     "check": "rotary horn: slow rate (Hz)",
+     "value": 0.77,
+     "ok": true,
+     "limit": "0.8 +-0.08",
+     "info": ""
+    },
+    {
+     "check": "rotary horn: fast rate (Hz)",
+     "value": 6.75,
+     "ok": true,
+     "limit": "6.75 +-0.1",
+     "info": ""
+    },
+    {
+     "check": "rotary horn: time to 90 % of the way up (s)",
+     "value": 1.04,
+     "ok": true,
+     "limit": "0.6..1.5 s",
+     "info": ""
+    },
+    {
+     "check": "rotary horn: time to 90 % of the way down (s)",
+     "value": 1.61,
+     "ok": true,
+     "limit": "1.0..2.2 s",
+     "info": ""
+    },
+    {
+     "check": "rotary horn: 0.3-0.9 s after the switch it is between the speeds (Hz)",
+     "value": 5.47,
+     "ok": true,
+     "limit": "between slow and fast",
+     "info": "model 5.18"
+    },
+    {
+     "check": "rotary horn: back at the slow rate 6 s after the switch (Hz)",
+     "value": 0.81,
+     "ok": true,
+     "limit": "0.8 +-0.1",
+     "info": ""
+    },
+    {
+     "check": "rotary drum: slow rate (Hz)",
+     "value": 0.67,
+     "ok": true,
+     "limit": "0.67 +-0.08",
+     "info": ""
+    },
+    {
+     "check": "rotary drum: fast rate (Hz)",
+     "value": 5.69,
+     "ok": true,
+     "limit": "5.7 +-0.15",
+     "info": ""
+    },
+    {
+     "check": "rotary drum: time to 90 % of the way up (s)",
+     "value": 4.61,
+     "ok": true,
+     "limit": "3.5..6 s",
+     "info": ""
+    },
+    {
+     "check": "rotary drum: time to 90 % of the way down (s)",
+     "value": 3.68,
+     "ok": true,
+     "limit": "2.8..5 s",
+     "info": ""
+    },
+    {
+     "check": "rotary: the drum is slower to change than the horn (s up: horn / drum)",
+     "value": "1.04/4.61",
+     "ok": true,
+     "limit": "drum > 2.5 x horn",
+     "info": ""
+    },
+    {
+     "check": "rotary drum: 1.5-3.5 s after the switch, measured against its model (Hz)",
+     "value": 4.24,
+     "ok": true,
+     "limit": "model +-0.5",
+     "info": "model 4.20"
+    },
+    {
+     "check": "rotary drum: level swing (dB)",
+     "value": 4.9,
+     "ok": true,
+     "limit": "3..7 dB",
+     "info": ""
+    },
+    {
+     "check": "rotary stop: the horn has come to rest 9 s after the brake (level swing dB)",
+     "value": 0.4,
+     "ok": true,
+     "limit": "< 0.5 dB",
+     "info": ""
+    },
+    {
+     "check": "rotary off: L == R",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "rotary slow: mono fold-down loss, 7-note full chord (dB)",
+     "value": 0.82,
+     "ok": true,
+     "limit": "<= 1.5 dB",
+     "info": ""
+    },
+    {
+     "check": "rotary slow: mono fold-down worst octave band (dB)",
+     "value": 3.25,
+     "ok": true,
+     "limit": "<= 3.5 dB",
+     "info": "the horn's band, two microphones 90 degrees apart"
+    },
+    {
+     "check": "rotary slow: stereo, L/R correlation",
+     "value": 0.719,
+     "ok": true,
+     "limit": "0.3..0.99",
+     "info": ""
+    },
+    {
+     "check": "rotary fast: mono fold-down loss, 7-note full chord (dB)",
+     "value": 0.83,
+     "ok": true,
+     "limit": "<= 1.5 dB",
+     "info": ""
+    },
+    {
+     "check": "rotary fast: mono fold-down worst octave band (dB)",
+     "value": 3.24,
+     "ok": true,
+     "limit": "<= 3.5 dB",
+     "info": "the horn's band, two microphones 90 degrees apart"
+    },
+    {
+     "check": "rotary fast: stereo, L/R correlation",
+     "value": 0.715,
+     "ok": true,
+     "limit": "0.3..0.99",
+     "info": ""
+    },
+    {
+     "check": "drawbar steps 1..8 (dB per step, min/max)",
+     "value": "3.00/3.00",
+     "ok": true,
+     "limit": "3 +-0.1",
+     "info": ""
+    },
+    {
+     "check": "all drawbars in: silence (peak dBFS)",
+     "value": -240.0,
+     "ok": true,
+     "limit": "< -120",
+     "info": ""
+    },
+    {
+     "check": "registration default (88 8000 000): C4 vel 96 (LUFS M max)",
+     "value": -20.05,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "registration full (88 8888 888): C4 vel 96 (LUFS M max)",
+     "value": -17.89,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "registration jazz (88 8000 000): C4 vel 96 (LUFS M max)",
+     "value": -19.24,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "registration gospel (88 8000 008): C4 vel 96 (LUFS M max)",
+     "value": -19.12,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "registration flute (00 8400 000): C4 vel 96 (LUFS M max)",
+     "value": -24.47,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "registrations: full > default > flute (LUFS)",
+     "value": "-17.9/-20.1/-24.5",
+     "ok": true,
+     "limit": "at least 1 dB apart",
+     "info": ""
+    },
+    {
+     "check": "wheel 20 is not pure: 2nd harmonic (dB re fundamental)",
+     "value": -39.4,
+     "ok": true,
+     "limit": "-39.5 +-0.5 (as built)",
+     "info": ""
+    },
+    {
+     "check": "wheel 20: leak of wheel 68 from the same compartment (dB re fundamental)",
+     "value": -46.5,
+     "ok": true,
+     "limit": "-46.5 +-0.5 (as built)",
+     "info": ""
+    },
+    {
+     "check": "loudness spread, every key, default registration, seed 9",
+     "value": 2.52,
+     "ok": true,
+     "limit": "<= 3 dB",
+     "info": "median -19.69"
+    },
+    {
+     "check": "loudness over the keyboard, registration full (LUFS min/median/max)",
+     "value": "-16.7/-16.1/-12.3",
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "loudness over the keyboard, registration flute (LUFS min/median/max)",
+     "value": "-27.0/-24.3/-23.5",
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "velocity steps default C4: smallest step (dB)",
+     "value": 0.86,
+     "ok": true,
+     "limit": "> 0 (no step down)",
+     "info": "vel 1/16/30/48/64/80/96/112/120/127"
+    },
+    {
+     "check": "velocity table default C4: vel 1 (LUFS M max)",
+     "value": -124.71,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "velocity table default C4: vel 16 (LUFS M max)",
+     "value": -47.29,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "velocity table default C4: vel 30 (LUFS M max)",
+     "value": -37.73,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "velocity table default C4: vel 48 (LUFS M max)",
+     "value": -30.59,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "velocity table default C4: vel 64 (LUFS M max)",
+     "value": -26.22,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "velocity table default C4: vel 80 (LUFS M max)",
+     "value": -22.82,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "velocity table default C4: vel 96 (LUFS M max)",
+     "value": -20.05,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "velocity table default C4: vel 112 (LUFS M max)",
+     "value": -17.71,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "velocity table default C4: vel 120 (LUFS M max)",
+     "value": -16.66,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "velocity table default C4: vel 127 (LUFS M max)",
+     "value": -15.8,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "velocity 96 is the reference (LUFS M max)",
+     "value": -20.05,
+     "ok": true,
+     "limit": "-20 +-1",
+     "info": ""
+    },
+    {
+     "check": "swell pedal (expr 0.2 -> 1): level rises throughout (largest fall, dB)",
+     "value": 0.02,
+     "ok": true,
+     "limit": "no fall",
+     "info": "range 22.1 dB"
+    },
+    {
+     "check": "swell pedal: range from 0.2 s to the top (dB)",
+     "value": 22.1,
+     "ok": true,
+     "limit": "22.2 +-1 (level = d ** 1.75)",
+     "info": ""
+    },
+    {
+     "check": "30 s note, speaker off: level (ptp dB)",
+     "value": 0.044,
+     "ok": true,
+     "limit": "< 0.1 dB",
+     "info": "it holds as long as the key"
+    },
+    {
+     "check": "30 s note: no clicks after the onset",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": ""
+    },
+    {
+     "check": "10-note full chord ff: peak (dBFS)",
+     "value": -1.5,
+     "ok": true,
+     "limit": "< -1",
+     "info": ""
+    },
+    {
+     "check": "10-note full chord ff: true peak (dBTP)",
+     "value": -1.49,
+     "ok": true,
+     "limit": "< -0.5",
+     "info": ""
+    },
+    {
+     "check": "output leveller, 10-note full chord ff (dB)",
+     "value": 9.12,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "output leveller, 4-note default chord vel 96 (dB)",
+     "value": 0.0,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "output leveller, 6-note default chord vel 110 (dB)",
+     "value": 0.0,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "output leveller, 5-note full chord vel 100 (dB)",
+     "value": 2.42,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "output leveller idle on a 4-note chord at velocity 96 (dB)",
+     "value": 0.0,
+     "ok": true,
+     "limit": "0",
+     "info": ""
+    },
+    {
+     "check": "key compression: a second key down lowers the first (dB)",
+     "value": 1.51,
+     "ok": true,
+     "limit": "1.51 +-0.2",
+     "info": ""
+    },
+    {
+     "check": "unknown registration rejected",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": ""
+    },
+    {
+     "check": "ten drawbars rejected",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": ""
+    },
+    {
+     "check": "unknown rotary speed rejected",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": ""
+    },
+    {
+     "check": "deterministic with percussion, chorus and a speed change",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "render speed: 120 s, 8-voice full chords with chorus and a percussion line",
+     "value": 8.17,
+     "ok": true,
+     "limit": "< 30 s",
+     "info": "576 notes, 120 s audio"
+    }
+   ]
+  },
+  "organ_chamber": {
+   "failures": 0,
+   "rows": [
+    {
+     "check": "pitch sustain C2",
+     "value": -0.15,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch sustain F2",
+     "value": 0.68,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch sustain A#2",
+     "value": -0.08,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch sustain D#3",
+     "value": -0.05,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch sustain G#3",
+     "value": -0.02,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch sustain C#4",
+     "value": -0.74,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch sustain F#4",
+     "value": -0.04,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch sustain B4",
+     "value": 0.42,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch sustain E5",
+     "value": -0.02,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch sustain A5",
+     "value": -0.11,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch sustain D6",
+     "value": 0.25,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch sustain E6",
+     "value": -0.1,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch legato C2",
+     "value": -0.15,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch legato F2",
+     "value": 0.68,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch legato A#2",
+     "value": -0.08,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch legato D#3",
+     "value": -0.05,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch legato G#3",
+     "value": -0.02,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch legato C#4",
+     "value": -0.74,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch legato F#4",
+     "value": -0.04,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch legato B4",
+     "value": 0.42,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch legato E5",
+     "value": -0.02,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch legato A5",
+     "value": -0.11,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch legato D6",
+     "value": 0.25,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch legato E6",
+     "value": -0.1,
+     "ok": true,
+     "limit": "|c|<=5.0",
+     "info": "fundamental"
+    },
+    {
+     "check": "pitch worst |cents|",
+     "value": 0.74,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "loudness spread sustain",
+     "value": 0.19,
+     "ok": true,
+     "limit": "<= 6.0 dB",
+     "info": "min C5 -20.0 / max D#6 -19.8"
+    },
+    {
+     "check": "reference level sustain vel96",
+     "value": -20.0,
+     "ok": true,
+     "limit": "-20.0+-2.0 LUFS(M max)",
+     "info": ""
+    },
+    {
+     "check": "loudness spread legato",
+     "value": 0.19,
+     "ok": true,
+     "limit": "<= 6.0 dB",
+     "info": "min C5 -20.0 / max D#6 -19.8"
+    },
+    {
+     "check": "dynamic range vel30->vel120",
+     "value": 14.88,
+     "ok": true,
+     "limit": ">= 10.0 dB",
+     "info": ""
+    },
+    {
+     "check": "peak ff (max polyphony)",
+     "value": -1.5,
+     "ok": true,
+     "limit": "< -1 dBFS",
+     "info": ""
+    },
+    {
+     "check": "true peak ff",
+     "value": -1.49,
+     "ok": true,
+     "limit": "< -0.5 dBTP",
+     "info": ""
+    },
+    {
+     "check": "peak ff single note",
+     "value": -10.79,
+     "ok": true,
+     "limit": "<= -3 dBFS",
+     "info": ""
+    },
+    {
+     "check": "DC offset",
+     "value": 4.3368995394504217e-08,
+     "ok": true,
+     "limit": "< 1e-3 (-60 dBFS)",
+     "info": ""
+    },
+    {
+     "check": "click at note-off sustain",
+     "value": -1.96,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "onset HF score sustain",
+     "value": -24.78,
+     "ok": null,
+     "limit": "",
+     "info": "a natural attack scores high; a click is a spike"
+    },
+    {
+     "check": "click at note-off legato",
+     "value": -1.96,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "onset HF score legato",
+     "value": -24.78,
+     "ok": null,
+     "limit": "",
+     "info": "a natural attack scores high; a click is a spike"
+    },
+    {
+     "check": "click at legato junction t=1.0",
+     "value": -14.15,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "click at legato junction t=1.8",
+     "value": -12.65,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "release sustain: tail reaches silence",
+     "value": -200.0,
+     "ok": true,
+     "limit": "end < -70 dBFS",
+     "info": ""
+    },
+    {
+     "check": "release sustain: no re-swell",
+     "value": 2.33,
+     "ok": true,
+     "limit": "rise < 4 dB",
+     "info": ""
+    },
+    {
+     "check": "release sustain: t60 (s)",
+     "value": 0.51,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "release legato: tail reaches silence",
+     "value": -200.0,
+     "ok": true,
+     "limit": "end < -70 dBFS",
+     "info": ""
+    },
+    {
+     "check": "release legato: no re-swell",
+     "value": 2.33,
+     "ok": true,
+     "limit": "rise < 4 dB",
+     "info": ""
+    },
+    {
+     "check": "release legato: t60 (s)",
+     "value": 0.51,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "deterministic (same seed, same samples)",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "out-of-range note rejected",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": ""
+    },
+    {
+     "check": "recordings used / measured",
+     "value": "76/84",
+     "ok": null,
+     "limit": "",
+     "info": "8:C5; 8:D5; 8:E5; 4:D5; full:D1; full:C3; full:A#4; full:C5 left out (reasons in calibration.json)"
+    },
+    {
+     "check": "pitch of every key, registration 8: worst |cents|",
+     "value": 1.03,
+     "ok": true,
+     "limit": "<= 5",
+     "info": "at D2"
+    },
+    {
+     "check": "loudness spread over every key, registration 8 (dB)",
+     "value": 0.19,
+     "ok": true,
+     "limit": "<= 3 dB",
+     "info": "median -20.00 LUFS"
+    },
+    {
+     "check": "level of registration 8 (median LUFS M max)",
+     "value": -20.0,
+     "ok": true,
+     "limit": "-20.0 +-0.5",
+     "info": ""
+    },
+    {
+     "check": "release, registration 8, every 4th key: worst re-swell (dB)",
+     "value": 2.9,
+     "ok": true,
+     "limit": "< 4 dB",
+     "info": ""
+    },
+    {
+     "check": "release, registration 8: loudest end of buffer (dBFS)",
+     "value": -200.0,
+     "ok": true,
+     "limit": "< -70",
+     "info": ""
+    },
+    {
+     "check": "release, registration 8: a pipe's, 20 dB down within (s, min..max)",
+     "value": "0.08..0.33",
+     "ok": true,
+     "limit": "0.01..0.5 s",
+     "info": "60 dB down in 0.44..0.81 s"
+    },
+    {
+     "check": "release, registration 8: fits the tail (longest 60 dB time, s)",
+     "value": 0.81,
+     "ok": true,
+     "limit": "< 1.0",
+     "info": ""
+    },
+    {
+     "check": "pitch of every key, registration 4: worst |cents|",
+     "value": 0.92,
+     "ok": true,
+     "limit": "<= 5",
+     "info": "at G3"
+    },
+    {
+     "check": "loudness spread over every key, registration 4 (dB)",
+     "value": 0.39,
+     "ok": true,
+     "limit": "<= 3 dB",
+     "info": "median -23.00 LUFS"
+    },
+    {
+     "check": "level of registration 4 (median LUFS M max)",
+     "value": -23.0,
+     "ok": true,
+     "limit": "-23.0 +-0.5",
+     "info": ""
+    },
+    {
+     "check": "release, registration 4, every 4th key: worst re-swell (dB)",
+     "value": 2.56,
+     "ok": true,
+     "limit": "< 4 dB",
+     "info": ""
+    },
+    {
+     "check": "release, registration 4: loudest end of buffer (dBFS)",
+     "value": -200.0,
+     "ok": true,
+     "limit": "< -70",
+     "info": ""
+    },
+    {
+     "check": "release, registration 4: a pipe's, 20 dB down within (s, min..max)",
+     "value": "0.07..0.21",
+     "ok": true,
+     "limit": "0.01..0.5 s",
+     "info": "60 dB down in 0.38..0.64 s"
+    },
+    {
+     "check": "release, registration 4: fits the tail (longest 60 dB time, s)",
+     "value": 0.64,
+     "ok": true,
+     "limit": "< 1.0",
+     "info": ""
+    },
+    {
+     "check": "pitch of every key, registration 8+4: worst |cents|",
+     "value": 1.04,
+     "ok": true,
+     "limit": "<= 5",
+     "info": "at D2"
+    },
+    {
+     "check": "loudness spread over every key, registration 8+4 (dB)",
+     "value": 0.34,
+     "ok": true,
+     "limit": "<= 3 dB",
+     "info": "median -18.25 LUFS"
+    },
+    {
+     "check": "level of registration 8+4 (median LUFS M max)",
+     "value": -18.25,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "release, registration 8+4, every 4th key: worst re-swell (dB)",
+     "value": 2.82,
+     "ok": true,
+     "limit": "< 4 dB",
+     "info": ""
+    },
+    {
+     "check": "release, registration 8+4: loudest end of buffer (dBFS)",
+     "value": -200.0,
+     "ok": true,
+     "limit": "< -70",
+     "info": ""
+    },
+    {
+     "check": "release, registration 8+4: a pipe's, 20 dB down within (s, min..max)",
+     "value": "0.09..0.31",
+     "ok": true,
+     "limit": "0.01..0.5 s",
+     "info": "60 dB down in 0.44..0.80 s"
+    },
+    {
+     "check": "release, registration 8+4: fits the tail (longest 60 dB time, s)",
+     "value": 0.8,
+     "ok": true,
+     "limit": "< 1.0",
+     "info": ""
+    },
+    {
+     "check": "pitch of every key, registration full: worst |cents|",
+     "value": 3.41,
+     "ok": true,
+     "limit": "<= 5",
+     "info": "at A2"
+    },
+    {
+     "check": "loudness spread over every key, registration full (dB)",
+     "value": 0.27,
+     "ok": true,
+     "limit": "<= 3 dB",
+     "info": "median -17.00 LUFS"
+    },
+    {
+     "check": "level of registration full (median LUFS M max)",
+     "value": -17.0,
+     "ok": true,
+     "limit": "-17.0 +-0.5",
+     "info": ""
+    },
+    {
+     "check": "release, registration full, every 4th key: worst re-swell (dB)",
+     "value": 1.86,
+     "ok": true,
+     "limit": "< 4 dB",
+     "info": ""
+    },
+    {
+     "check": "release, registration full: loudest end of buffer (dBFS)",
+     "value": -200.0,
+     "ok": true,
+     "limit": "< -70",
+     "info": ""
+    },
+    {
+     "check": "release, registration full: a pipe's, 20 dB down within (s, min..max)",
+     "value": "0.07..0.27",
+     "ok": true,
+     "limit": "0.01..0.5 s",
+     "info": "60 dB down in 0.37..0.64 s"
+    },
+    {
+     "check": "release, registration full: fits the tail (longest 60 dB time, s)",
+     "value": 0.64,
+     "ok": true,
+     "limit": "< 1.0",
+     "info": ""
+    },
+    {
+     "check": "Full: ranks against equal temperament after tuning (cents, median / worst)",
+     "value": "0.9/7.1",
+     "ok": null,
+     "limit": "",
+     "info": "the recordings' ranks are not all in tune with each other"
+    },
+    {
+     "check": "velocity steps 8' D4: smallest step (dB)",
+     "value": 1.16,
+     "ok": true,
+     "limit": "> 0 (no step down)",
+     "info": "vel 1/16/30/48/64/80/96/112/120/127"
+    },
+    {
+     "check": "velocity table 8' D4: vel 1 (LUFS M max)",
+     "value": -70.99,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "velocity table 8' D4: vel 16 (LUFS M max)",
+     "value": -33.23,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "velocity table 8' D4: vel 30 (LUFS M max)",
+     "value": -30.91,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "velocity table 8' D4: vel 48 (LUFS M max)",
+     "value": -27.94,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "velocity table 8' D4: vel 64 (LUFS M max)",
+     "value": -25.29,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "velocity table 8' D4: vel 80 (LUFS M max)",
+     "value": -22.64,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "velocity table 8' D4: vel 96 (LUFS M max)",
+     "value": -20.0,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "velocity table 8' D4: vel 112 (LUFS M max)",
+     "value": -17.35,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "velocity table 8' D4: vel 120 (LUFS M max)",
+     "value": -16.03,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "velocity table 8' D4: vel 127 (LUFS M max)",
+     "value": -14.87,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "velocity 96 is the reference (LUFS M max)",
+     "value": -20.0,
+     "ok": true,
+     "limit": "-20 +-1",
+     "info": ""
+    },
+    {
+     "check": "velocity steps full D4: smallest step (dB)",
+     "value": 1.16,
+     "ok": true,
+     "limit": "> 0 (no step down)",
+     "info": "vel 1/16/30/48/64/80/96/112/120/127"
+    },
+    {
+     "check": "velocity table full D4: vel 1 (LUFS M max)",
+     "value": -67.98,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "velocity table full D4: vel 16 (LUFS M max)",
+     "value": -30.22,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "velocity table full D4: vel 30 (LUFS M max)",
+     "value": -27.91,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "velocity table full D4: vel 48 (LUFS M max)",
+     "value": -24.93,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "velocity table full D4: vel 64 (LUFS M max)",
+     "value": -22.29,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "velocity table full D4: vel 80 (LUFS M max)",
+     "value": -19.64,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "velocity table full D4: vel 96 (LUFS M max)",
+     "value": -17.0,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "velocity table full D4: vel 112 (LUFS M max)",
+     "value": -14.35,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "velocity table full D4: vel 120 (LUFS M max)",
+     "value": -13.03,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "velocity table full D4: vel 127 (LUFS M max)",
+     "value": -11.87,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "expression 0.2 -> 1 on a held note: level rises throughout (largest fall, dB)",
+     "value": 0.05,
+     "ok": true,
+     "limit": "no fall beyond 0.3 dB",
+     "info": "range 15.5 dB"
+    },
+    {
+     "check": "30 s note 8 F2: level (ptp dB)",
+     "value": 0.62,
+     "ok": true,
+     "limit": "<= 1.5 dB",
+     "info": ""
+    },
+    {
+     "check": "30 s note 8 F2: clicks at the loop seams",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": ""
+    },
+    {
+     "check": "30 s note 8 F2: pitch first / last 5 s (cents)",
+     "value": "-0.03/-0.09",
+     "ok": true,
+     "limit": "drift <= 1.5",
+     "info": ""
+    },
+    {
+     "check": "30 s note 8 C4: level (ptp dB)",
+     "value": 0.25,
+     "ok": true,
+     "limit": "<= 1.5 dB",
+     "info": ""
+    },
+    {
+     "check": "30 s note 8 C4: clicks at the loop seams",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": ""
+    },
+    {
+     "check": "30 s note 8 C4: pitch first / last 5 s (cents)",
+     "value": "-0.02/+0.07",
+     "ok": true,
+     "limit": "drift <= 1.5",
+     "info": ""
+    },
+    {
+     "check": "30 s note 8 G5: level (ptp dB)",
+     "value": 0.26,
+     "ok": true,
+     "limit": "<= 1.5 dB",
+     "info": ""
+    },
+    {
+     "check": "30 s note 8 G5: clicks at the loop seams",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": ""
+    },
+    {
+     "check": "30 s note 8 G5: pitch first / last 5 s (cents)",
+     "value": "-0.06/-0.03",
+     "ok": true,
+     "limit": "drift <= 1.5",
+     "info": ""
+    },
+    {
+     "check": "30 s note 4 F4: level (ptp dB)",
+     "value": 0.22,
+     "ok": true,
+     "limit": "<= 1.5 dB",
+     "info": ""
+    },
+    {
+     "check": "30 s note 4 F4: clicks at the loop seams",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": ""
+    },
+    {
+     "check": "30 s note 4 F4: pitch first / last 5 s (cents)",
+     "value": "-0.02/+0.04",
+     "ok": true,
+     "limit": "drift <= 1.5",
+     "info": ""
+    },
+    {
+     "check": "30 s note 4 G#6: level (ptp dB)",
+     "value": 0.43,
+     "ok": true,
+     "limit": "<= 2.5 dB",
+     "info": ""
+    },
+    {
+     "check": "30 s note 4 G#6: clicks at the loop seams",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": ""
+    },
+    {
+     "check": "30 s note 4 G#6: pitch first / last 5 s (cents)",
+     "value": "-0.02/+0.00",
+     "ok": true,
+     "limit": "drift <= 1.5",
+     "info": ""
+    },
+    {
+     "check": "30 s note 8+4 G4: level (ptp dB)",
+     "value": 0.19,
+     "ok": true,
+     "limit": "<= 1.5 dB",
+     "info": ""
+    },
+    {
+     "check": "30 s note 8+4 G4: clicks at the loop seams",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": ""
+    },
+    {
+     "check": "30 s note 8+4 G4: pitch first / last 5 s (cents)",
+     "value": "+0.00/-0.06",
+     "ok": true,
+     "limit": "drift <= 1.5",
+     "info": ""
+    },
+    {
+     "check": "30 s note full G2: level (ptp dB)",
+     "value": 0.22,
+     "ok": true,
+     "limit": "<= 2.5 dB",
+     "info": ""
+    },
+    {
+     "check": "30 s note full G2: clicks at the loop seams",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": ""
+    },
+    {
+     "check": "30 s note full G2: pitch first / last 5 s (cents)",
+     "value": "+1.14/+0.38",
+     "ok": true,
+     "limit": "drift <= 1.5",
+     "info": ""
+    },
+    {
+     "check": "30 s note full D4: level (ptp dB)",
+     "value": 0.08,
+     "ok": true,
+     "limit": "<= 2.5 dB",
+     "info": ""
+    },
+    {
+     "check": "30 s note full D4: clicks at the loop seams",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": ""
+    },
+    {
+     "check": "30 s note full D4: pitch first / last 5 s (cents)",
+     "value": "+0.23/+0.08",
+     "ok": true,
+     "limit": "drift <= 1.5",
+     "info": ""
+    },
+    {
+     "check": "30 s note full F#5: level (ptp dB)",
+     "value": 0.27,
+     "ok": true,
+     "limit": "<= 2.5 dB",
+     "info": ""
+    },
+    {
+     "check": "30 s note full F#5: clicks at the loop seams",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": ""
+    },
+    {
+     "check": "30 s note full F#5: pitch first / last 5 s (cents)",
+     "value": "-1.28/-1.24",
+     "ok": true,
+     "limit": "drift <= 1.5",
+     "info": ""
+    },
+    {
+     "check": "60 ms note 8 D4: click at note-off",
+     "value": -1.84,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "60 ms note 8 D4: quieter than the held note (dB)",
+     "value": 7.9,
+     "ok": true,
+     "limit": "> 2 dB",
+     "info": "the release starts from where the pipe's speech has got to"
+    },
+    {
+     "check": "60 ms note full D3: click at note-off",
+     "value": -1.98,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "60 ms note full D3: quieter than the held note (dB)",
+     "value": 9.2,
+     "ok": true,
+     "limit": "> 2 dB",
+     "info": "the release starts from where the pipe's speech has got to"
+    },
+    {
+     "check": "60 ms note 4 C6: click at note-off",
+     "value": -1.23,
+     "ok": true,
+     "limit": "< 12 dB",
+     "info": ""
+    },
+    {
+     "check": "60 ms note 4 C6: quieter than the held note (dB)",
+     "value": 4.1,
+     "ok": true,
+     "limit": "> 2 dB",
+     "info": "the release starts from where the pipe's speech has got to"
+    },
+    {
+     "check": "L/R correlation of the recordings, before -> after the channels are brought into phase (min / median)",
+     "value": "-0.86/0.72 -> 0.60/0.98",
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "mono fold-down, registration 8: worst loss of a single note (dB)",
+     "value": 0.76,
+     "ok": true,
+     "limit": "<= 3 dB",
+     "info": "at A#3"
+    },
+    {
+     "check": "mono fold-down, registration 4: worst loss of a single note (dB)",
+     "value": 0.84,
+     "ok": true,
+     "limit": "<= 3 dB",
+     "info": "at D4"
+    },
+    {
+     "check": "mono fold-down, registration full: worst loss of a single note (dB)",
+     "value": 1.03,
+     "ok": true,
+     "limit": "<= 3 dB",
+     "info": "at G#4"
+    },
+    {
+     "check": "mono fold-down, a scale over the whole range, 8+4 (dB)",
+     "value": 0.15,
+     "ok": true,
+     "limit": "<= 1.5 dB",
+     "info": ""
+    },
+    {
+     "check": "stereo: L/R correlation of that scale",
+     "value": 0.937,
+     "ok": true,
+     "limit": "0.5..0.999 (two microphones, in phase)",
+     "info": ""
+    },
+    {
+     "check": "registration 4 alone is written at sounding pitch: C3..E7 accepted",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "registration 4: B2 rejected",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": ""
+    },
+    {
+     "check": "registration 8: F6 rejected",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": ""
+    },
+    {
+     "check": "unknown registration rejected",
+     "value": true,
+     "ok": true,
+     "limit": "PlayabilityError",
+     "info": ""
+    },
+    {
+     "check": "8+4 adds the octave: 2nd partial re fundamental, 8+4 / 8 alone (dB)",
+     "value": "-3.2/-46.2",
+     "ok": true,
+     "limit": "the 4' is there",
+     "info": ""
+    },
+    {
+     "check": "the same for every seed (a pipe speaks the same way each time)",
+     "value": true,
+     "ok": true,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "10-note full chord ff: peak (dBFS)",
+     "value": -1.5,
+     "ok": true,
+     "limit": "< -1",
+     "info": ""
+    },
+    {
+     "check": "10-note full chord ff: true peak (dBTP)",
+     "value": -1.48,
+     "ok": true,
+     "limit": "< -0.5",
+     "info": ""
+    },
+    {
+     "check": "output leveller, 10-note full chord ff (dB)",
+     "value": 8.91,
+     "ok": null,
+     "limit": "",
+     "info": ""
+    },
+    {
+     "check": "output leveller idle on a 4-part chord, 8+4, velocity 96 (dB)",
+     "value": 0.0,
+     "ok": true,
+     "limit": "0",
+     "info": ""
+    },
+    {
+     "check": "render speed: 60 s of four-part writing, 8+4 (eight pipes at a time)",
+     "value": 11.94,
+     "ok": true,
+     "limit": "< 30 s",
+     "info": "192 notes, 61 s audio; the time is core.resample's"
+    },
+    {
+     "check": "that chorale: clicks",
+     "value": 0,
+     "ok": true,
+     "limit": "0",
+     "info": "the pipes' chiff is not a click"
+    }
+   ]
+  }
+ }
+}
