@@ -279,8 +279,11 @@ def main(argv=None) -> int:
         missing = []
     bad = [m for m in missing if m["needed"]]
     if missing:
+        how = (f"python music/vo.py libraries {a.piece} --fetch" if a.piece else
+               f"python music/vo.py libraries --for {' '.join(a.for_ids)} --fetch" if a.for_ids else
+               "python music/tools/fetch_libraries.py")
         say(f"missing: {', '.join(m['name'] for m in missing)} (about {sum(m['gb'] for m in missing):.1f} GB); "
-            f"get {'them' if len(missing) > 1 else 'it'} with the same command without --check")
+            f"get {'them' if len(missing) > 1 else 'it'} with `{how}`")
     if a.json:
         print(json.dumps({"ok": not bad, "needed": want, "found": found, "missing": missing, "fetched": got,
                           "missing_gb": round(sum(m["gb"] for m in missing), 2)}, indent=1))
